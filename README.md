@@ -1,5 +1,35 @@
 # AUBO 双臂递送 · MuJoCo 与 RUA
 
+## 当前版本　AUBO Bench 1.0
+
+先看 [传送带复合故障的逐步判分](docs/case_study.md)，再看 [五个工位实景](benchmark/layouts/README.md)、[评测协议](docs/protocol.md) 和 [公开基准对标](docs/benchmark_references.md)。克隆后直接打开 `benchmark_release/v1/index.html`，可以拖动录像、只看 RUA 的输入、对照裁判真值与筛选案例。
+
+![过窗递送的决策与真值](benchmark_release/v1/reference.jpg)
+
+主清单含 **5 个物理工位、3 类递送工艺、11 种物体、15 个命名条件、3,300 个回合**。按任务、工位、物体、种子配对。独立的 244 次恢复记忆对照和 8 个延迟对照不计入主清单。模型示例使用原 RUA 框架及归档 DeepSeek 响应。主批次由相同框架下的脚本策略执行。
+
+| 环节 | 代码 | 使用场景 |
+|---|---|---|
+| Scene Generator | [scenes](benchmark/scenes.py) | 仿真几何、速度、抓取与治具 |
+| Episode Generator | [episodes](benchmark/episodes.py) · [splits](benchmark/splits.py) | 固定种子、按物体或工位留出、组合测试 |
+| Fault Injector | [faults](benchmark/faults.py) | 在物理或技能事件上注入干预 |
+| Ground Truth Oracle | [oracle](benchmark/oracle.py) | 记录隐藏状态和物理证据 |
+| Evaluator | [evaluator](benchmark/evaluator.py) · [score](benchmark/score.py) | 离线重判，独立统计交付、有效停止和未知中止 |
+
+新电脑请从 [交接入口](AGENTS.md) 与 [Isaac Sim 2.0 工程交接](docs/ISAAC_SIM_2_HANDOFF.md) 开始。2.0 指计划中的下一代基准。当前发布实现使用 MuJoCo。复算历史批次与此版本的命令不同。
+
+```sh
+python -m benchmark.score --out benchmark_release/v1 --check
+python -m benchmark.demo runs/demo01
+python -m benchmark.report runs/demo01
+python -m benchmark.collect --smoke --out runs/smoke01 --jobs 3
+python -m benchmark.score --source runs/smoke01 --out runs/scored01
+```
+
+第一条只需 Python 3.11 标准库。其余物理仿真步骤先在根目录安装 `requirements.txt`。烟测和演示默认离线，不访问模型服务。另有 [RGB-D 观测与伺服探针](benchmark/visual.py) 供准备视觉策略接口，未评测 VLA 模型。
+
+## 研究历史
+
 用遨博 i10H 和 i5H 研究一个问题。**任务中途失败后，换一个动作能否改善真实模拟结果，又能否把这段经验用于别的物体？** 本仓库保留从规则专家、在线模型对照，到同一现场分支验证的实验。当前是纯仿真研究快照，不含机器人通信配置。
 
 [换机交接](AGENTS.md) · [完整实验日志](EXPERIMENT_LOG.md) · [同状态恢复实验](counterfactual/README.md) · [原 RUA 设计与训练计划](RESEARCH.md)

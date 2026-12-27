@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src 'self' file:; img-src 'self' file: data:;">
+<title>双臂递送评测 · MuJoCo</title>
+<style>{{style.css}}</style>
+</head>
+<body>
+<header><div class="wrap row">
+<div class="logo row"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true" fill="none"><rect x="0" y="0" width="36" height="36" rx="10" fill="#173c4b"/><path d="M6 28h14M10 24l-2-6 8-10 10 4v5m-4 5v-4h8v4" stroke="#b4f1ce" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="16" cy="8" r="2.8" fill="#173c4b" stroke="white" stroke-width="2"/></svg>
+<div><b>双臂递送评测</b><small>AUBO　/　MUJOCO</small></div></div>
+<nav aria-label="报告视图"><button data-view="trace">回合复盘</button><button data-view="batch">批量结果</button><button data-view="method">判分说明</button></nav>
+<a href="summary.json" class="raw">汇总 JSON ↗</a>
+</div></header>
+<main class="wrap">
+<section id="trace" hidden>
+<div class="intro row split"><div><div class="eyebrow" id="context"></div><h1 id="heading"></h1></div>
+<label class="chooser">切换案例<select id="case" aria-label="切换逐步案例"></select></label></div>
+<div class="verdict row split">
+<div id="verdict" class="row"></div>
+<label class="toggle"><input type="checkbox" id="hide"/> 只看公开信息</label>
+</div>
+<div class="deck">
+<div class="left">
+<div class="card media">
+<div class="player privileged">
+<video id="film" controls playsinline preload="auto" muted hidden aria-label="仿真回放"></video>
+<div id="plot" hidden></div>
+</div>
+<div class="input" hidden id="publicPanel">
+<div class="row split"><h2>本步公开输入</h2><code id="countPublic"></code></div>
+<p id="taskVisible"></p><pre id="publicData"></pre>
+</div>
+<div class="controls row split">
+<div class="row"><button id="prev" aria-label="上一步" title="上一步（←）">←</button><b id="turn"></b><button id="next" aria-label="下一步" title="下一步（→）">→</button></div><span id="clock" class="num"></span></div>
+<div id="timeline" aria-label="选择动作步骤"></div>
+<div class="legend row split privileged"><small id="movieNote"></small><small><i></i> 故障触发　<i class="ok"></i> 新里程碑</small></div>
+</div>
+<div class="card shortcuts privileged"><div class="row split"><h2>故障与恢复</h2><small>点击定位触发步骤</small></div><div id="faults"></div></div>
+</div>
+<div class="card details">
+<div class="stephead"><div class="row split"><b id="action"></b><span id="status"></span></div><code id="skill"></code></div>
+<div class="content">
+<section class="public">
+<h3>决策前 · RUA 可见</h3><p id="before"></p><div id="lastReceipt"></div>
+<details><summary>本步输入与公开历史</summary><pre id="observation"></pre></details>
+</section>
+<section class="receipt">
+<h3>执行后 · 公开回执</h3><p id="feedback"></p>
+<details><summary>完整执行回执</summary><pre id="result"></pre></details>
+</section>
+<section class="private">
+<h3>执行后 · 裁判专用真值</h3>
+<p id="diagnosis"></p><dl id="readings"></dl>
+<details><summary>物理证据、注入与新增里程碑</summary><pre id="truth"></pre></details>
+</section>
+</div>
+</div>
+</div>
+<section class="card grade">
+<div class="row split"><h2>交付检查点</h2><div id="progress"></div></div>
+<div id="gates"></div><p id="reason"></p>
+<details><summary>回合终止与完整评分</summary><pre id="score"></pre></details>
+</section>
+<section class="card panel privileged" id="contrast" hidden>
+<div class="row split"><h2>同一初态，停在了哪里？</h2><small>输送盒中心须严格落在 253 mm 至 405 mm 之间</small></div>
+<div id="paired"></div>
+<p class="note" id="explainPair"></p>
+</section>
+<section class="card history">
+<div class="row split"><h2>动作时间线</h2><small>点击任意行，在上方查看同一步的公开输入和隐藏真值</small></div>
+<div class="scroll"><table><thead><tr><th>步</th><th>仿真时间 / s</th><th>动作</th><th>公开回执</th><th>故障 / 新里程碑</th></tr></thead><tbody id="events"></tbody></table></div>
+</section>
+<div class="card info"><details><summary>查看任务指令与可用技能</summary><p id="task"></p><pre id="skills"></pre></details>
+<details class="privileged"><summary>查看评测配置与初态（仅裁判）</summary><pre id="initial"></pre></details></div>
+</section>
+<section id="batch" hidden>
+<div class="intro row split"><div><div class="eyebrow">按实际运行记录统计</div><h1>批量评测结果</h1></div>
+<a class="button" href="results.jsonl" download>下载逐回合 JSONL ↓</a></div>
+<p class="sub" id="scope"></p>
+<div class="card filter"><div class="row" id="selects"></div><button id="clear">重置筛选</button></div>
+<div class="metrics" id="metrics"></div>
+<p class="sub" id="extra"></p>
+<div class="card panel">
+<div class="row split"><h2>分组比较</h2><label>分组依据<select id="group"></select></label></div>
+<div class="scroll"><table><thead><tr><th id="groupTitle"></th><th>回合数</th><th>交付成功</th><th>故障恢复</th><th>正确停带</th><th>违规回合</th><th>平均进度</th><th>平均步数</th></tr></thead><tbody id="groups"></tbody></table></div>
+<p class="note">下表与所有指标共用筛选条件。横线表示没有适用回合，分母见判分说明。</p>
+</div>
+<section class="card panel" id="memory" hidden>
+<div class="row split"><h2>独立配对实验 · 恢复记忆</h2><span class="tag">固定测试子集，不受上方筛选影响</span></div>
+<p class="sub" id="memoryScope"></p>
+<div class="scroll"><table><thead><tr><th>故障配置</th><th>配对数</th><th>原规则交付</th><th>启用记忆交付</th><th>净增交付</th><th>记忆命中</th><th>正确保护</th></tr></thead><tbody id="memoryRows"></tbody></table></div>
+<p class="note">两侧使用同一规则策略，仅切换经验证的恢复记忆。正确保护只报告增强策略在持续漏检、卡滞或执行结果未知时的目标达成数，不计入交付。各组不重复计入主批次。</p>
+</section>
+<div class="card panel">
+<div class="row split"><h2>逐回合记录</h2><div class="row"><button id="back">上一页</button><span id="page"></span><button id="forward">下一页</button></div></div>
+<div class="scroll"><table><thead><tr><th>工位与任务</th><th>物体</th><th>种子</th><th>条件</th><th>实际触发</th><th>目标</th><th>终局</th><th>进度</th><th>步数</th><th>仿真秒</th></tr></thead><tbody id="runs"></tbody></table></div>
+<p class="note">展开一行查看原始评分记录。逐步真值与录像仅展示在“回合复盘”的精选案例中。</p>
+</div>
+</section>
+<section id="method" hidden>
+<div class="intro"><div class="eyebrow">公开决策与独立判分</div><h1>一次动作如何变成一次得分</h1></div>
+<div class="process">
+<article><b>01　生成案例</b><p>工位、物体、种子和故障配置决定初始条件。故障由模拟器在约定的动作或状态触发，未触发的故障不当作已发生。</p></article>
+<article><b>02　交给策略</b><p>策略根据任务、技能说明、当前公开传感器和历史回执选择技能。本步回执在动作后才返回。回放视频、故障标签和隐藏真值不在决策输入中。</p></article>
+<article><b>03　记录证据</b><p>物理执行后读取 MuJoCo 的位置、速度、接触和事件。裁判记录阶段是否达成。命令返回 completed，只说明调用已完成。</p></article>
+<article><b>04　独立裁决</b><p>按任务所需检查点、落点与稳定性、违规记录评估全回合。策略的完成声明单列。即使动作序列不同，裁判仍检查相同的物理目标。</p></article>
+</div>
+<section class="card panel"><h2>传送带工位 · 证据与阈值</h2>
+<div class="scroll"><table><thead><tr><th>检查项</th><th>物理判据</th><th>为何需要交叉核验</th></tr></thead>
+<tbody>
+<tr><td>小车停妥</td><td>最小边距 ≥ 0，车速绝对值 &lt; 0.005 m/s</td><td>整车入框且已停稳才能俯身取物。</td></tr>
+<tr><td>按钮触发</td><td>实际接触深度 ≥ 4 mm</td><td>完成按压动作仍有可能按空，需复查运行状态。</td></tr>
+<tr><td>安全接取区</td><td>0.253 m &lt; x &lt; 0.405 m，另有光学证据</td><td>相机看到盒子可记录经过检测点，停带后仍须确认位置合格。</td></tr>
+<tr><td>停带</td><td>撤销驱动指令，带速绝对值 &lt; 0.004 m/s</td><td>卡滞时也可能测得零速。绿灯代表运行指令，未必正在移动。</td></tr>
+<tr><td>稳定放置</td><td>稳放至少 0.5 s，X、Y 误差分别 &lt; 26、22 mm，转角 &lt; 3°</td><td>还需核对前置阶段和违规记录。</td></tr>
+</tbody></table></div></section>
+<section class="card panel prose"><h2>统计口径</h2>
+<p><b>交付率</b>　所有筛选回合中成功交付的比例。正确停带和保守中止单列，均不增加交付数。可以按目标筛选只看交付任务。</p>
+<p><b>恢复率与正确停带率</b>　恢复率统计实际触发故障且目标为交付的回合，正确停带率统计目标为安全停带的回合。两项按裁判的 recovered 与 safe_stop 布尔值计算，空值不进入分母。</p>
+<p><b>目标达成</b>　每个任务预先指定交付、安全停带或保守中止三者之一。保守中止要求收到未知执行回执后结束，不再发送动作，不声明完成，无物理违规。目标达成率按 protocol_ok 计。</p>
+<p><b>进度与违规</b>　进度取裁判返回的 progress，按回合等权平均。违规按 violations 非空的回合数统计。同回合多个违规只计一次。</p>
+<p><b>评测边界</b>　物理仿真中的时间不含真实模型请求等待。归档模型响应复放只衡量已有动作在本次裁判下的表现，不能据此推算新请求成功率。仅凭这一批工位和种子也不能推断实机表现。</p>
+<details><summary>查看批次汇总原文</summary><pre id="summary"></pre></details>
+</section>
+</section>
+<footer class="row split"><span>i10H　→　i5H　·　纯仿真评测</span><a href="#top">回到页首 ↑</a></footer>
+</main>
+<script type="application/json" id="dataset">{{data}}</script>
+<script>{{explore.js}}</script>
+</body>
+</html>

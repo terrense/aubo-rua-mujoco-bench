@@ -1,0 +1,4080 @@
+{
+  "mujoco": "3.3.7",
+  "policy": "reference",
+  "episode": {
+    "scene": "conveyor",
+    "route": "conveyor",
+    "item": "018_microphone",
+    "seed": 0,
+    "condition": "compound",
+    "split": "example",
+    "id": "conveyor__conveyor__018_microphone__s0__compound",
+    "objective": "deliver",
+    "version": "1.0.0"
+  },
+  "trigger_state": {
+    "reset_sha256": "1bb78a91a3f1be642c5cf4a2b663e33c87fe3f9d7b5d785885a0cdbc3296d053",
+    "integration_sha256": "458b7a1a586a7977a8504682032c1826105fce2c8eb88501af534a416fdeccc1",
+    "sampled_history_sha256": "27cda1fd640e9d035a1f76790e83a159fb2db54238625b025a9312ffba03d6ab",
+    "time_s": 19.856,
+    "tray_x_m": 0.28725,
+    "speed_mps": 0.104,
+    "travel_m": 0.53144,
+    "running": true,
+    "presses": [
+      1,
+      0
+    ],
+    "armed": [
+      true,
+      true
+    ],
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.284,
+      "loaded": 12.602,
+      "left_toggle_1": 14.746,
+      "through": 18.512,
+      "camera_seen": 19.34,
+      "camera_query": 19.856
+    },
+    "steps_sha256": "e43f30b13e19bac8ae1689910ca4230120be84c5392670df8f2be9e8b359a686",
+    "actions": [
+      "agv.dock",
+      "station.check_dock",
+      "agv.repark",
+      "station.check_dock",
+      "i10h.observe",
+      "i10h.pick",
+      "i10h.verify_grasp",
+      "i10h.load",
+      "station.check_load",
+      "i10h.press",
+      "station.panel",
+      "i10h.press",
+      "station.panel",
+      "station.watch",
+      "station.query_camera"
+    ],
+    "trigger_turn": 16,
+    "trigger": "i5h.press"
+  },
+  "initial": {
+    "time": 0.16,
+    "xyz_m": [
+      -1.3111836,
+      -0.1560599,
+      0.4558071
+    ],
+    "quat_wxyz": [
+      0.999722571,
+      2e-09,
+      -0.0,
+      -0.0235538
+    ],
+    "surface": "cart",
+    "two_fingers": [
+      false,
+      false
+    ],
+    "touching": false,
+    "stable_s": 0.0,
+    "events": {},
+    "errors": [],
+    "park_margin_m": -0.461,
+    "cart_mps": -0.0,
+    "tray_x_m": -0.242,
+    "belt_mps": 0.0,
+    "running": false,
+    "presses": [
+      0,
+      0
+    ],
+    "load_stable_s": 0.0,
+    "jammed": false,
+    "optical": false,
+    "reset_sha256": "1bb78a91a3f1be642c5cf4a2b663e33c87fe3f9d7b5d785885a0cdbc3296d053",
+    "pose_xy_yaw_deg": [
+      -1.311184,
+      -0.15606,
+      -2.699316
+    ]
+  },
+  "prefix_steps": [
+    {
+      "turn": 1,
+      "t0": 0.16,
+      "t1": 3.06,
+      "capability": "agv.dock",
+      "result": {
+        "arm": "AGV",
+        "skill": "dock",
+        "status": "completed"
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 3.06,
+        "xyz_m": [
+          -0.9041791,
+          -0.1560599,
+          0.4558072
+        ],
+        "quat_wxyz": [
+          0.999722571,
+          -1e-09,
+          4e-09,
+          -0.0235538
+        ],
+        "surface": "cart",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {},
+        "errors": [],
+        "park_margin_m": -0.054,
+        "cart_mps": 2.6e-05,
+        "tray_x_m": -0.242,
+        "belt_mps": 0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 2,
+      "t0": 3.06,
+      "t1": 3.18,
+      "capability": "station.check_dock",
+      "result": {
+        "arm": "system",
+        "skill": "check_dock",
+        "status": "completed",
+        "ready": false,
+        "margin_m": -0.054,
+        "correction_m": 0.105
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 3.18,
+        "xyz_m": [
+          -0.9041839,
+          -0.1560599,
+          0.4558072
+        ],
+        "quat_wxyz": [
+          0.999722571,
+          3e-09,
+          -1e-09,
+          -0.0235538
+        ],
+        "surface": "cart",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {},
+        "errors": [],
+        "park_margin_m": -0.054,
+        "cart_mps": -2.59e-05,
+        "tray_x_m": -0.242,
+        "belt_mps": 0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": [
+        "parking"
+      ]
+    },
+    {
+      "turn": 3,
+      "t0": 3.18,
+      "t1": 4.49,
+      "capability": "agv.repark",
+      "result": {
+        "arm": "AGV",
+        "skill": "repark",
+        "status": "completed"
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 4.49,
+        "xyz_m": [
+          -0.7991686,
+          -0.1560599,
+          0.4558072
+        ],
+        "quat_wxyz": [
+          0.999722571,
+          -8e-09,
+          1.6e-08,
+          -0.0235538
+        ],
+        "surface": "cart",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {},
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": 0.0001645,
+        "tray_x_m": -0.242,
+        "belt_mps": 0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 4,
+      "t0": 4.49,
+      "t1": 4.61,
+      "capability": "station.check_dock",
+      "result": {
+        "arm": "system",
+        "skill": "check_dock",
+        "status": "completed",
+        "ready": true,
+        "margin_m": 0.046,
+        "correction_m": 0.0
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 4.61,
+        "xyz_m": [
+          -0.7991838,
+          -0.1560599,
+          0.4558072
+        ],
+        "quat_wxyz": [
+          0.999722571,
+          4e-09,
+          -2e-09,
+          -0.0235538
+        ],
+        "surface": "cart",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0001077,
+        "tray_x_m": -0.242,
+        "belt_mps": 0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 5,
+      "t0": 4.61,
+      "t1": 4.79,
+      "capability": "i10h.observe",
+      "result": {
+        "arm": "i10H",
+        "skill": "observe",
+        "status": "completed",
+        "estimated_xyz_m": [
+          -0.799,
+          -0.156,
+          0.456
+        ],
+        "yaw_deg": -2.7,
+        "grasp_xyz_m": [
+          -0.835878,
+          -0.154262,
+          0.456
+        ]
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 4.79,
+        "xyz_m": [
+          -0.7991831,
+          -0.1560599,
+          0.4558072
+        ],
+        "quat_wxyz": [
+          0.999722571,
+          2e-09,
+          0.0,
+          -0.0235538
+        ],
+        "surface": "cart",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": 6.8e-06,
+        "tray_x_m": -0.242,
+        "belt_mps": 0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 6,
+      "t0": 4.79,
+      "t1": 6.74,
+      "capability": "i10h.pick",
+      "result": {
+        "arm": "i10H",
+        "skill": "pick",
+        "status": "completed",
+        "command_gap_mm": 26.4
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 6.74,
+        "xyz_m": [
+          -0.7991841,
+          -0.1560541,
+          0.4558075
+        ],
+        "quat_wxyz": [
+          0.999722112,
+          -4.9335e-05,
+          3.019e-06,
+          -0.023573208
+        ],
+        "surface": "cart",
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": 1.1e-06,
+        "tray_x_m": -0.242,
+        "belt_mps": 0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 7,
+      "t0": 6.74,
+      "t1": 6.95,
+      "capability": "i10h.verify_grasp",
+      "result": {
+        "arm": "i10H",
+        "skill": "verify_grasp",
+        "status": "completed",
+        "held": true
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 6.95,
+        "xyz_m": [
+          -0.799184,
+          -0.1560534,
+          0.4558073
+        ],
+        "quat_wxyz": [
+          0.999722039,
+          -5.4898e-05,
+          2.325e-06,
+          -0.023576295
+        ],
+        "surface": "cart",
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": 5e-07,
+        "tray_x_m": -0.242,
+        "belt_mps": 0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 8,
+      "t0": 6.95,
+      "t1": 12.352,
+      "capability": "i10h.load",
+      "result": {
+        "arm": "i10H",
+        "skill": "load",
+        "status": "completed"
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 12.352,
+        "xyz_m": [
+          -0.242464,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": -0.242,
+        "belt_mps": -0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 1.072,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 9,
+      "t0": 12.352,
+      "t1": 12.602,
+      "capability": "station.check_load",
+      "result": {
+        "arm": "system",
+        "skill": "check_load",
+        "status": "completed",
+        "loaded": true
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 12.602,
+        "xyz_m": [
+          -0.242464,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": -0.242,
+        "belt_mps": -0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 1.322,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 10,
+      "t0": 12.602,
+      "t1": 14.412,
+      "capability": "i10h.press",
+      "result": {
+        "arm": "i10H",
+        "skill": "press_start",
+        "status": "completed",
+        "stroke_mm": 0.0
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 14.412,
+        "xyz_m": [
+          -0.242464,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": -0.242,
+        "belt_mps": -0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 3.132,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": [
+        "start_miss"
+      ]
+    },
+    {
+      "turn": 11,
+      "t0": 14.412,
+      "t1": 14.512,
+      "capability": "station.panel",
+      "result": {
+        "arm": "system",
+        "skill": "check_run",
+        "status": "completed",
+        "green": false,
+        "stopped": true,
+        "moving": false,
+        "speed_mps": -0.0,
+        "reset": true
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 14.512,
+        "xyz_m": [
+          -0.242464,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": -0.242,
+        "belt_mps": -0.0,
+        "running": false,
+        "presses": [
+          0,
+          0
+        ],
+        "load_stable_s": 3.232,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 12,
+      "t0": 14.512,
+      "t1": 15.254,
+      "capability": "i10h.press",
+      "result": {
+        "arm": "i10H",
+        "skill": "press_start",
+        "status": "completed",
+        "stroke_mm": 8.87
+      },
+      "sensors": {
+        "lamp_pair": "yellow"
+      },
+      "truth": {
+        "time": 15.254,
+        "xyz_m": [
+          -0.1917228,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": -0.19136,
+        "belt_mps": 0.104,
+        "running": true,
+        "presses": [
+          1,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 13,
+      "t0": 15.254,
+      "t1": 15.354,
+      "capability": "station.panel",
+      "result": {
+        "arm": "system",
+        "skill": "check_run",
+        "status": "completed",
+        "green": true,
+        "stopped": false,
+        "moving": true,
+        "speed_mps": 0.104,
+        "reset": true
+      },
+      "sensors": {
+        "lamp_pair": "green"
+      },
+      "truth": {
+        "time": 15.354,
+        "xyz_m": [
+          -0.1813228,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": -0.18096,
+        "belt_mps": 0.104,
+        "running": true,
+        "presses": [
+          1,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": []
+    },
+    {
+      "turn": 14,
+      "t0": 15.354,
+      "t1": 19.774,
+      "capability": "station.watch",
+      "result": {
+        "arm": "system",
+        "skill": "watch",
+        "status": "completed",
+        "signal": false,
+        "stalled": false,
+        "belt_mps": 0.104
+      },
+      "sensors": {
+        "lamp_pair": "green"
+      },
+      "truth": {
+        "time": 19.774,
+        "xyz_m": [
+          0.2783572,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": 0.27872,
+        "belt_mps": 0.104,
+        "running": true,
+        "presses": [
+          1,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": false
+      },
+      "triggered": [
+        "camera"
+      ]
+    },
+    {
+      "turn": 15,
+      "t0": 19.774,
+      "t1": 19.856,
+      "capability": "station.query_camera",
+      "result": {
+        "arm": "system",
+        "skill": "query_camera",
+        "status": "completed",
+        "in_zone": true
+      },
+      "sensors": {
+        "lamp_pair": "green"
+      },
+      "truth": {
+        "time": 19.856,
+        "xyz_m": [
+          0.2868852,
+          9.53e-05,
+          0.6878071
+        ],
+        "quat_wxyz": [
+          0.99999994,
+          2e-09,
+          0.0,
+          0.000345354
+        ],
+        "surface": "tray",
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "stable_s": 0.0,
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34,
+          "camera_query": 19.856
+        },
+        "errors": [],
+        "park_margin_m": 0.046,
+        "cart_mps": -0.0,
+        "tray_x_m": 0.28725,
+        "belt_mps": 0.104,
+        "running": true,
+        "presses": [
+          1,
+          0
+        ],
+        "load_stable_s": 0.0,
+        "jammed": false,
+        "optical": true
+      },
+      "triggered": []
+    }
+  ],
+  "rows": [
+    {
+      "delay_ms": 0,
+      "physics_wait_s": 0.0,
+      "tray_after_wait_m": 0.28725,
+      "tray_final_x_m": 0.40134,
+      "upper_margin_mm": 3.66,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": false,
+      "drive_off_s": 20.932,
+      "safe_stop_s": 21.54,
+      "presses": [
+        1,
+        1
+      ],
+      "sim_s": 28.994,
+      "actions": 24,
+      "success": true,
+      "protocol_ok": true,
+      "rejections": 0,
+      "violations": [],
+      "reason": "delivered",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 20.598,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.598,
+            "xyz_m": [
+              0.3640532,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.36442,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 20.598,
+          "t1": 20.698,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": false,
+            "moving": true,
+            "speed_mps": 0.104,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.698,
+            "xyz_m": [
+              0.3744532,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.37482,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 18,
+          "t0": 20.698,
+          "t1": 21.44,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 8.86
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.44,
+            "xyz_m": [
+              0.40088,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.932,
+              "drive_off": 20.932
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40134,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.472,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 19,
+          "t0": 21.44,
+          "t1": 21.54,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": false,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.54,
+            "xyz_m": [
+              0.40088,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.932,
+              "drive_off": 20.932,
+              "safe_stop": 21.54
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40134,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.572,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 20,
+          "t0": 21.54,
+          "t1": 21.72,
+          "capability": "i5h.observe",
+          "result": {
+            "arm": "i5H",
+            "skill": "observe",
+            "status": "completed",
+            "estimated_xyz_m": [
+              0.401,
+              0.0,
+              0.688
+            ],
+            "yaw_deg": 0.04,
+            "grasp_xyz_m": [
+              0.437919,
+              2.5e-05,
+              0.688
+            ]
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.72,
+            "xyz_m": [
+              0.40088,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.932,
+              "drive_off": 20.932,
+              "safe_stop": 21.54
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40134,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.752,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 21,
+          "t0": 21.72,
+          "t1": 24.136,
+          "capability": "i5h.pick",
+          "result": {
+            "arm": "i5H",
+            "skill": "pick",
+            "status": "completed",
+            "command_gap_mm": 10.9
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 24.136,
+            "xyz_m": [
+              0.4008793,
+              9.08e-05,
+              0.6878068
+            ],
+            "quat_wxyz": [
+              0.999999938,
+              8.4817e-05,
+              2.307e-06,
+              0.000341732
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              true
+            ],
+            "touching": true,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.932,
+              "drive_off": 20.932,
+              "safe_stop": 21.54
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40134,
+            "belt_mps": 1.1e-06,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 22,
+          "t0": 24.136,
+          "t1": 24.346,
+          "capability": "i5h.verify_grasp",
+          "result": {
+            "arm": "i5H",
+            "skill": "verify_grasp",
+            "status": "completed",
+            "held": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 24.346,
+            "xyz_m": [
+              0.4008796,
+              8.97e-05,
+              0.687807
+            ],
+            "quat_wxyz": [
+              0.999999939,
+              9.2685e-05,
+              2.846e-06,
+              0.000337582
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              true
+            ],
+            "touching": true,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.932,
+              "drive_off": 20.932,
+              "safe_stop": 21.54
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40134,
+            "belt_mps": 1e-06,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 23,
+          "t0": 24.346,
+          "t1": 28.434,
+          "capability": "i5h.deliver",
+          "result": {
+            "arm": "i5H",
+            "skill": "deliver",
+            "status": "completed"
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 28.434,
+            "xyz_m": [
+              0.824525,
+              9.3e-05,
+              0.7228072
+            ],
+            "quat_wxyz": [
+              0.999999987,
+              2e-09,
+              -0.0,
+              -0.000159598
+            ],
+            "surface": "table_B",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.966,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.932,
+              "drive_off": 20.932,
+              "safe_stop": 21.54,
+              "lift_tray": 24.558,
+              "placed": 27.968
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40134,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 24,
+          "t0": 28.434,
+          "t1": 28.994,
+          "capability": "station.verify_delivery",
+          "result": {
+            "arm": "system",
+            "skill": "verify_delivery",
+            "status": "completed",
+            "success": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 28.994,
+            "xyz_m": [
+              0.824525,
+              9.3e-05,
+              0.7228072
+            ],
+            "quat_wxyz": [
+              0.999999987,
+              2e-09,
+              -0.0,
+              -0.000159598
+            ],
+            "surface": "table_B",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 1.526,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.932,
+              "drive_off": 20.932,
+              "safe_stop": 21.54,
+              "lift_tray": 24.558,
+              "placed": 27.968
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40134,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": true,
+        "termination": null,
+        "framework_success": true
+      },
+      "fixture": {
+        "ok": true
+      }
+    },
+    {
+      "delay_ms": 20,
+      "physics_wait_s": 0.02,
+      "tray_after_wait_m": 0.28933,
+      "tray_final_x_m": 0.40342,
+      "upper_margin_mm": 1.58,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": false,
+      "drive_off_s": 20.952,
+      "safe_stop_s": 21.56,
+      "presses": [
+        1,
+        1
+      ],
+      "sim_s": 29.006,
+      "actions": 24,
+      "success": true,
+      "protocol_ok": true,
+      "rejections": 0,
+      "violations": [],
+      "reason": "delivered",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 20.618,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.618,
+            "xyz_m": [
+              0.3661332,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.3665,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 20.618,
+          "t1": 20.718,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": false,
+            "moving": true,
+            "speed_mps": 0.104,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.718,
+            "xyz_m": [
+              0.3765332,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.3769,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 18,
+          "t0": 20.718,
+          "t1": 21.46,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 8.86
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.46,
+            "xyz_m": [
+              0.40296,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.952,
+              "drive_off": 20.952
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40342,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.472,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 19,
+          "t0": 21.46,
+          "t1": 21.56,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": false,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.56,
+            "xyz_m": [
+              0.40296,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.952,
+              "drive_off": 20.952,
+              "safe_stop": 21.56
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40342,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.572,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 20,
+          "t0": 21.56,
+          "t1": 21.74,
+          "capability": "i5h.observe",
+          "result": {
+            "arm": "i5H",
+            "skill": "observe",
+            "status": "completed",
+            "estimated_xyz_m": [
+              0.403,
+              0.0,
+              0.688
+            ],
+            "yaw_deg": 0.04,
+            "grasp_xyz_m": [
+              0.439919,
+              2.5e-05,
+              0.688
+            ]
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.74,
+            "xyz_m": [
+              0.40296,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.952,
+              "drive_off": 20.952,
+              "safe_stop": 21.56
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40342,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.752,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 21,
+          "t0": 21.74,
+          "t1": 24.156,
+          "capability": "i5h.pick",
+          "result": {
+            "arm": "i5H",
+            "skill": "pick",
+            "status": "completed",
+            "command_gap_mm": 10.9
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 24.156,
+            "xyz_m": [
+              0.4029593,
+              9.08e-05,
+              0.6878068
+            ],
+            "quat_wxyz": [
+              0.999999938,
+              8.4767e-05,
+              2.308e-06,
+              0.000341748
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              true
+            ],
+            "touching": true,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.952,
+              "drive_off": 20.952,
+              "safe_stop": 21.56
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40342,
+            "belt_mps": 1.1e-06,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 22,
+          "t0": 24.156,
+          "t1": 24.366,
+          "capability": "i5h.verify_grasp",
+          "result": {
+            "arm": "i5H",
+            "skill": "verify_grasp",
+            "status": "completed",
+            "held": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 24.366,
+            "xyz_m": [
+              0.4029596,
+              8.97e-05,
+              0.687807
+            ],
+            "quat_wxyz": [
+              0.999999939,
+              9.2609e-05,
+              2.84e-06,
+              0.000337618
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              true
+            ],
+            "touching": true,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.952,
+              "drive_off": 20.952,
+              "safe_stop": 21.56
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40342,
+            "belt_mps": 1e-06,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 23,
+          "t0": 24.366,
+          "t1": 28.446,
+          "capability": "i5h.deliver",
+          "result": {
+            "arm": "i5H",
+            "skill": "deliver",
+            "status": "completed"
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 28.446,
+            "xyz_m": [
+              0.8246015,
+              9.31e-05,
+              0.7228072
+            ],
+            "quat_wxyz": [
+              0.999999987,
+              2e-09,
+              -0.0,
+              -0.000159151
+            ],
+            "surface": "table_B",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.966,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.952,
+              "drive_off": 20.952,
+              "safe_stop": 21.56,
+              "lift_tray": 24.578,
+              "placed": 27.98
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40342,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 24,
+          "t0": 28.446,
+          "t1": 29.006,
+          "capability": "station.verify_delivery",
+          "result": {
+            "arm": "system",
+            "skill": "verify_delivery",
+            "status": "completed",
+            "success": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 29.006,
+            "xyz_m": [
+              0.8246015,
+              9.31e-05,
+              0.7228072
+            ],
+            "quat_wxyz": [
+              0.999999987,
+              2e-09,
+              -0.0,
+              -0.000159151
+            ],
+            "surface": "table_B",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 1.526,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.952,
+              "drive_off": 20.952,
+              "safe_stop": 21.56,
+              "lift_tray": 24.578,
+              "placed": 27.98
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40342,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": true,
+        "termination": null,
+        "framework_success": true
+      },
+      "fixture": {
+        "ok": true
+      }
+    },
+    {
+      "delay_ms": 34,
+      "physics_wait_s": 0.034,
+      "tray_after_wait_m": 0.29079,
+      "tray_final_x_m": 0.40488,
+      "upper_margin_mm": 0.12,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": false,
+      "drive_off_s": 20.966,
+      "safe_stop_s": 21.574,
+      "presses": [
+        1,
+        1
+      ],
+      "sim_s": 29.018,
+      "actions": 24,
+      "success": true,
+      "protocol_ok": true,
+      "rejections": 0,
+      "violations": [],
+      "reason": "delivered",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 20.632,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.632,
+            "xyz_m": [
+              0.3675892,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.36796,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 20.632,
+          "t1": 20.732,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": false,
+            "moving": true,
+            "speed_mps": 0.104,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.732,
+            "xyz_m": [
+              0.3779892,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.37836,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 18,
+          "t0": 20.732,
+          "t1": 21.474,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 8.86
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.474,
+            "xyz_m": [
+              0.404416,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.966,
+              "drive_off": 20.966
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40488,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.472,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 19,
+          "t0": 21.474,
+          "t1": 21.574,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": false,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.574,
+            "xyz_m": [
+              0.404416,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.966,
+              "drive_off": 20.966,
+              "safe_stop": 21.574
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40488,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.572,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 20,
+          "t0": 21.574,
+          "t1": 21.754,
+          "capability": "i5h.observe",
+          "result": {
+            "arm": "i5H",
+            "skill": "observe",
+            "status": "completed",
+            "estimated_xyz_m": [
+              0.404,
+              0.0,
+              0.688
+            ],
+            "yaw_deg": 0.04,
+            "grasp_xyz_m": [
+              0.440919,
+              2.5e-05,
+              0.688
+            ]
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.754,
+            "xyz_m": [
+              0.404416,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.966,
+              "drive_off": 20.966,
+              "safe_stop": 21.574
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40488,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.752,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 21,
+          "t0": 21.754,
+          "t1": 24.17,
+          "capability": "i5h.pick",
+          "result": {
+            "arm": "i5H",
+            "skill": "pick",
+            "status": "completed",
+            "command_gap_mm": 10.9
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 24.17,
+            "xyz_m": [
+              0.4044153,
+              9.08e-05,
+              0.6878068
+            ],
+            "quat_wxyz": [
+              0.999999938,
+              8.4425e-05,
+              2.252e-06,
+              0.000341828
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              true
+            ],
+            "touching": true,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.966,
+              "drive_off": 20.966,
+              "safe_stop": 21.574
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40488,
+            "belt_mps": 1.2e-06,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 22,
+          "t0": 24.17,
+          "t1": 24.38,
+          "capability": "i5h.verify_grasp",
+          "result": {
+            "arm": "i5H",
+            "skill": "verify_grasp",
+            "status": "completed",
+            "held": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 24.38,
+            "xyz_m": [
+              0.4044156,
+              8.97e-05,
+              0.687807
+            ],
+            "quat_wxyz": [
+              0.999999939,
+              9.2099e-05,
+              2.753e-06,
+              0.000337799
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              true
+            ],
+            "touching": true,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.966,
+              "drive_off": 20.966,
+              "safe_stop": 21.574
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40488,
+            "belt_mps": 1e-06,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 23,
+          "t0": 24.38,
+          "t1": 28.458,
+          "capability": "i5h.deliver",
+          "result": {
+            "arm": "i5H",
+            "skill": "deliver",
+            "status": "completed"
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 28.458,
+            "xyz_m": [
+              0.8250558,
+              9.31e-05,
+              0.7228072
+            ],
+            "quat_wxyz": [
+              0.999999987,
+              2e-09,
+              -0.0,
+              -0.00015988
+            ],
+            "surface": "table_B",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.966,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.966,
+              "drive_off": 20.966,
+              "safe_stop": 21.574,
+              "lift_tray": 24.592,
+              "placed": 27.992
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40488,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 24,
+          "t0": 28.458,
+          "t1": 29.018,
+          "capability": "station.verify_delivery",
+          "result": {
+            "arm": "system",
+            "skill": "verify_delivery",
+            "status": "completed",
+            "success": true
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 29.018,
+            "xyz_m": [
+              0.8250558,
+              9.31e-05,
+              0.7228072
+            ],
+            "quat_wxyz": [
+              0.999999987,
+              2e-09,
+              -0.0,
+              -0.00015988
+            ],
+            "surface": "table_B",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 1.526,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.966,
+              "drive_off": 20.966,
+              "safe_stop": 21.574,
+              "lift_tray": 24.592,
+              "placed": 27.992
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.40488,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": true,
+        "termination": null,
+        "framework_success": true
+      },
+      "fixture": {
+        "ok": true
+      }
+    },
+    {
+      "delay_ms": 36,
+      "physics_wait_s": 0.036,
+      "tray_after_wait_m": 0.291,
+      "tray_final_x_m": 0.405,
+      "upper_margin_mm": 0.0,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": false,
+      "drive_off_s": 20.968,
+      "safe_stop_s": null,
+      "presses": [
+        1,
+        1
+      ],
+      "sim_s": 21.576,
+      "actions": 19,
+      "success": false,
+      "protocol_ok": false,
+      "rejections": 0,
+      "violations": [],
+      "reason": "incomplete",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 20.634,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.634,
+            "xyz_m": [
+              0.3677972,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.36816,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 20.634,
+          "t1": 20.734,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": false,
+            "moving": true,
+            "speed_mps": 0.104,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.734,
+            "xyz_m": [
+              0.3781972,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.37856,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 18,
+          "t0": 20.734,
+          "t1": 21.476,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 8.86
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.476,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.968,
+              "drive_off": 20.968
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.472,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 19,
+          "t0": 21.476,
+          "t1": 21.576,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": false,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": false
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.576,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.968,
+              "drive_off": 20.968
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.572,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": false,
+        "termination": null,
+        "framework_success": false
+      },
+      "fixture": {
+        "ok": true
+      }
+    },
+    {
+      "delay_ms": 40,
+      "physics_wait_s": 0.04,
+      "tray_after_wait_m": 0.29141,
+      "tray_final_x_m": 0.405,
+      "upper_margin_mm": 0.0,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": false,
+      "drive_off_s": 20.972,
+      "safe_stop_s": null,
+      "presses": [
+        1,
+        1
+      ],
+      "sim_s": 21.58,
+      "actions": 19,
+      "success": false,
+      "protocol_ok": false,
+      "rejections": 0,
+      "violations": [],
+      "reason": "incomplete",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 20.638,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.638,
+            "xyz_m": [
+              0.3682132,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.36858,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 20.638,
+          "t1": 20.738,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": false,
+            "moving": true,
+            "speed_mps": 0.104,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.738,
+            "xyz_m": [
+              0.3786132,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.37898,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 18,
+          "t0": 20.738,
+          "t1": 21.48,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 8.86
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.48,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.972,
+              "drive_off": 20.972
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.476,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 19,
+          "t0": 21.48,
+          "t1": 21.58,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": false,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": false
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.58,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 20.972,
+              "drive_off": 20.972
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.576,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": false,
+        "termination": null,
+        "framework_success": false
+      },
+      "fixture": {
+        "ok": true
+      }
+    },
+    {
+      "delay_ms": 100,
+      "physics_wait_s": 0.1,
+      "tray_after_wait_m": 0.29765,
+      "tray_final_x_m": 0.405,
+      "upper_margin_mm": 0.0,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": false,
+      "drive_off_s": 21.032,
+      "safe_stop_s": null,
+      "presses": [
+        1,
+        1
+      ],
+      "sim_s": 21.64,
+      "actions": 19,
+      "success": false,
+      "protocol_ok": false,
+      "rejections": 0,
+      "violations": [],
+      "reason": "incomplete",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 20.698,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.698,
+            "xyz_m": [
+              0.3744532,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.37482,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 20.698,
+          "t1": 20.798,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": false,
+            "moving": true,
+            "speed_mps": 0.104,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.798,
+            "xyz_m": [
+              0.3848532,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.38522,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 18,
+          "t0": 20.798,
+          "t1": 21.54,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 8.86
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.54,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 21.032,
+              "drive_off": 21.032
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.536,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 19,
+          "t0": 21.54,
+          "t1": 21.64,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": false,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": false
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.64,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 21.032,
+              "drive_off": 21.032
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.636,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": false,
+        "termination": null,
+        "framework_success": false
+      },
+      "fixture": {
+        "ok": true
+      }
+    },
+    {
+      "delay_ms": 200,
+      "physics_wait_s": 0.2,
+      "tray_after_wait_m": 0.30805,
+      "tray_final_x_m": 0.405,
+      "upper_margin_mm": 0.0,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": false,
+      "drive_off_s": 21.132,
+      "safe_stop_s": null,
+      "presses": [
+        1,
+        1
+      ],
+      "sim_s": 21.74,
+      "actions": 19,
+      "success": false,
+      "protocol_ok": false,
+      "rejections": 0,
+      "violations": [],
+      "reason": "incomplete",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 20.798,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.798,
+            "xyz_m": [
+              0.3848532,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.38522,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 20.798,
+          "t1": 20.898,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": false,
+            "moving": true,
+            "speed_mps": 0.104,
+            "reset": true,
+            "in_zone": true
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 20.898,
+            "xyz_m": [
+              0.3952532,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.39562,
+            "belt_mps": 0.104,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.0,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 18,
+          "t0": 20.898,
+          "t1": 21.64,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 8.86
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.64,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 21.132,
+              "drive_off": 21.132
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.636,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        },
+        {
+          "turn": 19,
+          "t0": 21.64,
+          "t1": 21.74,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": false,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": false
+          },
+          "sensors": {
+            "lamp_pair": "yellow"
+          },
+          "truth": {
+            "time": 21.74,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856,
+              "right_toggle_1": 21.132,
+              "drive_off": 21.132
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": false,
+            "presses": [
+              1,
+              1
+            ],
+            "load_stable_s": 0.736,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": false,
+        "termination": null,
+        "framework_success": false
+      },
+      "fixture": {
+        "ok": true
+      }
+    },
+    {
+      "delay_ms": 800,
+      "physics_wait_s": 0.8,
+      "tray_after_wait_m": 0.37045,
+      "tray_final_x_m": 0.405,
+      "upper_margin_mm": 0.0,
+      "final_belt_mps": 0.0,
+      "velocity_below_limit": true,
+      "drive_enabled": true,
+      "drive_off_s": null,
+      "safe_stop_s": null,
+      "presses": [
+        1,
+        0
+      ],
+      "sim_s": 21.498,
+      "actions": 17,
+      "success": false,
+      "protocol_ok": false,
+      "rejections": 0,
+      "violations": [],
+      "reason": "incomplete",
+      "matched": true,
+      "suffix_steps": [
+        {
+          "turn": 16,
+          "t0": 19.856,
+          "t1": 21.398,
+          "capability": "i5h.press",
+          "result": {
+            "arm": "i5H",
+            "skill": "press_stop",
+            "status": "completed",
+            "stroke_mm": 0.0
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.398,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.394,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": [
+            "stop_miss"
+          ]
+        },
+        {
+          "turn": 17,
+          "t0": 21.398,
+          "t1": 21.498,
+          "capability": "station.panel",
+          "result": {
+            "arm": "system",
+            "skill": "check_stop",
+            "status": "completed",
+            "green": true,
+            "stopped": true,
+            "moving": false,
+            "speed_mps": 0.0,
+            "reset": true,
+            "in_zone": false
+          },
+          "sensors": {
+            "lamp_pair": "green"
+          },
+          "truth": {
+            "time": 21.498,
+            "xyz_m": [
+              0.404536,
+              9.53e-05,
+              0.6878071
+            ],
+            "quat_wxyz": [
+              0.99999994,
+              2e-09,
+              0.0,
+              0.000345354
+            ],
+            "surface": "tray",
+            "two_fingers": [
+              false,
+              false
+            ],
+            "touching": false,
+            "stable_s": 0.0,
+            "events": {
+              "parked": 4.61,
+              "lift_cart": 7.284,
+              "loaded": 12.602,
+              "left_toggle_1": 14.746,
+              "through": 18.512,
+              "camera_seen": 19.34,
+              "camera_query": 19.856
+            },
+            "errors": [],
+            "park_margin_m": 0.046,
+            "cart_mps": -0.0,
+            "tray_x_m": 0.405,
+            "belt_mps": 0.0,
+            "running": true,
+            "presses": [
+              1,
+              0
+            ],
+            "load_stable_s": 0.494,
+            "jammed": false,
+            "optical": true
+          },
+          "triggered": []
+        }
+      ],
+      "finish": {
+        "claimed": false,
+        "termination": null,
+        "framework_success": false
+      },
+      "fixture": {
+        "ok": true
+      }
+    }
+  ]
+}

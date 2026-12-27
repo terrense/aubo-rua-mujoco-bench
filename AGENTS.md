@@ -1,5 +1,14 @@
 # 换机后从这里开始
 
+## 当前交接目标　保留 MuJoCo 1.0，开发 Isaac Sim 版 2.0
+
+1. 先读 [当前协议](docs/protocol.md)、[完整案例](docs/case_study.md)、[时序边界](docs/timing.md) 与 [Isaac Sim 工程交接](docs/ISAAC_SIM_2_HANDOFF.md)。本仓库的 `v1/`、`v2/` 都是旧的 MuJoCo 原型，目录 `v2/` 与 Isaac Sim 无关。标准化版本在 `benchmark/`，发布数据在 `benchmark_release/v1/`。
+2. 从仓库根运行 `python -m benchmark.score --out benchmark_release/v1 --check`，无需 MuJoCo 或 GPU。安装依赖后再跑 `python -m unittest discover -s tests` 和 `python -m benchmark.demo runs/first_review`。原始批次只读，文件校验有差异时先定位证据。
+3. 2.0 先单独建立 Isaac Sim 后端和统一事件输出，使用相同的工位定义、米制坐标、公开输入和独立裁判。以种子 0 麦克风的正常、复合、卡滞任务做校准，先比静态几何、接触与互锁，再比时序与结局。原平台严格小于 405 mm 的接取边界及控制行程上限会放大离散时间差。记录差异后再设计跨引擎容差，不要修改 1.0 的历史成绩。
+4. 保留脚本策略、模型离线重放、全新在线调用和视觉探针的独立标签。尚未完成 Isaac Sim 实现、VLA 全任务评测、模型微调与实机验收。公开发布前核对资产许可。默认工作在纯模拟、离线模式。
+
+## 旧版资料索引
+
 这是双臂递送仿真研究工作区。研究目标是比较故障后的决策、验证、恢复和安全停机，以及后续 RUA 与 VLA 的共用评测。当前 RUA 使用公开结构化反馈。VLA 图像策略、机体迁移、实机验证和模型微调还没做。默认用中文汇报，区分脚本、在线模型、离线重放和新实验。
 
 ## 第一次接手
