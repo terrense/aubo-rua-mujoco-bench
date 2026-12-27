@@ -1,0 +1,864 @@
+{
+  "delay_ms": 60,
+  "policy": "reference",
+  "tiers": {
+    "low": {
+      "macro": {
+        "at_score": 90.91655876666667,
+        "score": 100.0,
+        "success": 1.0
+      },
+      "n": 30,
+      "per_task": {
+        "A01": {
+          "at_score": 84.513645,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A02": {
+          "at_score": 73.68027,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A03": {
+          "at_score": 85.424335,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A04": {
+          "at_score": 90.319279,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A05": {
+          "at_score": 79.176095,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A06": {
+          "at_score": 88.381839,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A07": {
+          "at_score": 78.894322,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A08": {
+          "at_score": 70.664342,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A09": {
+          "at_score": 92.911568,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A10": {
+          "at_score": 89.708695,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L01": {
+          "at_score": 96.353743,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L02": {
+          "at_score": 96.16622,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L03": {
+          "at_score": 96.10583,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L04": {
+          "at_score": 94.630083,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L05": {
+          "at_score": 92.29913,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L06": {
+          "at_score": 94.84034,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L07": {
+          "at_score": 92.725554,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L08": {
+          "at_score": 91.362381,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L09": {
+          "at_score": 89.581061,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L10": {
+          "at_score": 95.310687,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M01": {
+          "at_score": 93.154686,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M02": {
+          "at_score": 94.60572,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M03": {
+          "at_score": 97.056118,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M04": {
+          "at_score": 97.096499,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M05": {
+          "at_score": 97.140712,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M06": {
+          "at_score": 94.595962,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M07": {
+          "at_score": 95.173098,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M08": {
+          "at_score": 96.078524,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M09": {
+          "at_score": 93.2251,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M10": {
+          "at_score": 96.320925,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        }
+      },
+      "successful": 30,
+      "valid": 30
+    },
+    "medium": {
+      "macro": {
+        "at_score": 90.82022313333333,
+        "score": 100.0,
+        "success": 1.0
+      },
+      "n": 30,
+      "per_task": {
+        "A01": {
+          "at_score": 84.169104,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A02": {
+          "at_score": 73.553343,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A03": {
+          "at_score": 85.307372,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A04": {
+          "at_score": 90.271788,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A05": {
+          "at_score": 78.997472,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A06": {
+          "at_score": 88.225647,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A07": {
+          "at_score": 78.820039,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A08": {
+          "at_score": 70.487471,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A09": {
+          "at_score": 92.695905,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A10": {
+          "at_score": 89.592831,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L01": {
+          "at_score": 96.298476,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L02": {
+          "at_score": 96.122453,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L03": {
+          "at_score": 96.062071,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L04": {
+          "at_score": 94.573328,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L05": {
+          "at_score": 92.22856,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L06": {
+          "at_score": 94.755613,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L07": {
+          "at_score": 92.653446,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L08": {
+          "at_score": 91.269113,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L09": {
+          "at_score": 89.487562,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L10": {
+          "at_score": 95.286098,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M01": {
+          "at_score": 93.077385,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M02": {
+          "at_score": 94.507237,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M03": {
+          "at_score": 96.999728,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M04": {
+          "at_score": 97.053464,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M05": {
+          "at_score": 97.093055,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M06": {
+          "at_score": 94.529342,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M07": {
+          "at_score": 95.100607,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M08": {
+          "at_score": 96.020364,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M09": {
+          "at_score": 93.113099,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M10": {
+          "at_score": 96.254721,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        }
+      },
+      "successful": 30,
+      "valid": 30
+    },
+    "offline": {
+      "macro": {
+        "score": 100.0,
+        "success": 1.0
+      },
+      "n": 30,
+      "per_task": {
+        "A01": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A02": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A03": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A04": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A05": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A06": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A07": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A08": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A09": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A10": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L01": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L02": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L03": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L04": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L05": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L06": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L07": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L08": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L09": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L10": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M01": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M02": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M03": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M04": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M05": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M06": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M07": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M08": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M09": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M10": {
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        }
+      },
+      "successful": 30,
+      "valid": 30
+    },
+    "realtime": {
+      "macro": {
+        "at_score": 90.01871379999999,
+        "score": 100.0,
+        "success": 1.0
+      },
+      "n": 30,
+      "per_task": {
+        "A01": {
+          "at_score": 81.935795,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A02": {
+          "at_score": 71.606584,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A03": {
+          "at_score": 83.904044,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A04": {
+          "at_score": 89.215372,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A05": {
+          "at_score": 77.556212,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A06": {
+          "at_score": 86.861477,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A07": {
+          "at_score": 76.785409,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A08": {
+          "at_score": 68.631303,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A09": {
+          "at_score": 91.314928,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "A10": {
+          "at_score": 88.680102,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L01": {
+          "at_score": 95.993993,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L02": {
+          "at_score": 95.872701,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L03": {
+          "at_score": 95.70553,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L04": {
+          "at_score": 94.230778,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L05": {
+          "at_score": 91.744511,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L06": {
+          "at_score": 94.247514,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L07": {
+          "at_score": 92.089849,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L08": {
+          "at_score": 90.530474,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L09": {
+          "at_score": 88.870137,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "L10": {
+          "at_score": 95.106782,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M01": {
+          "at_score": 92.683951,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M02": {
+          "at_score": 93.917436,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M03": {
+          "at_score": 96.676693,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M04": {
+          "at_score": 96.813413,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M05": {
+          "at_score": 96.735031,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M06": {
+          "at_score": 94.121661,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M07": {
+          "at_score": 94.643971,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M08": {
+          "at_score": 95.712524,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M09": {
+          "at_score": 92.445365,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        },
+        "M10": {
+          "at_score": 95.927874,
+          "n": 1,
+          "score": 100.0,
+          "success": 1.0,
+          "valid": 1
+        }
+      },
+      "successful": 30,
+      "valid": 30
+    }
+  },
+  "trials_sha256": "5ef30f783348fe4c91bd788a15a7890d0816689f11eaef7c5731472b393d9502"
+}

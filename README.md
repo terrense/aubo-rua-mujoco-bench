@@ -12,6 +12,27 @@
 
 这里会检查谁先拿起、何时共持、是否借了桌面、交付是否放稳，以及异常发生后，策略有没有根据新证据改变动作。每个回合都保留可复核的物理证据。无需购买机械臂、小车或相机。
 
+## Factory 1.2　工业任务与计时
+
+**[复现实验](benchmark_release/factory_v1/README.md)　·　[逐步看 1,200 个案例](docs/factory/explorer.html)　·　[100 类载荷](docs/assets100.md)　·　[四档计时实测](benchmark_release/factory_v1/timing/report.json)**
+
+| 双龙门转运 | 产线与移动物流 | 机械工艺 |
+|:---:|:---:|:---:|
+| [![双龙门](docs/factory/transfer.jpg)](docs/factory/transfer.jpg) | [![产线](docs/factory/line.jpg)](docs/factory/line.jpg) | [![工装](docs/factory/machine.jpg)](docs/factory/machine.jpg) |
+| 10 项 × 100 种货物 | 10 项 × 10 个布局 | 10 项 × 10 个布局 |
+
+每个初态都有一条完成路径，另用全新仿真从头重放，并确认立即结束无法通过。训练 / 验证 / 测试为 **720 / 240 / 240**。四档共享物理初态，测试每个模型 960 回合。双龙门操作固定载荷的标准托盒，另两组使用专用工装。
+
+**一次错过期限的换箱。** 相同的 A08 验证集初态，实时档下 RUA 本地规则每步额外等 60 ms，15 次技能都完成。改为等 1.7 s 后只做完 14 次就超时。[对照证据与复跑方法](benchmark_release/factory_v1/README.md#同样的规则会被时间拖垮吗)包含一例“机械动作完成但未及时报告”的抽屉任务。浏览器须在本地打开，含测试答案，仅用于审计。
+
+```bash
+python -B -m benchmark.factory.release
+python -B -m benchmark.factory.release --replay A01-018_microphone-2027
+python -B -m benchmark.factory.suite --split test
+```
+
+## AUBO 双臂与车间归档
+
 | 版本 | 如何读成绩 | 结果和数据 |
 |---|---|---|
 | **1.0 · 冻结基准** | 5 个工位、3 类工艺、11 种物体、15 个命名条件。共 3,300 回合 | [交付目标 2,112 / 2,640，按各自目标通过 2,772 / 3,300](benchmark_release/v1/README.md) |

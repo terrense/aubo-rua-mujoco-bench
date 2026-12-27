@@ -1,0 +1,526 @@
+{
+  "asset_partition": {
+    "001_bottle": "train",
+    "002_bowl": "train",
+    "003_plate": "train",
+    "004_fluted-block": "dev",
+    "005_french-fries": "test",
+    "006_hamburg": "train",
+    "007_shoe-box": "dev",
+    "008_tray": "train",
+    "011_dustbin": "train",
+    "012_plant-pot": "train",
+    "013_dumbbell-rack": "train",
+    "014_bookcase": "train",
+    "017_calculator": "dev",
+    "018_microphone": "train",
+    "019_coaster": "test",
+    "020_hammer": "test",
+    "021_cup": "train",
+    "023_tissue-box": "test",
+    "024_scanner": "test",
+    "025_chips-tub": "dev",
+    "026_pet-collar": "train",
+    "027_table-tennis": "dev",
+    "028_roll-paper": "train",
+    "029_olive-oil": "train",
+    "030_drill": "train",
+    "031_jam-jar": "train",
+    "032_screwdriver": "train",
+    "033_fork": "train",
+    "034_knife": "train",
+    "035_apple": "dev",
+    "038_milk-box": "dev",
+    "039_mug": "test",
+    "040_rack": "test",
+    "041_shoe": "test",
+    "042_wooden_box": "train",
+    "043_book": "train",
+    "045_sand-clock": "train",
+    "046_alarm-clock": "train",
+    "047_mouse": "test",
+    "048_stapler": "test",
+    "049_shampoo": "train",
+    "050_bell": "train",
+    "051_candlestick": "train",
+    "052_dumbbell": "test",
+    "053_teanet": "dev",
+    "054_baguette": "dev",
+    "057_toycar": "train",
+    "058_markpen": "train",
+    "059_pencup": "test",
+    "061_battery": "train",
+    "062_plasticbox": "train",
+    "065_soy-sauce": "test",
+    "067_steamer": "dev",
+    "069_vagetable": "train",
+    "070_paymentsign": "train",
+    "071_can": "train",
+    "072_electronicscale": "test",
+    "073_rubikscube": "dev",
+    "074_displaystand": "test",
+    "076_breadbasket": "train",
+    "077_phone": "train",
+    "078_phonestand": "train",
+    "079_remotecontrol": "train",
+    "080_pillbottle": "train",
+    "081_playingcards": "test",
+    "082_smallshovel": "dev",
+    "083_brush": "test",
+    "084_woodenmallet": "dev",
+    "085_gong": "dev",
+    "087_waterer": "train",
+    "088_wineglass": "train",
+    "089_globe": "train",
+    "090_trophy": "train",
+    "091_kettle": "train",
+    "092_notebook": "train",
+    "093_brush-pen": "train",
+    "094_rest": "train",
+    "095_glue": "dev",
+    "096_cleaner": "dev",
+    "097_screen": "dev",
+    "098_speaker": "train",
+    "099_fan": "train",
+    "100_seal": "train",
+    "101_milk-tea": "dev",
+    "102_roller": "test",
+    "103_fruit": "train",
+    "104_board": "train",
+    "106_skillet": "train",
+    "107_soap": "train",
+    "109_hydrating-oil": "dev",
+    "110_basket": "dev",
+    "111_callbell": "test",
+    "112_tea-box": "train",
+    "113_coffee-box": "train",
+    "115_perfume": "train",
+    "116_keyboard": "train",
+    "117_whiteboard-eraser": "train",
+    "118_tooth-paste": "train",
+    "119_mini-chalkboard": "train",
+    "120_plant": "test"
+  },
+  "assets": 100,
+  "budget_s": 40,
+  "cases": 1200,
+  "catalog_hash": "b6654342cc948e5ec9b1424aeb8c16ca4d6466c519b197e6c9595e05267280d2",
+  "conditions": 4800,
+  "distinct_resets": 1200,
+  "environment": {
+    "machine": "AMD64",
+    "mujoco": "3.3.7",
+    "numpy": "2.3.5",
+    "python": "3.11.15",
+    "system": "Windows"
+  },
+  "max_decisions": 32,
+  "qualification": "offline_reference_reintegrated_and_finish_only_rejected",
+  "rates": {
+    "low": 0.125,
+    "medium": 0.25,
+    "offline": 0.0,
+    "realtime": 1.0
+  },
+  "release": "factory_v1",
+  "skill_calls": 8510,
+  "splits": {
+    "dev": 240,
+    "test": 240,
+    "train": 720
+  },
+  "tasks": {
+    "A01": {
+      "distinct_resets": 100,
+      "max_s": 9.604,
+      "min_s": 9.604,
+      "skill_calls": 800,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 480200,
+      "title": "跨沟空中换手"
+    },
+    "A02": {
+      "distinct_resets": 100,
+      "max_s": 13.182,
+      "min_s": 13.182,
+      "skill_calls": 1100,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 659100,
+      "title": "转台换向上料"
+    },
+    "A03": {
+      "distinct_resets": 100,
+      "max_s": 8.248,
+      "min_s": 8.248,
+      "skill_calls": 700,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 412400,
+      "title": "双端同步越梁"
+    },
+    "A04": {
+      "distinct_resets": 100,
+      "max_s": 5.598,
+      "min_s": 5.598,
+      "skill_calls": 500,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 279900,
+      "title": "托盘叠码"
+    },
+    "A05": {
+      "distinct_resets": 100,
+      "max_s": 11.196,
+      "min_s": 11.196,
+      "skill_calls": 1000,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 559800,
+      "title": "拆垛取底件"
+    },
+    "A06": {
+      "distinct_resets": 100,
+      "max_s": 7.078,
+      "min_s": 7.078,
+      "skill_calls": 600,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 353900,
+      "title": "低顶料架抽取"
+    },
+    "A07": {
+      "distinct_resets": 100,
+      "max_s": 11.65,
+      "min_s": 11.65,
+      "skill_calls": 900,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 582500,
+      "title": "双面读码分流"
+    },
+    "A08": {
+      "distinct_resets": 100,
+      "max_s": 16.794,
+      "min_s": 16.794,
+      "skill_calls": 1500,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 839700,
+      "title": "双工位换箱"
+    },
+    "A09": {
+      "distinct_resets": 100,
+      "max_s": 3.802,
+      "min_s": 3.802,
+      "skill_calls": 300,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 190100,
+      "title": "无夹持靠尺齐边"
+    },
+    "A10": {
+      "distinct_resets": 100,
+      "max_s": 4.802,
+      "min_s": 4.802,
+      "skill_calls": 400,
+      "splits": {
+        "dev": 20,
+        "test": 20,
+        "train": 60
+      },
+      "ticks": 240100,
+      "title": "包装落冲检测"
+    },
+    "L01": {
+      "distinct_resets": 10,
+      "max_s": 1.88,
+      "min_s": 1.88,
+      "skill_calls": 20,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 9400,
+      "title": "拨舌分流"
+    },
+    "L02": {
+      "distinct_resets": 10,
+      "max_s": 2.3,
+      "min_s": 2.3,
+      "skill_calls": 20,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 11500,
+      "title": "十字让行"
+    },
+    "L03": {
+      "distinct_resets": 10,
+      "max_s": 2.62,
+      "min_s": 2.62,
+      "skill_calls": 20,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 13100,
+      "title": "检重剔除"
+    },
+    "L04": {
+      "distinct_resets": 10,
+      "max_s": 2.97,
+      "min_s": 2.97,
+      "skill_calls": 30,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 14850,
+      "title": "跨层货梯"
+    },
+    "L05": {
+      "distinct_resets": 10,
+      "max_s": 5.38,
+      "min_s": 5.38,
+      "skill_calls": 40,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 26900,
+      "title": "翻斗卸料空返"
+    },
+    "L06": {
+      "distinct_resets": 10,
+      "max_s": 3.52,
+      "min_s": 3.52,
+      "skill_calls": 50,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 17600,
+      "title": "双闸单件放行"
+    },
+    "L07": {
+      "distinct_resets": 10,
+      "max_s": 4.04,
+      "min_s": 4.04,
+      "skill_calls": 40,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 20200,
+      "title": "绕障入位"
+    },
+    "L08": {
+      "distinct_resets": 10,
+      "max_s": 4.93,
+      "min_s": 4.93,
+      "skill_calls": 50,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 24650,
+      "title": "牵引挂接"
+    },
+    "L09": {
+      "distinct_resets": 10,
+      "max_s": 5.77,
+      "min_s": 5.77,
+      "skill_calls": 50,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 28850,
+      "title": "回转分度加工"
+    },
+    "L10": {
+      "distinct_resets": 10,
+      "max_s": 2.524,
+      "min_s": 2.464,
+      "skill_calls": 10,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 12440,
+      "title": "桥吊防摆"
+    },
+    "M01": {
+      "distinct_resets": 10,
+      "max_s": 5.55,
+      "min_s": 5.55,
+      "skill_calls": 40,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 27750,
+      "title": "带弹簧护盖的探针测点"
+    },
+    "M02": {
+      "distinct_resets": 10,
+      "max_s": 3.62,
+      "min_s": 3.62,
+      "skill_calls": 60,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 18100,
+      "title": "锁销抽屉深度校验"
+    },
+    "M03": {
+      "distinct_resets": 10,
+      "max_s": 1.77,
+      "min_s": 1.77,
+      "skill_calls": 30,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 8850,
+      "title": "双耳卡口旋锁"
+    },
+    "M04": {
+      "distinct_resets": 10,
+      "max_s": 1.62,
+      "min_s": 1.62,
+      "skill_calls": 20,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 8100,
+      "title": "浮动毛坯的双侧对中"
+    },
+    "M05": {
+      "distinct_resets": 10,
+      "max_s": 1.84,
+      "min_s": 1.84,
+      "skill_calls": 30,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 9200,
+      "title": "弹簧组试压和回弹"
+    },
+    "M06": {
+      "distinct_resets": 10,
+      "max_s": 3.2,
+      "min_s": 3.2,
+      "skill_calls": 40,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 16000,
+      "title": "偏心凸轮升程检测"
+    },
+    "M07": {
+      "distinct_resets": 10,
+      "max_s": 2.78,
+      "min_s": 2.78,
+      "skill_calls": 40,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 13900,
+      "title": "重载台换撑"
+    },
+    "M08": {
+      "distinct_resets": 10,
+      "max_s": 2.67,
+      "min_s": 2.67,
+      "skill_calls": 30,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 13350,
+      "title": "恒压刮片扫轨"
+    },
+    "M09": {
+      "distinct_resets": 10,
+      "max_s": 3.96,
+      "min_s": 3.96,
+      "skill_calls": 60,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 19800,
+      "title": "双闸互锁传递舱"
+    },
+    "M10": {
+      "distinct_resets": 10,
+      "max_s": 2.52,
+      "min_s": 2.52,
+      "skill_calls": 30,
+      "splits": {
+        "dev": 2,
+        "test": 2,
+        "train": 6
+      },
+      "ticks": 12600,
+      "title": "双索张力平吊"
+    }
+  },
+  "timestep_s": 0.002,
+  "total_reference_ticks": 4924840
+}

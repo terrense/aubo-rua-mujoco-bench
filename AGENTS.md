@@ -1,5 +1,9 @@
 # 换机后从这里开始
 
+## 1.2　先查 Factory
+
+阅读 [发布协议与复跑](benchmark_release/factory_v1/README.md)和[校验日志](EXPERIMENT_LOG.md)。在 D 盘实体仓库运行 `python -B -m benchmark.factory.release`，再用 `python -B -m benchmark.factory.suite --split test` 查看 960 个计划条件。单条入口是 `benchmark.factory.run`。模型只接收结构化快照。测试集按配置保留，禁止向策略转发 witness、浏览器或评估端文件。默认不调用外部模型。新增策略只在 train 和 dev 开发，评测按模型独立新目录留档。上游 RUA 快照不动。新工位共 30 个，独立于旧版 1.0 和 1.1。已完成参考资格审查和四档开发集抽测，未完成外部模型跑分。不要提前把参考成绩解释为 LLM 性能或实机成功率。
+
 ## 1.1 之后的独立研究
 
 先读 [RUA × DeepSeek](docs/online_workshop.md)、[时间对照](docs/latency_study.md)、[新装配工位](docs/industrial.md)和[对标记录](docs/research_gap.md)。数据位于 `benchmark_release/research`。复验默认离线，不主动请求模型。避免将真值和回执日志作为完整输入传给策略。新运行请使用独立的输出目录，并将工作区、大文件、临时目录和依赖缓存放到用户指定的数据盘。本机已迁移至 D 盘，优先在该盘的实体仓库内操作，避免从旧的兼容入口创建大文件。
