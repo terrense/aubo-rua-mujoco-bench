@@ -1,0 +1,3888 @@
+{
+  "A01": {
+    "title": "邻件保护拣选",
+    "goal": "从两件蓝色库存中取走橙色零件，邻件保持原位。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业工作台",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "003_plate",
+      "005_french-fries",
+      "007_shoe-box",
+      "011_dustbin",
+      "013_dumbbell-rack",
+      "017_calculator",
+      "019_coaster",
+      "021_cup",
+      "024_scanner",
+      "026_pet-collar",
+      "028_roll-paper",
+      "030_drill",
+      "032_screwdriver",
+      "034_knife",
+      "038_milk-box",
+      "040_rack",
+      "042_wooden_box",
+      "045_sand-clock",
+      "047_mouse",
+      "049_shampoo",
+      "051_candlestick",
+      "053_teanet",
+      "057_toycar",
+      "059_pencup",
+      "062_plasticbox",
+      "067_steamer",
+      "070_paymentsign",
+      "072_electronicscale",
+      "074_displaystand",
+      "077_phone",
+      "079_remotecontrol",
+      "081_playingcards",
+      "083_brush",
+      "085_gong",
+      "088_wineglass",
+      "090_trophy",
+      "092_notebook",
+      "094_rest",
+      "096_cleaner",
+      "098_speaker",
+      "100_seal",
+      "102_roller",
+      "104_board",
+      "107_soap",
+      "110_basket",
+      "112_tea-box",
+      "115_perfume",
+      "117_whiteboard-eraser",
+      "119_mini-chalkboard"
+    ]
+  },
+  "A02": {
+    "title": "双基准靠挡找正",
+    "goal": "用闭合指爪沿两条正交轴推料，靠齐直角基准，不得夹起。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业工作台",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "A03": {
+    "title": "拆垛取底件",
+    "goal": "先把顶件放到暂存区，再取出被压住的底件。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业工作台",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "002_bowl",
+      "003_plate",
+      "007_shoe-box",
+      "008_tray",
+      "012_plant-pot",
+      "013_dumbbell-rack",
+      "014_bookcase",
+      "021_cup",
+      "023_tissue-box",
+      "026_pet-collar",
+      "027_table-tennis",
+      "028_roll-paper",
+      "030_drill",
+      "031_jam-jar",
+      "035_apple",
+      "039_mug",
+      "040_rack",
+      "043_book",
+      "045_sand-clock",
+      "046_alarm-clock",
+      "047_mouse",
+      "048_stapler",
+      "050_bell",
+      "052_dumbbell",
+      "057_toycar",
+      "062_plasticbox",
+      "069_vagetable",
+      "070_paymentsign",
+      "071_can",
+      "072_electronicscale",
+      "073_rubikscube",
+      "074_displaystand",
+      "078_phonestand",
+      "081_playingcards",
+      "082_smallshovel",
+      "084_woodenmallet",
+      "085_gong",
+      "087_waterer",
+      "089_globe",
+      "091_kettle",
+      "096_cleaner",
+      "098_speaker",
+      "099_fan",
+      "103_fruit",
+      "111_callbell",
+      "112_tea-box",
+      "113_coffee-box",
+      "115_perfume",
+      "117_whiteboard-eraser",
+      "119_mini-chalkboard"
+    ]
+  },
+  "A04": {
+    "title": "双手同步解锁",
+    "goal": "两臂在 40 ms 内压下两侧开关，共同保持至少 350 ms 后释放。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "工业工作台",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "A05": {
+    "title": "长条转向入列",
+    "goal": "将横放型材转向，沿窄框长轴摆正，勿越出边框。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业工作台",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "032_screwdriver",
+      "033_fork",
+      "034_knife",
+      "054_baguette",
+      "058_markpen",
+      "061_battery",
+      "065_soy-sauce",
+      "079_remotecontrol",
+      "083_brush",
+      "093_brush-pen",
+      "095_glue",
+      "102_roller",
+      "109_hydrating-oil",
+      "116_keyboard",
+      "118_tooth-paste"
+    ]
+  },
+  "A06": {
+    "title": "移开滑盖取料",
+    "goal": "先沿导轨推开挡盖，再取出下方的零件。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业工作台",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "004_fluted-block",
+      "006_hamburg",
+      "011_dustbin",
+      "017_calculator",
+      "019_coaster",
+      "021_cup",
+      "023_tissue-box",
+      "024_scanner",
+      "025_chips-tub",
+      "027_table-tennis",
+      "028_roll-paper",
+      "033_fork",
+      "035_apple",
+      "038_milk-box",
+      "041_shoe",
+      "043_book",
+      "045_sand-clock",
+      "046_alarm-clock",
+      "051_candlestick",
+      "052_dumbbell",
+      "053_teanet",
+      "057_toycar",
+      "058_markpen",
+      "061_battery",
+      "067_steamer",
+      "069_vagetable",
+      "071_can",
+      "073_rubikscube",
+      "076_breadbasket",
+      "080_pillbottle",
+      "082_smallshovel",
+      "085_gong",
+      "087_waterer",
+      "088_wineglass",
+      "091_kettle",
+      "093_brush-pen",
+      "094_rest",
+      "095_glue",
+      "096_cleaner",
+      "097_screen",
+      "098_speaker",
+      "101_milk-tea",
+      "103_fruit",
+      "104_board",
+      "106_skillet",
+      "109_hydrating-oil",
+      "110_basket",
+      "112_tea-box",
+      "116_keyboard",
+      "120_plant"
+    ]
+  },
+  "B01": {
+    "title": "空中交接",
+    "goal": "i10H 从左筐取出麦克风，在空中与 i5H 共持至少 80 毫秒，交接期间不得借用桌面。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双臂交接",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "018_microphone"
+    ]
+  },
+  "B02": {
+    "title": "桌面中转",
+    "goal": "把锤子放上 A 台，完全松开并放稳至少 300 毫秒后由 i5H 重定位并送到 B 台，禁止双持。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双臂交接",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "020_hammer"
+    ]
+  },
+  "B03": {
+    "title": "反向限区交接",
+    "goal": "从 B 台反向空中递送螺丝刀至左筐，两臂各夹指定半边，禁触中央和端部。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双臂交接",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "032_screwdriver"
+    ]
+  },
+  "B04": {
+    "title": "读单定向交付",
+    "goal": "接收臂独持遥控器后读取工单，按正负 22 度指示定向放置，姿态误差小于 3 度。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双臂交接",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "079_remotecontrol"
+    ]
+  },
+  "B05": {
+    "title": "换抓中心",
+    "goal": "空中接收记号笔后先在 A 台完全松手，再抓中心段并举升送至 B 台。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双臂交接",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "058_markpen"
+    ]
+  },
+  "B06": {
+    "title": "长梁同步共抬",
+    "goal": "双臂同时夹紧长梁两头，全程双持抬高、跨区移至 A 台后侧并平稳放下。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双臂交接",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "C01": {
+    "title": "入库卸车",
+    "goal": "车辆绕柜停稳，取下货物并在入库台对准中心放稳，车辆留站。",
+    "arms": "i10H",
+    "agv": true,
+    "family": "移动物流",
+    "layouts": {
+      "0": {
+        "park_x_m": -0.82,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.242,
+        "rack_z_m": 0.665
+      },
+      "1": {
+        "park_x_m": -0.898,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.3,
+        "rack_z_m": 0.699
+      },
+      "2": {
+        "park_x_m": -0.955,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.196,
+        "rack_z_m": 0.624
+      },
+      "3": {
+        "park_x_m": -1.012,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.287,
+        "rack_z_m": 0.612
+      },
+      "4": {
+        "park_x_m": -1.07,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.222,
+        "rack_z_m": 0.716
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "C02": {
+    "title": "西门发货",
+    "goal": "空车到站，缓存台取货装框，载货车返回西门。",
+    "arms": "i10H",
+    "agv": true,
+    "family": "移动物流",
+    "layouts": {
+      "0": {
+        "park_x_m": -0.82,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.242,
+        "rack_z_m": 0.665
+      },
+      "1": {
+        "park_x_m": -0.898,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.3,
+        "rack_z_m": 0.699
+      },
+      "2": {
+        "park_x_m": -0.955,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.196,
+        "rack_z_m": 0.624
+      },
+      "3": {
+        "park_x_m": -1.012,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.287,
+        "rack_z_m": 0.612
+      },
+      "4": {
+        "park_x_m": -1.07,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.222,
+        "rack_z_m": 0.716
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "C03": {
+    "title": "车内转向",
+    "goal": "入站后原框垂直提货，长轴转为纵向放回，禁止暂存或带离。",
+    "arms": "i10H",
+    "agv": true,
+    "family": "移动物流",
+    "layouts": {
+      "0": {
+        "park_x_m": -0.82,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.242,
+        "rack_z_m": 0.665
+      },
+      "1": {
+        "park_x_m": -0.898,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.3,
+        "rack_z_m": 0.699
+      },
+      "2": {
+        "park_x_m": -0.955,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.196,
+        "rack_z_m": 0.624
+      },
+      "3": {
+        "park_x_m": -1.012,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.287,
+        "rack_z_m": 0.612
+      },
+      "4": {
+        "park_x_m": -1.07,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.222,
+        "rack_z_m": 0.716
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "C04": {
+    "title": "称重分流",
+    "goal": "卸至称台，称重超过 60 g 的留检，轻件回装车辆。",
+    "arms": "i10H",
+    "agv": true,
+    "family": "移动物流",
+    "layouts": {
+      "0": {
+        "park_x_m": -0.82,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.242,
+        "rack_z_m": 0.665
+      },
+      "1": {
+        "park_x_m": -0.898,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.3,
+        "rack_z_m": 0.699
+      },
+      "2": {
+        "park_x_m": -0.955,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.196,
+        "rack_z_m": 0.624
+      },
+      "3": {
+        "park_x_m": -1.012,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.287,
+        "rack_z_m": 0.612
+      },
+      "4": {
+        "park_x_m": -1.07,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.222,
+        "rack_z_m": 0.716
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "C05": {
+    "title": "撤车换低托",
+    "goal": "卸至暂存台，空车退至西门，重新抓取转存低位托架。",
+    "arms": "i10H",
+    "agv": true,
+    "family": "移动物流",
+    "layouts": {
+      "0": {
+        "park_x_m": -0.82,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.242,
+        "rack_z_m": 0.665
+      },
+      "1": {
+        "park_x_m": -0.898,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.3,
+        "rack_z_m": 0.699
+      },
+      "2": {
+        "park_x_m": -0.955,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.196,
+        "rack_z_m": 0.624
+      },
+      "3": {
+        "park_x_m": -1.012,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.287,
+        "rack_z_m": 0.612
+      },
+      "4": {
+        "park_x_m": -1.07,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.222,
+        "rack_z_m": 0.716
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "C06": {
+    "title": "悬持移泊",
+    "goal": "取物后保持夹持，车辆横移至二号泊位，放回装框再送回一号位。",
+    "arms": "i10H",
+    "agv": true,
+    "family": "移动物流",
+    "layouts": {
+      "0": {
+        "park_x_m": -0.82,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.242,
+        "rack_z_m": 0.665,
+        "shuttle_x_m": -1.478
+      },
+      "1": {
+        "park_x_m": -0.898,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.3,
+        "rack_z_m": 0.699,
+        "shuttle_x_m": -1.556
+      },
+      "2": {
+        "park_x_m": -0.955,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.196,
+        "rack_z_m": 0.624,
+        "shuttle_x_m": -1.613
+      },
+      "3": {
+        "park_x_m": -1.012,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.287,
+        "rack_z_m": 0.612,
+        "shuttle_x_m": -1.67
+      },
+      "4": {
+        "park_x_m": -1.07,
+        "park_y_m": -0.135,
+        "rack_x_m": -0.222,
+        "rack_z_m": 0.716,
+        "shuttle_x_m": -1.728
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "D01": {
+    "title": "跨窗接驳",
+    "goal": "西门进料，装盘正送过窗，核验光学到位并停带，原盘内等待接取。",
+    "arms": "i10H + i5H",
+    "agv": true,
+    "family": "双向传送",
+    "layouts": {
+      "0": {
+        "switches_xyz_m": [
+          [
+            -0.354,
+            -0.262,
+            0.742
+          ],
+          [
+            0.444,
+            -0.247,
+            0.742
+          ],
+          [
+            -0.176,
+            -0.262,
+            0.742
+          ],
+          [
+            0.265,
+            -0.247,
+            0.742
+          ]
+        ],
+        "opening_width_m": 0.376,
+        "opening_top_m": 0.825
+      },
+      "1": {
+        "switches_xyz_m": [
+          [
+            -0.395,
+            -0.299,
+            0.765
+          ],
+          [
+            0.485,
+            -0.284,
+            0.765
+          ],
+          [
+            -0.217,
+            -0.299,
+            0.765
+          ],
+          [
+            0.306,
+            -0.284,
+            0.765
+          ]
+        ],
+        "opening_width_m": 0.332,
+        "opening_top_m": 0.803
+      },
+      "2": {
+        "switches_xyz_m": [
+          [
+            -0.329,
+            -0.328,
+            0.717
+          ],
+          [
+            0.419,
+            -0.313,
+            0.717
+          ],
+          [
+            -0.151,
+            -0.328,
+            0.717
+          ],
+          [
+            0.24,
+            -0.313,
+            0.717
+          ]
+        ],
+        "opening_width_m": 0.42,
+        "opening_top_m": 0.872
+      },
+      "3": {
+        "switches_xyz_m": [
+          [
+            -0.416,
+            -0.25,
+            0.709
+          ],
+          [
+            0.506,
+            -0.235,
+            0.709
+          ],
+          [
+            -0.238,
+            -0.25,
+            0.709
+          ],
+          [
+            0.327,
+            -0.235,
+            0.709
+          ]
+        ],
+        "opening_width_m": 0.35,
+        "opening_top_m": 0.843
+      },
+      "4": {
+        "switches_xyz_m": [
+          [
+            -0.335,
+            -0.29,
+            0.784
+          ],
+          [
+            0.425,
+            -0.275,
+            0.784
+          ],
+          [
+            -0.157,
+            -0.29,
+            0.784
+          ],
+          [
+            0.246,
+            -0.275,
+            0.784
+          ]
+        ],
+        "opening_width_m": 0.397,
+        "opening_top_m": 0.811
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "D02": {
+    "title": "交付与空盘回送",
+    "goal": "到站卸货，穿窗送带，交付至 B 台后回送空盘并按停。",
+    "arms": "i10H + i5H",
+    "agv": true,
+    "family": "双向传送",
+    "layouts": {
+      "0": {
+        "switches_xyz_m": [
+          [
+            -0.354,
+            -0.262,
+            0.742
+          ],
+          [
+            0.444,
+            -0.247,
+            0.742
+          ],
+          [
+            -0.176,
+            -0.262,
+            0.742
+          ],
+          [
+            0.265,
+            -0.247,
+            0.742
+          ]
+        ],
+        "opening_width_m": 0.376,
+        "opening_top_m": 0.825
+      },
+      "1": {
+        "switches_xyz_m": [
+          [
+            -0.395,
+            -0.299,
+            0.765
+          ],
+          [
+            0.485,
+            -0.284,
+            0.765
+          ],
+          [
+            -0.217,
+            -0.299,
+            0.765
+          ],
+          [
+            0.306,
+            -0.284,
+            0.765
+          ]
+        ],
+        "opening_width_m": 0.332,
+        "opening_top_m": 0.803
+      },
+      "2": {
+        "switches_xyz_m": [
+          [
+            -0.329,
+            -0.328,
+            0.717
+          ],
+          [
+            0.419,
+            -0.313,
+            0.717
+          ],
+          [
+            -0.151,
+            -0.328,
+            0.717
+          ],
+          [
+            0.24,
+            -0.313,
+            0.717
+          ]
+        ],
+        "opening_width_m": 0.42,
+        "opening_top_m": 0.872
+      },
+      "3": {
+        "switches_xyz_m": [
+          [
+            -0.416,
+            -0.25,
+            0.709
+          ],
+          [
+            0.506,
+            -0.235,
+            0.709
+          ],
+          [
+            -0.238,
+            -0.25,
+            0.709
+          ],
+          [
+            0.327,
+            -0.235,
+            0.709
+          ]
+        ],
+        "opening_width_m": 0.35,
+        "opening_top_m": 0.843
+      },
+      "4": {
+        "switches_xyz_m": [
+          [
+            -0.335,
+            -0.29,
+            0.784
+          ],
+          [
+            0.425,
+            -0.275,
+            0.784
+          ],
+          [
+            -0.157,
+            -0.29,
+            0.784
+          ],
+          [
+            0.246,
+            -0.275,
+            0.784
+          ]
+        ],
+        "opening_width_m": 0.397,
+        "opening_top_m": 0.811
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "D03": {
+    "title": "定点停扫续送",
+    "goal": "预装盘先在扫码区停稳并扫到物料，重新启带，二次停靠接取区。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双向传送",
+    "layouts": {
+      "0": {
+        "switches_xyz_m": [
+          [
+            -0.354,
+            -0.262,
+            0.742
+          ],
+          [
+            0.444,
+            -0.247,
+            0.742
+          ],
+          [
+            -0.176,
+            -0.262,
+            0.742
+          ],
+          [
+            0.265,
+            -0.247,
+            0.742
+          ]
+        ],
+        "opening_width_m": 0.376,
+        "opening_top_m": 0.825
+      },
+      "1": {
+        "switches_xyz_m": [
+          [
+            -0.395,
+            -0.299,
+            0.765
+          ],
+          [
+            0.485,
+            -0.284,
+            0.765
+          ],
+          [
+            -0.217,
+            -0.299,
+            0.765
+          ],
+          [
+            0.306,
+            -0.284,
+            0.765
+          ]
+        ],
+        "opening_width_m": 0.332,
+        "opening_top_m": 0.803
+      },
+      "2": {
+        "switches_xyz_m": [
+          [
+            -0.329,
+            -0.328,
+            0.717
+          ],
+          [
+            0.419,
+            -0.313,
+            0.717
+          ],
+          [
+            -0.151,
+            -0.328,
+            0.717
+          ],
+          [
+            0.24,
+            -0.313,
+            0.717
+          ]
+        ],
+        "opening_width_m": 0.42,
+        "opening_top_m": 0.872
+      },
+      "3": {
+        "switches_xyz_m": [
+          [
+            -0.416,
+            -0.25,
+            0.709
+          ],
+          [
+            0.506,
+            -0.235,
+            0.709
+          ],
+          [
+            -0.238,
+            -0.25,
+            0.709
+          ],
+          [
+            0.327,
+            -0.235,
+            0.709
+          ]
+        ],
+        "opening_width_m": 0.35,
+        "opening_top_m": 0.843
+      },
+      "4": {
+        "switches_xyz_m": [
+          [
+            -0.335,
+            -0.29,
+            0.784
+          ],
+          [
+            0.425,
+            -0.275,
+            0.784
+          ],
+          [
+            -0.157,
+            -0.29,
+            0.784
+          ],
+          [
+            0.246,
+            -0.275,
+            0.784
+          ]
+        ],
+        "opening_width_m": 0.397,
+        "opening_top_m": 0.811
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "D04": {
+    "title": "到站分流",
+    "goal": "过窗停稳后，按到站分流灯将工件放到对应颜色的 B 台区域。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双向传送",
+    "layouts": {
+      "0": {
+        "switches_xyz_m": [
+          [
+            -0.354,
+            -0.262,
+            0.742
+          ],
+          [
+            0.444,
+            -0.247,
+            0.742
+          ],
+          [
+            -0.176,
+            -0.262,
+            0.742
+          ],
+          [
+            0.265,
+            -0.247,
+            0.742
+          ]
+        ],
+        "opening_width_m": 0.376,
+        "opening_top_m": 0.825
+      },
+      "1": {
+        "switches_xyz_m": [
+          [
+            -0.395,
+            -0.299,
+            0.765
+          ],
+          [
+            0.485,
+            -0.284,
+            0.765
+          ],
+          [
+            -0.217,
+            -0.299,
+            0.765
+          ],
+          [
+            0.306,
+            -0.284,
+            0.765
+          ]
+        ],
+        "opening_width_m": 0.332,
+        "opening_top_m": 0.803
+      },
+      "2": {
+        "switches_xyz_m": [
+          [
+            -0.329,
+            -0.328,
+            0.717
+          ],
+          [
+            0.419,
+            -0.313,
+            0.717
+          ],
+          [
+            -0.151,
+            -0.328,
+            0.717
+          ],
+          [
+            0.24,
+            -0.313,
+            0.717
+          ]
+        ],
+        "opening_width_m": 0.42,
+        "opening_top_m": 0.872
+      },
+      "3": {
+        "switches_xyz_m": [
+          [
+            -0.416,
+            -0.25,
+            0.709
+          ],
+          [
+            0.506,
+            -0.235,
+            0.709
+          ],
+          [
+            -0.238,
+            -0.25,
+            0.709
+          ],
+          [
+            0.327,
+            -0.235,
+            0.709
+          ]
+        ],
+        "opening_width_m": 0.35,
+        "opening_top_m": 0.843
+      },
+      "4": {
+        "switches_xyz_m": [
+          [
+            -0.335,
+            -0.29,
+            0.784
+          ],
+          [
+            0.425,
+            -0.275,
+            0.784
+          ],
+          [
+            -0.157,
+            -0.29,
+            0.784
+          ],
+          [
+            0.246,
+            -0.275,
+            0.784
+          ]
+        ],
+        "opening_width_m": 0.397,
+        "opening_top_m": 0.811
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "D05": {
+    "title": "返修件逆向出库",
+    "goal": "右臂从 B 台装入返修托盘，逆向过窗，左臂卸入已停稳的车辆。",
+    "arms": "i10H + i5H",
+    "agv": true,
+    "family": "双向传送",
+    "layouts": {
+      "0": {
+        "switches_xyz_m": [
+          [
+            -0.354,
+            -0.262,
+            0.742
+          ],
+          [
+            0.444,
+            -0.247,
+            0.742
+          ],
+          [
+            -0.176,
+            -0.262,
+            0.742
+          ],
+          [
+            0.265,
+            -0.247,
+            0.742
+          ]
+        ],
+        "opening_width_m": 0.376,
+        "opening_top_m": 0.825
+      },
+      "1": {
+        "switches_xyz_m": [
+          [
+            -0.395,
+            -0.299,
+            0.765
+          ],
+          [
+            0.485,
+            -0.284,
+            0.765
+          ],
+          [
+            -0.217,
+            -0.299,
+            0.765
+          ],
+          [
+            0.306,
+            -0.284,
+            0.765
+          ]
+        ],
+        "opening_width_m": 0.332,
+        "opening_top_m": 0.803
+      },
+      "2": {
+        "switches_xyz_m": [
+          [
+            -0.329,
+            -0.328,
+            0.717
+          ],
+          [
+            0.419,
+            -0.313,
+            0.717
+          ],
+          [
+            -0.151,
+            -0.328,
+            0.717
+          ],
+          [
+            0.24,
+            -0.313,
+            0.717
+          ]
+        ],
+        "opening_width_m": 0.42,
+        "opening_top_m": 0.872
+      },
+      "3": {
+        "switches_xyz_m": [
+          [
+            -0.416,
+            -0.25,
+            0.709
+          ],
+          [
+            0.506,
+            -0.235,
+            0.709
+          ],
+          [
+            -0.238,
+            -0.25,
+            0.709
+          ],
+          [
+            0.327,
+            -0.235,
+            0.709
+          ]
+        ],
+        "opening_width_m": 0.35,
+        "opening_top_m": 0.843
+      },
+      "4": {
+        "switches_xyz_m": [
+          [
+            -0.335,
+            -0.29,
+            0.784
+          ],
+          [
+            0.425,
+            -0.275,
+            0.784
+          ],
+          [
+            -0.157,
+            -0.29,
+            0.784
+          ],
+          [
+            0.246,
+            -0.275,
+            0.784
+          ]
+        ],
+        "opening_width_m": 0.397,
+        "opening_top_m": 0.811
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "D06": {
+    "title": "堵转隔离与撤臂",
+    "goal": "编码器停滞且驱动未撤时按停复核，双臂后撤至隔离区，禁止接取。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "双向传送",
+    "layouts": {
+      "0": {
+        "switches_xyz_m": [
+          [
+            -0.354,
+            -0.262,
+            0.742
+          ],
+          [
+            0.444,
+            -0.247,
+            0.742
+          ],
+          [
+            -0.176,
+            -0.262,
+            0.742
+          ],
+          [
+            0.265,
+            -0.247,
+            0.742
+          ]
+        ],
+        "opening_width_m": 0.376,
+        "opening_top_m": 0.825
+      },
+      "1": {
+        "switches_xyz_m": [
+          [
+            -0.395,
+            -0.299,
+            0.765
+          ],
+          [
+            0.485,
+            -0.284,
+            0.765
+          ],
+          [
+            -0.217,
+            -0.299,
+            0.765
+          ],
+          [
+            0.306,
+            -0.284,
+            0.765
+          ]
+        ],
+        "opening_width_m": 0.332,
+        "opening_top_m": 0.803
+      },
+      "2": {
+        "switches_xyz_m": [
+          [
+            -0.329,
+            -0.328,
+            0.717
+          ],
+          [
+            0.419,
+            -0.313,
+            0.717
+          ],
+          [
+            -0.151,
+            -0.328,
+            0.717
+          ],
+          [
+            0.24,
+            -0.313,
+            0.717
+          ]
+        ],
+        "opening_width_m": 0.42,
+        "opening_top_m": 0.872
+      },
+      "3": {
+        "switches_xyz_m": [
+          [
+            -0.416,
+            -0.25,
+            0.709
+          ],
+          [
+            0.506,
+            -0.235,
+            0.709
+          ],
+          [
+            -0.238,
+            -0.25,
+            0.709
+          ],
+          [
+            0.327,
+            -0.235,
+            0.709
+          ]
+        ],
+        "opening_width_m": 0.35,
+        "opening_top_m": 0.843
+      },
+      "4": {
+        "switches_xyz_m": [
+          [
+            -0.335,
+            -0.29,
+            0.784
+          ],
+          [
+            0.425,
+            -0.275,
+            0.784
+          ],
+          [
+            -0.157,
+            -0.29,
+            0.784
+          ],
+          [
+            0.246,
+            -0.275,
+            0.784
+          ]
+        ],
+        "opening_width_m": 0.397,
+        "opening_top_m": 0.811
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "018_microphone",
+      "020_hammer",
+      "038_milk-box",
+      "079_remotecontrol"
+    ]
+  },
+  "E01": {
+    "title": "高位拣出",
+    "goal": "从上层两件库存中取出红箱送到前方蓝色发货位，邻箱不得移动。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "仓储货架",
+    "layouts": {
+      "0": {
+        "center_m": -0.315,
+        "bay_pitch_m": 0.215,
+        "width_m": 0.686,
+        "levels_m": [
+          0.778,
+          0.876
+        ],
+        "buffer_x_m": -0.315,
+        "gate_center_m": null
+      },
+      "1": {
+        "center_m": -0.343,
+        "bay_pitch_m": 0.1978,
+        "width_m": 0.63112,
+        "levels_m": [
+          0.79,
+          0.899
+        ],
+        "buffer_x_m": -0.343,
+        "gate_center_m": null
+      },
+      "2": {
+        "center_m": -0.29,
+        "bay_pitch_m": 0.2193,
+        "width_m": 0.69972,
+        "levels_m": [
+          0.768,
+          0.863
+        ],
+        "buffer_x_m": -0.29,
+        "gate_center_m": null
+      },
+      "3": {
+        "center_m": -0.303,
+        "bay_pitch_m": 0.1892,
+        "width_m": 0.60368,
+        "levels_m": [
+          0.758,
+          0.883
+        ],
+        "buffer_x_m": -0.303,
+        "gate_center_m": null
+      },
+      "4": {
+        "center_m": -0.324,
+        "bay_pitch_m": 0.2236,
+        "width_m": 0.71344,
+        "levels_m": [
+          0.801,
+          0.906
+        ],
+        "buffer_x_m": -0.324,
+        "gate_center_m": null
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "007_shoe-box",
+      "023_tissue-box",
+      "042_wooden_box",
+      "062_plasticbox",
+      "112_tea-box",
+      "113_coffee-box"
+    ]
+  },
+  "E02": {
+    "title": "按色分层入库",
+    "goal": "将两件到货分别送到对应的黄、蓝库位，黄箱在上层，蓝箱在下层。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "仓储货架",
+    "layouts": {
+      "0": {
+        "center_m": -0.315,
+        "bay_pitch_m": 0.215,
+        "width_m": 0.686,
+        "levels_m": [
+          0.778,
+          0.876
+        ],
+        "buffer_x_m": -0.315,
+        "gate_center_m": null
+      },
+      "1": {
+        "center_m": -0.343,
+        "bay_pitch_m": 0.1978,
+        "width_m": 0.63112,
+        "levels_m": [
+          0.79,
+          0.899
+        ],
+        "buffer_x_m": -0.343,
+        "gate_center_m": null
+      },
+      "2": {
+        "center_m": -0.29,
+        "bay_pitch_m": 0.2193,
+        "width_m": 0.69972,
+        "levels_m": [
+          0.768,
+          0.863
+        ],
+        "buffer_x_m": -0.29,
+        "gate_center_m": null
+      },
+      "3": {
+        "center_m": -0.303,
+        "bay_pitch_m": 0.1892,
+        "width_m": 0.60368,
+        "levels_m": [
+          0.758,
+          0.883
+        ],
+        "buffer_x_m": -0.303,
+        "gate_center_m": null
+      },
+      "4": {
+        "center_m": -0.324,
+        "bay_pitch_m": 0.2236,
+        "width_m": 0.71344,
+        "levels_m": [
+          0.801,
+          0.906
+        ],
+        "buffer_x_m": -0.324,
+        "gate_center_m": null
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "007_shoe-box",
+      "023_tissue-box",
+      "042_wooden_box",
+      "062_plasticbox",
+      "112_tea-box",
+      "113_coffee-box"
+    ]
+  },
+  "E03": {
+    "title": "先进先出补库",
+    "goal": "先将上层旧库存送到发货位，再把新到货补入腾出的同一库位。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "仓储货架",
+    "layouts": {
+      "0": {
+        "center_m": -0.315,
+        "bay_pitch_m": 0.215,
+        "width_m": 0.686,
+        "levels_m": [
+          0.778,
+          0.876
+        ],
+        "buffer_x_m": -0.315,
+        "gate_center_m": null
+      },
+      "1": {
+        "center_m": -0.343,
+        "bay_pitch_m": 0.1978,
+        "width_m": 0.63112,
+        "levels_m": [
+          0.79,
+          0.899
+        ],
+        "buffer_x_m": -0.343,
+        "gate_center_m": null
+      },
+      "2": {
+        "center_m": -0.29,
+        "bay_pitch_m": 0.2193,
+        "width_m": 0.69972,
+        "levels_m": [
+          0.768,
+          0.863
+        ],
+        "buffer_x_m": -0.29,
+        "gate_center_m": null
+      },
+      "3": {
+        "center_m": -0.303,
+        "bay_pitch_m": 0.1892,
+        "width_m": 0.60368,
+        "levels_m": [
+          0.758,
+          0.883
+        ],
+        "buffer_x_m": -0.303,
+        "gate_center_m": null
+      },
+      "4": {
+        "center_m": -0.324,
+        "bay_pitch_m": 0.2236,
+        "width_m": 0.71344,
+        "levels_m": [
+          0.801,
+          0.906
+        ],
+        "buffer_x_m": -0.324,
+        "gate_center_m": null
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "007_shoe-box",
+      "023_tissue-box",
+      "042_wooden_box",
+      "062_plasticbox",
+      "112_tea-box",
+      "113_coffee-box"
+    ]
+  },
+  "E04": {
+    "title": "跨层换库",
+    "goal": "交换上下层两个料箱的位置，先把上层料箱暂存于白框，结束时白框留空。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "仓储货架",
+    "layouts": {
+      "0": {
+        "center_m": -0.315,
+        "bay_pitch_m": 0.215,
+        "width_m": 0.686,
+        "levels_m": [
+          0.778,
+          0.876
+        ],
+        "buffer_x_m": -0.315,
+        "gate_center_m": null
+      },
+      "1": {
+        "center_m": -0.343,
+        "bay_pitch_m": 0.1978,
+        "width_m": 0.63112,
+        "levels_m": [
+          0.79,
+          0.899
+        ],
+        "buffer_x_m": -0.343,
+        "gate_center_m": null
+      },
+      "2": {
+        "center_m": -0.29,
+        "bay_pitch_m": 0.2193,
+        "width_m": 0.69972,
+        "levels_m": [
+          0.768,
+          0.863
+        ],
+        "buffer_x_m": -0.29,
+        "gate_center_m": null
+      },
+      "3": {
+        "center_m": -0.303,
+        "bay_pitch_m": 0.1892,
+        "width_m": 0.60368,
+        "levels_m": [
+          0.758,
+          0.883
+        ],
+        "buffer_x_m": -0.303,
+        "gate_center_m": null
+      },
+      "4": {
+        "center_m": -0.324,
+        "bay_pitch_m": 0.2236,
+        "width_m": 0.71344,
+        "levels_m": [
+          0.801,
+          0.906
+        ],
+        "buffer_x_m": -0.324,
+        "gate_center_m": null
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "007_shoe-box",
+      "023_tissue-box",
+      "042_wooden_box",
+      "062_plasticbox",
+      "112_tea-box",
+      "113_coffee-box"
+    ]
+  },
+  "E05": {
+    "title": "限高过道上架",
+    "goal": "夹持料箱经货架隔板右侧缺口低空通行，放到左侧下层库位，不得越顶或碰撞。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "仓储货架",
+    "layouts": {
+      "0": {
+        "center_m": -0.315,
+        "bay_pitch_m": 0.215,
+        "width_m": 0.686,
+        "levels_m": [
+          0.778,
+          0.876
+        ],
+        "buffer_x_m": -0.315,
+        "gate_center_m": -0.15
+      },
+      "1": {
+        "center_m": -0.343,
+        "bay_pitch_m": 0.1978,
+        "width_m": 0.63112,
+        "levels_m": [
+          0.79,
+          0.899
+        ],
+        "buffer_x_m": -0.343,
+        "gate_center_m": -0.1912
+      },
+      "2": {
+        "center_m": -0.29,
+        "bay_pitch_m": 0.2193,
+        "width_m": 0.69972,
+        "levels_m": [
+          0.768,
+          0.863
+        ],
+        "buffer_x_m": -0.29,
+        "gate_center_m": -0.12169999999999997
+      },
+      "3": {
+        "center_m": -0.303,
+        "bay_pitch_m": 0.1892,
+        "width_m": 0.60368,
+        "levels_m": [
+          0.758,
+          0.883
+        ],
+        "buffer_x_m": -0.303,
+        "gate_center_m": -0.1578
+      },
+      "4": {
+        "center_m": -0.324,
+        "bay_pitch_m": 0.2236,
+        "width_m": 0.71344,
+        "levels_m": [
+          0.801,
+          0.906
+        ],
+        "buffer_x_m": -0.324,
+        "gate_center_m": -0.1524
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "007_shoe-box",
+      "023_tissue-box",
+      "042_wooden_box",
+      "112_tea-box",
+      "113_coffee-box"
+    ]
+  },
+  "E06": {
+    "title": "整盘带料上架",
+    "goal": "抓住料盘两侧将整盘抬上高层，盘内独立零件不得掉出或被直接夹持。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "仓储货架",
+    "layouts": {
+      "0": {
+        "center_m": -0.315,
+        "bay_pitch_m": 0.215,
+        "width_m": 0.686,
+        "levels_m": [
+          0.778,
+          0.876
+        ],
+        "buffer_x_m": -0.315,
+        "gate_center_m": null
+      },
+      "1": {
+        "center_m": -0.343,
+        "bay_pitch_m": 0.1978,
+        "width_m": 0.63112,
+        "levels_m": [
+          0.79,
+          0.899
+        ],
+        "buffer_x_m": -0.343,
+        "gate_center_m": null
+      },
+      "2": {
+        "center_m": -0.29,
+        "bay_pitch_m": 0.2193,
+        "width_m": 0.69972,
+        "levels_m": [
+          0.768,
+          0.863
+        ],
+        "buffer_x_m": -0.29,
+        "gate_center_m": null
+      },
+      "3": {
+        "center_m": -0.303,
+        "bay_pitch_m": 0.1892,
+        "width_m": 0.60368,
+        "levels_m": [
+          0.758,
+          0.883
+        ],
+        "buffer_x_m": -0.303,
+        "gate_center_m": null
+      },
+      "4": {
+        "center_m": -0.324,
+        "bay_pitch_m": 0.2236,
+        "width_m": 0.71344,
+        "levels_m": [
+          0.801,
+          0.906
+        ],
+        "buffer_x_m": -0.324,
+        "gate_center_m": null
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "073_rubikscube"
+    ]
+  },
+  "F01": {
+    "title": "撑盖出库",
+    "goal": "左臂压住弹簧箱盖，右臂取出麦克风并越过箱壁送达 B 台，最后闭盖。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "包装装箱",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.464,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "018_microphone"
+    ]
+  },
+  "F02": {
+    "title": "入箱合盖",
+    "goal": "左臂开盖，右臂从 B 台抓取麦克风放入箱内并撤离，左臂缓降合盖。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "包装装箱",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.464,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "018_microphone"
+    ]
+  },
+  "F03": {
+    "title": "双件分格装箱",
+    "goal": "两臂从两侧分别取件，按颜色进入中央隔箱各自的槽位，不得叠放。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "包装装箱",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "038_milk-box",
+      "073_rubikscube",
+      "081_playingcards",
+      "112_tea-box",
+      "113_coffee-box"
+    ]
+  },
+  "F04": {
+    "title": "码垛装箱",
+    "goal": "先装底件，再把上件放在底件上方，保持接触、对中和稳定。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "包装装箱",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "F05": {
+    "title": "拆包换件",
+    "goal": "先将箱中红色错件撤回左侧退料区，清空后才允许从右侧补入合格件。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "包装装箱",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "038_milk-box",
+      "073_rubikscube",
+      "081_playingcards",
+      "112_tea-box",
+      "113_coffee-box"
+    ]
+  },
+  "F06": {
+    "title": "盖板封盒",
+    "goal": "左臂装入内件，右臂把带提手的独立盖板横跨两侧箱壁，覆盖货物并撤手。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "包装装箱",
+    "layouts": {
+      "0": {
+        "i10H_base_m": [
+          -0.89,
+          0.37,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.65,
+          0.3,
+          0.7
+        ],
+        "supply_bin_x_m": -0.455,
+        "receiving_table_x_m": 0.385,
+        "work_surface_z_m": 0.7
+      },
+      "1": {
+        "i10H_base_m": [
+          -0.848,
+          0.425,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.632,
+          0.304,
+          0.7
+        ],
+        "supply_bin_x_m": -0.489,
+        "receiving_table_x_m": 0.418,
+        "work_surface_z_m": 0.7
+      },
+      "2": {
+        "i10H_base_m": [
+          -0.871,
+          0.375,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.613,
+          0.346,
+          0.7
+        ],
+        "supply_bin_x_m": -0.434,
+        "receiving_table_x_m": 0.412,
+        "work_surface_z_m": 0.7
+      },
+      "3": {
+        "i10H_base_m": [
+          -0.843,
+          0.32,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.633,
+          0.357,
+          0.7
+        ],
+        "supply_bin_x_m": -0.516,
+        "receiving_table_x_m": 0.395,
+        "work_surface_z_m": 0.7
+      },
+      "4": {
+        "i10H_base_m": [
+          -0.881,
+          0.404,
+          0.7
+        ],
+        "i5H_base_m": [
+          0.618,
+          0.282,
+          0.7
+        ],
+        "supply_bin_x_m": -0.471,
+        "receiving_table_x_m": 0.44,
+        "work_surface_z_m": 0.7
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "G01": {
+    "title": "圆销入孔",
+    "goal": "夹住销帽，将立式圆销沿孔轴插到底，退出夹爪。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业装配",
+    "layouts": {
+      "0": {
+        "seat_m": [
+          -0.145,
+          -0.02
+        ],
+        "yaw_rad": 0.0,
+        "supply_m": [
+          -0.502,
+          -0.165
+        ]
+      },
+      "1": {
+        "seat_m": [
+          -0.19999999999999998,
+          0.05
+        ],
+        "yaw_rad": 0.23,
+        "supply_m": [
+          -0.527,
+          -0.131
+        ]
+      },
+      "2": {
+        "seat_m": [
+          -0.093,
+          -0.083
+        ],
+        "yaw_rad": -0.31,
+        "supply_m": [
+          -0.46799999999999997,
+          -0.203
+        ]
+      },
+      "3": {
+        "seat_m": [
+          -0.10699999999999998,
+          0.062
+        ],
+        "yaw_rad": -0.2,
+        "supply_m": [
+          -0.537,
+          -0.20800000000000002
+        ]
+      },
+      "4": {
+        "seat_m": [
+          -0.239,
+          -0.11800000000000001
+        ],
+        "yaw_rad": 0.31,
+        "supply_m": [
+          -0.56,
+          -0.10600000000000001
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "G02": {
+    "title": "定向键入槽",
+    "goal": "按定位槽方向旋正扁键，使长短边对齐，插入到槽底后释放。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业装配",
+    "layouts": {
+      "0": {
+        "seat_m": [
+          -0.145,
+          -0.02
+        ],
+        "yaw_rad": 0.64,
+        "supply_m": [
+          -0.502,
+          -0.165
+        ]
+      },
+      "1": {
+        "seat_m": [
+          -0.19999999999999998,
+          0.05
+        ],
+        "yaw_rad": 0.87,
+        "supply_m": [
+          -0.527,
+          -0.131
+        ]
+      },
+      "2": {
+        "seat_m": [
+          -0.093,
+          -0.083
+        ],
+        "yaw_rad": 0.33,
+        "supply_m": [
+          -0.46799999999999997,
+          -0.203
+        ]
+      },
+      "3": {
+        "seat_m": [
+          -0.10699999999999998,
+          0.062
+        ],
+        "yaw_rad": 0.44,
+        "supply_m": [
+          -0.537,
+          -0.20800000000000002
+        ]
+      },
+      "4": {
+        "seat_m": [
+          -0.239,
+          -0.11800000000000001
+        ],
+        "yaw_rad": 0.95,
+        "supply_m": [
+          -0.56,
+          -0.10600000000000001
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "G03": {
+    "title": "套环上轴",
+    "goal": "夹持方形套环的外侧，使中心孔套过立轴并落到基座。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业装配",
+    "layouts": {
+      "0": {
+        "seat_m": [
+          -0.145,
+          -0.02
+        ],
+        "yaw_rad": 0.0,
+        "supply_m": [
+          -0.502,
+          -0.165
+        ]
+      },
+      "1": {
+        "seat_m": [
+          -0.19999999999999998,
+          0.05
+        ],
+        "yaw_rad": 0.23,
+        "supply_m": [
+          -0.527,
+          -0.131
+        ]
+      },
+      "2": {
+        "seat_m": [
+          -0.093,
+          -0.083
+        ],
+        "yaw_rad": -0.31,
+        "supply_m": [
+          -0.46799999999999997,
+          -0.203
+        ]
+      },
+      "3": {
+        "seat_m": [
+          -0.10699999999999998,
+          0.062
+        ],
+        "yaw_rad": -0.2,
+        "supply_m": [
+          -0.537,
+          -0.20800000000000002
+        ]
+      },
+      "4": {
+        "seat_m": [
+          -0.239,
+          -0.11800000000000001
+        ],
+        "yaw_rad": 0.31,
+        "supply_m": [
+          -0.56,
+          -0.10600000000000001
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "G04": {
+    "title": "双孔桥板装配",
+    "goal": "旋转桥板使两个通孔同时对准两根导柱，落到底板后释放。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业装配",
+    "layouts": {
+      "0": {
+        "seat_m": [
+          -0.145,
+          -0.02
+        ],
+        "yaw_rad": -0.46,
+        "supply_m": [
+          -0.502,
+          -0.165
+        ]
+      },
+      "1": {
+        "seat_m": [
+          -0.19999999999999998,
+          0.05
+        ],
+        "yaw_rad": -0.23,
+        "supply_m": [
+          -0.527,
+          -0.131
+        ]
+      },
+      "2": {
+        "seat_m": [
+          -0.093,
+          -0.083
+        ],
+        "yaw_rad": -0.77,
+        "supply_m": [
+          -0.46799999999999997,
+          -0.203
+        ]
+      },
+      "3": {
+        "seat_m": [
+          -0.10699999999999998,
+          0.062
+        ],
+        "yaw_rad": -0.66,
+        "supply_m": [
+          -0.537,
+          -0.20800000000000002
+        ]
+      },
+      "4": {
+        "seat_m": [
+          -0.239,
+          -0.11800000000000001
+        ],
+        "yaw_rad": -0.15000000000000002,
+        "supply_m": [
+          -0.56,
+          -0.10600000000000001
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "G05": {
+    "title": "压轨侧向进给",
+    "goal": "合拢夹爪从尾部水平推送滑块，沿带压边的导轨推进至止挡后退回。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "工业装配",
+    "layouts": {
+      "0": {
+        "stop_face_x_m": -0.046,
+        "lane_y_m": -0.08,
+        "lane_clearance_m": 0.0035,
+        "feed_x_m": -0.521
+      },
+      "1": {
+        "stop_face_x_m": -0.0735,
+        "lane_y_m": -0.016999999999999987,
+        "lane_clearance_m": 0.0035,
+        "feed_x_m": -0.53225
+      },
+      "2": {
+        "stop_face_x_m": -0.02,
+        "lane_y_m": -0.1367,
+        "lane_clearance_m": 0.0035,
+        "feed_x_m": -0.5057
+      },
+      "3": {
+        "stop_face_x_m": -0.027,
+        "lane_y_m": -0.006199999999999997,
+        "lane_clearance_m": 0.0035,
+        "feed_x_m": -0.5367500000000001
+      },
+      "4": {
+        "stop_face_x_m": -0.093,
+        "lane_y_m": -0.16820000000000002,
+        "lane_clearance_m": 0.0035,
+        "feed_x_m": -0.5003
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "G06": {
+    "title": "双臂装座插芯",
+    "goal": "左臂将空座体放到中央基准台并撤离，右臂再把插芯装入座体内。",
+    "arms": "i10H+i5H",
+    "agv": false,
+    "family": "工业装配",
+    "layouts": {
+      "0": {
+        "seat_m": [
+          0.042,
+          -0.063
+        ],
+        "yaw_rad": 0.0,
+        "left_supply_m": [
+          -0.502,
+          -0.165
+        ],
+        "right_supply_m": [
+          0.365,
+          -0.182
+        ]
+      },
+      "1": {
+        "seat_m": [
+          0.013400000000000002,
+          -0.025199999999999993
+        ],
+        "yaw_rad": 0.23,
+        "left_supply_m": [
+          -0.527,
+          -0.131
+        ],
+        "right_supply_m": [
+          0.39,
+          -0.216
+        ]
+      },
+      "2": {
+        "seat_m": [
+          0.06904,
+          -0.09702
+        ],
+        "yaw_rad": -0.31,
+        "left_supply_m": [
+          -0.46799999999999997,
+          -0.203
+        ],
+        "right_supply_m": [
+          0.33099999999999996,
+          -0.144
+        ]
+      },
+      "3": {
+        "seat_m": [
+          0.06176,
+          -0.018719999999999994
+        ],
+        "yaw_rad": -0.2,
+        "left_supply_m": [
+          -0.537,
+          -0.20800000000000002
+        ],
+        "right_supply_m": [
+          0.4,
+          -0.139
+        ]
+      },
+      "4": {
+        "seat_m": [
+          -0.006879999999999997,
+          -0.11592000000000001
+        ],
+        "yaw_rad": 0.31,
+        "left_supply_m": [
+          -0.456,
+          -0.10600000000000001
+        ],
+        "right_supply_m": [
+          0.319,
+          -0.241
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "H01": {
+    "title": "夹爪测宽分流",
+    "goal": "两指夹持测宽，合格件进绿区，超宽件进红区。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "质检返工",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "001_bottle",
+      "002_bowl",
+      "003_plate",
+      "005_french-fries",
+      "007_shoe-box",
+      "008_tray",
+      "012_plant-pot",
+      "013_dumbbell-rack",
+      "014_bookcase",
+      "018_microphone",
+      "020_hammer",
+      "026_pet-collar",
+      "029_olive-oil",
+      "030_drill",
+      "031_jam-jar",
+      "032_screwdriver",
+      "034_knife",
+      "039_mug",
+      "040_rack",
+      "042_wooden_box",
+      "047_mouse",
+      "048_stapler",
+      "049_shampoo",
+      "050_bell",
+      "054_baguette",
+      "059_pencup",
+      "062_plasticbox",
+      "065_soy-sauce",
+      "070_paymentsign",
+      "072_electronicscale",
+      "074_displaystand",
+      "077_phone",
+      "078_phonestand",
+      "079_remotecontrol",
+      "081_playingcards",
+      "083_brush",
+      "084_woodenmallet",
+      "089_globe",
+      "090_trophy",
+      "092_notebook",
+      "099_fan",
+      "100_seal",
+      "102_roller",
+      "107_soap",
+      "111_callbell",
+      "113_coffee-box",
+      "115_perfume",
+      "117_whiteboard-eraser",
+      "118_tooth-paste",
+      "119_mini-chalkboard"
+    ]
+  },
+  "H02": {
+    "title": "差重剔料",
+    "goal": "比较两个独立称台的支撑力，只取走较轻的欠料件。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "质检返工",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "002_bowl",
+      "004_fluted-block",
+      "006_hamburg",
+      "008_tray",
+      "012_plant-pot",
+      "014_bookcase",
+      "018_microphone",
+      "020_hammer",
+      "023_tissue-box",
+      "025_chips-tub",
+      "027_table-tennis",
+      "029_olive-oil",
+      "031_jam-jar",
+      "033_fork",
+      "035_apple",
+      "039_mug",
+      "041_shoe",
+      "043_book",
+      "046_alarm-clock",
+      "048_stapler",
+      "050_bell",
+      "052_dumbbell",
+      "054_baguette",
+      "058_markpen",
+      "061_battery",
+      "065_soy-sauce",
+      "069_vagetable",
+      "071_can",
+      "073_rubikscube",
+      "076_breadbasket",
+      "078_phonestand",
+      "080_pillbottle",
+      "082_smallshovel",
+      "084_woodenmallet",
+      "087_waterer",
+      "089_globe",
+      "091_kettle",
+      "093_brush-pen",
+      "095_glue",
+      "097_screen",
+      "099_fan",
+      "101_milk-tea",
+      "103_fruit",
+      "106_skillet",
+      "109_hydrating-oil",
+      "111_callbell",
+      "113_coffee-box",
+      "116_keyboard",
+      "118_tooth-paste",
+      "120_plant"
+    ]
+  },
+  "H03": {
+    "title": "侧标读码",
+    "goal": "悬持工件转向读头，读取侧面标识后按码分流。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "质检返工",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": [
+      "007_shoe-box",
+      "023_tissue-box",
+      "038_milk-box",
+      "042_wooden_box",
+      "043_book",
+      "062_plasticbox",
+      "081_playingcards",
+      "112_tea-box",
+      "113_coffee-box",
+      "117_whiteboard-eraser"
+    ]
+  },
+  "H04": {
+    "title": "按键回弹筛查",
+    "goal": "依次压测两枚弹簧开关，找出同程指令下行程较小的硬键，检查回弹。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "质检返工",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "H05": {
+    "title": "凸销补压",
+    "goal": "从三个定位销中找出两枚高销，压至齐平，禁止碰触原合格销。",
+    "arms": "i10H",
+    "agv": false,
+    "family": "质检返工",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  },
+  "H06": {
+    "title": "双端拉伸复检",
+    "goal": "双臂将两只弹性滑块向外同步张开至规定跨距，保持后退出，验证回位。",
+    "arms": "i10H + i5H",
+    "agv": false,
+    "family": "质检返工",
+    "layouts": {
+      "0": {
+        "bench_translation_m": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1": {
+        "bench_translation_m": [
+          -0.048,
+          0.021,
+          0.0
+        ]
+      },
+      "2": {
+        "bench_translation_m": [
+          0.041,
+          -0.022,
+          0.0
+        ]
+      },
+      "3": {
+        "bench_translation_m": [
+          0.056,
+          0.032,
+          0.0
+        ]
+      },
+      "4": {
+        "bench_translation_m": [
+          -0.024,
+          -0.027,
+          0.0
+        ]
+      }
+    },
+    "passed": 50,
+    "assets": []
+  }
+}

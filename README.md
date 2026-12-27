@@ -1,22 +1,74 @@
 <div align="center">
 
-<img src="docs/gallery/cover.jpg" width="100%" alt="AUBO Bench · MuJoCo 双臂协作与故障恢复评测">
+[![RUA-FactoryBench · MuJoCo 工业协作操作、故障恢复与实时决策评测 · 麦克风交接与六件直接抓取样例](benchmark_release/stage3/rua-factorybench.jpg)](benchmark_release/stage3/README.md)
 
-**[快速运行](#快速运行)　·　[看车间案例](docs/workshop.md)　·　[评测结构](#评测结构)　·　[能力清单](docs/coverage.md)　·　[接入策略](docs/interfaces.md)　·　[实验日志](EXPERIMENT_LOG.md)**
+**[50 秒看百件抓取](benchmark_release/stage3/grasps.mp4)　·　[浏览 2,400 个初态](benchmark_release/stage3/index.html)　·　[验证协议](benchmark_release/stage3/README.md)　·　[快速运行](#快速运行)　·　[实验日志](EXPERIMENT_LOG.md)**
 
 </div>
 
-# RUA-FactoryBench　工业协作与故障恢复评测
+# RUA-FactoryBench
 
-**[96 秒浏览 48 项任务](benchmark_release/stage2/overview.mp4)　·　[本地交互回放](benchmark_release/stage2/index.html)　·　[任务清单与复跑](benchmark_release/stage2/README.md)　·　[研究范围](PROJECT_CHARTER.md)**
+面向 RUA 和 VLA 的工业协作、故障恢复与实时决策评测。**当前为 MuJoCo 1.0 开发集，第三阶段验证的是规则专家能否完成工单。** 最多使用两台六轴机械臂，参考机体为遨博 i10H 和 i5H。可选小车、传送带、料架、开关与装配机构。无需实物设备。研究范围见[项目约定](PROJECT_CHARTER.md)。
 
-[![MuJoCo 八类任务的真实渲染帧。上排为工作台、交接、物流、传送。下排为货架、装箱、装配、质检。](benchmark_release/stage2/contact.jpg)](benchmark_release/stage2/overview.mp4)
+| 场景族 | 工单 | 工位布局 | 随机初态 | 直接抓取物体 | 规则专家通过 |
+|---:|---:|---:|---:|---:|---:|
+| 8 | 48 | 每项 5 种 | 每布局 10 个 | 100 类 | 2,400 / 2,400 |
 
-## 1.0 开发进度　MuJoCo 第二阶段
+[![八个场景族的实测仿真帧，含邻件保护、空中交接、称重、过窗传送、货架、撑盖、套环和拉伸](benchmark_release/stage3/scenes.jpg)](benchmark_release/stage3/tasks.json)
 
-遨博 i10H、i5H 与按工艺选配的小车。八个场景族各六项工单。27 项单臂、21 项双臂，其中九项调度或使用小车。每项三个随机初态均已找到规则专家可行路径并从初态重新执行。另有 144 条证据变异检查。完整视频、回放与实测证据按工单编号一一对应。用浏览器本地打开 `benchmark_release/stage2/index.html` 即可按任务和种子查看。
+27 项单臂、21 项双臂，9 项涉及移动小车。点击上图查看工单目标和布局参数。每个初态都保存[输入、事件和物理证据](benchmark_release/stage3/records)，再由判分器重判。另抽每项每布局的第一个种子，从头重新积分 [240 次](benchmark_release/stage3/replay)。全量记录和摘要见[案例清单](benchmark_release/stage3/cases.csv)与[汇总](benchmark_release/stage3/summary.json)。
 
-这是**开发集可解性检查**。本轮没有模型排名、正式盲测或 Isaac Sim 数据。规划将 1.0 的 MuJoCo 和 2.0 的 Isaac Sim 纳入同一篇论文。下文各 AUBO Bench 历史实验均保留原分母与版本，双龙门退出主表。
+## 夹爪实际抓到了什么
+
+[![麦克风由 i10H 与 i5H 在空中共同持有。左图为全景，右图是同一时刻的夹爪特写。](benchmark_release/stage3/handover.jpg)](benchmark_release/stage3/handover.jpg)
+
+**B01 · 麦克风交接**　种子 1000，8.84 秒。裁判核验递出臂独持、两臂空中共持、接收臂独持和目标台稳定释放。只看终点会漏掉借桌面中转等违规行为。
+
+**100 类物体各有两项直接抓取验证。** 第一轮是邻件拣选或称台剔料，第二轮是滑盖取料或夹爪测宽。物体作为独立自由体，由夹爪接触带动。下图每格取自一次实测举升，点击放大。按物体编号可查[缩放、接触截面、举升量、两项任务与种子](benchmark_release/stage3/objects.csv)。
+
+[![100 个不同 RoboTwin-OD 类别的双指持物帧](benchmark_release/stage3/objects.jpg)](benchmark_release/stage3/objects.jpg)
+
+百件验证中 16 件沿用源尺寸，84 件按比例缩小。碰撞计算使用近似几何，细孔和曲面有误差。34 项工单使用目录资产，另 14 项专用作业保留真实任务所需的几何约束。E06 需要端起料盘，D06 要求堵转隔离，单独出现或随盘移动不算直接抓取。
+
+## 快速运行
+
+下载后直接打开 [index.html](benchmark_release/stage3/index.html)，在本地按任务、物体或种子查看。GitHub 只展示 HTML 源码。使用 Python 3.11 和 PowerShell，可在数据盘目录执行以下命令。物理验收无需 CUDA、ROS 或模型密钥。
+
+```powershell
+git clone --branch codex/aubo-stage3-2400 https://github.com/terrense/aubo-rua-mujoco-bench.git
+Set-Location aubo-rua-mujoco-bench
+py -3.11 -m venv .venv
+$py = ".\.venv\Scripts\python.exe"
+& $py -m pip install -r requirements.txt
+& $py -B -m benchmark.stage3.run --codes B01 --seeds 1000 --jobs 1 --verify
+& $py -B -m benchmark.stage3.audit --require-replay
+```
+
+第一条复验命令重跑麦克风交接。第二条重判所有已存证据，检查负例、布局、初态、物体覆盖和抽验摘要。[从零生成全部初态、导出轨迹与重绘图片](benchmark_release/stage3/README.md)。
+
+## 评测结构
+
+```mermaid
+flowchart LR
+    A["工单 × 布局 × 初态"] --> B["MuJoCo 物理工位"]
+    B --> C["规则专家读取状态"]
+    C --> D["机械臂与设备控制"]
+    D --> B
+    B --> E["接触、支撑、位姿与时序"]
+    E --> F["工单专属判据"]
+    F --> G["逐例证据与判分"]
+    G --> H["重判、证据变异与重放"]
+```
+
+[工单和执行器](benchmark/stage3)　·　[网格适配](benchmark/stage3/parts.py)　·　[案例生成](benchmark/stage3/run.py)　·　[审计](benchmark/stage3/audit.py)　·　[跨机器交接](AGENTS.md)
+
+规则专家可以读仿真状态。开发集验证中允许调试，历史失败和被替换的成功记录[另行归档](benchmark_release/stage3/history.csv)。这些结果不能用作模型盲测成绩。四档时钟和反事实恢复已有单车间样板，全量策略评测尚待开展。Isaac Sim 2.0 留在后续阶段，两版计划合写一篇论文。
+
+## 历史演示与对照
+
+**第二阶段 · [96 秒看 48 项工单](benchmark_release/stage2/overview.mp4)　·　[原始 48 条完整视频](benchmark_release/stage2/index.html)　·　[144 个初态与当时的配置](benchmark_release/stage2/README.md)**
+
+以下实验保留各自的版本和分母。旧车间的模型试验与工业双龙门归档均不计入第三阶段。
 
 ## 前序研究　双臂递送与故障恢复
 
@@ -41,6 +93,9 @@
 [![麦克风空中共持和桌面中转，两条路线分别取关键帧](benchmark_release/duopilot/compare.jpg)](benchmark_release/duopilot/overview.mp4)
 
 当前为开发试点。麦克风、锤子、遥控器、牛奶盒和水瓶各测试三种起始位置与偏航，两条路线共 30 次参考执行，全部重新积分通过。只比较同一批初态，不外推到全部物体或在线模型。下面的双龙门是独立的工业设备实验，成绩和物体覆盖分开统计。
+
+<details>
+<summary>展开历史版本、双龙门旁线与旧接口教程</summary>
 
 ## 历史旁线　Factory 1.2 工业任务与计时
 
@@ -125,7 +180,7 @@ python -B -m benchmark.factory.suite --split test
 
 **协助开盖**　两次都打开了约 73°。左图双臂协作保持 3.88 秒，右臂取出麦克风。右图左臂提前撤回，弹簧使箱盖复位，右指触盖受阻。[查看接触事件和两条记录](benchmark_release/v1_1/transfer/assist/summary.json)
 
-## 快速运行
+## 历史版本运行方式
 
 克隆后，先双击 `benchmark_release/v1_1/index.html`。两个有声回合都能点选步骤，对比动作前可见信息和动作后物理证据。另有 [双臂交接时间线](benchmark_release/v1_1/transfer/index.html)、[1.0 主报告](benchmark_release/v1/index.html) 和 [旧模型对照](llm/index.html)。GitHub 展示 HTML 源码，请在本地保留相邻文件打开。
 
@@ -165,7 +220,7 @@ Start-Process .\runs\factory01\compound\cycle.mp4
 | 对照恢复动作、查恢复记忆是否有效 | [同一现场的反事实分支](counterfactual/README.md) · [1.0 成绩](benchmark_release/v1/README.md) |
 | 复现实验或接手续做 | [交接说明](AGENTS.md) · [详细日志](EXPERIMENT_LOG.md) · [旧版教程与资产来源](GUIDE_1_0.md) |
 
-## 评测结构
+## 旧车间的策略与裁判结构
 
 ```mermaid
 flowchart TB
@@ -187,6 +242,8 @@ flowchart TB
 [① 场景](benchmark/scenes.py)　·　[② 回合](benchmark/episodes.py)　·　[③ 故障](benchmark/faults.py)　·　[④ 真值](benchmark/oracle.py)　·　[⑤ 判分](benchmark/evaluator.py)　·　[1.1 车间专用实现](benchmark/workshop)
 
 判分器读取可信仿真侧证据。RUA 只能通过传感器与技能回执判断是否该重试。连续控制入口在四组桌面工况中与技能入口共享物理环境和过程判分。两者的动作空间、观察权限和决策频率有差异，分别报分。车间的完整移动与输送流程目前走技能入口。
+
+</details>
 
 ## 需要同款机械臂吗
 

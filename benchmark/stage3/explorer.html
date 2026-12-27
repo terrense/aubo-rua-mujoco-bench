@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUA-FactoryBench · 规则专家验证</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:28px 4vw 64px;max-width:1590px;color:#e3eff7;background:#081823;font:16px/1.6 system-ui,'Microsoft YaHei',sans-serif}a,.ok{color:#70eed2}h1,h2,h3,p{margin:.4em 0}h1{letter-spacing:-1px;font-size:clamp(25px,3vw,43px)}h2{font-size:23px}header,nav,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}small,summary,#desc,.muted{color:#a8bfd0}nav{justify-content:flex-start;margin-bottom:20px}select,input,button{background:#122a39;color:#e3eff7;padding:9px 12px;border:1px solid #365264;border-radius:6px;max-width:100%;font:inherit}button,select,summary{cursor:pointer}button:hover,button.active{background:#70eed2;color:#081823}nav select{min-width:200px}main{display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px}aside{display:flex;flex-direction:column;gap:5px;max-height:85vh;overflow:auto;position:sticky;top:20px}aside button{text-align:left;font-size:15px;flex-shrink:0}article,section{border:1px solid #274356;background:#0d2130;border-radius:12px;padding:22px}article{min-width:0}section{background:#081c29;min-width:0}#cells{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px;margin:18px 0}#cells button{padding:6px 0;font:600 14px/1.4 monospace}#cells small{display:block;color:inherit;opacity:.76;font-size:11px}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}pre,code{white-space:pre-wrap;overflow-wrap:anywhere;color:#bcdaef;font-size:14px}ol,ul{padding:0;list-style:none}li{margin:8px 0;border-bottom:1px solid #1b394b;padding-bottom:6px}time{color:#8bd2fa;font-family:monospace}details{padding:10px 0}#lift{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:15px;align-items:center}#photo{width:100%;aspect-ratio:326/239;overflow:hidden;position:relative;border-radius:6px}#photo img{width:1042.945%;position:absolute}hr{border:none;border-top:1px solid #274356;margin:20px 0}#hero{display:block;border-radius:8px;max-width:100%;margin:12px 0 22px}#assets{word-break:break-word;color:#ffcd8e}#bar{font-size:16px}#cmd{display:block;margin:10px 0;padding:14px;border-radius:6px;background:#061623}#find{width:155px}#inventory{width:250px}
+@media(max-width:900px){main{grid-template-columns:1fr}aside{position:static;max-height:156px}.split{grid-template-columns:1fr}article,section{padding:13px}#cells{grid-template-columns:repeat(5,minmax(0,1fr))}#lift{grid-template-columns:1fr}#photo{max-width:280px}#hero{display:none}}
+</style></head><body>
+<header><h1>RUA-FactoryBench</h1><div class="ok" id="stats"></div></header>
+<div class="bar"><span id="desc">MuJoCo · 规则专家开发集　/　点击初态查看物理证据</span><div><a href="grasps.mp4">百件抓取短片</a>　<a href="objects.jpg">抓取图</a>　<a href="cases.csv">案例清单</a></div></div>
+<img id="hero" src="scenes.jpg" alt="每个场景族一个代表工单，均为布局 0、种子 1000">
+<nav><select id="group" aria-label="场景族"><option value="">全部场景</option></select>
+<input placeholder="任务或物体编号" id="find" aria-label="筛选任务">
+<select id="inventory" aria-label="按物体跳转"><option value="">直达百件验证样例</option></select><button id="clear">清空筛选</button></nav>
+<main><aside id="tasks"></aside>
+<article><div class="bar"><h2 id="title"></h2><span class="muted" id="rig"></span></div>
+<p id="goal"></p><p class="muted" id="bar"></p><div id="cells"></div>
+<div class="bar"><h2 id="key"></h2><span id="verdict" class="ok"></span></div>
+<p id="assets"></p><button id="other"></button><div id="lift"><div id="photo"><img src="objects.jpg" alt="该记录的双指举升帧"></div><div id="dimensions"></div></div>
+<div class="split"><section><h3>专家事件 · 仿真秒</h3><ol id="events"></ol></section><section><h3>自动判分</h3><ul id="checks"></ul><a id="raw" href="#">下载压缩证据</a></section></div>
+<details><summary>布局参数与初始条件</summary><pre id="inputs"></pre></details>
+<details><summary>复跑命令与采样轨迹 SHA-256</summary><code id="cmd"></code><code id="hash"></code></details>
+<hr><small>同一任务 5 种设备布局，每个布局 10 次初始化。编号相同的种子可跨任务复用。目录件出现次数包含输送、隔离和装盘，百件抓取证据另按 A01 / H02 独立验收。规则专家可见模拟器状态，未评估 LLM 或 VLA。</small>
+</article></main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id), entries=Object.entries;
+const summary=data.summary;
+$("stats").textContent=summary.tasks+" 项任务　/　"+summary.task_layouts+" 组工位　/　"+summary.passed+" 个初态通过";
+const opt=(id,k,v)=>$(id).add(new Option(v,k));
+const codes=Object.keys(data.tasks);
+for(const [k,v] of entries(data.tasks))if(k.endsWith("01"))opt("group",k[0],k[0]+"　"+v.family);
+for(const [i,it] of data.objects.entries())opt("inventory",i,it.id+"　·　"+it.task);
+let task="A01",seed=1000;
+function button(text,active,fn){const b=document.createElement("button");b.textContent=text;b.className=active?"active":"";b.onclick=fn;return b}
+function choose(k,s){task=k;seed=s;draw()}
+function draw(){
+ const q=$("find").value.trim().toLowerCase();
+ const shown=codes.filter(c=>c.startsWith($("group").value)&&[c,data.tasks[c].title,...data.tasks[c].assets].join(" ").toLowerCase().includes(q));
+ const previousScroll=$("tasks").scrollTop;
+ $("tasks").replaceChildren();
+ if(!shown.length){$("tasks").textContent="没有匹配工单";document.querySelector("article").hidden=true;return}
+ document.querySelector("article").hidden=false;
+ if(!shown.includes(task)){task=shown[0];seed=1000}
+ for(const c of shown)$("tasks").append(button(c+"　"+data.tasks[c].title,task===c,()=>choose(c,1000)));
+ $("tasks").scrollTop=previousScroll;
+ const t=data.tasks[task],r=data.records[task].find(v=>v.seed===seed);
+ $("title").textContent=task+"　"+t.title;
+ $("goal").textContent=t.goal;
+ $("rig").textContent=t.arms+(t.agv?" + AGV":"");
+ $("bar").textContent=t.family+"　/　"+t.passed+" 例通过　/　"+(t.assets.length?t.assets.length+" 种目录件参与":"专用工件或工装");
+ $("cells").replaceChildren();
+ for(const x of data.records[task]){
+  const b=button(x.seed,x.seed===seed,()=>choose(task,x.seed));
+  b.title=x.assets.join(" · ")||"专用工件或工装";
+  b.append(Object.assign(document.createElement("small"),{textContent:"L"+x.layout}));$("cells").append(b)
+ }
+ $("key").textContent=task+"  /  L"+r.layout+"  /  "+seed;
+ $("verdict").textContent=(r.passed?"通过":"未通过")+"　·　"+r.duration_s.toFixed(2)+" s";
+ $("assets").textContent=r.assets.length?"目录件　"+r.assets.join("　"):"专用工件或工装";
+ const i=data.objects.findIndex(x=>x.task===task&&x.seed===seed);
+ $("inventory").value=i<0?"":String(i);
+ const pair=data.objects.find(o=>o.id===r.assets[0]&&((task===o.second_task&&seed===o.second_seed)||(task===o.task&&seed===o.seed)));
+ $("other").hidden=!pair;
+ if(pair){
+  const [c,s]=i<0?[pair.task,pair.seed]:[pair.second_task,pair.second_seed];
+  $("other").textContent="同一物体的另一次抓取　→　"+c+" / "+s;
+  $("other").onclick=()=>{reset();choose(c,s)};
+ }
+ $("lift").style.display=i<0?"none":"grid";
+ if(i>=0){
+  const it=data.objects[i],pic=$("photo").firstElementChild;
+  pic.style.left=-(7+(i%10)*340)*100/326+"%";pic.style.top=-(151+Math.floor(i/10)*296)*100/239+"%";
+  $("dimensions").textContent=it.dimensions_mm+" mm　/　源比例 × "+it.scale+"　/　接触截面宽 "+it.section_mm+" mm　/　双指抬升 "+it.lift_mm+" mm";
+ }
+ $("events").replaceChildren();
+ for(const [sec,label] of r.events){const li=document.createElement("li");li.append(Object.assign(document.createElement("time"),{textContent:sec.toFixed(3)+"　"}),label);$("events").append(li)}
+ $("checks").replaceChildren();
+ for(const [label,ok] of entries(r.checks))$("checks").append(Object.assign(document.createElement("li"),{className:ok?"ok":"",textContent:(ok?"✓　":"×　")+label}));
+ $("inputs").textContent=JSON.stringify({layout:t.layouts[r.layout],initial:r.initial},null,2);
+ $("raw").href="records/"+task+"/L"+r.layout+"-"+seed+".json.gz";
+ $("cmd").textContent="python -B -m benchmark.stage3.run --verify --codes "+task+" --seeds "+seed+" --jobs 1";
+ $("hash").textContent=r.trajectory_sha256;
+}
+function reset(){ $("group").value="";$("find").value="" }
+$("inventory").onchange=e=>{if(e.target.value==="")return;let it=data.objects[+e.target.value];reset();choose(it.task,it.seed)};
+$("group").onchange=draw;$("find").oninput=draw;$("clear").onclick=()=>{reset();choose("A01",1000)};
+draw();
+</script></body></html>

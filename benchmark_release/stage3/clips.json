@@ -1,0 +1,1002 @@
+[
+ {
+  "clip_s": 0,
+  "code": "A01",
+  "seed": 1000,
+  "item": "001_bottle",
+  "lift_mm": 166.4,
+  "width_mm": 43.2,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 0,
+  "code": "H02",
+  "seed": 1000,
+  "item": "002_bowl",
+  "lift_mm": 149.0,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 0,
+  "code": "A01",
+  "seed": 1001,
+  "item": "003_plate",
+  "lift_mm": 176.1,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 0,
+  "code": "H02",
+  "seed": 1001,
+  "item": "004_fluted-block",
+  "lift_mm": 138.0,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 2,
+  "code": "A01",
+  "seed": 1002,
+  "item": "005_french-fries",
+  "lift_mm": 173.1,
+  "width_mm": 69.5,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 2,
+  "code": "H02",
+  "seed": 1002,
+  "item": "006_hamburg",
+  "lift_mm": 152.1,
+  "width_mm": 62.1,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 2,
+  "code": "A01",
+  "seed": 1003,
+  "item": "007_shoe-box",
+  "lift_mm": 167.1,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 2,
+  "code": "H02",
+  "seed": 1003,
+  "item": "008_tray",
+  "lift_mm": 152.1,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 4,
+  "code": "A01",
+  "seed": 1004,
+  "item": "011_dustbin",
+  "lift_mm": 164.9,
+  "width_mm": 70.4,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 4,
+  "code": "H02",
+  "seed": 1004,
+  "item": "012_plant-pot",
+  "lift_mm": 136.4,
+  "width_mm": 62.7,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 4,
+  "code": "A01",
+  "seed": 1005,
+  "item": "013_dumbbell-rack",
+  "lift_mm": 164.1,
+  "width_mm": 28.4,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 4,
+  "code": "H02",
+  "seed": 1005,
+  "item": "014_bookcase",
+  "lift_mm": 136.5,
+  "width_mm": 67.3,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 6,
+  "code": "A01",
+  "seed": 1006,
+  "item": "017_calculator",
+  "lift_mm": 172.7,
+  "width_mm": 75.9,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 6,
+  "code": "H02",
+  "seed": 1006,
+  "item": "018_microphone",
+  "lift_mm": 144.8,
+  "width_mm": 37.8,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 6,
+  "code": "A01",
+  "seed": 1007,
+  "item": "019_coaster",
+  "lift_mm": 176.1,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 6,
+  "code": "H02",
+  "seed": 1007,
+  "item": "020_hammer",
+  "lift_mm": 152.5,
+  "width_mm": 26.9,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 8,
+  "code": "A01",
+  "seed": 1008,
+  "item": "021_cup",
+  "lift_mm": 161.1,
+  "width_mm": 56.1,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 8,
+  "code": "H02",
+  "seed": 1008,
+  "item": "023_tissue-box",
+  "lift_mm": 136.4,
+  "width_mm": 62.7,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 8,
+  "code": "A01",
+  "seed": 1009,
+  "item": "024_scanner",
+  "lift_mm": 168.8,
+  "width_mm": 49.4,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 8,
+  "code": "H02",
+  "seed": 1009,
+  "item": "025_chips-tub",
+  "lift_mm": 136.8,
+  "width_mm": 54.3,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 10,
+  "code": "A01",
+  "seed": 1010,
+  "item": "026_pet-collar",
+  "lift_mm": 176.4,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 10,
+  "code": "H02",
+  "seed": 1010,
+  "item": "027_table-tennis",
+  "lift_mm": 136.4,
+  "width_mm": 58.7,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 10,
+  "code": "A01",
+  "seed": 1011,
+  "item": "028_roll-paper",
+  "lift_mm": 160.4,
+  "width_mm": 58.4,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 10,
+  "code": "H02",
+  "seed": 1011,
+  "item": "029_olive-oil",
+  "lift_mm": 136.4,
+  "width_mm": 64.5,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 12,
+  "code": "A01",
+  "seed": 1012,
+  "item": "030_drill",
+  "lift_mm": 175.4,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 12,
+  "code": "H02",
+  "seed": 1012,
+  "item": "031_jam-jar",
+  "lift_mm": 136.4,
+  "width_mm": 58.1,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 12,
+  "code": "A01",
+  "seed": 1013,
+  "item": "032_screwdriver",
+  "lift_mm": 176.2,
+  "width_mm": 26.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 12,
+  "code": "H02",
+  "seed": 1013,
+  "item": "033_fork",
+  "lift_mm": 152.4,
+  "width_mm": 12.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 14,
+  "code": "A01",
+  "seed": 1014,
+  "item": "034_knife",
+  "lift_mm": 176.9,
+  "width_mm": 37.2,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 14,
+  "code": "H02",
+  "seed": 1014,
+  "item": "035_apple",
+  "lift_mm": 139.8,
+  "width_mm": 53.3,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 14,
+  "code": "A01",
+  "seed": 1015,
+  "item": "038_milk-box",
+  "lift_mm": 160.4,
+  "width_mm": 61.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 14,
+  "code": "H02",
+  "seed": 1015,
+  "item": "039_mug",
+  "lift_mm": 136.4,
+  "width_mm": 59.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 16,
+  "code": "A01",
+  "seed": 1016,
+  "item": "040_rack",
+  "lift_mm": 169.8,
+  "width_mm": 25.9,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 16,
+  "code": "H02",
+  "seed": 1016,
+  "item": "041_shoe",
+  "lift_mm": 138.6,
+  "width_mm": 67.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 16,
+  "code": "A01",
+  "seed": 1017,
+  "item": "042_wooden_box",
+  "lift_mm": 167.3,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 16,
+  "code": "H02",
+  "seed": 1017,
+  "item": "043_book",
+  "lift_mm": 152.1,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 18,
+  "code": "A01",
+  "seed": 1018,
+  "item": "045_sand-clock",
+  "lift_mm": 160.4,
+  "width_mm": 50.7,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 18,
+  "code": "H02",
+  "seed": 1018,
+  "item": "046_alarm-clock",
+  "lift_mm": 146.5,
+  "width_mm": 75.9,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 18,
+  "code": "A01",
+  "seed": 1019,
+  "item": "047_mouse",
+  "lift_mm": 176.0,
+  "width_mm": 43.6,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 18,
+  "code": "H02",
+  "seed": 1019,
+  "item": "048_stapler",
+  "lift_mm": 152.1,
+  "width_mm": 46.2,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 20,
+  "code": "A01",
+  "seed": 1020,
+  "item": "049_shampoo",
+  "lift_mm": 169.9,
+  "width_mm": 63.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 20,
+  "code": "H02",
+  "seed": 1020,
+  "item": "050_bell",
+  "lift_mm": 138.7,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 20,
+  "code": "A01",
+  "seed": 1021,
+  "item": "051_candlestick",
+  "lift_mm": 160.4,
+  "width_mm": 58.4,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 20,
+  "code": "H02",
+  "seed": 1021,
+  "item": "052_dumbbell",
+  "lift_mm": 136.5,
+  "width_mm": 12.1,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 22,
+  "code": "A01",
+  "seed": 1022,
+  "item": "053_teanet",
+  "lift_mm": 164.8,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 22,
+  "code": "H02",
+  "seed": 1022,
+  "item": "054_baguette",
+  "lift_mm": 150.2,
+  "width_mm": 35.5,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 22,
+  "code": "A01",
+  "seed": 1023,
+  "item": "057_toycar",
+  "lift_mm": 162.4,
+  "width_mm": 58.7,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 22,
+  "code": "H02",
+  "seed": 1023,
+  "item": "058_markpen",
+  "lift_mm": 152.4,
+  "width_mm": 17.2,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 24,
+  "code": "A01",
+  "seed": 1024,
+  "item": "059_pencup",
+  "lift_mm": 160.4,
+  "width_mm": 58.1,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 24,
+  "code": "H02",
+  "seed": 1024,
+  "item": "061_battery",
+  "lift_mm": 141.5,
+  "width_mm": 48.2,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 24,
+  "code": "A01",
+  "seed": 1025,
+  "item": "062_plasticbox",
+  "lift_mm": 170.6,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 24,
+  "code": "H02",
+  "seed": 1025,
+  "item": "065_soy-sauce",
+  "lift_mm": 144.7,
+  "width_mm": 41.4,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 26,
+  "code": "A01",
+  "seed": 1026,
+  "item": "067_steamer",
+  "lift_mm": 173.8,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 26,
+  "code": "H02",
+  "seed": 1026,
+  "item": "069_vagetable",
+  "lift_mm": 136.4,
+  "width_mm": 62.6,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 26,
+  "code": "A01",
+  "seed": 1027,
+  "item": "070_paymentsign",
+  "lift_mm": 166.9,
+  "width_mm": 58.1,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 26,
+  "code": "H02",
+  "seed": 1027,
+  "item": "071_can",
+  "lift_mm": 140.1,
+  "width_mm": 50.8,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 28,
+  "code": "A01",
+  "seed": 1028,
+  "item": "072_electronicscale",
+  "lift_mm": 173.9,
+  "width_mm": 75.8,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 28,
+  "code": "H02",
+  "seed": 1028,
+  "item": "073_rubikscube",
+  "lift_mm": 136.4,
+  "width_mm": 60.4,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 28,
+  "code": "A01",
+  "seed": 1029,
+  "item": "074_displaystand",
+  "lift_mm": 145.3,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 28,
+  "code": "H02",
+  "seed": 1029,
+  "item": "076_breadbasket",
+  "lift_mm": 147.6,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 30,
+  "code": "A01",
+  "seed": 1030,
+  "item": "077_phone",
+  "lift_mm": 176.1,
+  "width_mm": 75.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 30,
+  "code": "H02",
+  "seed": 1030,
+  "item": "078_phonestand",
+  "lift_mm": 140.2,
+  "width_mm": 43.5,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 30,
+  "code": "A01",
+  "seed": 1031,
+  "item": "079_remotecontrol",
+  "lift_mm": 176.1,
+  "width_mm": 38.7,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 30,
+  "code": "H02",
+  "seed": 1031,
+  "item": "080_pillbottle",
+  "lift_mm": 136.5,
+  "width_mm": 58.6,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 32,
+  "code": "A01",
+  "seed": 1032,
+  "item": "081_playingcards",
+  "lift_mm": 176.1,
+  "width_mm": 60.1,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 32,
+  "code": "H02",
+  "seed": 1032,
+  "item": "082_smallshovel",
+  "lift_mm": 152.1,
+  "width_mm": 73.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 32,
+  "code": "A01",
+  "seed": 1033,
+  "item": "083_brush",
+  "lift_mm": 170.3,
+  "width_mm": 41.2,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 32,
+  "code": "H02",
+  "seed": 1033,
+  "item": "084_woodenmallet",
+  "lift_mm": 145.5,
+  "width_mm": 44.3,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 34,
+  "code": "A01",
+  "seed": 1034,
+  "item": "085_gong",
+  "lift_mm": 177.8,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 34,
+  "code": "H02",
+  "seed": 1034,
+  "item": "087_waterer",
+  "lift_mm": 136.4,
+  "width_mm": 59.4,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 34,
+  "code": "A01",
+  "seed": 1035,
+  "item": "088_wineglass",
+  "lift_mm": 160.4,
+  "width_mm": 58.3,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 34,
+  "code": "H02",
+  "seed": 1035,
+  "item": "089_globe",
+  "lift_mm": 136.4,
+  "width_mm": 63.4,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 36,
+  "code": "A01",
+  "seed": 1036,
+  "item": "090_trophy",
+  "lift_mm": 167.8,
+  "width_mm": 70.4,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 36,
+  "code": "H02",
+  "seed": 1036,
+  "item": "091_kettle",
+  "lift_mm": 136.4,
+  "width_mm": 74.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 36,
+  "code": "A01",
+  "seed": 1037,
+  "item": "092_notebook",
+  "lift_mm": 176.1,
+  "width_mm": 75.2,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 36,
+  "code": "H02",
+  "seed": 1037,
+  "item": "093_brush-pen",
+  "lift_mm": 152.1,
+  "width_mm": 9.7,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 38,
+  "code": "A01",
+  "seed": 1038,
+  "item": "094_rest",
+  "lift_mm": 176.1,
+  "width_mm": 72.3,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 38,
+  "code": "H02",
+  "seed": 1038,
+  "item": "095_glue",
+  "lift_mm": 139.1,
+  "width_mm": 52.2,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 38,
+  "code": "A01",
+  "seed": 1039,
+  "item": "096_cleaner",
+  "lift_mm": 162.6,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 38,
+  "code": "H02",
+  "seed": 1039,
+  "item": "097_screen",
+  "lift_mm": 146.6,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 40,
+  "code": "A01",
+  "seed": 1040,
+  "item": "098_speaker",
+  "lift_mm": 160.4,
+  "width_mm": 61.2,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 40,
+  "code": "H02",
+  "seed": 1040,
+  "item": "099_fan",
+  "lift_mm": 138.4,
+  "width_mm": 66.3,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 40,
+  "code": "A01",
+  "seed": 1041,
+  "item": "100_seal",
+  "lift_mm": 164.0,
+  "width_mm": 36.5,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 40,
+  "code": "H02",
+  "seed": 1041,
+  "item": "101_milk-tea",
+  "lift_mm": 139.7,
+  "width_mm": 50.4,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 42,
+  "code": "A01",
+  "seed": 1042,
+  "item": "102_roller",
+  "lift_mm": 176.1,
+  "width_mm": 23.7,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 42,
+  "code": "H02",
+  "seed": 1042,
+  "item": "103_fruit",
+  "lift_mm": 136.4,
+  "width_mm": 58.1,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 42,
+  "code": "A01",
+  "seed": 1043,
+  "item": "104_board",
+  "lift_mm": 176.1,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 42,
+  "code": "H02",
+  "seed": 1043,
+  "item": "106_skillet",
+  "lift_mm": 152.1,
+  "width_mm": 76.0,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 44,
+  "code": "A01",
+  "seed": 1044,
+  "item": "107_soap",
+  "lift_mm": 176.1,
+  "width_mm": 31.1,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 44,
+  "code": "H02",
+  "seed": 1044,
+  "item": "109_hydrating-oil",
+  "lift_mm": 140.4,
+  "width_mm": 50.2,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 44,
+  "code": "A01",
+  "seed": 1045,
+  "item": "110_basket",
+  "lift_mm": 160.3,
+  "width_mm": 69.1,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 44,
+  "code": "H02",
+  "seed": 1045,
+  "item": "111_callbell",
+  "lift_mm": 145.3,
+  "width_mm": 46.3,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 46,
+  "code": "A01",
+  "seed": 1046,
+  "item": "112_tea-box",
+  "lift_mm": 160.4,
+  "width_mm": 57.9,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 46,
+  "code": "H02",
+  "seed": 1046,
+  "item": "113_coffee-box",
+  "lift_mm": 136.4,
+  "width_mm": 65.3,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 46,
+  "code": "A01",
+  "seed": 1047,
+  "item": "115_perfume",
+  "lift_mm": 173.5,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 46,
+  "code": "H02",
+  "seed": 1047,
+  "item": "116_keyboard",
+  "lift_mm": 152.1,
+  "width_mm": 52.8,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 48,
+  "code": "A01",
+  "seed": 1048,
+  "item": "117_whiteboard-eraser",
+  "lift_mm": 161.6,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 48,
+  "code": "H02",
+  "seed": 1048,
+  "item": "118_tooth-paste",
+  "lift_mm": 150.7,
+  "width_mm": 40.9,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ },
+ {
+  "clip_s": 48,
+  "code": "A01",
+  "seed": 1049,
+  "item": "119_mini-chalkboard",
+  "lift_mm": 177.3,
+  "width_mm": 76.0,
+  "clip_start": 1.24,
+  "clip_end": 2.96
+ },
+ {
+  "clip_s": 48,
+  "code": "H02",
+  "seed": 1049,
+  "item": "120_plant",
+  "lift_mm": 136.4,
+  "width_mm": 61.8,
+  "clip_start": 1.64,
+  "clip_end": 3.36
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "code": "E01",
+  "layout": 0,
+  "seed": 1000,
+  "trajectory_sha256": "941f71d7aed4409056db5a638778ff6e67316bf9bc861f2d7f9de82798b31591"
+ },
+ {
+  "code": "E01",
+  "layout": 1,
+  "seed": 1010,
+  "trajectory_sha256": "2688b43ca45bd68d0cfddaaf0eddb8849bfd50ae79a48cf354a114210cb3b55f"
+ },
+ {
+  "code": "E01",
+  "layout": 2,
+  "seed": 1020,
+  "trajectory_sha256": "475d6583ef0c321720d23f0e680af5e8b270db01658cd242e94446105f97c86b"
+ },
+ {
+  "code": "E01",
+  "layout": 3,
+  "seed": 1030,
+  "trajectory_sha256": "15e9f4fc7e988c958ee0b33b053c050eba99e69e923e061ad11e32bf0c1805ae"
+ },
+ {
+  "code": "E01",
+  "layout": 4,
+  "seed": 1040,
+  "trajectory_sha256": "fcf7c7edc77de14e9dad6ea0a17d9e16799753e799a09e83245eeacb3046b571"
+ },
+ {
+  "code": "E02",
+  "layout": 0,
+  "seed": 1000,
+  "trajectory_sha256": "298135b6e630989bcc955aafac07ee1b9452b804d8087369e21ac246c054b103"
+ },
+ {
+  "code": "E02",
+  "layout": 1,
+  "seed": 1010,
+  "trajectory_sha256": "000b626aa2bebcaf07d2b30a0943ab5c3fa58344a01e49f0b91ee75299f228da"
+ },
+ {
+  "code": "E02",
+  "layout": 2,
+  "seed": 1020,
+  "trajectory_sha256": "82c6d8de5e2911819bf310c6b8f473882b7e9bc16e9f6968d35defd3a0e30d81"
+ },
+ {
+  "code": "E02",
+  "layout": 3,
+  "seed": 1030,
+  "trajectory_sha256": "e9b9bea4925471fa751a77d2a87e7b2c59fedc05d8ae82fadf8b382039687613"
+ },
+ {
+  "code": "E02",
+  "layout": 4,
+  "seed": 1040,
+  "trajectory_sha256": "be170b0c71fedbd060c74aa57c5482a8072907edb931d71fab738ee9db95bab2"
+ },
+ {
+  "code": "E03",
+  "layout": 0,
+  "seed": 1000,
+  "trajectory_sha256": "01203128843d64aa63c176503e82ebd4a953a7bdca2b1b80615cbaaac642464f"
+ },
+ {
+  "code": "E03",
+  "layout": 1,
+  "seed": 1010,
+  "trajectory_sha256": "f0fd413ecb646871a864ac73a91e7104eec36b52a8d2e13902755671b986b25e"
+ },
+ {
+  "code": "E03",
+  "layout": 2,
+  "seed": 1020,
+  "trajectory_sha256": "16cf5e1cb3d6af71f5111283d9eca8bb5cf12302027bd07d31a521f0c7482ec4"
+ },
+ {
+  "code": "E03",
+  "layout": 3,
+  "seed": 1030,
+  "trajectory_sha256": "603195fb14b37c381c96dda78b8302a88189674c13bf710d4df685258fe4334d"
+ },
+ {
+  "code": "E03",
+  "layout": 4,
+  "seed": 1040,
+  "trajectory_sha256": "e907906564fce5969f1e9a9f6c5385fe157a73e3f51305f0255ac7650468a27b"
+ },
+ {
+  "code": "E04",
+  "layout": 0,
+  "seed": 1000,
+  "trajectory_sha256": "bd2ddc1ca0fc378ff5c697c7d75e7461d0092a86cf3ac5802233a1aca2385733"
+ },
+ {
+  "code": "E04",
+  "layout": 1,
+  "seed": 1010,
+  "trajectory_sha256": "0fe4b58f167fd48811395ca0fe5afe5f947fad3c56ed892911529678e6cb39c0"
+ },
+ {
+  "code": "E04",
+  "layout": 2,
+  "seed": 1020,
+  "trajectory_sha256": "abb6786c32262f74c88327698c754ff955137b55cd34c184502a4af5e817aad5"
+ },
+ {
+  "code": "E04",
+  "layout": 3,
+  "seed": 1030,
+  "trajectory_sha256": "bb54cd1ce7c87068effa55e9e3e907b5f4357938844f2bb2e0d9f2b3acce4048"
+ },
+ {
+  "code": "E04",
+  "layout": 4,
+  "seed": 1040,
+  "trajectory_sha256": "286307749fc871e5f1a4a5f057e7ee613b0094da3140b44e0b72c4ad490293c6"
+ },
+ {
+  "code": "E05",
+  "layout": 0,
+  "seed": 1000,
+  "trajectory_sha256": "43c7e403b073601903fa1d0c551737879b0980e100a4b318a4a9cd2334644fd8"
+ },
+ {
+  "code": "E05",
+  "layout": 1,
+  "seed": 1010,
+  "trajectory_sha256": "163bd97b2d1a6b3581c4ee54a92a5ee5ba07b86e540d35e0dba6fbcfb7fc7a3e"
+ },
+ {
+  "code": "E05",
+  "layout": 2,
+  "seed": 1020,
+  "trajectory_sha256": "e9e81217f52df4afc373517c71a390a0e362f8720f6d2905ee0210068163ab08"
+ },
+ {
+  "code": "E05",
+  "layout": 3,
+  "seed": 1030,
+  "trajectory_sha256": "1ff18fbd9ad604a711c1d10c9c35265d80f47367db46529d32af30b685bbdb3c"
+ },
+ {
+  "code": "E05",
+  "layout": 4,
+  "seed": 1040,
+  "trajectory_sha256": "a19c4202f5616a5cf8b5d6eb3a70703a006f2934253b43bd2cee7782daa5df3a"
+ },
+ {
+  "code": "E06",
+  "layout": 0,
+  "seed": 1000,
+  "trajectory_sha256": "deb0adc360a4a1026e9b9161a2c1aad49be44f1e4269f15d3fb4d8fa0c71e13d"
+ },
+ {
+  "code": "E06",
+  "layout": 1,
+  "seed": 1010,
+  "trajectory_sha256": "a57e8324cd1dd9302c81ca80427ef8e3e988508edb68bb4582da32ea2474c0e7"
+ },
+ {
+  "code": "E06",
+  "layout": 2,
+  "seed": 1020,
+  "trajectory_sha256": "59ae62562bc8cc00f1dd9a13345dfe3e78dece7244ff68935457320502523115"
+ },
+ {
+  "code": "E06",
+  "layout": 3,
+  "seed": 1030,
+  "trajectory_sha256": "a6457c6ccae6d04d93cb9eec7c25302f58b3d3ccea30ea9fab91a532520f6695"
+ },
+ {
+  "code": "E06",
+  "layout": 4,
+  "seed": 1040,
+  "trajectory_sha256": "23a6dffca40f4f3bcbb49fb8481a3c692244e8011eb6d9d693e2b8c8adaa0243"
+ }
+]

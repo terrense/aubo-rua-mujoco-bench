@@ -1,0 +1,26 @@
+{
+  "cases": 2400,
+  "passed": 2400,
+  "tasks": 48,
+  "task_layouts": 240,
+  "direct_inventory": 100,
+  "two_task_inventory": 100,
+  "inventory_unscaled": 16,
+  "inventory_min_lift_mm": 136.38,
+  "inventory_max_lift_mm": 177.79,
+  "catalogue_tasks": 34,
+  "catalogue_cases": 1700,
+  "catalogue_ids": 100,
+  "single_arm_tasks": 27,
+  "agv_tasks": 9,
+  "regraded": 2400,
+  "negative_rejected": 2400,
+  "replay_matched": 240,
+  "prior_records": 838,
+  "prior_failed": 132,
+  "sim_s": 38994.766,
+  "mujoco": [
+    "3.3.7"
+  ],
+  "records_sha256": "d5db3aa58fe5bb1080bad08d055908f156d69b137fc121dcafb0a0ab55d40971"
+}

@@ -2,9 +2,11 @@
 
 ## 长期主线　RUA-FactoryBench
 
-先读 [用户确认的项目约定](PROJECT_CHARTER.md)，再读 [1.0 第二阶段入口](benchmark_release/stage2/README.md) 与 [日志](EXPERIMENT_LOG.md)。研究工业环境下 RUA 和 VLA 的实时协作操作、故障恢复与决策评测。最多两台六轴机械臂，单臂可用，小车可选，允许传送带、按钮、抽屉、料架、夹具等设备。双龙门仅保留历史档案。当前用 MuJoCo 做 1.0，未来用 Isaac Sim 做 2.0，用户计划联合两版写一篇论文。以下旧版本号、旧范围和旧里程碑为历史说明。
+先读 [用户确认的项目约定](PROJECT_CHARTER.md)，再读 [1.0 第三阶段入口](benchmark_release/stage3/README.md) 与 [日志](EXPERIMENT_LOG.md)。研究工业环境下 RUA 和 VLA 的实时协作操作、故障恢复与决策评测。最多两台六轴机械臂，单臂可用，小车可选，允许传送带、按钮、抽屉、料架、夹具等设备。双龙门仅保留历史档案。当前用 MuJoCo 做 1.0，未来用 Isaac Sim 做 2.0，用户计划联合两版写一篇论文。以下旧版本号、旧范围和旧里程碑为历史说明。
 
-当前代码在 `benchmark/stage2`，开发集 8 族、48 项、144 次规则可解性验证。换机后先在数据盘运行 `python -B -m unittest discover -s tests -p test_stage2.py` 和 `python -B -m benchmark.stage2.run --verify`。后者重跑完整物理过程。原车间的四档 RUA 实验仍用于时钟与接口参考，尚未覆盖新题库全量。下一阶段优先新增留出布局、更多自由物体和传感器变体，保持分离评测。不要用规则满分代替 VLA 或 LLM 实验。
+当前开发代码在 `benchmark/stage3`，复用第二阶段和原有工位实现。在数据盘安装 requirements.txt，运行 `python -B -m benchmark.stage3.audit --require-replay` 检查 48 项任务、240 组任务布局、2,400 个初态的逐例证据与 240 个分层重放摘要。需全量重新积分可执行 `python -B -m benchmark.stage3.run --verify --jobs 3`。用 `--out runs/new` 在独立目录实验。不要把开发集可解性或证据变异当成在线策略跑分。
+
+先查 [百件直抓清单](benchmark_release/stage3/objects.csv) 和 [工单规格](benchmark_release/stage3/tasks.json)。100 类各有两项不同直接举升见证，包含等比缩小和简化碰撞几何。保留双指、离台和工艺约束。按工艺使用料盘、专用机构，不能再把百件套在统一托盒里。H02 质量为称重工况设定。A01/H02、A06/H01 是两组互补覆盖，E06 是整盘操作，D06 是安全撤离。下一阶段优先独立留出未用于调参的初态和布局，再做故障、时间档、观测与动作接口的公平性验证。当前不调用线上模型。保留协议版本和失败历史。
 
 ## 历史样板　原传送车间
 
