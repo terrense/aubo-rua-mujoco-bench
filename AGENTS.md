@@ -1,5 +1,9 @@
 # 换机后从这里开始
 
+## 当前主实验　双臂直接抓取试点
+
+先看 [试点与复跑](benchmark_release/duopilot/README.md)。i10H 和 i5H 操作自由物体，主入口为 benchmark.duopilot.run。双龙门仅作独立工位。当前仅这五件开发样本，待用户查看对照视频并确认，再扩到 100 类。保留既有基准、分支数据与判分门槛。
+
 ## 1.2　先查 Factory
 
 阅读 [发布协议与复跑](benchmark_release/factory_v1/README.md)和[校验日志](EXPERIMENT_LOG.md)。在 D 盘实体仓库运行 `python -B -m benchmark.factory.release`，再用 `python -B -m benchmark.factory.suite --split test` 查看 960 个计划条件。单条入口是 `benchmark.factory.run`。模型只接收结构化快照。测试集按配置保留，禁止向策略转发 witness、浏览器或评估端文件。默认不调用外部模型。新增策略只在 train 和 dev 开发，评测按模型独立新目录留档。上游 RUA 快照不动。新工位共 30 个，独立于旧版 1.0 和 1.1。已完成参考资格审查和四档开发集抽测，未完成外部模型跑分。不要提前把参考成绩解释为 LLM 性能或实机成功率。

@@ -12,6 +12,16 @@
 
 这里会检查谁先拿起、何时共持、是否借了桌面、交付是否放稳，以及异常发生后，策略有没有根据新证据改变动作。每个回合都保留可复核的物理证据。无需购买机械臂、小车或相机。
 
+## 当前主实验　遨博 i10H + i5H 直接抓取
+
+**[38 秒并排合辑](benchmark_release/duopilot/overview.mp4)　·　[五件物体与复跑](benchmark_release/duopilot/README.md)　·　[下载后本地打开对照页](benchmark_release/duopilot/index.html)**
+
+蓝色 i10H 在车上料筐直接夹起物体。橙色 i5H 可在空中同时夹住另一段，或等物体在 A 台放稳后重新抓取。两只手的抓取点和交接位由网格外形、当前位姿和双臂可达范围共同决定。
+
+[![麦克风空中共持和桌面中转，两条路线分别取关键帧](benchmark_release/duopilot/compare.jpg)](benchmark_release/duopilot/overview.mp4)
+
+当前为开发试点。麦克风、锤子、遥控器、牛奶盒和水瓶各测试三种起始位置与偏航，两条路线共 30 次参考执行，全部重新积分通过。只比较同一批初态，不外推到全部物体或在线模型。下面的双龙门是独立的工业设备实验，成绩和物体覆盖分开统计。
+
 ## Factory 1.2　工业任务与计时
 
 **[复现实验](benchmark_release/factory_v1/README.md)　·　[逐步看 1,200 个案例](docs/factory/explorer.html)　·　[100 类载荷](docs/assets100.md)　·　[四档计时实测](benchmark_release/factory_v1/timing/report.json)**
