@@ -1,0 +1,54 @@
+{
+  "size": [
+    640,
+    480
+  ],
+  "K": [
+    [
+      462.22222222222223,
+      0,
+      320
+    ],
+    [
+      0,
+      462.22222222222223,
+      240
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "world_from_camera_cv": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -0.11
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.18
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0,
+      3.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "axes": "x right, y down, z forward; extrinsic translation in metres",
+  "RGB": "uint8 RGB PNG",
+  "depth": "PNG uint16 image-plane mm, invalid or >=65.535 m = 0",
+  "timestamps": "filename tick times 0.002 seconds after settling",
+  "policy_input": true
+}

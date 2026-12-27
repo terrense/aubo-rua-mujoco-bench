@@ -1,0 +1,16 @@
+* text=auto eol=lf
+vendor/** -text
+examples/** -text
+evidence/** -text
+factorybench/** -text
+calibration/** -text
+*.npz binary
+*.gz binary
+*.zip binary
+*.usdc binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.obj -text
+*.csv -text
+*.urdf -text

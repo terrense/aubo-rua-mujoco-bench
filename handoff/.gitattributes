@@ -1,0 +1,6 @@
+# These exact input bytes are hashed by the trial receipt and URDF audit.
+*.py -text
+rig_data/*.urdf -text
+rig_data/*.json -text
+*.npz binary
+*.png binary

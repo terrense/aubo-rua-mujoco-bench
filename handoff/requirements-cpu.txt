@@ -1,0 +1,4 @@
+# Standalone CPU review only. Keep Isaac Sim own pinned environment separate.
+numpy==2.3.5
+Pillow==12.0.0
+imageio-ffmpeg==0.6.0

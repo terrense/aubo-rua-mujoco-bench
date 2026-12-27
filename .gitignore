@@ -1,0 +1,17 @@
+/runs/
+/scratch/
+/.venv*/
+/.cache/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.env
+*.lock.tmp
+.env*
+/calibration/*/
+!/calibration/template/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,4 @@
+# Separate CPU controller environment. Python 3.11. Do not install into Kit.
+numpy==2.3.5
+mujoco==3.3.7
+imageio-ffmpeg==0.6.0
