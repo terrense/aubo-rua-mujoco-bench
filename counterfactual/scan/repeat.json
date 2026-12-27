@@ -1,0 +1,273 @@
+{
+  "success": true,
+  "turns": 25,
+  "terminal": null,
+  "claimed": true,
+  "rejected": 0,
+  "errors": [],
+  "physical_events": {
+    "parked": 4.61,
+    "lift_cart": 7.284,
+    "loaded": 12.602,
+    "left_toggle_1": 14.746,
+    "through": 18.512,
+    "camera_seen": 19.34,
+    "right_toggle_1": 20.932,
+    "drive_off": 20.932,
+    "safe_stop": 21.54,
+    "camera_query": 21.622,
+    "lift_tray": 24.64,
+    "placed": 28.05
+  },
+  "final_position": [
+    0.824525,
+    9.3e-05,
+    0.722807
+  ],
+  "steps": [
+    {
+      "capability": "station.query_camera",
+      "t0": 21.54,
+      "t1": 21.622,
+      "result": {
+        "arm": "system",
+        "skill": "query_camera",
+        "status": "completed",
+        "in_zone": true
+      },
+      "physical_effect_verified": null,
+      "evidence": {
+        "xyz_m": [
+          0.40088,
+          0.0001,
+          0.68781
+        ],
+        "surface": 2,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34,
+          "right_toggle_1": 20.932,
+          "drive_off": 20.932,
+          "safe_stop": 21.54,
+          "camera_query": 21.622
+        },
+        "errors": []
+      }
+    },
+    {
+      "capability": "i5h.observe",
+      "t0": 21.622,
+      "t1": 21.802,
+      "result": {
+        "arm": "i5H",
+        "skill": "observe",
+        "status": "completed",
+        "estimated_xyz_m": [
+          0.401,
+          0.0,
+          0.688
+        ],
+        "yaw_deg": 0.04,
+        "grasp_xyz_m": [
+          0.437919,
+          2.5e-05,
+          0.688
+        ]
+      },
+      "physical_effect_verified": null,
+      "evidence": {
+        "xyz_m": [
+          0.40088,
+          0.0001,
+          0.68781
+        ],
+        "surface": 2,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34,
+          "right_toggle_1": 20.932,
+          "drive_off": 20.932,
+          "safe_stop": 21.54,
+          "camera_query": 21.622
+        },
+        "errors": []
+      }
+    },
+    {
+      "capability": "i5h.pick",
+      "t0": 21.802,
+      "t1": 24.218,
+      "result": {
+        "arm": "i5H",
+        "skill": "pick",
+        "status": "completed",
+        "command_gap_mm": 10.9
+      },
+      "physical_effect_verified": null,
+      "evidence": {
+        "xyz_m": [
+          0.40088,
+          9e-05,
+          0.68781
+        ],
+        "surface": 2,
+        "two_fingers": [
+          false,
+          true
+        ],
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34,
+          "right_toggle_1": 20.932,
+          "drive_off": 20.932,
+          "safe_stop": 21.54,
+          "camera_query": 21.622
+        },
+        "errors": []
+      }
+    },
+    {
+      "capability": "i5h.verify_grasp",
+      "t0": 24.218,
+      "t1": 24.428,
+      "result": {
+        "arm": "i5H",
+        "skill": "verify_grasp",
+        "status": "completed",
+        "held": true
+      },
+      "physical_effect_verified": true,
+      "evidence": {
+        "xyz_m": [
+          0.40088,
+          9e-05,
+          0.68781
+        ],
+        "surface": 2,
+        "two_fingers": [
+          false,
+          true
+        ],
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34,
+          "right_toggle_1": 20.932,
+          "drive_off": 20.932,
+          "safe_stop": 21.54,
+          "camera_query": 21.622
+        },
+        "errors": []
+      }
+    },
+    {
+      "capability": "i5h.deliver",
+      "t0": 24.428,
+      "t1": 28.516,
+      "result": {
+        "arm": "i5H",
+        "skill": "deliver",
+        "status": "completed"
+      },
+      "physical_effect_verified": null,
+      "evidence": {
+        "xyz_m": [
+          0.82453,
+          9e-05,
+          0.72281
+        ],
+        "surface": 3,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34,
+          "right_toggle_1": 20.932,
+          "drive_off": 20.932,
+          "safe_stop": 21.54,
+          "camera_query": 21.622,
+          "lift_tray": 24.64,
+          "placed": 28.05
+        },
+        "errors": []
+      }
+    },
+    {
+      "capability": "station.verify_delivery",
+      "t0": 28.516,
+      "t1": 29.076,
+      "result": {
+        "arm": "system",
+        "skill": "verify_delivery",
+        "status": "completed",
+        "success": true
+      },
+      "physical_effect_verified": true,
+      "evidence": {
+        "xyz_m": [
+          0.82453,
+          9e-05,
+          0.72281
+        ],
+        "surface": 3,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "events": {
+          "parked": 4.61,
+          "lift_cart": 7.284,
+          "loaded": 12.602,
+          "left_toggle_1": 14.746,
+          "through": 18.512,
+          "camera_seen": 19.34,
+          "right_toggle_1": 20.932,
+          "drive_off": 20.932,
+          "safe_stop": 21.54,
+          "camera_query": 21.622,
+          "lift_tray": 24.64,
+          "placed": 28.05
+        },
+        "errors": []
+      }
+    }
+  ],
+  "stopped": true,
+  "faults": [
+    "parking",
+    "start_miss",
+    "camera",
+    "scan_dropout",
+    "stop_miss"
+  ],
+  "end": "e9b304d33dfb4206400603c0f64063382edc494431be2dee8767ab4466d757c6"
+}

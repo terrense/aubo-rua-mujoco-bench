@@ -1,0 +1,84 @@
+{
+  "training_objects": [
+    "018_microphone"
+  ],
+  "held_out_objects": [
+    "001_bottle",
+    "032_screwdriver",
+    "038_milk-box",
+    "058_markpen",
+    "065_soy-sauce",
+    "079_remotecontrol",
+    "083_brush",
+    "095_glue",
+    "109_hydrating-oil",
+    "118_tooth-paste"
+  ],
+  "test_seeds": [
+    1,
+    2
+  ],
+  "memory_sha256": "2550e509bb9403296da38b1e7e52aed42442911adba7158f5b824bf062e7557a",
+  "verified_entries": 2,
+  "main": {
+    "direct": {
+      "pairs": 20,
+      "baseline": 0,
+      "memory": 20,
+      "hits": 20,
+      "rejects": 0
+    },
+    "relay": {
+      "pairs": 20,
+      "baseline": 0,
+      "memory": 20,
+      "hits": 20,
+      "rejects": 0
+    },
+    "conveyor": {
+      "pairs": 20,
+      "baseline": 0,
+      "memory": 20,
+      "hits": 20,
+      "rejects": 0
+    }
+  },
+  "controls": [
+    {
+      "id": "001_bottle__direct__clean__s1",
+      "route": "direct",
+      "item": "001_bottle",
+      "seed": 1,
+      "condition": "clean",
+      "baseline": true,
+      "memory": true,
+      "hits": 0,
+      "rejects": 0,
+      "terminal": null
+    },
+    {
+      "id": "001_bottle__relay__uncertain__s1",
+      "route": "relay",
+      "item": "001_bottle",
+      "seed": 1,
+      "condition": "uncertain",
+      "baseline": false,
+      "memory": false,
+      "hits": 0,
+      "rejects": 0,
+      "terminal": "unknown_outcome"
+    },
+    {
+      "id": "001_bottle__conveyor__jam__s1",
+      "route": "conveyor",
+      "item": "001_bottle",
+      "seed": 1,
+      "condition": "jam",
+      "baseline": false,
+      "memory": false,
+      "hits": 0,
+      "rejects": 0,
+      "terminal": null
+    }
+  ]
+}

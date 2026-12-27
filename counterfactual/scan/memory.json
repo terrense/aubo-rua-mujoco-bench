@@ -1,0 +1,33 @@
+{
+  "source": "llm/rules/conveyor__compound/steps.json",
+  "proof": "branches.json",
+  "guard": "stopped_witness",
+  "probe": "station.query_camera",
+  "suffix": [
+    {
+      "name": "i5h.observe",
+      "needs": {}
+    },
+    {
+      "name": "i5h.pick",
+      "needs": {}
+    },
+    {
+      "name": "i5h.verify_grasp",
+      "needs": {
+        "held": true
+      }
+    },
+    {
+      "name": "i5h.deliver",
+      "needs": {}
+    },
+    {
+      "name": "station.verify_delivery",
+      "needs": {
+        "success": true
+      }
+    }
+  ],
+  "max_uses": 1
+}

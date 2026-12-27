@@ -1,0 +1,133 @@
+{
+  "memory_sha256": "dd01ad7356d4339edc9d14facab9a3d59b4e54ce7d76d48c1b342bd179309ada",
+  "rows": [
+    {
+      "item": "018_microphone",
+      "seed": 0,
+      "permanent": false,
+      "discovery_object": true,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": true
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    },
+    {
+      "item": "018_microphone",
+      "seed": 0,
+      "permanent": true,
+      "discovery_object": true,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": false
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    },
+    {
+      "item": "001_bottle",
+      "seed": 1,
+      "permanent": false,
+      "discovery_object": false,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": true
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    },
+    {
+      "item": "001_bottle",
+      "seed": 1,
+      "permanent": true,
+      "discovery_object": false,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": false
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    },
+    {
+      "item": "079_remotecontrol",
+      "seed": 2,
+      "permanent": false,
+      "discovery_object": false,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": true
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    },
+    {
+      "item": "079_remotecontrol",
+      "seed": 2,
+      "permanent": true,
+      "discovery_object": false,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": false
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    },
+    {
+      "item": "032_screwdriver",
+      "seed": 1,
+      "permanent": false,
+      "discovery_object": false,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": true
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    },
+    {
+      "item": "032_screwdriver",
+      "seed": 1,
+      "permanent": true,
+      "discovery_object": false,
+      "success": {
+        "reference": false,
+        "immediate": false,
+        "after_stop": false
+      },
+      "stopped": {
+        "reference": true,
+        "immediate": true,
+        "after_stop": true
+      }
+    }
+  ]
+}

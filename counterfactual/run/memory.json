@@ -1,0 +1,22 @@
+{
+  "i5h.verify_grasp|completed|invalid_sample|no_verdict": {
+    "key": "i5h.verify_grasp|completed|invalid_sample|no_verdict",
+    "skill": "i5h.verify_grasp",
+    "verified_gain": 1,
+    "matched": true,
+    "max_uses_per_episode": 1,
+    "source": "llm/probe/direct__read_gap/inference.jsonl",
+    "call": 10,
+    "proof": "fork_direct.json"
+  },
+  "station.check_load|completed|invalid_sample|no_verdict": {
+    "key": "station.check_load|completed|invalid_sample|no_verdict",
+    "skill": "station.check_load",
+    "verified_gain": 1,
+    "matched": true,
+    "max_uses_per_episode": 1,
+    "source": "llm/probe/conveyor__read_gap/inference.jsonl",
+    "call": 10,
+    "proof": "fork_conveyor.json"
+  }
+}

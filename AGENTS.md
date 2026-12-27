@@ -1,0 +1,23 @@
+# 换机后从这里开始
+
+这是双臂递送仿真研究工作区。研究目标是比较故障后的决策、验证、恢复和安全停机，以及后续 RUA 与 VLA 的共用评测。当前 RUA 使用公开结构化反馈。VLA 图像策略、机体迁移、实机验证和模型微调还没做。默认用中文汇报，区分脚本、在线模型、离线重放和新实验。
+
+## 第一次接手
+
+1. 先读 [README](README.md)、[实验日志](EXPERIMENT_LOG.md)、[分支研究](counterfactual/README.md)、[原研究衔接](RESEARCH.md)。用 `git status --short` 确认现有修改。
+2. 在仓库根目录使用 Python 3.11 虚拟环境，`python -m pip install -r requirements.txt`。路径尽量短，Windows 可用 D 盘下的英文目录。CPU 即可做物理和离线重放。
+3. 执行 `python tools/check.py`，再执行 `python llm/recheck.py --jobs 2`。前者核实归档，后者重放 20 个模型回合，不联网。跨系统的数值差异按首个分歧排查，保留原判，不要降低校验精度来获得通过。
+4. 复现实验用 `python counterfactual/study.py --out runs/cf01 --jobs 3` 和 `python counterfactual/search.py --out runs/scan01`。新目录名必须未被占用。只查反事实配对可用 `python tools/check.py --study-only --study runs/cf01`。原始统计断言针对随仓库归档的分布。新实验需注明口径。
+5. 默认离线。在线请求有费用，入口为 `llm/flash.py`，使用交互式隐藏输入或进程环境变量 `DEEPSEEK_API_KEY`。不要把凭证写进代码、参数、提示、报告或提交。当前任务无需连接 ROS 或机械臂。
+
+## 哪个文件决定了什么
+
+- 物理与脚本基线分别在 `v1/`、`v2/`。V2 的 6,864 行是脚本决策步骤。动作和参数格式需先映射到 RUA 接口。导出中含物理证据的文件只供审计和评估。
+- 当前闭环入口是 `llm/bridge.py`。它加载 `llm/sim/`，修改 `v2/` 不会改变当前闭环。优先在新实验脚本或适配层扩展，保留 `llm/upstream/` 的 Git 对象校验。来源为 [原项目](https://github.com/terrense/ros2-multimodal-robot-collab) 的 agent_harness 快照。
+- `llm/base_adapter.py`、`llm/line_adapter.py` 负责可用技能与互锁，`llm/compare.py` 适配旧规则。任务声明须与独立终态核验一致。unknown 表示执行结果未决，不能自动重放抓取、松手或按钮切换。
+- `counterfactual/study.py` 做同状态分支和基于公开条件的单步记忆检索。`counterfactual/search.py` 在停带后搜索检查动作，借用成功示范末段。二者均为本仓库的 MuJoCo 实验，不要改上游平台标签来冒充原项目验收。
+- 历史证据在 `v1/run`、`v2/run`、`llm/{deepseek,probe,rules}` 和 `counterfactual/{run,scan}`。新增实验放入独立目录。正式归档时带上配置、代码版本、种子、逐步回执、失败例、裁决、统计和复现命令。报告不要只挑成功视频。
+
+## 下一轮建议
+
+先冻结故障族和留出集，再做对照。比较规则、有限重读、无验证记忆、验证记忆与在线模型。优先加入真实推理等待期间的连续输送、传感器冲突、窗口错过与持续遮挡，给不可恢复情况定义正确停机条件。记忆按公开条件召回，复查当前能力与互锁，写入前做同状态分支和独立复验。将命中但无增益、错误放行和拒绝也计入分母。冻结测试集后再做 SFT 与偏好训练，按物体、布局、种子和故障组合分组隔离。

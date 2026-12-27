@@ -1,0 +1,824 @@
+{
+  "without": {
+    "success": false,
+    "turns": 9,
+    "terminal": null,
+    "claimed": false,
+    "rejected": 0,
+    "errors": [],
+    "physical_events": {
+      "giver": 2.636,
+      "on_A": 6.342
+    },
+    "final_position": [
+      0.000187,
+      5.7e-05,
+      0.741109
+    ],
+    "steps": [
+      {
+        "capability": "i10h.observe",
+        "t0": 0.18,
+        "t1": 0.43,
+        "result": {
+          "status": "completed",
+          "skill": "observe",
+          "arm": "i10H",
+          "camera": "overhead",
+          "visible": true,
+          "estimated_xyz_m": [
+            -0.464,
+            0.003,
+            0.741
+          ],
+          "estimated_yaw_deg": 9.9,
+          "grasp_xyz_m": [
+            -0.53961,
+            -0.01019,
+            0.741
+          ]
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            -0.4636,
+            0.00302,
+            0.74111
+          ],
+          "surface": "cart",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {},
+          "errors": []
+        }
+      },
+      {
+        "capability": "i10h.pick",
+        "t0": 0.43,
+        "t1": 2.05,
+        "result": {
+          "status": "completed",
+          "skill": "pick",
+          "arm": "i10H",
+          "command_gap_mm": 21.2
+        },
+        "physical_effect_verified": null,
+        "evidence": {
+          "xyz_m": [
+            -0.46361,
+            0.00302,
+            0.74111
+          ],
+          "surface": "cart",
+          "two_fingers": [
+            true,
+            false
+          ],
+          "events": {},
+          "errors": []
+        }
+      },
+      {
+        "capability": "i10h.verify_grasp",
+        "t0": 2.05,
+        "t1": 2.31,
+        "result": {
+          "status": "completed",
+          "skill": "verify_grasp",
+          "arm": "i10H",
+          "held": true
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            -0.46361,
+            0.00302,
+            0.74111
+          ],
+          "surface": "cart",
+          "two_fingers": [
+            true,
+            false
+          ],
+          "events": {},
+          "errors": []
+        }
+      },
+      {
+        "capability": "i10h.stage",
+        "t0": 2.31,
+        "t1": 9.158,
+        "result": {
+          "status": "completed",
+          "skill": "stage",
+          "arm": "i10H"
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.observe",
+        "t0": 9.158,
+        "t1": 9.408,
+        "result": {
+          "status": "completed",
+          "skill": "observe",
+          "arm": "i5H",
+          "camera": "overhead",
+          "visible": false
+        },
+        "physical_effect_verified": false,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.switch_view",
+        "t0": 9.408,
+        "t1": 9.588,
+        "result": {
+          "status": "completed",
+          "skill": "switch_view",
+          "arm": "i5H",
+          "camera": "oblique"
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.observe",
+        "t0": 9.588,
+        "t1": 9.838,
+        "result": {
+          "status": "completed",
+          "skill": "observe",
+          "arm": "i5H",
+          "camera": "oblique",
+          "visible": true,
+          "estimated_xyz_m": [
+            0.0,
+            -0.117,
+            0.741
+          ],
+          "estimated_yaw_deg": 0.0,
+          "grasp_xyz_m": [
+            0.07675,
+            -0.117,
+            0.741
+          ]
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.pick",
+        "t0": 9.838,
+        "t1": 12.252,
+        "result": {
+          "status": "completed",
+          "skill": "pick",
+          "arm": "i5H",
+          "command_gap_mm": 71.2
+        },
+        "physical_effect_verified": null,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.verify_grasp",
+        "t0": 12.252,
+        "t1": 12.512,
+        "result": {
+          "status": "completed",
+          "skill": "verify_grasp",
+          "arm": "i5H",
+          "sample_valid": false,
+          "measurement_age_ms": 2450,
+          "held": null
+        },
+        "physical_effect_verified": null,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      }
+    ],
+    "start_state": "19b0411f62b7ecca226ffb2e722869571d7517941c9df25225b55f09ee50250a",
+    "hits": []
+  },
+  "with": {
+    "success": true,
+    "turns": 16,
+    "terminal": null,
+    "claimed": true,
+    "rejected": 0,
+    "errors": [],
+    "physical_events": {
+      "giver": 2.636,
+      "on_A": 6.342,
+      "receiver": 16.62,
+      "placed": 20.326
+    },
+    "final_position": [
+      0.385011,
+      7e-06,
+      0.741109
+    ],
+    "steps": [
+      {
+        "capability": "i10h.observe",
+        "t0": 0.18,
+        "t1": 0.43,
+        "result": {
+          "status": "completed",
+          "skill": "observe",
+          "arm": "i10H",
+          "camera": "overhead",
+          "visible": true,
+          "estimated_xyz_m": [
+            -0.464,
+            0.003,
+            0.741
+          ],
+          "estimated_yaw_deg": 9.9,
+          "grasp_xyz_m": [
+            -0.53961,
+            -0.01019,
+            0.741
+          ]
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            -0.4636,
+            0.00302,
+            0.74111
+          ],
+          "surface": "cart",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {},
+          "errors": []
+        }
+      },
+      {
+        "capability": "i10h.pick",
+        "t0": 0.43,
+        "t1": 2.05,
+        "result": {
+          "status": "completed",
+          "skill": "pick",
+          "arm": "i10H",
+          "command_gap_mm": 21.2
+        },
+        "physical_effect_verified": null,
+        "evidence": {
+          "xyz_m": [
+            -0.46361,
+            0.00302,
+            0.74111
+          ],
+          "surface": "cart",
+          "two_fingers": [
+            true,
+            false
+          ],
+          "events": {},
+          "errors": []
+        }
+      },
+      {
+        "capability": "i10h.verify_grasp",
+        "t0": 2.05,
+        "t1": 2.31,
+        "result": {
+          "status": "completed",
+          "skill": "verify_grasp",
+          "arm": "i10H",
+          "held": true
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            -0.46361,
+            0.00302,
+            0.74111
+          ],
+          "surface": "cart",
+          "two_fingers": [
+            true,
+            false
+          ],
+          "events": {},
+          "errors": []
+        }
+      },
+      {
+        "capability": "i10h.stage",
+        "t0": 2.31,
+        "t1": 9.158,
+        "result": {
+          "status": "completed",
+          "skill": "stage",
+          "arm": "i10H"
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.observe",
+        "t0": 9.158,
+        "t1": 9.408,
+        "result": {
+          "status": "completed",
+          "skill": "observe",
+          "arm": "i5H",
+          "camera": "overhead",
+          "visible": false
+        },
+        "physical_effect_verified": false,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.switch_view",
+        "t0": 9.408,
+        "t1": 9.588,
+        "result": {
+          "status": "completed",
+          "skill": "switch_view",
+          "arm": "i5H",
+          "camera": "oblique"
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.observe",
+        "t0": 9.588,
+        "t1": 9.838,
+        "result": {
+          "status": "completed",
+          "skill": "observe",
+          "arm": "i5H",
+          "camera": "oblique",
+          "visible": true,
+          "estimated_xyz_m": [
+            0.0,
+            -0.117,
+            0.741
+          ],
+          "estimated_yaw_deg": 0.0,
+          "grasp_xyz_m": [
+            0.07675,
+            -0.117,
+            0.741
+          ]
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.pick",
+        "t0": 9.838,
+        "t1": 12.252,
+        "result": {
+          "status": "completed",
+          "skill": "pick",
+          "arm": "i5H",
+          "command_gap_mm": 71.2
+        },
+        "physical_effect_verified": null,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.verify_grasp",
+        "t0": 12.252,
+        "t1": 12.512,
+        "result": {
+          "status": "completed",
+          "skill": "verify_grasp",
+          "arm": "i5H",
+          "sample_valid": false,
+          "measurement_age_ms": 2450,
+          "held": null
+        },
+        "physical_effect_verified": null,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.verify_grasp",
+        "t0": 12.512,
+        "t1": 12.772,
+        "result": {
+          "status": "completed",
+          "skill": "verify_grasp",
+          "arm": "i5H",
+          "held": false
+        },
+        "physical_effect_verified": false,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.retreat",
+        "t0": 12.772,
+        "t1": 13.994,
+        "result": {
+          "status": "completed",
+          "skill": "retreat",
+          "arm": "i5H"
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.observe",
+        "t0": 13.994,
+        "t1": 14.244,
+        "result": {
+          "status": "completed",
+          "skill": "observe",
+          "arm": "i5H",
+          "camera": "oblique",
+          "visible": true,
+          "estimated_xyz_m": [
+            0.0,
+            0.0,
+            0.741
+          ],
+          "estimated_yaw_deg": 0.0,
+          "grasp_xyz_m": [
+            0.07675,
+            -0.0,
+            0.741
+          ]
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            6e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.pick",
+        "t0": 14.244,
+        "t1": 16.03,
+        "result": {
+          "status": "completed",
+          "skill": "pick",
+          "arm": "i5H",
+          "command_gap_mm": 71.2
+        },
+        "physical_effect_verified": null,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            5e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            true
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.verify_grasp",
+        "t0": 16.03,
+        "t1": 16.29,
+        "result": {
+          "status": "completed",
+          "skill": "verify_grasp",
+          "arm": "i5H",
+          "held": true
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.00019,
+            5e-05,
+            0.74111
+          ],
+          "surface": "table_A",
+          "two_fingers": [
+            false,
+            true
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "i5h.deliver",
+        "t0": 16.29,
+        "t1": 21.268,
+        "result": {
+          "status": "completed",
+          "skill": "deliver",
+          "arm": "i5H"
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.38501,
+            1e-05,
+            0.74111
+          ],
+          "surface": "table_B",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342,
+            "receiver": 16.62,
+            "placed": 20.326
+          },
+          "errors": []
+        }
+      },
+      {
+        "capability": "station.verify_delivery",
+        "t0": 21.268,
+        "t1": 21.888,
+        "result": {
+          "status": "completed",
+          "skill": "verify_delivery",
+          "arm": "system",
+          "success": true
+        },
+        "physical_effect_verified": true,
+        "evidence": {
+          "xyz_m": [
+            0.38501,
+            1e-05,
+            0.74111
+          ],
+          "surface": "table_B",
+          "two_fingers": [
+            false,
+            false
+          ],
+          "events": {
+            "giver": 2.636,
+            "on_A": 6.342,
+            "receiver": 16.62,
+            "placed": 20.326
+          },
+          "errors": []
+        }
+      }
+    ],
+    "start_state": "19b0411f62b7ecca226ffb2e722869571d7517941c9df25225b55f09ee50250a",
+    "hits": [
+      {
+        "turn": 10,
+        "skill": "i5h.verify_grasp"
+      }
+    ]
+  }
+}
