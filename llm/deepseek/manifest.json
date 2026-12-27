@@ -1,0 +1,85 @@
+{
+  "route_condition": [
+    [
+      "direct",
+      "clean"
+    ],
+    [
+      "direct",
+      "miss"
+    ],
+    [
+      "direct",
+      "occluded"
+    ],
+    [
+      "direct",
+      "uncertain"
+    ],
+    [
+      "relay",
+      "clean"
+    ],
+    [
+      "relay",
+      "miss"
+    ],
+    [
+      "relay",
+      "occluded"
+    ],
+    [
+      "relay",
+      "uncertain"
+    ],
+    [
+      "conveyor",
+      "clean"
+    ],
+    [
+      "conveyor",
+      "parking"
+    ],
+    [
+      "conveyor",
+      "start_miss"
+    ],
+    [
+      "conveyor",
+      "stop_miss"
+    ],
+    [
+      "conveyor",
+      "camera"
+    ],
+    [
+      "conveyor",
+      "jam"
+    ],
+    [
+      "direct",
+      "compound"
+    ],
+    [
+      "relay",
+      "compound"
+    ],
+    [
+      "conveyor",
+      "compound"
+    ],
+    [
+      "conveyor",
+      "stall_pair"
+    ]
+  ],
+  "seed": 0,
+  "item": "018",
+  "max_calls": 405,
+  "jobs": 4,
+  "api_url": "https://api.deepseek.com/v1/chat/completions",
+  "model": "deepseek-flash",
+  "thinking": "disabled",
+  "temperature": 0.1,
+  "max_tokens": 180
+}

@@ -1,0 +1,157 @@
+[
+  {
+    "skill": "observe",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "camera": "overhead"
+    },
+    "reason": "定位小车料筐内的指定物体。"
+  },
+  {
+    "skill": "pick",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "按本次观测生成的抓姿抓取。"
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "抓取指令执行完成，核验是否持稳物体。"
+  },
+  {
+    "skill": "present",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "确认持物，提起后转正，移至空中交接区并保持夹持。"
+  },
+  {
+    "skill": "observe",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "camera": "overhead"
+    },
+    "reason": "递出臂保持夹持，定位可接取的空闲部位。"
+  },
+  {
+    "skill": "pick",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "按本次观测生成的抓姿抓取。"
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "抓取指令执行完成，核验是否持稳物体。"
+  },
+  {
+    "skill": "retreat",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 1
+    },
+    "reason": "接收臂抓空，递出臂继续夹持，接收臂张开撤离。"
+  },
+  {
+    "skill": "observe",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 1,
+      "camera": "overhead"
+    },
+    "reason": "撤离完成，重新观测目标并更新抓姿。"
+  },
+  {
+    "skill": "pick",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 1
+    },
+    "reason": "按新观测修正抓点后重试。"
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 1
+    },
+    "reason": "抓取指令执行完成，核验是否持稳物体。"
+  },
+  {
+    "skill": "release",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "接收臂已抓稳，递出臂松手并撤离。"
+  },
+  {
+    "skill": "deliver",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 1
+    },
+    "reason": "递出臂已松开，送至桌面 B 并释放。"
+  },
+  {
+    "skill": "verify_delivery",
+    "arm": "system",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "放置动作结束，核验交接过程和最终落点。"
+  },
+  {
+    "skill": "finish",
+    "arm": "system",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "outcome": "success",
+      "success": true
+    },
+    "reason": "交接路径和最终交付均通过核验。"
+  }
+]

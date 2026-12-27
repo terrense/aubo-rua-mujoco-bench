@@ -1,0 +1,659 @@
+[
+  {
+    "capability": "agv.dock",
+    "command_id": "cmd-d88ca267164d",
+    "t0": 0.16,
+    "t1": 3.06,
+    "result": {
+      "arm": "AGV",
+      "skill": "dock",
+      "status": "completed"
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.90418,
+        -0.15606,
+        0.45581
+      ],
+      "surface": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {},
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.check_dock",
+    "command_id": "cmd-7ad5b66be0b2",
+    "t0": 3.06,
+    "t1": 3.18,
+    "result": {
+      "arm": "system",
+      "skill": "check_dock",
+      "status": "completed",
+      "ready": false,
+      "margin_m": -0.054,
+      "correction_m": 0.105
+    },
+    "physical_effect_verified": false,
+    "evidence": {
+      "xyz_m": [
+        -0.90418,
+        -0.15606,
+        0.45581
+      ],
+      "surface": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {},
+      "errors": []
+    }
+  },
+  {
+    "capability": "agv.repark",
+    "command_id": "cmd-7b274499ca4c",
+    "t0": 3.18,
+    "t1": 4.49,
+    "result": {
+      "arm": "AGV",
+      "skill": "repark",
+      "status": "completed"
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.79917,
+        -0.15606,
+        0.45581
+      ],
+      "surface": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {},
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.check_dock",
+    "command_id": "cmd-cefd6919b623",
+    "t0": 4.49,
+    "t1": 4.61,
+    "result": {
+      "arm": "system",
+      "skill": "check_dock",
+      "status": "completed",
+      "ready": true,
+      "margin_m": 0.046,
+      "correction_m": 0.0
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.79918,
+        -0.15606,
+        0.45581
+      ],
+      "surface": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.observe",
+    "command_id": "cmd-c74ffdad5e21",
+    "t0": 4.61,
+    "t1": 4.79,
+    "result": {
+      "arm": "i10H",
+      "skill": "observe",
+      "status": "completed",
+      "estimated_xyz_m": [
+        -0.799,
+        -0.156,
+        0.456
+      ],
+      "yaw_deg": -2.7,
+      "grasp_xyz_m": [
+        -0.835878,
+        -0.154262,
+        0.456
+      ]
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.79918,
+        -0.15606,
+        0.45581
+      ],
+      "surface": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.pick",
+    "command_id": "cmd-7228fa8d536b",
+    "t0": 4.79,
+    "t1": 6.74,
+    "result": {
+      "arm": "i10H",
+      "skill": "pick",
+      "status": "completed",
+      "command_gap_mm": 26.4
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.79918,
+        -0.15605,
+        0.45581
+      ],
+      "surface": 1,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "events": {
+        "parked": 4.61
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.verify_grasp",
+    "command_id": "cmd-9bace297d126",
+    "t0": 6.74,
+    "t1": 6.95,
+    "result": {
+      "arm": "i10H",
+      "skill": "verify_grasp",
+      "status": "completed",
+      "held": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.79918,
+        -0.15605,
+        0.45581
+      ],
+      "surface": 1,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "events": {
+        "parked": 4.61
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.load",
+    "command_id": "cmd-16c08d70a5d0",
+    "t0": 6.95,
+    "t1": 12.352,
+    "result": {
+      "arm": "i10H",
+      "skill": "load",
+      "status": "completed"
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.24246,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.check_load",
+    "command_id": "cmd-55eaa2e57130",
+    "t0": 12.352,
+    "t1": 12.602,
+    "result": {
+      "arm": "system",
+      "skill": "check_load",
+      "status": "completed",
+      "loaded": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.24246,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.press",
+    "command_id": "cmd-2c3f6cf5bd8d",
+    "t0": 12.602,
+    "t1": 14.412,
+    "result": {
+      "arm": "i10H",
+      "skill": "press_start",
+      "status": "completed",
+      "stroke_mm": 8.87
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.19172,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.panel",
+    "command_id": "cmd-4d54e419adac",
+    "t0": 14.412,
+    "t1": 14.512,
+    "result": {
+      "arm": "system",
+      "skill": "check_run",
+      "status": "completed",
+      "green": true,
+      "stopped": false,
+      "moving": true,
+      "speed_mps": 0.104,
+      "reset": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.18132,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.watch",
+    "command_id": "cmd-8753b9e9954d",
+    "t0": 14.512,
+    "t1": 18.512,
+    "result": {
+      "arm": "system",
+      "skill": "watch",
+      "status": "completed",
+      "signal": true,
+      "stalled": false,
+      "belt_mps": 0.104
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        0.23468,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.press",
+    "command_id": "cmd-82c8a884386b",
+    "t0": 18.512,
+    "t1": 19.254,
+    "result": {
+      "arm": "i5H",
+      "skill": "press_stop",
+      "status": "completed",
+      "stroke_mm": 8.86
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        0.2611,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5,
+        "right_toggle_1": 18.746,
+        "drive_off": 18.746
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.panel",
+    "command_id": "cmd-5e9b87f4ab5d",
+    "t0": 19.254,
+    "t1": 19.354,
+    "result": {
+      "arm": "system",
+      "skill": "check_stop",
+      "status": "completed",
+      "green": false,
+      "stopped": true,
+      "moving": false,
+      "speed_mps": 0.0,
+      "reset": true,
+      "in_zone": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        0.2611,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5,
+        "right_toggle_1": 18.746,
+        "drive_off": 18.746,
+        "safe_stop": 19.354
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.observe",
+    "command_id": "cmd-a424efb428cb",
+    "t0": 19.354,
+    "t1": 19.534,
+    "result": {
+      "arm": "i5H",
+      "skill": "observe",
+      "status": "completed",
+      "estimated_xyz_m": [
+        0.261,
+        0.0,
+        0.688
+      ],
+      "yaw_deg": 0.04,
+      "grasp_xyz_m": [
+        0.297919,
+        2.5e-05,
+        0.688
+      ]
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        0.2611,
+        0.0001,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5,
+        "right_toggle_1": 18.746,
+        "drive_off": 18.746,
+        "safe_stop": 19.354
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.pick",
+    "command_id": "cmd-2a39a7d750fa",
+    "t0": 19.534,
+    "t1": 22.074,
+    "result": {
+      "arm": "i5H",
+      "skill": "pick",
+      "status": "completed",
+      "command_gap_mm": 10.9
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        0.2611,
+        9e-05,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        true
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5,
+        "right_toggle_1": 18.746,
+        "drive_off": 18.746,
+        "safe_stop": 19.354
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.verify_grasp",
+    "command_id": "cmd-e3aa82fd0e21",
+    "t0": 22.074,
+    "t1": 22.284,
+    "result": {
+      "arm": "i5H",
+      "skill": "verify_grasp",
+      "status": "completed",
+      "held": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        0.2611,
+        9e-05,
+        0.68781
+      ],
+      "surface": 2,
+      "two_fingers": [
+        false,
+        true
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5,
+        "right_toggle_1": 18.746,
+        "drive_off": 18.746,
+        "safe_stop": 19.354
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.deliver",
+    "command_id": "cmd-4fd6af8daf19",
+    "t0": 22.284,
+    "t1": 26.808,
+    "result": {
+      "arm": "i5H",
+      "skill": "deliver",
+      "status": "completed"
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        0.82498,
+        8e-05,
+        0.72281
+      ],
+      "surface": 3,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5,
+        "right_toggle_1": 18.746,
+        "drive_off": 18.746,
+        "safe_stop": 19.354,
+        "lift_tray": 22.496,
+        "placed": 26.342
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.verify_delivery",
+    "command_id": "cmd-a69d68accec3",
+    "t0": 26.808,
+    "t1": 27.368,
+    "result": {
+      "arm": "system",
+      "skill": "verify_delivery",
+      "status": "completed",
+      "success": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        0.82498,
+        8e-05,
+        0.72281
+      ],
+      "surface": 3,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "parked": 4.61,
+        "lift_cart": 7.284,
+        "loaded": 12.602,
+        "left_toggle_1": 13.904,
+        "through": 17.67,
+        "camera_seen": 18.5,
+        "signal": 18.5,
+        "right_toggle_1": 18.746,
+        "drive_off": 18.746,
+        "safe_stop": 19.354,
+        "lift_tray": 22.496,
+        "placed": 26.342
+      },
+      "errors": []
+    }
+  }
+]

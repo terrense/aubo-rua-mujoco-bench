@@ -1,0 +1,108 @@
+[
+  {
+    "skill": "observe",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "camera": "overhead"
+    },
+    "reason": "定位小车料筐内的指定物体。"
+  },
+  {
+    "skill": "pick",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "按本次观测生成的抓姿抓取。"
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "抓取指令执行完成，核验是否持稳物体。"
+  },
+  {
+    "skill": "present",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "确认持物，提起后转正，移至空中交接区并保持夹持。"
+  },
+  {
+    "skill": "observe",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "camera": "overhead"
+    },
+    "reason": "递出臂保持夹持，定位可接取的空闲部位。"
+  },
+  {
+    "skill": "switch_view",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "camera": "oblique"
+    },
+    "reason": "俯视未检测到目标，停在原位并切换到斜视相机。"
+  },
+  {
+    "skill": "observe",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "camera": "oblique"
+    },
+    "reason": "从已切换的斜视相机重新检测目标。"
+  },
+  {
+    "skill": "pick",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "按本次观测生成的抓姿抓取。"
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0
+    },
+    "reason": "抓取指令执行完成，核验是否持稳物体。"
+  },
+  {
+    "skill": "finish",
+    "arm": "system",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "direct",
+      "retry": 0,
+      "outcome": "unknown",
+      "success": null
+    },
+    "reason": "持物状态不明，暂停等待核验。"
+  }
+]

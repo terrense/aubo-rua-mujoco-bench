@@ -1,0 +1,297 @@
+[
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-8c1f27759c3a",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340215.6547465,
+    "finished_at": 1798340215.685555,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 1,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i10H",
+      "camera": "overhead",
+      "visible": true,
+      "estimated_xyz_m": [
+        -0.434,
+        -0.021,
+        0.723
+      ],
+      "estimated_yaw_deg": -2.7,
+      "grasp_xyz_m": [
+        -0.47088,
+        -0.01926,
+        0.723
+      ]
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-f39fc865fac6",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": null,
+    "started_at": 1798340216.2510417,
+    "finished_at": 1798340216.3295596,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 2,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "pick",
+      "arm": "i10H",
+      "command_gap_mm": 26.4
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-cf00c458812d",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340217.3779743,
+    "finished_at": 1798340217.395404,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 3,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i10H",
+      "held": true
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-0b4dbe4e5c51",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340218.1628451,
+    "finished_at": 1798340218.500718,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 4,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "present",
+      "arm": "i10H"
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-60790fd92837",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": false,
+    "started_at": 1798340219.3294518,
+    "finished_at": 1798340219.3413012,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 5,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i5H",
+      "camera": "overhead",
+      "visible": false
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-f54d897a398f",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340220.3387067,
+    "finished_at": 1798340220.348061,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 6,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "switch_view",
+      "arm": "i5H",
+      "camera": "oblique"
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-16a37fb39147",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340221.143399,
+    "finished_at": 1798340221.1725962,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 7,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i5H",
+      "camera": "oblique",
+      "visible": true,
+      "estimated_xyz_m": [
+        -0.0,
+        0.0,
+        0.844
+      ],
+      "estimated_yaw_deg": 0.0,
+      "grasp_xyz_m": [
+        0.03692,
+        -0.0,
+        0.844
+      ]
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-c3e914eea0d7",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": null,
+    "started_at": 1798340222.055868,
+    "finished_at": 1798340222.2207685,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 8,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "pick",
+      "arm": "i5H",
+      "command_gap_mm": 10.9
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-fa4236a86ae3",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340223.1144605,
+    "finished_at": 1798340223.131135,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 9,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i5H",
+      "held": true
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-8fe98b9fc79d",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340224.1330678,
+    "finished_at": 1798340224.2369528,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 10,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "release",
+      "arm": "i10H"
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-f0b77d617a30",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340225.298264,
+    "finished_at": 1798340225.3102748,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 11,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i5H",
+      "held": true
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-4fd54b302c41",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340226.257172,
+    "finished_at": 1798340226.480414,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 12,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "deliver",
+      "arm": "i5H"
+    }
+  },
+  {
+    "episode_id": "ep-f1553d48523e4aacb084013b343a45e0",
+    "command_id": "cmd-f0fe0eaba31a",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340227.581085,
+    "finished_at": 1798340227.610594,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 13,
+    "resource_key": "station",
+    "result": {
+      "status": "completed",
+      "skill": "verify_delivery",
+      "arm": "system",
+      "success": true
+    }
+  }
+]

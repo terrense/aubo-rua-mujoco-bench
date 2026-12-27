@@ -1,0 +1,143 @@
+{
+  "dataset": "RoboTwin-OD",
+  "author": "RoboTwin Team",
+  "card": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0",
+  "project": "https://robotwin-platform.github.io/doc/objects/index.html",
+  "license_card": "mit",
+  "archive_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/resolve/3dc3b798668feb99ac61cc9086d84cbcc3d79186/objects.zip",
+  "archive_etag": "6aa56b3cf1e1064f7c809308144da36b00815f8b137fef2d7e4de856f8becf27",
+  "files": [
+    {
+      "zip_path": "objects/018_microphone/collision/base0.glb",
+      "size": 133192,
+      "crc32": "fc55a089",
+      "sha256": "7fbae03aa61349250b014b51fc0b62e8a5a2b8503d6b07af701e7e235ae123d3"
+    },
+    {
+      "zip_path": "objects/018_microphone/model_data0.json",
+      "size": 12444,
+      "crc32": "287f48c9",
+      "sha256": "29c6f3ebefd7a74706c43ebadef621b23e1460b8b1d754e8e078375fb547476a"
+    },
+    {
+      "zip_path": "objects/001_bottle/collision/base0.glb",
+      "size": 274784,
+      "crc32": "0a542279",
+      "sha256": "289a8a4b2c949f684c8277341b2a72ca1769a8354d83089915ddc3ac2a83720a"
+    },
+    {
+      "zip_path": "objects/001_bottle/model_data0.json",
+      "size": 7702,
+      "crc32": "6f7638d5",
+      "sha256": "2f05daec3b7d8c054b4ad714a6c4511c42b247ab5ef21e53c9770a23d08a04bf"
+    },
+    {
+      "zip_path": "objects/032_screwdriver/collision/base0.glb",
+      "size": 77176,
+      "crc32": "cfacdf78",
+      "sha256": "c6e0e4fb4dad4a0216307e5c1dff2e813dc45a3130d9024765eebe179ccf4cb3"
+    },
+    {
+      "zip_path": "objects/032_screwdriver/model_data0.json",
+      "size": 6491,
+      "crc32": "0d08848b",
+      "sha256": "c4d63e45a9ef04715199bc6a45ad2468a37b97048c8a95a1f2e2f7be608434ff"
+    },
+    {
+      "zip_path": "objects/058_markpen/collision/base0.glb",
+      "size": 15480,
+      "crc32": "b055db0f",
+      "sha256": "fdcda2dc98a95a3ff61fd205e0d4809ef24e16272e5728b6dccbdc1c2dae1da5"
+    },
+    {
+      "zip_path": "objects/058_markpen/model_data0.json",
+      "size": 6289,
+      "crc32": "3d370012",
+      "sha256": "01245ee08f864e88416487a7d41151dee5c4f5b34494b1b780ada54f5ce1cfc1"
+    },
+    {
+      "zip_path": "objects/079_remotecontrol/collision/base0.glb",
+      "size": 85628,
+      "crc32": "62333a6a",
+      "sha256": "00ce558612d99101f4f6d7f5dc5a48f525efe3dac65739e08d5ab97f8f7a61e0"
+    },
+    {
+      "zip_path": "objects/079_remotecontrol/model_data0.json",
+      "size": 2577,
+      "crc32": "cf316031",
+      "sha256": "981daf5955e3397ca4f16a78bf0187888f2a3dd8ea1dce328d93505d6254d11b"
+    },
+    {
+      "zip_path": "objects/083_brush/collision/base0.glb",
+      "size": 155540,
+      "crc32": "a9f8804d",
+      "sha256": "b650560818a9fb9027548a54f693752d06ab9288ca20d41feb1a95074ddaadd5"
+    },
+    {
+      "zip_path": "objects/083_brush/model_data0.json",
+      "size": 1842,
+      "crc32": "4e2dcae1",
+      "sha256": "9c2471c1fd33aa51327c1139655495e73c69da501bcbd9a19169cf330a8bcd48"
+    },
+    {
+      "zip_path": "objects/095_glue/collision/base0.glb",
+      "size": 267132,
+      "crc32": "849aeeb0",
+      "sha256": "a5e40cb41752d03379da5c8ebb899b1fb46198ae004320fea8078674b7a587e8"
+    },
+    {
+      "zip_path": "objects/095_glue/model_data0.json",
+      "size": 3623,
+      "crc32": "f74a7eef",
+      "sha256": "a5865e79dc60b6927484c485c512890317288acda1026f115f402968bcfc0df9"
+    },
+    {
+      "zip_path": "objects/038_milk-box/collision/base0.glb",
+      "size": 801020,
+      "crc32": "d23006b9",
+      "sha256": "b30510b63657fe3692410b60fc07157011ce44bece837f9c4d2478d688a601c6"
+    },
+    {
+      "zip_path": "objects/038_milk-box/model_data0.json",
+      "size": 249,
+      "crc32": "a0a4b4a4",
+      "sha256": "b523e6b91c5750c36763c6954b3fe61ce0b462530fb72413895d4be2b2efe7e0"
+    },
+    {
+      "zip_path": "objects/109_hydrating-oil/collision/base0.glb",
+      "size": 250400,
+      "crc32": "be204ca2",
+      "sha256": "b6726e4deddabbb8751c4c29bb0096dd2a87ea474af01714f8c5cf4c70beee3d"
+    },
+    {
+      "zip_path": "objects/109_hydrating-oil/model_data0.json",
+      "size": 3073,
+      "crc32": "01811947",
+      "sha256": "1c3682d0fc09a01ad0787ab99ec5ed0bdfaab3b85c607b0454d25be9429cb2bf"
+    },
+    {
+      "zip_path": "objects/118_tooth-paste/collision/base0.glb",
+      "size": 194820,
+      "crc32": "75b367ee",
+      "sha256": "a331ced43f232959d787f19ca5355b46cd2f4447bed14011068ec79c2e04e2da"
+    },
+    {
+      "zip_path": "objects/118_tooth-paste/model_data0.json",
+      "size": 3684,
+      "crc32": "8fb2d5ac",
+      "sha256": "187f573e045a16ee6e4a276f2d9f4b5d8585300df8517deb01610be557842cc9"
+    },
+    {
+      "zip_path": "objects/065_soy-sauce/collision/base0.glb",
+      "size": 175900,
+      "crc32": "7ce86f26",
+      "sha256": "65f7d0357469a87554ee66e6e40cad16b33db57421503cb82412bc96e258f863"
+    },
+    {
+      "zip_path": "objects/065_soy-sauce/model_data0.json",
+      "size": 247,
+      "crc32": "d1e46842",
+      "sha256": "01bb26b7291783ebb34e78c8ce3f726235606c1e7bbf9d5e813e942885a84ce2"
+    }
+  ]
+}

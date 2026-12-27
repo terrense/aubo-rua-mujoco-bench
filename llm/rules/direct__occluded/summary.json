@@ -1,0 +1,43 @@
+{
+  "route": "direct",
+  "item": "018",
+  "condition": "occluded",
+  "seed": 0,
+  "provider": "reference",
+  "model": "V2-scripted",
+  "faults": [
+    "occluded"
+  ],
+  "sim_s": 17.106,
+  "events": {
+    "giver": 2.65,
+    "both": 8.598,
+    "receiver": 9.14,
+    "placed": 15.426
+  },
+  "errors": [],
+  "physics_success": true,
+  "outcome": {
+    "success": true,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": null,
+    "detail": ""
+  },
+  "claimed_success": true,
+  "loop_failure": null,
+  "turns": 12,
+  "model_calls": 0,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 12,
+    "tokens_used": 0,
+    "elapsed_s": 1.394
+  },
+  "refusals": 0,
+  "delivered": true,
+  "recovered": true,
+  "stopped_on_stall": false
+}

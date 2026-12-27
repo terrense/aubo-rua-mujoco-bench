@@ -1,0 +1,392 @@
+[
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-d02f0f056cdf",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340264.8439848,
+    "finished_at": 1798340264.8608513,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 1,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i10H",
+      "camera": "overhead",
+      "visible": true,
+      "estimated_xyz_m": [
+        -0.434,
+        -0.021,
+        0.723
+      ],
+      "estimated_yaw_deg": -2.7,
+      "grasp_xyz_m": [
+        -0.47088,
+        -0.01926,
+        0.723
+      ]
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-f0f647229341",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": null,
+    "started_at": 1798340265.7483656,
+    "finished_at": 1798340265.8324184,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 2,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "pick",
+      "arm": "i10H",
+      "command_gap_mm": 26.4
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-2281ef1af24e",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340266.3861198,
+    "finished_at": 1798340266.4359117,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 3,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i10H",
+      "held": true
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-69df1403eb55",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340267.3625352,
+    "finished_at": 1798340267.6810286,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 4,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "present",
+      "arm": "i10H"
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-6b578b85b9ca",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": false,
+    "started_at": 1798340268.2320518,
+    "finished_at": 1798340268.2564695,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 5,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i5H",
+      "camera": "overhead",
+      "visible": false
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-02d841790c64",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340269.0669467,
+    "finished_at": 1798340269.0770223,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 6,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "switch_view",
+      "arm": "i5H",
+      "camera": "oblique"
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-e69360d4e335",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340269.831847,
+    "finished_at": 1798340269.845037,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 7,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i5H",
+      "camera": "oblique",
+      "visible": true,
+      "estimated_xyz_m": [
+        -0.0,
+        -0.117,
+        0.844
+      ],
+      "estimated_yaw_deg": 0.0,
+      "grasp_xyz_m": [
+        0.03692,
+        -0.117,
+        0.844
+      ]
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-989056a855eb",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": null,
+    "started_at": 1798340270.7779703,
+    "finished_at": 1798340270.8970153,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 8,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "pick",
+      "arm": "i5H",
+      "command_gap_mm": 10.9
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-1da19d203446",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": false,
+    "started_at": 1798340271.9322927,
+    "finished_at": 1798340271.944303,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 9,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i5H",
+      "held": false
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-5aaf9a7d870f",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340272.6471317,
+    "finished_at": 1798340272.6791582,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 10,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "retreat",
+      "arm": "i5H"
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-1ba7d085597a",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340273.6490898,
+    "finished_at": 1798340273.6630924,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 11,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i5H",
+      "camera": "oblique",
+      "visible": true,
+      "estimated_xyz_m": [
+        -0.0,
+        0.0,
+        0.844
+      ],
+      "estimated_yaw_deg": 0.0,
+      "grasp_xyz_m": [
+        0.03692,
+        -0.0,
+        0.844
+      ]
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-1df26ce3e909",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": null,
+    "started_at": 1798340274.5559075,
+    "finished_at": 1798340274.6264844,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 12,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "pick",
+      "arm": "i5H",
+      "command_gap_mm": 10.9
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-b1dd7c0d66ee",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340275.6819427,
+    "finished_at": 1798340275.7055902,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 13,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i5H",
+      "held": true
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-16972e8e5b76",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340276.6819007,
+    "finished_at": 1798340276.7830539,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 14,
+    "resource_key": "i10h",
+    "result": {
+      "status": "completed",
+      "skill": "release",
+      "arm": "i10H"
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-346b8cf7ed48",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340277.3320398,
+    "finished_at": 1798340277.3571699,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 15,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i5H",
+      "held": true
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-d0322790cac0",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340278.3128905,
+    "finished_at": 1798340278.5880349,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 16,
+    "resource_key": "i5h",
+    "result": {
+      "status": "completed",
+      "skill": "deliver",
+      "arm": "i5H"
+    }
+  },
+  {
+    "episode_id": "ep-22bf535b9f6b48ac8da3fc25a12dd8ce",
+    "command_id": "cmd-97b2dedb4c23",
+    "execution_status": "completed",
+    "call_ok": true,
+    "physical_effect_verified": true,
+    "started_at": 1798340279.488383,
+    "finished_at": 1798340279.5262349,
+    "failure_code": null,
+    "detail": "",
+    "snapshot_id": null,
+    "backend_ref": null,
+    "state_version": 17,
+    "resource_key": "station",
+    "result": {
+      "status": "completed",
+      "skill": "verify_delivery",
+      "arm": "system",
+      "success": true
+    }
+  }
+]

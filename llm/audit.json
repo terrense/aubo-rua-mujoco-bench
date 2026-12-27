@@ -1,0 +1,41 @@
+{
+  "upstream_git_blobs": 24,
+  "paired_initial_states": 20,
+  "model_calls": 398,
+  "submitted_actions": 383,
+  "rejections": 9,
+  "prompt_tokens": 705194,
+  "completion_tokens": 5819,
+  "median_api_s": 0.789,
+  "p95_api_s": 1.227,
+  "decision_wait_to_first_stop": [
+    {
+      "id": "conveyor__clean",
+      "wait_s": 2.791
+    },
+    {
+      "id": "conveyor__parking",
+      "wait_s": 3.008
+    },
+    {
+      "id": "conveyor__start_miss",
+      "wait_s": 4.244
+    },
+    {
+      "id": "conveyor__stop_miss",
+      "wait_s": 3.726
+    },
+    {
+      "id": "conveyor__camera",
+      "wait_s": 6.472
+    },
+    {
+      "id": "conveyor__compound",
+      "wait_s": 6.709
+    },
+    {
+      "id": "conveyor__read_gap",
+      "wait_s": 9.288
+    }
+  ]
+}

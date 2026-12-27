@@ -1,0 +1,65 @@
+{
+  "route": "conveyor",
+  "item": "018",
+  "condition": "compound",
+  "seed": 0,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "faults": [
+    "parking",
+    "start_miss",
+    "camera",
+    "camera",
+    "camera",
+    "camera",
+    "stop_miss"
+  ],
+  "sim_s": 22.404,
+  "events": {
+    "parked": 4.61,
+    "lift_cart": 7.284,
+    "loaded": 12.602,
+    "left_toggle_1": 14.946,
+    "through": 18.712,
+    "camera_seen": 19.54,
+    "camera_query": 20.056,
+    "right_toggle_1": 21.332,
+    "drive_off": 21.332
+  },
+  "errors": [],
+  "physics_success": false,
+  "outcome": {
+    "success": null,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": "budget_turns",
+    "detail": ""
+  },
+  "claimed_success": null,
+  "loop_failure": "budget_turns",
+  "turns": 32,
+  "model_calls": 32,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 32,
+    "tokens_used": 1543,
+    "elapsed_s": 30.207
+  },
+  "refusals": 1,
+  "response_models": [
+    "deepseek-flash"
+  ],
+  "api_ok": 32,
+  "elapsed_inference_s": 28.104,
+  "usage": {
+    "prompt_tokens": 65393,
+    "completion_tokens": 413,
+    "prompt_cache_hit_tokens": 12288,
+    "prompt_cache_miss_tokens": 53105
+  },
+  "delivered": false,
+  "recovered": false,
+  "stopped_on_stall": false
+}

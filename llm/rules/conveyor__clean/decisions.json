@@ -1,0 +1,166 @@
+[
+  {
+    "skill": "dock",
+    "arm": "AGV",
+    "reason": "小车沿左侧车道驶入蓝色停车区。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "check_dock",
+    "arm": "system",
+    "reason": "检查整车投影和停车速度，两者都合格后才允许俯身。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "observe",
+    "arm": "i10H",
+    "reason": "小车已停稳且四角均在蓝框内，定位料筐内物体。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "pick",
+    "arm": "i10H",
+    "reason": "根据观测位置和长轴偏航调整夹爪姿态。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i10H",
+    "reason": "检查两侧指垫是否持续接触目标。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "load",
+    "arm": "i10H",
+    "reason": "从低位车筐抬起物体，转正并放进传送带左端的输送盒。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "check_load",
+    "arm": "system",
+    "reason": "确认物体在输送盒内放稳、夹爪已离开。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "press_start",
+    "arm": "i10H",
+    "reason": "闭合夹爪，压下左侧黑色按钮。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "check_run",
+    "arm": "system",
+    "reason": "核对两侧灯色、按钮回弹和编码器带速。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "watch",
+    "arm": "system",
+    "reason": "绿灯亮且带速正常，等待全局相机报告盒子过窗。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "press_stop",
+    "arm": "i5H",
+    "reason": "全局相机已确认入站，闭合夹爪并按右侧按钮。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "check_stop",
+    "arm": "system",
+    "reason": "核验双黄灯和编码器静止，尚未允许伸手。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "observe",
+    "arm": "i5H",
+    "reason": "黄灯、零带速及接取区到位均已确认，重新定位盒内物体。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "pick",
+    "arm": "i5H",
+    "reason": "根据观测位置和长轴偏航调整夹爪姿态。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i5H",
+    "reason": "检查两侧指垫是否持续接触目标。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "deliver",
+    "arm": "i5H",
+    "reason": "从静止的输送盒取出物体，搬到桌面 B 后释放。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "verify_delivery",
+    "arm": "system",
+    "reason": "核对停车、装载、过窗、停带、交付全过程。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor"
+    }
+  },
+  {
+    "skill": "finish",
+    "arm": "system",
+    "reason": "全过程核验通过。",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "conveyor",
+      "outcome": "success",
+      "success": true
+    }
+  }
+]

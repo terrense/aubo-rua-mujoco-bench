@@ -1,0 +1,51 @@
+{
+  "route": "conveyor",
+  "item": "018",
+  "condition": "parking",
+  "seed": 0,
+  "provider": "reference",
+  "model": "V2-scripted",
+  "faults": [
+    "parking"
+  ],
+  "sim_s": 27.368,
+  "events": {
+    "parked": 4.61,
+    "lift_cart": 7.284,
+    "loaded": 12.602,
+    "left_toggle_1": 13.904,
+    "through": 17.67,
+    "camera_seen": 18.5,
+    "signal": 18.5,
+    "right_toggle_1": 18.746,
+    "drive_off": 18.746,
+    "safe_stop": 19.354,
+    "lift_tray": 22.496,
+    "placed": 26.342
+  },
+  "errors": [],
+  "physics_success": true,
+  "outcome": {
+    "success": true,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": null,
+    "detail": ""
+  },
+  "claimed_success": true,
+  "loop_failure": null,
+  "turns": 19,
+  "model_calls": 0,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 19,
+    "tokens_used": 0,
+    "elapsed_s": 3.927
+  },
+  "refusals": 0,
+  "delivered": true,
+  "recovered": true,
+  "stopped_on_stall": false
+}

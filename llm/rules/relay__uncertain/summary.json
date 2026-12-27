@@ -1,0 +1,41 @@
+{
+  "route": "relay",
+  "item": "018",
+  "condition": "uncertain",
+  "seed": 0,
+  "provider": "reference",
+  "model": "V2-scripted",
+  "faults": [
+    "uncertain"
+  ],
+  "sim_s": 11.912,
+  "events": {
+    "giver": 2.65,
+    "on_A": 6.298
+  },
+  "errors": [],
+  "physics_success": false,
+  "outcome": {
+    "success": null,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": "execution_uncertain",
+    "detail": ""
+  },
+  "claimed_success": null,
+  "loop_failure": "unknown_outcome",
+  "turns": 6,
+  "model_calls": 0,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 6,
+    "tokens_used": 0,
+    "elapsed_s": 1.047
+  },
+  "refusals": 0,
+  "delivered": false,
+  "recovered": false,
+  "stopped_on_stall": false
+}

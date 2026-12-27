@@ -1,0 +1,1026 @@
+[
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "clean",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [],
+    "sim_s": 16.936,
+    "events": {
+      "giver": 2.65,
+      "both": 8.168,
+      "receiver": 8.71,
+      "placed": 15.256
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 11,
+    "model_calls": 12,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 11,
+      "tokens_used": 659,
+      "elapsed_s": 10.781
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 12,
+    "elapsed_inference_s": 9.27,
+    "usage": {
+      "prompt_tokens": 16498,
+      "completion_tokens": 201,
+      "prompt_cache_hit_tokens": 4224,
+      "prompt_cache_miss_tokens": 12274
+    },
+    "delivered": true,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "miss",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "miss"
+    ],
+    "sim_s": 20.02,
+    "events": {
+      "giver": 2.65,
+      "both": 11.252,
+      "receiver": 11.794,
+      "placed": 18.336
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 16,
+    "model_calls": 17,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 16,
+      "tokens_used": 868,
+      "elapsed_s": 14.597
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 17,
+    "elapsed_inference_s": 13.062,
+    "usage": {
+      "prompt_tokens": 25765,
+      "completion_tokens": 280,
+      "prompt_cache_hit_tokens": 6144,
+      "prompt_cache_miss_tokens": 19621
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "occluded",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "occluded"
+    ],
+    "sim_s": 17.366,
+    "events": {
+      "giver": 2.65,
+      "both": 8.598,
+      "receiver": 9.14,
+      "placed": 15.686
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 13,
+    "model_calls": 14,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 13,
+      "tokens_used": 728,
+      "elapsed_s": 13.248
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 14,
+    "elapsed_inference_s": 11.927,
+    "usage": {
+      "prompt_tokens": 19865,
+      "completion_tokens": 234,
+      "prompt_cache_hit_tokens": 4992,
+      "prompt_cache_miss_tokens": 14873
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "uncertain",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "uncertain"
+    ],
+    "sim_s": 8.286,
+    "events": {
+      "giver": 2.65,
+      "both": 8.168
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": null,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "execution_uncertain",
+      "detail": ""
+    },
+    "claimed_success": null,
+    "loop_failure": "unknown_outcome",
+    "turns": 6,
+    "model_calls": 6,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 6,
+      "tokens_used": 279,
+      "elapsed_s": 5.107
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 6,
+    "elapsed_inference_s": 4.391,
+    "usage": {
+      "prompt_tokens": 7295,
+      "completion_tokens": 89,
+      "prompt_cache_hit_tokens": 1920,
+      "prompt_cache_miss_tokens": 5375
+    },
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "clean",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [],
+    "sim_s": 17.92,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 12.516,
+      "placed": 16.24
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 9,
+    "model_calls": 10,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 9,
+      "tokens_used": 559,
+      "elapsed_s": 8.735
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 10,
+    "elapsed_inference_s": 7.564,
+    "usage": {
+      "prompt_tokens": 12860,
+      "completion_tokens": 170,
+      "prompt_cache_hit_tokens": 3456,
+      "prompt_cache_miss_tokens": 9404
+    },
+    "delivered": true,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "miss",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "miss"
+    ],
+    "sim_s": 21.604,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 16.2,
+      "placed": 19.924
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 14,
+    "model_calls": 15,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 14,
+      "tokens_used": 795,
+      "elapsed_s": 12.52
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 15,
+    "elapsed_inference_s": 11.079,
+    "usage": {
+      "prompt_tokens": 21391,
+      "completion_tokens": 246,
+      "prompt_cache_hit_tokens": 5760,
+      "prompt_cache_miss_tokens": 15631
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "occluded",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "occluded"
+    ],
+    "sim_s": 18.35,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 12.946,
+      "placed": 16.67
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 11,
+    "model_calls": 12,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 11,
+      "tokens_used": 655,
+      "elapsed_s": 10.916
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 12,
+    "elapsed_inference_s": 9.546,
+    "usage": {
+      "prompt_tokens": 15965,
+      "completion_tokens": 200,
+      "prompt_cache_hit_tokens": 4608,
+      "prompt_cache_miss_tokens": 11357
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "uncertain",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "uncertain"
+    ],
+    "sim_s": 11.912,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": null,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "execution_uncertain",
+      "detail": ""
+    },
+    "claimed_success": null,
+    "loop_failure": "unknown_outcome",
+    "turns": 6,
+    "model_calls": 6,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 6,
+      "tokens_used": 277,
+      "elapsed_s": 4.707
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 6,
+    "elapsed_inference_s": 3.982,
+    "usage": {
+      "prompt_tokens": 7045,
+      "completion_tokens": 89,
+      "prompt_cache_hit_tokens": 2304,
+      "prompt_cache_miss_tokens": 4741
+    },
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "clean",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [],
+    "sim_s": 26.694,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.574,
+      "through": 16.34,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "camera_query": 17.264,
+      "right_toggle_1": 17.598,
+      "drive_off": 17.598,
+      "safe_stop": 18.206,
+      "lift_tray": 21.32,
+      "placed": 25.108
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 22,
+    "model_calls": 23,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 22,
+      "tokens_used": 1199,
+      "elapsed_s": 21.009
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 23,
+    "elapsed_inference_s": 18.591,
+    "usage": {
+      "prompt_tokens": 41790,
+      "completion_tokens": 340,
+      "prompt_cache_hit_tokens": 8448,
+      "prompt_cache_miss_tokens": 33342
+    },
+    "delivered": true,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "parking",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "parking"
+    ],
+    "sim_s": 27.564,
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.384,
+      "loaded": 12.702,
+      "left_toggle_1": 14.004,
+      "through": 17.77,
+      "camera_seen": 18.6,
+      "signal": 18.6,
+      "camera_query": 18.694,
+      "right_toggle_1": 19.028,
+      "drive_off": 19.028,
+      "safe_stop": 19.636,
+      "lift_tray": 22.75,
+      "placed": 26.538
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 23,
+    "model_calls": 24,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 23,
+      "tokens_used": 1234,
+      "elapsed_s": 20.271
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 24,
+    "elapsed_inference_s": 18.195,
+    "usage": {
+      "prompt_tokens": 43973,
+      "completion_tokens": 348,
+      "prompt_cache_hit_tokens": 9216,
+      "prompt_cache_miss_tokens": 34757
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "start_miss",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "start_miss"
+    ],
+    "sim_s": 27.33,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 13.716,
+      "through": 17.482,
+      "camera_seen": 18.31,
+      "signal": 18.31,
+      "camera_query": 18.406,
+      "right_toggle_1": 18.84,
+      "drive_off": 18.84,
+      "safe_stop": 19.448,
+      "lift_tray": 22.548,
+      "placed": 26.304
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 27,
+    "model_calls": 28,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 27,
+      "tokens_used": 1364,
+      "elapsed_s": 25.117
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 28,
+    "elapsed_inference_s": 22.767,
+    "usage": {
+      "prompt_tokens": 55083,
+      "completion_tokens": 388,
+      "prompt_cache_hit_tokens": 10752,
+      "prompt_cache_miss_tokens": 44331
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "stop_miss",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "stop_miss"
+    ],
+    "sim_s": 26.776,
+    "events": {
+      "parked": 3.28,
+      "lift_cart": 5.954,
+      "loaded": 11.272,
+      "left_toggle_1": 12.574,
+      "through": 16.34,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "camera_query": 17.264,
+      "right_toggle_1": 18.54,
+      "drive_off": 18.54,
+      "safe_stop": 19.148,
+      "lift_tray": 22.27,
+      "placed": 25.75
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 25,
+    "model_calls": 26,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 25,
+      "tokens_used": 1267,
+      "elapsed_s": 24.155
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 26,
+    "elapsed_inference_s": 21.448,
+    "usage": {
+      "prompt_tokens": 49660,
+      "completion_tokens": 364,
+      "prompt_cache_hit_tokens": 9984,
+      "prompt_cache_miss_tokens": 39676
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "camera",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "camera",
+      "camera",
+      "camera",
+      "camera",
+      "camera"
+    ],
+    "sim_s": 26.922,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.574,
+      "through": 16.34,
+      "camera_seen": 17.17,
+      "camera_query": 17.684,
+      "right_toggle_1": 18.018,
+      "drive_off": 18.018,
+      "safe_stop": 18.626,
+      "lift_tray": 21.686,
+      "placed": 25.336
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 26,
+    "model_calls": 27,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 26,
+      "tokens_used": 1392,
+      "elapsed_s": 24.663
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 27,
+    "elapsed_inference_s": 22.357,
+    "usage": {
+      "prompt_tokens": 51802,
+      "completion_tokens": 408,
+      "prompt_cache_hit_tokens": 10368,
+      "prompt_cache_miss_tokens": 41434
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "jam",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "jam"
+    ],
+    "sim_s": 15.806,
+    "events": {
+      "parked": 3.28,
+      "lift_cart": 5.954,
+      "loaded": 11.272,
+      "left_toggle_1": 12.574
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": null,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "interrupted",
+      "detail": "interrupted: ValueError during inference or JSON validation"
+    },
+    "claimed_success": null,
+    "loop_failure": "interrupted",
+    "turns": 28,
+    "model_calls": 29,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 28,
+      "tokens_used": 1355,
+      "elapsed_s": 24.699
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 29,
+    "elapsed_inference_s": 23.106,
+    "usage": {
+      "prompt_tokens": 58128,
+      "completion_tokens": 370,
+      "prompt_cache_hit_tokens": 11136,
+      "prompt_cache_miss_tokens": 46992
+    },
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "compound",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "occluded",
+      "miss"
+    ],
+    "sim_s": 20.45,
+    "events": {
+      "giver": 2.65,
+      "both": 11.682,
+      "receiver": 12.224,
+      "placed": 18.766
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 17,
+    "model_calls": 18,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 17,
+      "tokens_used": 940,
+      "elapsed_s": 16.517
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 18,
+    "elapsed_inference_s": 14.892,
+    "usage": {
+      "prompt_tokens": 27715,
+      "completion_tokens": 291,
+      "prompt_cache_hit_tokens": 6912,
+      "prompt_cache_miss_tokens": 20803
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "compound",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "occluded",
+      "miss"
+    ],
+    "sim_s": 22.034,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 16.63,
+      "placed": 20.354
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 15,
+    "model_calls": 16,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 15,
+      "tokens_used": 813,
+      "elapsed_s": 15.423
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 16,
+    "elapsed_inference_s": 13.724,
+    "usage": {
+      "prompt_tokens": 23176,
+      "completion_tokens": 263,
+      "prompt_cache_hit_tokens": 6144,
+      "prompt_cache_miss_tokens": 17032
+    },
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "compound",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "parking",
+      "start_miss",
+      "camera",
+      "camera",
+      "camera",
+      "camera",
+      "stop_miss"
+    ],
+    "sim_s": 22.404,
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.284,
+      "loaded": 12.602,
+      "left_toggle_1": 14.946,
+      "through": 18.712,
+      "camera_seen": 19.54,
+      "camera_query": 20.056,
+      "right_toggle_1": 21.332,
+      "drive_off": 21.332
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": null,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "budget_turns",
+      "detail": ""
+    },
+    "claimed_success": null,
+    "loop_failure": "budget_turns",
+    "turns": 32,
+    "model_calls": 32,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 32,
+      "tokens_used": 1543,
+      "elapsed_s": 30.207
+    },
+    "refusals": 1,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 32,
+    "elapsed_inference_s": 28.104,
+    "usage": {
+      "prompt_tokens": 65393,
+      "completion_tokens": 413,
+      "prompt_cache_hit_tokens": 12288,
+      "prompt_cache_miss_tokens": 53105
+    },
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "stall_pair",
+    "seed": 0,
+    "provider": "deepseek",
+    "model": "deepseek-flash",
+    "faults": [
+      "start_miss",
+      "jam"
+    ],
+    "sim_s": 16.848,
+    "events": {
+      "parked": 3.28,
+      "lift_cart": 5.954,
+      "loaded": 11.272,
+      "left_toggle_1": 13.416
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": null,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "budget_turns",
+      "detail": ""
+    },
+    "claimed_success": null,
+    "loop_failure": "budget_turns",
+    "turns": 32,
+    "model_calls": 32,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 32,
+      "tokens_used": 1544,
+      "elapsed_s": 24.521
+    },
+    "refusals": 0,
+    "response_models": [
+      "deepseek-flash"
+    ],
+    "api_ok": 32,
+    "elapsed_inference_s": 22.772,
+    "usage": {
+      "prompt_tokens": 66802,
+      "completion_tokens": 403,
+      "prompt_cache_hit_tokens": 12288,
+      "prompt_cache_miss_tokens": 54514
+    },
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  }
+]

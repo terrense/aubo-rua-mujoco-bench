@@ -1,0 +1,63 @@
+{
+  "route": "conveyor",
+  "item": "018",
+  "condition": "start_miss",
+  "seed": 0,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "faults": [
+    "start_miss"
+  ],
+  "sim_s": 27.33,
+  "events": {
+    "parked": 3.18,
+    "lift_cart": 5.854,
+    "loaded": 11.172,
+    "left_toggle_1": 13.716,
+    "through": 17.482,
+    "camera_seen": 18.31,
+    "signal": 18.31,
+    "camera_query": 18.406,
+    "right_toggle_1": 18.84,
+    "drive_off": 18.84,
+    "safe_stop": 19.448,
+    "lift_tray": 22.548,
+    "placed": 26.304
+  },
+  "errors": [],
+  "physics_success": true,
+  "outcome": {
+    "success": true,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": null,
+    "detail": ""
+  },
+  "claimed_success": true,
+  "loop_failure": null,
+  "turns": 27,
+  "model_calls": 28,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 27,
+    "tokens_used": 1364,
+    "elapsed_s": 25.117
+  },
+  "refusals": 1,
+  "response_models": [
+    "deepseek-flash"
+  ],
+  "api_ok": 28,
+  "elapsed_inference_s": 22.767,
+  "usage": {
+    "prompt_tokens": 55083,
+    "completion_tokens": 388,
+    "prompt_cache_hit_tokens": 10752,
+    "prompt_cache_miss_tokens": 44331
+  },
+  "delivered": true,
+  "recovered": true,
+  "stopped_on_stall": false
+}

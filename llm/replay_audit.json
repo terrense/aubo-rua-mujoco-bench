@@ -1,0 +1,162 @@
+[
+  {
+    "case": "conveyor__camera",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__clean",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__compound",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__jam",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__parking",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__stall_pair",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__start_miss",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__stop_miss",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "direct__clean",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "direct__compound",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "direct__miss",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "direct__occluded",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "direct__uncertain",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "relay__clean",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "relay__compound",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "relay__miss",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "relay__occluded",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "relay__uncertain",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "conveyor__read_gap",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  },
+  {
+    "case": "direct__read_gap",
+    "public_history_matches": true,
+    "steps_match": true,
+    "positions_match": true,
+    "stop_matches": true,
+    "verdict_matches": true
+  }
+]

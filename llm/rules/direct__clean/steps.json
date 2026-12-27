@@ -1,0 +1,317 @@
+[
+  {
+    "capability": "i10h.observe",
+    "command_id": "cmd-4d54720cfa39",
+    "t0": 0.18,
+    "t1": 0.43,
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i10H",
+      "camera": "overhead",
+      "visible": true,
+      "estimated_xyz_m": [
+        -0.434,
+        -0.021,
+        0.723
+      ],
+      "estimated_yaw_deg": -2.7,
+      "grasp_xyz_m": [
+        -0.47088,
+        -0.01926,
+        0.723
+      ]
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.43418,
+        -0.02106,
+        0.72281
+      ],
+      "surface": "cart",
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {},
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.pick",
+    "command_id": "cmd-13d713f591eb",
+    "t0": 0.43,
+    "t1": 2.05,
+    "result": {
+      "status": "completed",
+      "skill": "pick",
+      "arm": "i10H",
+      "command_gap_mm": 26.4
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.43418,
+        -0.02106,
+        0.72281
+      ],
+      "surface": "cart",
+      "two_fingers": [
+        true,
+        false
+      ],
+      "events": {},
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.verify_grasp",
+    "command_id": "cmd-648f86b2840d",
+    "t0": 2.05,
+    "t1": 2.31,
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i10H",
+      "held": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.43418,
+        -0.02106,
+        0.72281
+      ],
+      "surface": "cart",
+      "two_fingers": [
+        true,
+        false
+      ],
+      "events": {},
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.present",
+    "command_id": "cmd-5db0cab76d87",
+    "t0": 2.31,
+    "t1": 5.594,
+    "result": {
+      "status": "completed",
+      "skill": "present",
+      "arm": "i10H"
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.00016,
+        3e-05,
+        0.8443
+      ],
+      "surface": "air",
+      "two_fingers": [
+        true,
+        false
+      ],
+      "events": {
+        "giver": 2.65
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.observe",
+    "command_id": "cmd-866ba8051338",
+    "t0": 5.594,
+    "t1": 5.844,
+    "result": {
+      "status": "completed",
+      "skill": "observe",
+      "arm": "i5H",
+      "camera": "overhead",
+      "visible": true,
+      "estimated_xyz_m": [
+        -0.0,
+        0.0,
+        0.844
+      ],
+      "estimated_yaw_deg": 0.0,
+      "grasp_xyz_m": [
+        0.03692,
+        -0.0,
+        0.844
+      ]
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.00017,
+        2e-05,
+        0.84428
+      ],
+      "surface": "air",
+      "two_fingers": [
+        true,
+        false
+      ],
+      "events": {
+        "giver": 2.65
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.pick",
+    "command_id": "cmd-c73a90ef0ad1",
+    "t0": 5.844,
+    "t1": 8.286,
+    "result": {
+      "status": "completed",
+      "skill": "pick",
+      "arm": "i5H",
+      "command_gap_mm": 10.9
+    },
+    "physical_effect_verified": null,
+    "evidence": {
+      "xyz_m": [
+        -0.0002,
+        0.0,
+        0.84408
+      ],
+      "surface": "air",
+      "two_fingers": [
+        true,
+        true
+      ],
+      "events": {
+        "giver": 2.65,
+        "both": 8.168
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.verify_grasp",
+    "command_id": "cmd-60ddfa5246db",
+    "t0": 8.286,
+    "t1": 8.546,
+    "result": {
+      "status": "completed",
+      "skill": "verify_grasp",
+      "arm": "i5H",
+      "held": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.0002,
+        0.0,
+        0.84408
+      ],
+      "surface": "air",
+      "two_fingers": [
+        true,
+        true
+      ],
+      "events": {
+        "giver": 2.65,
+        "both": 8.168
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i10h.release",
+    "command_id": "cmd-ea7b359d06ed",
+    "t0": 8.546,
+    "t1": 11.274,
+    "result": {
+      "status": "completed",
+      "skill": "release",
+      "arm": "i10H"
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        -0.00015,
+        0.0,
+        0.84381
+      ],
+      "surface": "air",
+      "two_fingers": [
+        false,
+        true
+      ],
+      "events": {
+        "giver": 2.65,
+        "both": 8.168,
+        "receiver": 8.71
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "i5h.deliver",
+    "command_id": "cmd-db7ac6afc648",
+    "t0": 11.274,
+    "t1": 16.056,
+    "result": {
+      "status": "completed",
+      "skill": "deliver",
+      "arm": "i5H"
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        0.38469,
+        9e-05,
+        0.72281
+      ],
+      "surface": "table_B",
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "giver": 2.65,
+        "both": 8.168,
+        "receiver": 8.71,
+        "placed": 14.996
+      },
+      "errors": []
+    }
+  },
+  {
+    "capability": "station.verify_delivery",
+    "command_id": "cmd-3995674db6da",
+    "t0": 16.056,
+    "t1": 16.676,
+    "result": {
+      "status": "completed",
+      "skill": "verify_delivery",
+      "arm": "system",
+      "success": true
+    },
+    "physical_effect_verified": true,
+    "evidence": {
+      "xyz_m": [
+        0.38469,
+        9e-05,
+        0.72281
+      ],
+      "surface": "table_B",
+      "two_fingers": [
+        false,
+        false
+      ],
+      "events": {
+        "giver": 2.65,
+        "both": 8.168,
+        "receiver": 8.71,
+        "placed": 14.996
+      },
+      "errors": []
+    }
+  }
+]

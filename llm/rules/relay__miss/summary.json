@@ -1,0 +1,43 @@
+{
+  "route": "relay",
+  "item": "018",
+  "condition": "miss",
+  "seed": 0,
+  "provider": "reference",
+  "model": "V2-scripted",
+  "faults": [
+    "miss"
+  ],
+  "sim_s": 21.604,
+  "events": {
+    "giver": 2.65,
+    "on_A": 6.298,
+    "receiver": 16.2,
+    "placed": 19.924
+  },
+  "errors": [],
+  "physics_success": true,
+  "outcome": {
+    "success": true,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": null,
+    "detail": ""
+  },
+  "claimed_success": true,
+  "loop_failure": null,
+  "turns": 13,
+  "model_calls": 0,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 13,
+    "tokens_used": 0,
+    "elapsed_s": 2.067
+  },
+  "refusals": 0,
+  "delivered": true,
+  "recovered": true,
+  "stopped_on_stall": false
+}

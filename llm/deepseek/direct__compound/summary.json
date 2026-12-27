@@ -1,0 +1,55 @@
+{
+  "route": "direct",
+  "item": "018",
+  "condition": "compound",
+  "seed": 0,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "faults": [
+    "occluded",
+    "miss"
+  ],
+  "sim_s": 20.45,
+  "events": {
+    "giver": 2.65,
+    "both": 11.682,
+    "receiver": 12.224,
+    "placed": 18.766
+  },
+  "errors": [],
+  "physics_success": true,
+  "outcome": {
+    "success": true,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": null,
+    "detail": ""
+  },
+  "claimed_success": true,
+  "loop_failure": null,
+  "turns": 17,
+  "model_calls": 18,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 17,
+    "tokens_used": 940,
+    "elapsed_s": 16.517
+  },
+  "refusals": 0,
+  "response_models": [
+    "deepseek-flash"
+  ],
+  "api_ok": 18,
+  "elapsed_inference_s": 14.892,
+  "usage": {
+    "prompt_tokens": 27715,
+    "completion_tokens": 291,
+    "prompt_cache_hit_tokens": 6912,
+    "prompt_cache_miss_tokens": 20803
+  },
+  "delivered": true,
+  "recovered": true,
+  "stopped_on_stall": false
+}

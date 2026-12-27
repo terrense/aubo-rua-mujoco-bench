@@ -1,0 +1,52 @@
+{
+  "route": "relay",
+  "item": "018",
+  "condition": "clean",
+  "seed": 0,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "faults": [],
+  "sim_s": 17.92,
+  "events": {
+    "giver": 2.65,
+    "on_A": 6.298,
+    "receiver": 12.516,
+    "placed": 16.24
+  },
+  "errors": [],
+  "physics_success": true,
+  "outcome": {
+    "success": true,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": null,
+    "detail": ""
+  },
+  "claimed_success": true,
+  "loop_failure": null,
+  "turns": 9,
+  "model_calls": 10,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 9,
+    "tokens_used": 559,
+    "elapsed_s": 8.735
+  },
+  "refusals": 0,
+  "response_models": [
+    "deepseek-flash"
+  ],
+  "api_ok": 10,
+  "elapsed_inference_s": 7.564,
+  "usage": {
+    "prompt_tokens": 12860,
+    "completion_tokens": 170,
+    "prompt_cache_hit_tokens": 3456,
+    "prompt_cache_miss_tokens": 9404
+  },
+  "delivered": true,
+  "recovered": false,
+  "stopped_on_stall": false
+}

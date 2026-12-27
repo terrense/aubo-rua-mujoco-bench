@@ -1,0 +1,41 @@
+{
+  "route": "direct",
+  "item": "018",
+  "condition": "compound",
+  "seed": 2,
+  "provider": "stdio",
+  "model": "interactive",
+  "faults": [
+    "occluded",
+    "miss"
+  ],
+  "sim_s": 20.378,
+  "events": {
+    "giver": 2.65,
+    "both": 11.87,
+    "receiver": 12.412,
+    "placed": 18.694
+  },
+  "errors": [],
+  "physics_success": true,
+  "outcome": {
+    "success": true,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": null,
+    "detail": ""
+  },
+  "claimed_success": true,
+  "loop_failure": null,
+  "turns": 16,
+  "model_calls": 17,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 16,
+    "tokens_used": 804,
+    "elapsed_s": 69.229
+  },
+  "refusals": 0
+}

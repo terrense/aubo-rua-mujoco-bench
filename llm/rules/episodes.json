@@ -1,0 +1,907 @@
+[
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "clean",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [],
+    "sim_s": 16.676,
+    "events": {
+      "giver": 2.65,
+      "both": 8.168,
+      "receiver": 8.71,
+      "placed": 14.996
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 10,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 10,
+      "tokens_used": 0,
+      "elapsed_s": 1.346
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "miss",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "miss"
+    ],
+    "sim_s": 19.76,
+    "events": {
+      "giver": 2.65,
+      "both": 11.252,
+      "receiver": 11.794,
+      "placed": 18.076
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 14,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 14,
+      "tokens_used": 0,
+      "elapsed_s": 1.575
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "occluded",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "occluded"
+    ],
+    "sim_s": 17.106,
+    "events": {
+      "giver": 2.65,
+      "both": 8.598,
+      "receiver": 9.14,
+      "placed": 15.426
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 12,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 12,
+      "tokens_used": 0,
+      "elapsed_s": 1.394
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "uncertain",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "uncertain"
+    ],
+    "sim_s": 8.286,
+    "events": {
+      "giver": 2.65,
+      "both": 8.168
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": null,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "execution_uncertain",
+      "detail": ""
+    },
+    "claimed_success": null,
+    "loop_failure": "unknown_outcome",
+    "turns": 6,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 6,
+      "tokens_used": 0,
+      "elapsed_s": 0.621
+    },
+    "refusals": 0,
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "clean",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [],
+    "sim_s": 17.92,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 12.516,
+      "placed": 16.24
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 9,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 9,
+      "tokens_used": 0,
+      "elapsed_s": 1.648
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "miss",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "miss"
+    ],
+    "sim_s": 21.604,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 16.2,
+      "placed": 19.924
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 13,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 13,
+      "tokens_used": 0,
+      "elapsed_s": 2.067
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "occluded",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "occluded"
+    ],
+    "sim_s": 18.35,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 12.946,
+      "placed": 16.67
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 11,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 11,
+      "tokens_used": 0,
+      "elapsed_s": 1.56
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "uncertain",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "uncertain"
+    ],
+    "sim_s": 11.912,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": null,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "execution_uncertain",
+      "detail": ""
+    },
+    "claimed_success": null,
+    "loop_failure": "unknown_outcome",
+    "turns": 6,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 6,
+      "tokens_used": 0,
+      "elapsed_s": 1.047
+    },
+    "refusals": 0,
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "clean",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [],
+    "sim_s": 25.938,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "through": 16.24,
+      "camera_seen": 17.07,
+      "signal": 17.07,
+      "right_toggle_1": 17.316,
+      "drive_off": 17.316,
+      "safe_stop": 17.924,
+      "lift_tray": 21.066,
+      "placed": 24.912
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 17,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 17,
+      "tokens_used": 0,
+      "elapsed_s": 3.497
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "parking",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "parking"
+    ],
+    "sim_s": 27.368,
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.284,
+      "loaded": 12.602,
+      "left_toggle_1": 13.904,
+      "through": 17.67,
+      "camera_seen": 18.5,
+      "signal": 18.5,
+      "right_toggle_1": 18.746,
+      "drive_off": 18.746,
+      "safe_stop": 19.354,
+      "lift_tray": 22.496,
+      "placed": 26.342
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 19,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 19,
+      "tokens_used": 0,
+      "elapsed_s": 3.927
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "start_miss",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "start_miss"
+    ],
+    "sim_s": 26.78,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 13.316,
+      "through": 17.082,
+      "camera_seen": 17.91,
+      "signal": 17.91,
+      "right_toggle_1": 18.158,
+      "drive_off": 18.158,
+      "safe_stop": 18.766,
+      "lift_tray": 21.908,
+      "placed": 25.754
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 19,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 19,
+      "tokens_used": 0,
+      "elapsed_s": 3.897
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "stop_miss",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "stop_miss"
+    ],
+    "sim_s": 26.402,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "through": 16.24,
+      "camera_seen": 17.07,
+      "signal": 17.07,
+      "right_toggle_1": 18.158,
+      "drive_off": 18.158,
+      "safe_stop": 18.766,
+      "lift_tray": 21.804,
+      "placed": 25.376
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 19,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 19,
+      "tokens_used": 0,
+      "elapsed_s": 3.755
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "camera",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "camera"
+    ],
+    "sim_s": 26.208,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "through": 16.24,
+      "camera_seen": 17.07,
+      "camera_query": 17.584,
+      "right_toggle_1": 17.818,
+      "drive_off": 17.818,
+      "safe_stop": 18.426,
+      "lift_tray": 21.498,
+      "placed": 25.182
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 18,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 18,
+      "tokens_used": 0,
+      "elapsed_s": 3.447
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "jam",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "jam"
+    ],
+    "sim_s": 14.884,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "right_toggle_1": 14.276,
+      "drive_off": 14.276
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": false,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "not_verified",
+      "detail": ""
+    },
+    "claimed_success": false,
+    "loop_failure": null,
+    "turns": 12,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 12,
+      "tokens_used": 0,
+      "elapsed_s": 2.035
+    },
+    "refusals": 0,
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": true
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "compound",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "occluded",
+      "miss"
+    ],
+    "sim_s": 20.19,
+    "events": {
+      "giver": 2.65,
+      "both": 11.682,
+      "receiver": 12.224,
+      "placed": 18.506
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 16,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 16,
+      "tokens_used": 0,
+      "elapsed_s": 1.966
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "relay",
+    "item": "018",
+    "condition": "compound",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "occluded",
+      "miss"
+    ],
+    "sim_s": 22.034,
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.298,
+      "receiver": 16.63,
+      "placed": 20.354
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 15,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 15,
+      "tokens_used": 0,
+      "elapsed_s": 2.301
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "compound",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "parking",
+      "start_miss",
+      "camera",
+      "stop_miss"
+    ],
+    "sim_s": 28.994,
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.284,
+      "loaded": 12.602,
+      "left_toggle_1": 14.746,
+      "through": 18.512,
+      "camera_seen": 19.34,
+      "camera_query": 19.856,
+      "right_toggle_1": 20.932,
+      "drive_off": 20.932,
+      "safe_stop": 21.54,
+      "lift_tray": 24.558,
+      "placed": 27.968
+    },
+    "errors": [],
+    "physics_success": true,
+    "outcome": {
+      "success": true,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": null,
+      "detail": ""
+    },
+    "claimed_success": true,
+    "loop_failure": null,
+    "turns": 24,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 24,
+      "tokens_used": 0,
+      "elapsed_s": 2.959
+    },
+    "refusals": 0,
+    "delivered": true,
+    "recovered": true,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "stall_pair",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "start_miss",
+      "jam"
+    ],
+    "sim_s": 15.726,
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 13.316,
+      "right_toggle_1": 15.118,
+      "drive_off": 15.118
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": false,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "not_verified",
+      "detail": ""
+    },
+    "claimed_success": false,
+    "loop_failure": null,
+    "turns": 14,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 14,
+      "tokens_used": 0,
+      "elapsed_s": 1.675
+    },
+    "refusals": 0,
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": true
+  },
+  {
+    "route": "direct",
+    "item": "018",
+    "condition": "read_gap",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "occluded",
+      "read_gap"
+    ],
+    "sim_s": 9.068,
+    "events": {
+      "giver": 2.65
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": false,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "not_verified",
+      "detail": ""
+    },
+    "claimed_success": false,
+    "loop_failure": null,
+    "turns": 9,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 9,
+      "tokens_used": 0,
+      "elapsed_s": 0.852
+    },
+    "refusals": 0,
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  },
+  {
+    "route": "conveyor",
+    "item": "018",
+    "condition": "read_gap",
+    "seed": 0,
+    "provider": "reference",
+    "model": "V2-scripted",
+    "faults": [
+      "parking",
+      "read_gap"
+    ],
+    "sim_s": 12.602,
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.284
+    },
+    "errors": [],
+    "physics_success": false,
+    "outcome": {
+      "success": false,
+      "accepted": true,
+      "retryable": false,
+      "failure_category": "not_verified",
+      "detail": ""
+    },
+    "claimed_success": false,
+    "loop_failure": null,
+    "turns": 9,
+    "model_calls": 0,
+    "budgets": {
+      "max_turns": 32,
+      "max_tokens_chars": 32000,
+      "max_wall_s": 1800,
+      "turns_used": 9,
+      "tokens_used": 0,
+      "elapsed_s": 1.239
+    },
+    "refusals": 0,
+    "delivered": false,
+    "recovered": false,
+    "stopped_on_stall": false
+  }
+]

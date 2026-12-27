@@ -1,0 +1,64 @@
+[
+  {
+    "skill": "observe",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "relay",
+      "retry": 0,
+      "camera": "overhead"
+    },
+    "reason": "定位小车料筐内的指定物体。"
+  },
+  {
+    "skill": "pick",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "relay",
+      "retry": 0
+    },
+    "reason": "按本次观测生成的抓姿抓取。"
+  },
+  {
+    "skill": "verify_grasp",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "relay",
+      "retry": 0
+    },
+    "reason": "抓取指令执行完成，核验是否持稳物体。"
+  },
+  {
+    "skill": "stage",
+    "arm": "i10H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "relay",
+      "retry": 0
+    },
+    "reason": "确认持物，提起后转正，在桌面 A 放稳、松手并撤离。"
+  },
+  {
+    "skill": "observe",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "relay",
+      "retry": 0,
+      "camera": "overhead"
+    },
+    "reason": "重新定位桌面 A 上的物体。"
+  },
+  {
+    "skill": "pick",
+    "arm": "i5H",
+    "args": {
+      "object_id": "018_microphone",
+      "route": "relay",
+      "retry": 0
+    },
+    "reason": "按本次观测生成的抓姿抓取。"
+  }
+]

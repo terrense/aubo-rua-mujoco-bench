@@ -1,0 +1,54 @@
+{
+  "route": "conveyor",
+  "item": "018",
+  "condition": "jam",
+  "seed": 0,
+  "provider": "deepseek",
+  "model": "deepseek-flash",
+  "faults": [
+    "jam"
+  ],
+  "sim_s": 15.806,
+  "events": {
+    "parked": 3.28,
+    "lift_cart": 5.954,
+    "loaded": 11.272,
+    "left_toggle_1": 12.574
+  },
+  "errors": [],
+  "physics_success": false,
+  "outcome": {
+    "success": null,
+    "accepted": true,
+    "retryable": false,
+    "failure_category": "interrupted",
+    "detail": "interrupted: ValueError during inference or JSON validation"
+  },
+  "claimed_success": null,
+  "loop_failure": "interrupted",
+  "turns": 28,
+  "model_calls": 29,
+  "budgets": {
+    "max_turns": 32,
+    "max_tokens_chars": 32000,
+    "max_wall_s": 1800,
+    "turns_used": 28,
+    "tokens_used": 1355,
+    "elapsed_s": 24.699
+  },
+  "refusals": 0,
+  "response_models": [
+    "deepseek-flash"
+  ],
+  "api_ok": 29,
+  "elapsed_inference_s": 23.106,
+  "usage": {
+    "prompt_tokens": 58128,
+    "completion_tokens": 370,
+    "prompt_cache_hit_tokens": 11136,
+    "prompt_cache_miss_tokens": 46992
+  },
+  "delivered": false,
+  "recovered": false,
+  "stopped_on_stall": false
+}
