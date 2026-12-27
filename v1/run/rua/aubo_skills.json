@@ -1,0 +1,180 @@
+{
+  "version": "1.0.0",
+  "description": "MuJoCo 双臂仿真技能，仅供离线决策训练和验证。",
+  "actions": {
+    "aubo.observe": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "观测物体并计算本次抓点"
+    },
+    "aubo.pick": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "按上一次定位闭合夹爪"
+    },
+    "aubo.verify_grasp": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "核验双指持续接触"
+    },
+    "aubo.present": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "递至空中交接位置并保持"
+    },
+    "aubo.stage": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "放在桌面 A 并撤离"
+    },
+    "aubo.retreat": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "空抓后张爪并撤离"
+    },
+    "aubo.release": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "确认接收臂夹稳后释放并撤离"
+    },
+    "aubo.deliver": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "送到桌面 B 并放开"
+    },
+    "aubo.verify_delivery": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "核验交接顺序和最终放置"
+    },
+    "aubo.finish": {
+      "required": [
+        "arm",
+        "object_id",
+        "route",
+        "retry",
+        "outcome",
+        "success"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system",
+        "object_id": "string",
+        "route": "direct | relay",
+        "retry": "integer",
+        "outcome": "success | failure | unknown",
+        "success": "boolean | null"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "停止回合并报告结果"
+    }
+  }
+}

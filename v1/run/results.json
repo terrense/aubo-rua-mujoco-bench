@@ -1,0 +1,1102 @@
+[
+  {
+    "id": "018_microphone__direct__clean",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.762,
+    "recovered": false,
+    "log": "logs/018_microphone__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "both": 8.254,
+      "receiver": 8.796,
+      "placed": 15.082
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38477,
+      9e-05,
+      0.72281
+    ]
+  },
+  {
+    "id": "018_microphone__direct__fault",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.846,
+    "recovered": true,
+    "log": "logs/018_microphone__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "both": 11.338,
+      "receiver": 11.88,
+      "placed": 18.162
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38455,
+      0.0001,
+      0.72281
+    ]
+  },
+  {
+    "id": "018_microphone__relay__clean",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 18.006,
+    "recovered": false,
+    "log": "logs/018_microphone__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.384,
+      "receiver": 12.602,
+      "placed": 16.326
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38467,
+      8e-05,
+      0.72281
+    ]
+  },
+  {
+    "id": "018_microphone__relay__fault",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.69,
+    "recovered": true,
+    "log": "logs/018_microphone__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.384,
+      "receiver": 16.286,
+      "placed": 20.01
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38467,
+      8e-05,
+      0.72281
+    ]
+  },
+  {
+    "id": "001_bottle__direct__clean",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.488,
+    "recovered": false,
+    "log": "logs/001_bottle__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.64,
+      "both": 8.06,
+      "receiver": 8.66,
+      "placed": 14.898
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38471,
+      6e-05,
+      0.73766
+    ]
+  },
+  {
+    "id": "001_bottle__direct__fault",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.564,
+    "recovered": true,
+    "log": "logs/001_bottle__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.64,
+      "both": 11.136,
+      "receiver": 11.736,
+      "placed": 17.974
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38415,
+      3e-05,
+      0.73766
+    ]
+  },
+  {
+    "id": "001_bottle__relay__clean",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 17.66,
+    "recovered": false,
+    "log": "logs/001_bottle__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.64,
+      "on_A": 6.346,
+      "receiver": 12.368,
+      "placed": 16.07
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38468,
+      2e-05,
+      0.73766
+    ]
+  },
+  {
+    "id": "001_bottle__relay__fault",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.286,
+    "recovered": true,
+    "log": "logs/001_bottle__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.64,
+      "on_A": 6.346,
+      "receiver": 15.994,
+      "placed": 19.696
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38468,
+      2e-05,
+      0.73766
+    ]
+  },
+  {
+    "id": "032_screwdriver__direct__clean",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.832,
+    "recovered": false,
+    "log": "logs/032_screwdriver__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.658,
+      "both": 8.266,
+      "receiver": 8.798,
+      "placed": 15.114
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38451,
+      8e-05,
+      0.71525
+    ]
+  },
+  {
+    "id": "032_screwdriver__direct__fault",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.95,
+    "recovered": true,
+    "log": "logs/032_screwdriver__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.658,
+      "both": 11.384,
+      "receiver": 11.916,
+      "placed": 18.232
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38428,
+      6e-05,
+      0.71525
+    ]
+  },
+  {
+    "id": "032_screwdriver__relay__clean",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 18.11,
+    "recovered": false,
+    "log": "logs/032_screwdriver__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.658,
+      "on_A": 6.418,
+      "receiver": 12.646,
+      "placed": 16.398
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38452,
+      5e-05,
+      0.71525
+    ]
+  },
+  {
+    "id": "032_screwdriver__relay__fault",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.828,
+    "recovered": true,
+    "log": "logs/032_screwdriver__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.658,
+      "on_A": 6.418,
+      "receiver": 16.364,
+      "placed": 20.116
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38452,
+      5e-05,
+      0.71525
+    ]
+  },
+  {
+    "id": "058_markpen__direct__clean",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.882,
+    "recovered": false,
+    "log": "logs/058_markpen__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "both": 8.272,
+      "receiver": 8.806,
+      "placed": 15.146
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38446,
+      0.00022,
+      0.71025
+    ]
+  },
+  {
+    "id": "058_markpen__direct__fault",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 20.024,
+    "recovered": true,
+    "log": "logs/058_markpen__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "both": 11.414,
+      "receiver": 11.948,
+      "placed": 18.288
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38423,
+      0.00019,
+      0.71025
+    ]
+  },
+  {
+    "id": "058_markpen__relay__clean",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 18.18,
+    "recovered": false,
+    "log": "logs/058_markpen__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "on_A": 6.436,
+      "receiver": 12.68,
+      "placed": 16.452
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.3845,
+      9e-05,
+      0.71025
+    ]
+  },
+  {
+    "id": "058_markpen__relay__fault",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.92,
+    "recovered": true,
+    "log": "logs/058_markpen__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "on_A": 6.436,
+      "receiver": 16.42,
+      "placed": 20.192
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.3845,
+      9e-05,
+      0.71025
+    ]
+  },
+  {
+    "id": "079_remotecontrol__direct__clean",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.88,
+    "recovered": false,
+    "log": "logs/079_remotecontrol__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "both": 8.256,
+      "receiver": 8.814,
+      "placed": 15.156
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38456,
+      6e-05,
+      0.71042
+    ]
+  },
+  {
+    "id": "079_remotecontrol__direct__fault",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 20.024,
+    "recovered": true,
+    "log": "logs/079_remotecontrol__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "both": 11.4,
+      "receiver": 11.958,
+      "placed": 18.302
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38431,
+      5e-05,
+      0.71042
+    ]
+  },
+  {
+    "id": "079_remotecontrol__relay__clean",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 18.18,
+    "recovered": false,
+    "log": "logs/079_remotecontrol__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "on_A": 6.446,
+      "receiver": 12.68,
+      "placed": 16.464
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38456,
+      -2e-05,
+      0.71042
+    ]
+  },
+  {
+    "id": "079_remotecontrol__relay__fault",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.92,
+    "recovered": true,
+    "log": "logs/079_remotecontrol__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.66,
+      "on_A": 6.446,
+      "receiver": 16.42,
+      "placed": 20.204
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38456,
+      -2e-05,
+      0.71042
+    ]
+  },
+  {
+    "id": "083_brush__direct__clean",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.398,
+    "recovered": false,
+    "log": "logs/083_brush__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.636,
+      "both": 7.97,
+      "receiver": 8.558,
+      "placed": 14.834
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38468,
+      5e-05,
+      0.74111
+    ]
+  },
+  {
+    "id": "083_brush__direct__fault",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.484,
+    "recovered": true,
+    "log": "logs/083_brush__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.636,
+      "both": 11.052,
+      "receiver": 11.64,
+      "placed": 17.922
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38532,
+      -1e-05,
+      0.74111
+    ]
+  },
+  {
+    "id": "083_brush__relay__clean",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 17.544,
+    "recovered": false,
+    "log": "logs/083_brush__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.636,
+      "on_A": 6.308,
+      "receiver": 12.276,
+      "placed": 15.982
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38467,
+      1e-05,
+      0.74111
+    ]
+  },
+  {
+    "id": "083_brush__relay__fault",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.164,
+    "recovered": true,
+    "log": "logs/083_brush__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.636,
+      "on_A": 6.308,
+      "receiver": 15.896,
+      "placed": 19.602
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38467,
+      1e-05,
+      0.74111
+    ]
+  },
+  {
+    "id": "095_glue__direct__clean",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.596,
+    "recovered": false,
+    "log": "logs/095_glue__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "both": 8.158,
+      "receiver": 8.73,
+      "placed": 14.97
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38474,
+      6e-05,
+      0.7331
+    ]
+  },
+  {
+    "id": "095_glue__direct__fault",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.668,
+    "recovered": true,
+    "log": "logs/095_glue__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "both": 11.23,
+      "receiver": 11.802,
+      "placed": 18.042
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38434,
+      6e-05,
+      0.7331
+    ]
+  },
+  {
+    "id": "095_glue__relay__clean",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 17.8,
+    "recovered": false,
+    "log": "logs/095_glue__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "on_A": 6.356,
+      "receiver": 12.472,
+      "placed": 16.176
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38472,
+      3e-05,
+      0.7331
+    ]
+  },
+  {
+    "id": "095_glue__relay__fault",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.444,
+    "recovered": true,
+    "log": "logs/095_glue__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "on_A": 6.356,
+      "receiver": 16.116,
+      "placed": 19.82
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38472,
+      3e-05,
+      0.7331
+    ]
+  },
+  {
+    "id": "038_milk-box__direct__clean",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.672,
+    "recovered": false,
+    "log": "logs/038_milk-box__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "both": 8.222,
+      "receiver": 8.806,
+      "placed": 15.052
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38481,
+      6e-05,
+      0.73265
+    ]
+  },
+  {
+    "id": "038_milk-box__direct__fault",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.74,
+    "recovered": true,
+    "log": "logs/038_milk-box__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "both": 11.29,
+      "receiver": 11.874,
+      "placed": 18.12
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38457,
+      6e-05,
+      0.73265
+    ]
+  },
+  {
+    "id": "038_milk-box__relay__clean",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 17.874,
+    "recovered": false,
+    "log": "logs/038_milk-box__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "on_A": 6.36,
+      "receiver": 12.544,
+      "placed": 16.254
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38471,
+      5e-05,
+      0.73265
+    ]
+  },
+  {
+    "id": "038_milk-box__relay__fault",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.514,
+    "recovered": true,
+    "log": "logs/038_milk-box__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "on_A": 6.36,
+      "receiver": 16.184,
+      "placed": 19.894
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38471,
+      5e-05,
+      0.73265
+    ]
+  },
+  {
+    "id": "109_hydrating-oil__direct__clean",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.734,
+    "recovered": false,
+    "log": "logs/109_hydrating-oil__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "both": 8.242,
+      "receiver": 8.794,
+      "placed": 15.066
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38475,
+      8e-05,
+      0.72508
+    ]
+  },
+  {
+    "id": "109_hydrating-oil__direct__fault",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.804,
+    "recovered": true,
+    "log": "logs/109_hydrating-oil__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "both": 11.312,
+      "receiver": 11.864,
+      "placed": 18.14
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38458,
+      7e-05,
+      0.72508
+    ]
+  },
+  {
+    "id": "109_hydrating-oil__relay__clean",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 17.97,
+    "recovered": false,
+    "log": "logs/109_hydrating-oil__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.382,
+      "receiver": 12.582,
+      "placed": 16.304
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.3847,
+      5e-05,
+      0.72508
+    ]
+  },
+  {
+    "id": "109_hydrating-oil__relay__fault",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.646,
+    "recovered": true,
+    "log": "logs/109_hydrating-oil__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.382,
+      "receiver": 16.258,
+      "placed": 19.98
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.3847,
+      5e-05,
+      0.72508
+    ]
+  },
+  {
+    "id": "118_tooth-paste__direct__clean",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.85,
+    "recovered": false,
+    "log": "logs/118_tooth-paste__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.656,
+      "both": 8.274,
+      "receiver": 8.824,
+      "placed": 15.148
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.3846,
+      0.0001,
+      0.71579
+    ]
+  },
+  {
+    "id": "118_tooth-paste__direct__fault",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.964,
+    "recovered": true,
+    "log": "logs/118_tooth-paste__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.656,
+      "both": 11.388,
+      "receiver": 11.938,
+      "placed": 18.262
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38435,
+      9e-05,
+      0.71579
+    ]
+  },
+  {
+    "id": "118_tooth-paste__relay__clean",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 18.126,
+    "recovered": false,
+    "log": "logs/118_tooth-paste__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.656,
+      "on_A": 6.412,
+      "receiver": 12.668,
+      "placed": 16.426
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38458,
+      5e-05,
+      0.71579
+    ]
+  },
+  {
+    "id": "118_tooth-paste__relay__fault",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.838,
+    "recovered": true,
+    "log": "logs/118_tooth-paste__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.656,
+      "on_A": 6.412,
+      "receiver": 16.38,
+      "placed": 20.138
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38458,
+      5e-05,
+      0.71579
+    ]
+  },
+  {
+    "id": "065_soy-sauce__direct__clean",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "direct",
+    "condition": "clean",
+    "success": true,
+    "steps": 11,
+    "sim_s": 16.524,
+    "recovered": false,
+    "log": "logs/065_soy-sauce__direct__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "both": 8.09,
+      "receiver": 8.668,
+      "placed": 14.906
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38468,
+      5e-05,
+      0.73374
+    ]
+  },
+  {
+    "id": "065_soy-sauce__direct__fault",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "direct",
+    "condition": "fault",
+    "success": true,
+    "steps": 15,
+    "sim_s": 19.602,
+    "recovered": true,
+    "log": "logs/065_soy-sauce__direct__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "both": 11.168,
+      "receiver": 11.746,
+      "placed": 17.984
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38416,
+      2e-05,
+      0.73374
+    ]
+  },
+  {
+    "id": "065_soy-sauce__relay__clean",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "relay",
+    "condition": "clean",
+    "success": true,
+    "steps": 10,
+    "sim_s": 17.724,
+    "recovered": false,
+    "log": "logs/065_soy-sauce__relay__clean.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "on_A": 6.356,
+      "receiver": 12.404,
+      "placed": 16.106
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38466,
+      3e-05,
+      0.73374
+    ]
+  },
+  {
+    "id": "065_soy-sauce__relay__fault",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "relay",
+    "condition": "fault",
+    "success": true,
+    "steps": 14,
+    "sim_s": 21.37,
+    "recovered": true,
+    "log": "logs/065_soy-sauce__relay__fault.jsonl",
+    "reason": "交接路径和最终交付均通过核验。",
+    "events": {
+      "giver": 2.642,
+      "on_A": 6.356,
+      "receiver": 16.05,
+      "placed": 19.752
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.38466,
+      3e-05,
+      0.73374
+    ]
+  }
+]

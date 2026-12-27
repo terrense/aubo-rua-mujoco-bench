@@ -1,0 +1,49 @@
+[
+  {
+    "id": "018_microphone__direct__persistent",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "direct",
+    "condition": "persistent",
+    "success": false,
+    "steps": 12,
+    "sim_s": 11.648,
+    "recovered": false,
+    "log": "logs/018_microphone__direct__persistent.jsonl",
+    "reason": "重试后仍未抓稳，停止本回合。",
+    "events": {
+      "giver": 2.65
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.00018,
+      1e-05,
+      0.84378
+    ],
+    "expected_stop": true
+  },
+  {
+    "id": "018_microphone__relay__persistent",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "relay",
+    "condition": "persistent",
+    "success": false,
+    "steps": 12,
+    "sim_s": 15.776,
+    "recovered": false,
+    "log": "logs/018_microphone__relay__persistent.jsonl",
+    "reason": "重试后仍未抓稳，停止本回合。",
+    "events": {
+      "giver": 2.65,
+      "on_A": 6.384
+    },
+    "errors": [],
+    "final_xyz_m": [
+      1e-05,
+      6e-05,
+      0.72281
+    ],
+    "expected_stop": true
+  }
+]

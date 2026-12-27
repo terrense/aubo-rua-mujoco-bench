@@ -1,0 +1,7 @@
+mujoco==3.3.7
+numpy==2.3.5
+Pillow==12.0.0
+imageio-ffmpeg==0.6.0
+# Optional, only needed to rebuild meshes from raw/selected/
+trimesh==4.7.4
+scipy>=1.13

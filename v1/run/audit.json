@@ -1,0 +1,1203 @@
+{
+  "passed": true,
+  "episodes": 44,
+  "objects": 11,
+  "clean_fault_pairs": 22,
+  "verified_recoveries": 22,
+  "replayed_decisions": 550,
+  "sampled_frames": 83594,
+  "sample_hz": 100,
+  "mean_final_xy_mm": 0.428203,
+  "max_final_xy_mm": 0.846291,
+  "scope": "100 Hz archived two-finger flags, support and kinematics. No simulator rerun or contact-force inference.",
+  "records": [
+    {
+      "id": "018_microphone__direct__clean",
+      "samples": 1676,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 8.25,
+        "receiver": 8.79,
+        "placed": 15.08
+      },
+      "longest_hold_s": {
+        "giver": 5.62,
+        "both": 0.52,
+        "receiver": 5.37,
+        "placed": 2.18
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.250745,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.022
+      ]
+    },
+    {
+      "id": "018_microphone__direct__fault",
+      "samples": 1984,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 11.33,
+        "receiver": 11.88,
+        "placed": 18.16
+      },
+      "longest_hold_s": {
+        "giver": 8.7,
+        "both": 0.53,
+        "receiver": 5.36,
+        "placed": 2.18
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.462831,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.022,
+        -0.007
+      ]
+    },
+    {
+      "id": "018_microphone__relay__clean",
+      "samples": 1800,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.38,
+        "receiver": 12.6,
+        "placed": 16.32
+      },
+      "longest_hold_s": {
+        "giver": 3.08,
+        "on_A": 5.66,
+        "receiver": 2.8,
+        "placed": 2.18
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.341706,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.06
+      ]
+    },
+    {
+      "id": "018_microphone__relay__fault",
+      "samples": 2169,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.38,
+        "receiver": 16.28,
+        "placed": 20.01
+      },
+      "longest_hold_s": {
+        "giver": 3.08,
+        "on_A": 9.34,
+        "receiver": 2.8,
+        "placed": 2.18
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.341707,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.06,
+        -0.06
+      ]
+    },
+    {
+      "id": "001_bottle__direct__clean",
+      "samples": 1648,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 8.06,
+        "receiver": 8.66,
+        "placed": 14.88
+      },
+      "longest_hold_s": {
+        "giver": 5.44,
+        "both": 0.58,
+        "receiver": 5.27,
+        "placed": 2.1
+      },
+      "max_event_residual_ms": 18.0,
+      "final_xy_mm": 0.290511,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.082
+      ]
+    },
+    {
+      "id": "001_bottle__direct__fault",
+      "samples": 1956,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 11.13,
+        "receiver": 11.73,
+        "placed": 17.97
+      },
+      "longest_hold_s": {
+        "giver": 8.51,
+        "both": 0.58,
+        "receiver": 5.28,
+        "placed": 2.09
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.846291,
+      "last_half_s_max_speed_mm_s": 0.0023,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.082,
+        -0.037
+      ]
+    },
+    {
+      "id": "001_bottle__relay__clean",
+      "samples": 1766,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.34,
+        "receiver": 12.36,
+        "placed": 16.06
+      },
+      "longest_hold_s": {
+        "giver": 3.01,
+        "on_A": 5.44,
+        "receiver": 2.74,
+        "placed": 2.1
+      },
+      "max_event_residual_ms": 10.0,
+      "final_xy_mm": 0.324974,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.117
+      ]
+    },
+    {
+      "id": "001_bottle__relay__fault",
+      "samples": 2128,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.34,
+        "receiver": 15.99,
+        "placed": 19.69
+      },
+      "longest_hold_s": {
+        "giver": 3.01,
+        "on_A": 9.07,
+        "receiver": 2.74,
+        "placed": 2.09
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.324974,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.117,
+        -0.117
+      ]
+    },
+    {
+      "id": "032_screwdriver__direct__clean",
+      "samples": 1683,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 8.26,
+        "receiver": 8.79,
+        "placed": 15.11
+      },
+      "longest_hold_s": {
+        "giver": 5.63,
+        "both": 0.51,
+        "receiver": 5.41,
+        "placed": 2.22
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.496191,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        0.009
+      ]
+    },
+    {
+      "id": "032_screwdriver__direct__fault",
+      "samples": 1995,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 11.38,
+        "receiver": 11.91,
+        "placed": 18.23
+      },
+      "longest_hold_s": {
+        "giver": 8.75,
+        "both": 0.51,
+        "receiver": 5.41,
+        "placed": 2.22
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.724701,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -116.991,
+        -0.006
+      ]
+    },
+    {
+      "id": "032_screwdriver__relay__clean",
+      "samples": 1811,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.41,
+        "receiver": 12.64,
+        "placed": 16.39
+      },
+      "longest_hold_s": {
+        "giver": 3.12,
+        "on_A": 5.67,
+        "receiver": 2.84,
+        "placed": 2.22
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.482,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        0.028
+      ]
+    },
+    {
+      "id": "032_screwdriver__relay__fault",
+      "samples": 2182,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.41,
+        "receiver": 16.36,
+        "placed": 20.11
+      },
+      "longest_hold_s": {
+        "giver": 3.12,
+        "on_A": 9.39,
+        "receiver": 2.84,
+        "placed": 2.21
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.482,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -116.972,
+        0.028
+      ]
+    },
+    {
+      "id": "058_markpen__direct__clean",
+      "samples": 1688,
+      "observed_event_s": {
+        "giver": 2.66,
+        "both": 8.27,
+        "receiver": 8.8,
+        "placed": 15.14
+      },
+      "longest_hold_s": {
+        "giver": 5.63,
+        "both": 0.51,
+        "receiver": 5.43,
+        "placed": 2.24
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.579918,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        0.002
+      ]
+    },
+    {
+      "id": "058_markpen__direct__fault",
+      "samples": 2002,
+      "observed_event_s": {
+        "giver": 2.66,
+        "both": 11.41,
+        "receiver": 11.94,
+        "placed": 18.28
+      },
+      "longest_hold_s": {
+        "giver": 8.77,
+        "both": 0.51,
+        "receiver": 5.43,
+        "placed": 2.24
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.797029,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -116.998,
+        -0.007
+      ]
+    },
+    {
+      "id": "058_markpen__relay__clean",
+      "samples": 1818,
+      "observed_event_s": {
+        "giver": 2.66,
+        "on_A": 6.43,
+        "receiver": 12.68,
+        "placed": 16.45
+      },
+      "longest_hold_s": {
+        "giver": 3.13,
+        "on_A": 5.68,
+        "receiver": 2.85,
+        "placed": 2.23
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.509413,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        0.081
+      ]
+    },
+    {
+      "id": "058_markpen__relay__fault",
+      "samples": 2192,
+      "observed_event_s": {
+        "giver": 2.66,
+        "on_A": 6.43,
+        "receiver": 16.42,
+        "placed": 20.19
+      },
+      "longest_hold_s": {
+        "giver": 3.13,
+        "on_A": 9.42,
+        "receiver": 2.85,
+        "placed": 2.23
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.509413,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -116.919,
+        0.081
+      ]
+    },
+    {
+      "id": "079_remotecontrol__direct__clean",
+      "samples": 1688,
+      "observed_event_s": {
+        "giver": 2.66,
+        "both": 8.25,
+        "receiver": 8.81,
+        "placed": 15.15
+      },
+      "longest_hold_s": {
+        "giver": 5.61,
+        "both": 0.54,
+        "receiver": 5.42,
+        "placed": 2.23
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.440577,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.036
+      ]
+    },
+    {
+      "id": "079_remotecontrol__direct__fault",
+      "samples": 2002,
+      "observed_event_s": {
+        "giver": 2.66,
+        "both": 11.4,
+        "receiver": 11.95,
+        "placed": 18.29
+      },
+      "longest_hold_s": {
+        "giver": 8.76,
+        "both": 0.53,
+        "receiver": 5.42,
+        "placed": 2.23
+      },
+      "max_event_residual_ms": 12.0,
+      "final_xy_mm": 0.694071,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.036,
+        -0.005
+      ]
+    },
+    {
+      "id": "079_remotecontrol__relay__clean",
+      "samples": 1818,
+      "observed_event_s": {
+        "giver": 2.66,
+        "on_A": 6.44,
+        "receiver": 12.68,
+        "placed": 16.46
+      },
+      "longest_hold_s": {
+        "giver": 3.13,
+        "on_A": 5.65,
+        "receiver": 2.85,
+        "placed": 2.22
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.437216,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.115
+      ]
+    },
+    {
+      "id": "079_remotecontrol__relay__fault",
+      "samples": 2192,
+      "observed_event_s": {
+        "giver": 2.66,
+        "on_A": 6.44,
+        "receiver": 16.42,
+        "placed": 20.2
+      },
+      "longest_hold_s": {
+        "giver": 3.13,
+        "on_A": 9.39,
+        "receiver": 2.85,
+        "placed": 2.22
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.437216,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.115,
+        -0.115
+      ]
+    },
+    {
+      "id": "083_brush__direct__clean",
+      "samples": 1639,
+      "observed_event_s": {
+        "giver": 2.63,
+        "both": 7.97,
+        "receiver": 8.55,
+        "placed": 14.83
+      },
+      "longest_hold_s": {
+        "giver": 5.36,
+        "both": 0.56,
+        "receiver": 5.29,
+        "placed": 2.06
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.319347,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.03
+      ]
+    },
+    {
+      "id": "083_brush__direct__fault",
+      "samples": 1948,
+      "observed_event_s": {
+        "giver": 2.63,
+        "both": 11.05,
+        "receiver": 11.64,
+        "placed": 17.91
+      },
+      "longest_hold_s": {
+        "giver": 8.44,
+        "both": 0.57,
+        "receiver": 5.29,
+        "placed": 2.07
+      },
+      "max_event_residual_ms": 12.0,
+      "final_xy_mm": 0.317001,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.03,
+        -0.01
+      ]
+    },
+    {
+      "id": "083_brush__relay__clean",
+      "samples": 1754,
+      "observed_event_s": {
+        "giver": 2.63,
+        "on_A": 6.3,
+        "receiver": 12.27,
+        "placed": 15.98
+      },
+      "longest_hold_s": {
+        "giver": 3.01,
+        "on_A": 5.38,
+        "receiver": 2.73,
+        "placed": 2.06
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.330587,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.05
+      ]
+    },
+    {
+      "id": "083_brush__relay__fault",
+      "samples": 2116,
+      "observed_event_s": {
+        "giver": 2.63,
+        "on_A": 6.3,
+        "receiver": 15.89,
+        "placed": 19.6
+      },
+      "longest_hold_s": {
+        "giver": 3.01,
+        "on_A": 9.0,
+        "receiver": 2.73,
+        "placed": 2.06
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.330587,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.05,
+        -0.05
+      ]
+    },
+    {
+      "id": "095_glue__direct__clean",
+      "samples": 1659,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 8.15,
+        "receiver": 8.73,
+        "placed": 14.96
+      },
+      "longest_hold_s": {
+        "giver": 5.53,
+        "both": 0.56,
+        "receiver": 5.29,
+        "placed": 2.13
+      },
+      "max_event_residual_ms": 10.0,
+      "final_xy_mm": 0.270728,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.06
+      ]
+    },
+    {
+      "id": "095_glue__direct__fault",
+      "samples": 1966,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 11.23,
+        "receiver": 11.8,
+        "placed": 18.04
+      },
+      "longest_hold_s": {
+        "giver": 8.61,
+        "both": 0.55,
+        "receiver": 5.29,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 2.0,
+      "final_xy_mm": 0.660451,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.06,
+        -0.023
+      ]
+    },
+    {
+      "id": "095_glue__relay__clean",
+      "samples": 1780,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.35,
+        "receiver": 12.47,
+        "placed": 16.17
+      },
+      "longest_hold_s": {
+        "giver": 3.04,
+        "on_A": 5.55,
+        "receiver": 2.76,
+        "placed": 2.13
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.286143,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.088
+      ]
+    },
+    {
+      "id": "095_glue__relay__fault",
+      "samples": 2144,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.35,
+        "receiver": 16.11,
+        "placed": 19.82
+      },
+      "longest_hold_s": {
+        "giver": 3.04,
+        "on_A": 9.19,
+        "receiver": 2.76,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.286143,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.088,
+        -0.088
+      ]
+    },
+    {
+      "id": "038_milk-box__direct__clean",
+      "samples": 1667,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 8.22,
+        "receiver": 8.8,
+        "placed": 15.05
+      },
+      "longest_hold_s": {
+        "giver": 5.6,
+        "both": 0.56,
+        "receiver": 5.3,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.195644,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.041
+      ]
+    },
+    {
+      "id": "038_milk-box__direct__fault",
+      "samples": 1974,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 11.29,
+        "receiver": 11.87,
+        "placed": 18.11
+      },
+      "longest_hold_s": {
+        "giver": 8.67,
+        "both": 0.56,
+        "receiver": 5.3,
+        "placed": 2.13
+      },
+      "max_event_residual_ms": 10.0,
+      "final_xy_mm": 0.431699,
+      "last_half_s_max_speed_mm_s": 1e-05,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.041,
+        -0.018
+      ]
+    },
+    {
+      "id": "038_milk-box__relay__clean",
+      "samples": 1787,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.35,
+        "receiver": 12.54,
+        "placed": 16.25
+      },
+      "longest_hold_s": {
+        "giver": 3.04,
+        "on_A": 5.61,
+        "receiver": 2.76,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 10.0,
+      "final_xy_mm": 0.290998,
+      "last_half_s_max_speed_mm_s": 0.031294,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.089
+      ]
+    },
+    {
+      "id": "038_milk-box__relay__fault",
+      "samples": 2151,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.35,
+        "receiver": 16.18,
+        "placed": 19.89
+      },
+      "longest_hold_s": {
+        "giver": 3.04,
+        "on_A": 9.25,
+        "receiver": 2.76,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 10.0,
+      "final_xy_mm": 0.291005,
+      "last_half_s_max_speed_mm_s": 0.00288,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.089,
+        -0.089
+      ]
+    },
+    {
+      "id": "109_hydrating-oil__direct__clean",
+      "samples": 1673,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 8.24,
+        "receiver": 8.79,
+        "placed": 15.06
+      },
+      "longest_hold_s": {
+        "giver": 5.61,
+        "both": 0.53,
+        "receiver": 5.35,
+        "placed": 2.17
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.25735,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.038
+      ]
+    },
+    {
+      "id": "109_hydrating-oil__direct__fault",
+      "samples": 1980,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 11.31,
+        "receiver": 11.86,
+        "placed": 18.14
+      },
+      "longest_hold_s": {
+        "giver": 8.68,
+        "both": 0.53,
+        "receiver": 5.35,
+        "placed": 2.16
+      },
+      "max_event_residual_ms": 4.0,
+      "final_xy_mm": 0.424693,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.038,
+        -0.011
+      ]
+    },
+    {
+      "id": "109_hydrating-oil__relay__clean",
+      "samples": 1797,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.38,
+        "receiver": 12.58,
+        "placed": 16.3
+      },
+      "longest_hold_s": {
+        "giver": 3.07,
+        "on_A": 5.63,
+        "receiver": 2.79,
+        "placed": 2.17
+      },
+      "max_event_residual_ms": 4.0,
+      "final_xy_mm": 0.303839,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.066
+      ]
+    },
+    {
+      "id": "109_hydrating-oil__relay__fault",
+      "samples": 2164,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.38,
+        "receiver": 16.25,
+        "placed": 19.98
+      },
+      "longest_hold_s": {
+        "giver": 3.07,
+        "on_A": 9.31,
+        "receiver": 2.8,
+        "placed": 2.16
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.303839,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.066,
+        -0.066
+      ]
+    },
+    {
+      "id": "118_tooth-paste__direct__clean",
+      "samples": 1685,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 8.27,
+        "receiver": 8.82,
+        "placed": 15.14
+      },
+      "longest_hold_s": {
+        "giver": 5.64,
+        "both": 0.53,
+        "receiver": 5.4,
+        "placed": 2.21
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.408575,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        0.011
+      ]
+    },
+    {
+      "id": "118_tooth-paste__direct__fault",
+      "samples": 1996,
+      "observed_event_s": {
+        "giver": 2.65,
+        "both": 11.38,
+        "receiver": 11.93,
+        "placed": 18.26
+      },
+      "longest_hold_s": {
+        "giver": 8.75,
+        "both": 0.53,
+        "receiver": 5.4,
+        "placed": 2.2
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.657957,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -116.989,
+        -0.005
+      ]
+    },
+    {
+      "id": "118_tooth-paste__relay__clean",
+      "samples": 1812,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.41,
+        "receiver": 12.66,
+        "placed": 16.42
+      },
+      "longest_hold_s": {
+        "giver": 3.11,
+        "on_A": 5.68,
+        "receiver": 2.84,
+        "placed": 2.2
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.425383,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.064
+      ]
+    },
+    {
+      "id": "118_tooth-paste__relay__fault",
+      "samples": 2183,
+      "observed_event_s": {
+        "giver": 2.65,
+        "on_A": 6.41,
+        "receiver": 16.38,
+        "placed": 20.13
+      },
+      "longest_hold_s": {
+        "giver": 3.11,
+        "on_A": 9.39,
+        "receiver": 2.83,
+        "placed": 2.2
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.425383,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.064,
+        -0.064
+      ]
+    },
+    {
+      "id": "065_soy-sauce__direct__clean",
+      "samples": 1652,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 8.09,
+        "receiver": 8.66,
+        "placed": 14.9
+      },
+      "longest_hold_s": {
+        "giver": 5.47,
+        "both": 0.55,
+        "receiver": 5.29,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.324243,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 11,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.078
+      ]
+    },
+    {
+      "id": "065_soy-sauce__direct__fault",
+      "samples": 1960,
+      "observed_event_s": {
+        "giver": 2.64,
+        "both": 11.16,
+        "receiver": 11.74,
+        "placed": 17.98
+      },
+      "longest_hold_s": {
+        "giver": 8.54,
+        "both": 0.56,
+        "receiver": 5.29,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 8.0,
+      "final_xy_mm": 0.840277,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 15,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.078,
+        -0.031
+      ]
+    },
+    {
+      "id": "065_soy-sauce__relay__clean",
+      "samples": 1772,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.35,
+        "receiver": 12.4,
+        "placed": 16.1
+      },
+      "longest_hold_s": {
+        "giver": 3.03,
+        "on_A": 5.48,
+        "receiver": 2.75,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.342777,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 10,
+      "receiver_grasp_checks": [
+        true
+      ],
+      "measured_y_error_mm": [
+        -0.111
+      ]
+    },
+    {
+      "id": "065_soy-sauce__relay__fault",
+      "samples": 2137,
+      "observed_event_s": {
+        "giver": 2.64,
+        "on_A": 6.35,
+        "receiver": 16.05,
+        "placed": 19.75
+      },
+      "longest_hold_s": {
+        "giver": 3.03,
+        "on_A": 9.12,
+        "receiver": 2.75,
+        "placed": 2.12
+      },
+      "max_event_residual_ms": 6.0,
+      "final_xy_mm": 0.342777,
+      "last_half_s_max_speed_mm_s": 0.0,
+      "replayed_decisions": 14,
+      "receiver_grasp_checks": [
+        false,
+        true
+      ],
+      "measured_y_error_mm": [
+        -117.111,
+        -0.111
+      ]
+    }
+  ]
+}
