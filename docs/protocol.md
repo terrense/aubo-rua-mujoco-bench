@@ -48,7 +48,7 @@
 | Ground Truth Oracle | [oracle.py](../benchmark/oracle.py) · Oracle | 每次执行后的带时间戳物理证据、重置指纹和专用工位检查 |
 | Evaluator | [evaluator.py](../benchmark/evaluator.py) · evaluate | 从证据重算里程碑、物理交付、停止、协议、成本和违规 |
 
-底层继续复用 [原物理模型](../llm/sim/) 的每 2 ms 接触判断与事件计数、[工作台技能](../llm/base_adapter.py) 和 [输送线技能](../llm/line_adapter.py)。五个入口拆开后，低层事件与技能仍有耦合。裁判信任带版本的物理记录，无法单凭一段被任意改写的 JSON 证明现实发生过该事件。复核来源时要对照哈希与原仿真重放。移植发动机时需重建这些事件，不能复用 MuJoCo 数组索引。
+底层继续复用 [原物理模型](../llm/sim/) 的每 2 ms 接触判断与事件计数、[工作台技能](../llm/base_adapter.py) 和 [输送线技能](../llm/line_adapter.py)。五个入口拆开后，低层事件与技能仍有耦合。裁判信任带版本的物理记录，无法单凭一段被任意改写的 JSON 证明现实发生过该事件。复核来源时要对照哈希与原仿真重放。更换物理引擎时需重建这些事件，不能复用 MuJoCo 数组索引。
 
 ## 03　RUA 接口与信息边界
 

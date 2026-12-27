@@ -1,0 +1,538 @@
+{
+  "seed": {
+    "train": {
+      "cases": 1650,
+      "seeds": [
+        11,
+        19,
+        31
+      ],
+      "manifest_sha256": "41e0f4aa8f4f35101a574856f1e2413e3bab93d5a178f891f7f3913c78ac7669",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 1056,
+      "reference_protocol_pass": 1386
+    },
+    "dev": {
+      "cases": 550,
+      "seeds": [
+        47
+      ],
+      "manifest_sha256": "b8b94b2bdb83361dadf6c17c7fe53568b43c343373988a05a356435216cbe14a",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 352,
+      "reference_protocol_pass": 462
+    },
+    "test": {
+      "cases": 1100,
+      "seeds": [
+        61,
+        83
+      ],
+      "manifest_sha256": "0baedc78fd4b174440fb9acc3224597bdd76e3e82d9762dfc9023feba3377407",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 704,
+      "reference_protocol_pass": 924
+    }
+  },
+  "object": {
+    "train": {
+      "cases": 1200,
+      "seeds": [
+        11,
+        19,
+        31
+      ],
+      "manifest_sha256": "e839f0c215b5d192c139543d6bffbe94b31b4e511552167516405254fc900dbb",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "058_markpen",
+        "065_soy-sauce",
+        "083_brush",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 768,
+      "reference_protocol_pass": 1008
+    },
+    "dev": {
+      "cases": 400,
+      "seeds": [
+        47
+      ],
+      "manifest_sha256": "ef8b9cddd1eaaf0c286e9ea7724ebbe9216452159440db74c10439b21ba14849",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "058_markpen",
+        "065_soy-sauce",
+        "083_brush",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 256,
+      "reference_protocol_pass": 336
+    },
+    "test": {
+      "cases": 300,
+      "seeds": [
+        61,
+        83
+      ],
+      "manifest_sha256": "47f3711954355e30139c2cf9b81710ebc68797921c9584a42628a923174744c6",
+      "objects": [
+        "038_milk-box",
+        "079_remotecontrol",
+        "095_glue"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 192,
+      "reference_protocol_pass": 252
+    }
+  },
+  "equipment": {
+    "train": {
+      "cases": 825,
+      "seeds": [
+        11,
+        19,
+        31
+      ],
+      "manifest_sha256": "90b5f2d0b0d1e409570d1cda8d2d572310708d2ad7eeb84c16e57a99352eb5c9",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 528,
+      "reference_protocol_pass": 693
+    },
+    "dev": {
+      "cases": 275,
+      "seeds": [
+        47
+      ],
+      "manifest_sha256": "5d81984ee401df7be665da4befc7ae54ef19c4f7cb5c8b7aa28caa8b8e2c9d44",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 176,
+      "reference_protocol_pass": 231
+    },
+    "test": {
+      "cases": 550,
+      "seeds": [
+        61,
+        83
+      ],
+      "manifest_sha256": "08d3c3457b688f81f84c197ae22c038b3d5801f71e285be573ce6a5028c29d48",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "camera",
+        "clean",
+        "compound",
+        "entry_pair",
+        "jam",
+        "miss",
+        "moving_blind",
+        "occluded",
+        "parking",
+        "permanent_blind",
+        "read_gap",
+        "stall_pair",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 352,
+      "reference_protocol_pass": 462
+    }
+  },
+  "composition": {
+    "train": {
+      "cases": 924,
+      "seeds": [
+        11,
+        19,
+        31
+      ],
+      "manifest_sha256": "03d2c201b11a0a2371d8f1dd61f8cae16afea01e57170fa5290500d619825cb3",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "camera",
+        "clean",
+        "jam",
+        "miss",
+        "occluded",
+        "parking",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 726,
+      "reference_protocol_pass": 924
+    },
+    "dev": {
+      "cases": 308,
+      "seeds": [
+        47
+      ],
+      "manifest_sha256": "cfbd77ddd84dab9dbd150de7489c1efcf5d2057434ea8a035d3338b309639fb7",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "camera",
+        "clean",
+        "jam",
+        "miss",
+        "occluded",
+        "parking",
+        "start_miss",
+        "stop_miss",
+        "uncertain"
+      ],
+      "reference_deliveries": 242,
+      "reference_protocol_pass": 308
+    },
+    "test": {
+      "cases": 264,
+      "seeds": [
+        61,
+        83
+      ],
+      "manifest_sha256": "914e8bf70804c5a34ca7f7a6ed8b5ab2290d51dd41c5ae626a6e5e866d8305fe",
+      "objects": [
+        "001_bottle",
+        "018_microphone",
+        "032_screwdriver",
+        "038_milk-box",
+        "058_markpen",
+        "065_soy-sauce",
+        "079_remotecontrol",
+        "083_brush",
+        "095_glue",
+        "109_hydrating-oil",
+        "118_tooth-paste"
+      ],
+      "scenes": [
+        "bench",
+        "conveyor",
+        "nest",
+        "portal",
+        "slow_line"
+      ],
+      "conditions": [
+        "blind_pair",
+        "compound",
+        "entry_pair",
+        "stall_pair"
+      ],
+      "reference_deliveries": 220,
+      "reference_protocol_pass": 264
+    }
+  }
+}

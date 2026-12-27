@@ -2,6 +2,8 @@
 
 ## 当前版本　AUBO Bench 1.0
 
+[正式成绩与归档](benchmark_release/v1/README.md) · [机器可读汇总](benchmark_release/v1/summary.json) · [主清单](benchmark_release/v1/episodes.jsonl) · [实验日志](EXPERIMENT_LOG.md)
+
 先看 [传送带复合故障的逐步判分](docs/case_study.md)，再看 [五个工位实景](benchmark/layouts/README.md)、[评测协议](docs/protocol.md) 和 [公开基准对标](docs/benchmark_references.md)。克隆后直接打开 `benchmark_release/v1/index.html`，可以拖动录像、只看 RUA 的输入、对照裁判真值与筛选案例。
 
 ![过窗递送的决策与真值](benchmark_release/v1/reference.jpg)
