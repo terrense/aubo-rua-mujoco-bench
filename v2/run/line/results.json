@@ -1,0 +1,7922 @@
+[
+  {
+    "id": "018_microphone__conveyor__clean__s0",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.311184,
+      -0.15606,
+      -2.699316
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.938,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "through": 16.24,
+      "camera_seen": 17.07,
+      "signal": 17.07,
+      "right_toggle_1": 17.316,
+      "drive_off": 17.316,
+      "safe_stop": 17.924,
+      "lift_tray": 21.066,
+      "placed": 24.912
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824981,
+      8.4e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__parking__s0",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.311184,
+      -0.15606,
+      -2.699316
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.368,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.284,
+      "loaded": 12.602,
+      "left_toggle_1": 13.904,
+      "through": 17.67,
+      "camera_seen": 18.5,
+      "signal": 18.5,
+      "right_toggle_1": 18.746,
+      "drive_off": 18.746,
+      "safe_stop": 19.354,
+      "lift_tray": 22.496,
+      "placed": 26.342
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824981,
+      8.4e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__start_miss__s0",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.311184,
+      -0.15606,
+      -2.699316
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.78,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 13.316,
+      "through": 17.082,
+      "camera_seen": 17.91,
+      "signal": 17.91,
+      "right_toggle_1": 18.158,
+      "drive_off": 18.158,
+      "safe_stop": 18.766,
+      "lift_tray": 21.908,
+      "placed": 25.754
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824981,
+      8.4e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__stop_miss__s0",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.311184,
+      -0.15606,
+      -2.699316
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.402,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "through": 16.24,
+      "camera_seen": 17.07,
+      "signal": 17.07,
+      "right_toggle_1": 18.158,
+      "drive_off": 18.158,
+      "safe_stop": 18.766,
+      "lift_tray": 21.804,
+      "placed": 25.376
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824404,
+      8.8e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__camera__s0",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.311184,
+      -0.15606,
+      -2.699316
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.208,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "through": 16.24,
+      "camera_seen": 17.07,
+      "camera_query": 17.584,
+      "right_toggle_1": 17.818,
+      "drive_off": 17.818,
+      "safe_stop": 18.426,
+      "lift_tray": 21.498,
+      "placed": 25.182
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825106,
+      8.7e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__jam__s0",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.311184,
+      -0.15606,
+      -2.699316
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.884,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.854,
+      "loaded": 11.172,
+      "left_toggle_1": 12.474,
+      "right_toggle_1": 14.276,
+      "drive_off": 14.276
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087296,
+      9.5e-05,
+      0.687807
+    ],
+    "log": "logs/018_microphone__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__clean__s1",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.357149,
+      -0.13155,
+      -10.080921
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.04,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.838,
+      "loaded": 11.274,
+      "left_toggle_1": 12.576,
+      "through": 16.342,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "right_toggle_1": 17.418,
+      "drive_off": 17.418,
+      "safe_stop": 18.026,
+      "lift_tray": 21.168,
+      "placed": 25.014
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824793,
+      8.3e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__parking__s1",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.357149,
+      -0.13155,
+      -10.080921
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.47,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.268,
+      "loaded": 12.704,
+      "left_toggle_1": 14.006,
+      "through": 17.772,
+      "camera_seen": 18.6,
+      "signal": 18.6,
+      "right_toggle_1": 18.848,
+      "drive_off": 18.848,
+      "safe_stop": 19.456,
+      "lift_tray": 22.598,
+      "placed": 26.444
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824793,
+      8.3e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__start_miss__s1",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.357149,
+      -0.13155,
+      -10.080921
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.882,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.838,
+      "loaded": 11.274,
+      "left_toggle_1": 13.418,
+      "through": 17.184,
+      "camera_seen": 18.01,
+      "signal": 18.01,
+      "right_toggle_1": 18.26,
+      "drive_off": 18.26,
+      "safe_stop": 18.868,
+      "lift_tray": 22.01,
+      "placed": 25.856
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824793,
+      8.3e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__stop_miss__s1",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.357149,
+      -0.13155,
+      -10.080921
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.506,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.838,
+      "loaded": 11.274,
+      "left_toggle_1": 12.576,
+      "through": 16.342,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "right_toggle_1": 18.26,
+      "drive_off": 18.26,
+      "safe_stop": 18.868,
+      "lift_tray": 21.906,
+      "placed": 25.48
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825218,
+      8.9e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__camera__s1",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.357149,
+      -0.13155,
+      -10.080921
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.31,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.838,
+      "loaded": 11.274,
+      "left_toggle_1": 12.576,
+      "through": 16.342,
+      "camera_seen": 17.17,
+      "camera_query": 17.686,
+      "right_toggle_1": 17.92,
+      "drive_off": 17.92,
+      "safe_stop": 18.528,
+      "lift_tray": 21.6,
+      "placed": 25.284
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824918,
+      8.7e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__jam__s1",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.357149,
+      -0.13155,
+      -10.080921
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.986,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.838,
+      "loaded": 11.274,
+      "left_toggle_1": 12.576,
+      "right_toggle_1": 14.378,
+      "drive_off": 14.378
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087484,
+      9.3e-05,
+      0.687807
+    ],
+    "log": "logs/018_microphone__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__clean__s2",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.356914,
+      -0.146779,
+      12.990888
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.062,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.296,
+      "left_toggle_1": 12.598,
+      "through": 16.364,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 17.44,
+      "drive_off": 17.44,
+      "safe_stop": 18.048,
+      "lift_tray": 21.19,
+      "placed": 25.036
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824912,
+      8.4e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__parking__s2",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.356914,
+      -0.146779,
+      12.990888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.492,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.27,
+      "loaded": 12.726,
+      "left_toggle_1": 14.028,
+      "through": 17.794,
+      "camera_seen": 18.62,
+      "signal": 18.62,
+      "right_toggle_1": 18.87,
+      "drive_off": 18.87,
+      "safe_stop": 19.478,
+      "lift_tray": 22.62,
+      "placed": 26.466
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824913,
+      8.4e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__start_miss__s2",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.356914,
+      -0.146779,
+      12.990888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.904,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.296,
+      "left_toggle_1": 13.44,
+      "through": 17.206,
+      "camera_seen": 18.04,
+      "signal": 18.04,
+      "right_toggle_1": 18.282,
+      "drive_off": 18.282,
+      "safe_stop": 18.89,
+      "lift_tray": 22.032,
+      "placed": 25.878
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824912,
+      8.4e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__stop_miss__s2",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.356914,
+      -0.146779,
+      12.990888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.526,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.296,
+      "left_toggle_1": 12.598,
+      "through": 16.364,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 18.282,
+      "drive_off": 18.282,
+      "safe_stop": 18.89,
+      "lift_tray": 21.928,
+      "placed": 25.5
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824335,
+      8.8e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__camera__s2",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.356914,
+      -0.146779,
+      12.990888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.332,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.296,
+      "left_toggle_1": 12.598,
+      "through": 16.364,
+      "camera_seen": 17.19,
+      "camera_query": 17.708,
+      "right_toggle_1": 17.942,
+      "drive_off": 17.942,
+      "safe_stop": 18.55,
+      "lift_tray": 21.622,
+      "placed": 25.306
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825038,
+      8.7e-05,
+      0.722807
+    ],
+    "log": "logs/018_microphone__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "018_microphone__conveyor__jam__s2",
+    "object_id": "018_microphone",
+    "label": "麦克风",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.356914,
+      -0.146779,
+      12.990888
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 15.008,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.296,
+      "left_toggle_1": 12.598,
+      "right_toggle_1": 14.4,
+      "drive_off": 14.4
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087364,
+      0.000106,
+      0.687807
+    ],
+    "log": "logs/018_microphone__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__clean__s0",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.311734,
+      -0.131,
+      14.443588
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.676,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.056,
+      "left_toggle_1": 12.342,
+      "through": 16.594,
+      "camera_seen": 16.94,
+      "signal": 16.94,
+      "right_toggle_1": 17.184,
+      "drive_off": 17.184,
+      "safe_stop": 17.792,
+      "lift_tray": 20.89,
+      "placed": 24.72
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824722,
+      7.8e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__parking__s0",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.311734,
+      -0.131,
+      14.443588
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.106,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.264,
+      "loaded": 12.486,
+      "left_toggle_1": 13.772,
+      "through": 18.024,
+      "camera_seen": 18.37,
+      "signal": 18.37,
+      "right_toggle_1": 18.614,
+      "drive_off": 18.614,
+      "safe_stop": 19.222,
+      "lift_tray": 22.32,
+      "placed": 26.15
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824722,
+      7.8e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__start_miss__s0",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.311734,
+      -0.131,
+      14.443588
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.518,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.056,
+      "left_toggle_1": 13.184,
+      "through": 17.436,
+      "camera_seen": 17.78,
+      "signal": 17.78,
+      "right_toggle_1": 18.026,
+      "drive_off": 18.026,
+      "safe_stop": 18.634,
+      "lift_tray": 21.732,
+      "placed": 25.562
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824722,
+      7.8e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__stop_miss__s0",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.311734,
+      -0.131,
+      14.443588
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.166,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.056,
+      "left_toggle_1": 12.342,
+      "through": 16.594,
+      "camera_seen": 16.94,
+      "signal": 16.94,
+      "right_toggle_1": 18.026,
+      "drive_off": 18.026,
+      "safe_stop": 18.634,
+      "lift_tray": 21.652,
+      "placed": 25.208
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825151,
+      8e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__camera__s0",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.311734,
+      -0.131,
+      14.443588
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 25.958,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.056,
+      "left_toggle_1": 12.342,
+      "through": 16.594,
+      "camera_seen": 16.94,
+      "camera_query": 17.452,
+      "right_toggle_1": 17.686,
+      "drive_off": 17.686,
+      "safe_stop": 18.294,
+      "lift_tray": 21.334,
+      "placed": 25.002
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824846,
+      7.9e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__jam__s0",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.311734,
+      -0.131,
+      14.443588
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.752,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.056,
+      "left_toggle_1": 12.342,
+      "right_toggle_1": 14.144,
+      "drive_off": 14.144
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087522,
+      0.000182,
+      0.702657
+    ],
+    "log": "logs/001_bottle__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__clean__s1",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.340743,
+      -0.127167,
+      0.366368
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.756,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.136,
+      "left_toggle_1": 12.422,
+      "through": 16.674,
+      "camera_seen": 17.02,
+      "signal": 17.02,
+      "right_toggle_1": 17.264,
+      "drive_off": 17.264,
+      "safe_stop": 17.872,
+      "lift_tray": 20.97,
+      "placed": 24.8
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824775,
+      7.5e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__parking__s1",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.340743,
+      -0.127167,
+      0.366368
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.186,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.262,
+      "loaded": 12.566,
+      "left_toggle_1": 13.852,
+      "through": 18.104,
+      "camera_seen": 18.45,
+      "signal": 18.45,
+      "right_toggle_1": 18.694,
+      "drive_off": 18.694,
+      "safe_stop": 19.302,
+      "lift_tray": 22.4,
+      "placed": 26.23
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824775,
+      7.5e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__start_miss__s1",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.340743,
+      -0.127167,
+      0.366368
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.598,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.136,
+      "left_toggle_1": 13.264,
+      "through": 17.516,
+      "camera_seen": 17.86,
+      "signal": 17.86,
+      "right_toggle_1": 18.106,
+      "drive_off": 18.106,
+      "safe_stop": 18.714,
+      "lift_tray": 21.812,
+      "placed": 25.642
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824775,
+      7.5e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__stop_miss__s1",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.340743,
+      -0.127167,
+      0.366368
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.246,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.136,
+      "left_toggle_1": 12.422,
+      "through": 16.674,
+      "camera_seen": 17.02,
+      "signal": 17.02,
+      "right_toggle_1": 18.106,
+      "drive_off": 18.106,
+      "safe_stop": 18.714,
+      "lift_tray": 21.732,
+      "placed": 25.288
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825203,
+      7.7e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__camera__s1",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.340743,
+      -0.127167,
+      0.366368
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.038,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.136,
+      "left_toggle_1": 12.422,
+      "through": 16.674,
+      "camera_seen": 17.02,
+      "camera_query": 17.532,
+      "right_toggle_1": 17.766,
+      "drive_off": 17.766,
+      "safe_stop": 18.374,
+      "lift_tray": 21.414,
+      "placed": 25.082
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824899,
+      7.6e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__jam__s1",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.340743,
+      -0.127167,
+      0.366368
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.832,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.136,
+      "left_toggle_1": 12.422,
+      "right_toggle_1": 14.224,
+      "drive_off": 14.224
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.08747,
+      0.000166,
+      0.702657
+    ],
+    "log": "logs/001_bottle__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__clean__s2",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.311479,
+      -0.110151,
+      -14.135264
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.658,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.032,
+      "left_toggle_1": 12.318,
+      "through": 16.576,
+      "camera_seen": 16.91,
+      "signal": 16.91,
+      "right_toggle_1": 17.16,
+      "drive_off": 17.16,
+      "safe_stop": 17.768,
+      "lift_tray": 20.868,
+      "placed": 24.702
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825193,
+      7.8e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__parking__s2",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.311479,
+      -0.110151,
+      -14.135264
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.088,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.276,
+      "loaded": 12.462,
+      "left_toggle_1": 13.748,
+      "through": 18.006,
+      "camera_seen": 18.34,
+      "signal": 18.34,
+      "right_toggle_1": 18.59,
+      "drive_off": 18.59,
+      "safe_stop": 19.198,
+      "lift_tray": 22.298,
+      "placed": 26.132
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825193,
+      7.8e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__start_miss__s2",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.311479,
+      -0.110151,
+      -14.135264
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.5,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.032,
+      "left_toggle_1": 13.16,
+      "through": 17.418,
+      "camera_seen": 17.76,
+      "signal": 17.76,
+      "right_toggle_1": 18.002,
+      "drive_off": 18.002,
+      "safe_stop": 18.61,
+      "lift_tray": 21.71,
+      "placed": 25.544
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825193,
+      7.8e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__stop_miss__s2",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.311479,
+      -0.110151,
+      -14.135264
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.142,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.032,
+      "left_toggle_1": 12.318,
+      "through": 16.576,
+      "camera_seen": 16.91,
+      "signal": 16.91,
+      "right_toggle_1": 18.002,
+      "drive_off": 18.002,
+      "safe_stop": 18.61,
+      "lift_tray": 21.628,
+      "placed": 25.184
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82462,
+      7.7e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__camera__s2",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.311479,
+      -0.110151,
+      -14.135264
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 25.934,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.032,
+      "left_toggle_1": 12.318,
+      "through": 16.576,
+      "camera_seen": 16.91,
+      "camera_query": 17.428,
+      "right_toggle_1": 17.662,
+      "drive_off": 17.662,
+      "safe_stop": 18.27,
+      "lift_tray": 21.31,
+      "placed": 24.978
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824316,
+      7.6e-05,
+      0.737657
+    ],
+    "log": "logs/001_bottle__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "001_bottle__conveyor__jam__s2",
+    "object_id": "001_bottle",
+    "label": "水瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.311479,
+      -0.110151,
+      -14.135264
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.728,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.032,
+      "left_toggle_1": 12.318,
+      "right_toggle_1": 14.12,
+      "drive_off": 14.12
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.088053,
+      0.000143,
+      0.702657
+    ],
+    "log": "logs/001_bottle__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__clean__s0",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.3509,
+      -0.103404,
+      22.74156
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.092,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.292,
+      "left_toggle_1": 12.59,
+      "through": 16.496,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 17.432,
+      "drive_off": 17.432,
+      "safe_stop": 18.04,
+      "lift_tray": 21.178,
+      "placed": 25.042
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824293,
+      5.5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__parking__s0",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.3509,
+      -0.103404,
+      22.74156
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.522,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.272,
+      "loaded": 12.722,
+      "left_toggle_1": 14.02,
+      "through": 17.926,
+      "camera_seen": 18.62,
+      "signal": 18.62,
+      "right_toggle_1": 18.862,
+      "drive_off": 18.862,
+      "safe_stop": 19.47,
+      "lift_tray": 22.608,
+      "placed": 26.472
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824293,
+      5.5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__start_miss__s0",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.3509,
+      -0.103404,
+      22.74156
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.934,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.292,
+      "left_toggle_1": 13.432,
+      "through": 17.338,
+      "camera_seen": 18.03,
+      "signal": 18.03,
+      "right_toggle_1": 18.274,
+      "drive_off": 18.274,
+      "safe_stop": 18.882,
+      "lift_tray": 22.02,
+      "placed": 25.884
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824293,
+      5.5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__stop_miss__s0",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.3509,
+      -0.103404,
+      22.74156
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.564,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.292,
+      "left_toggle_1": 12.59,
+      "through": 16.496,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 18.274,
+      "drive_off": 18.274,
+      "safe_stop": 18.882,
+      "lift_tray": 21.922,
+      "placed": 25.512
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824712,
+      4.9e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__camera__s0",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.3509,
+      -0.103404,
+      22.74156
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.364,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.292,
+      "left_toggle_1": 12.59,
+      "through": 16.496,
+      "camera_seen": 17.19,
+      "camera_query": 17.7,
+      "right_toggle_1": 17.934,
+      "drive_off": 17.934,
+      "safe_stop": 18.542,
+      "lift_tray": 21.612,
+      "placed": 25.314
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824414,
+      5.2e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__jam__s0",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.3509,
+      -0.103404,
+      22.74156
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 15.0,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.292,
+      "left_toggle_1": 12.59,
+      "right_toggle_1": 14.392,
+      "drive_off": 14.392
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087861,
+      1.2e-05,
+      0.68025
+    ],
+    "log": "logs/032_screwdriver__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__clean__s1",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.348957,
+      -0.125495,
+      -0.979819
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.1,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.3,
+      "left_toggle_1": 12.598,
+      "through": 16.498,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 17.44,
+      "drive_off": 17.44,
+      "safe_stop": 18.048,
+      "lift_tray": 21.186,
+      "placed": 25.05
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824884,
+      5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__parking__s1",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.348957,
+      -0.125495,
+      -0.979819
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.53,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.272,
+      "loaded": 12.73,
+      "left_toggle_1": 14.028,
+      "through": 17.928,
+      "camera_seen": 18.62,
+      "signal": 18.62,
+      "right_toggle_1": 18.87,
+      "drive_off": 18.87,
+      "safe_stop": 19.478,
+      "lift_tray": 22.616,
+      "placed": 26.48
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824885,
+      5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__start_miss__s1",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.348957,
+      -0.125495,
+      -0.979819
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.942,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.3,
+      "left_toggle_1": 13.44,
+      "through": 17.34,
+      "camera_seen": 18.04,
+      "signal": 18.04,
+      "right_toggle_1": 18.282,
+      "drive_off": 18.282,
+      "safe_stop": 18.89,
+      "lift_tray": 22.028,
+      "placed": 25.892
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824884,
+      5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__stop_miss__s1",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.348957,
+      -0.125495,
+      -0.979819
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.57,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.3,
+      "left_toggle_1": 12.598,
+      "through": 16.498,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 18.282,
+      "drive_off": 18.282,
+      "safe_stop": 18.89,
+      "lift_tray": 21.93,
+      "placed": 25.518
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824302,
+      5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__camera__s1",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.348957,
+      -0.125495,
+      -0.979819
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.372,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.3,
+      "left_toggle_1": 12.598,
+      "through": 16.498,
+      "camera_seen": 17.19,
+      "camera_query": 17.708,
+      "right_toggle_1": 17.942,
+      "drive_off": 17.942,
+      "safe_stop": 18.55,
+      "lift_tray": 21.62,
+      "placed": 25.322
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825006,
+      4.5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__jam__s1",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.348957,
+      -0.125495,
+      -0.979819
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 15.008,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.3,
+      "left_toggle_1": 12.598,
+      "right_toggle_1": 14.4,
+      "drive_off": 14.4
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087269,
+      6e-06,
+      0.68025
+    ],
+    "log": "logs/032_screwdriver__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__clean__s2",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.346005,
+      -0.121641,
+      14.679117
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.09,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.29,
+      "left_toggle_1": 12.588,
+      "through": 16.49,
+      "camera_seen": 17.18,
+      "signal": 17.18,
+      "right_toggle_1": 17.43,
+      "drive_off": 17.43,
+      "safe_stop": 18.038,
+      "lift_tray": 21.176,
+      "placed": 25.04
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824689,
+      4.8e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__parking__s2",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.346005,
+      -0.121641,
+      14.679117
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.52,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.27,
+      "loaded": 12.72,
+      "left_toggle_1": 14.018,
+      "through": 17.92,
+      "camera_seen": 18.61,
+      "signal": 18.61,
+      "right_toggle_1": 18.86,
+      "drive_off": 18.86,
+      "safe_stop": 19.468,
+      "lift_tray": 22.606,
+      "placed": 26.47
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824689,
+      4.8e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__start_miss__s2",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.346005,
+      -0.121641,
+      14.679117
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.932,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.29,
+      "left_toggle_1": 13.43,
+      "through": 17.332,
+      "camera_seen": 18.03,
+      "signal": 18.03,
+      "right_toggle_1": 18.272,
+      "drive_off": 18.272,
+      "safe_stop": 18.88,
+      "lift_tray": 22.018,
+      "placed": 25.882
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824689,
+      4.8e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__stop_miss__s2",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.346005,
+      -0.121641,
+      14.679117
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.56,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.29,
+      "left_toggle_1": 12.588,
+      "through": 16.49,
+      "camera_seen": 17.18,
+      "signal": 17.18,
+      "right_toggle_1": 18.272,
+      "drive_off": 18.272,
+      "safe_stop": 18.88,
+      "lift_tray": 21.92,
+      "placed": 25.508
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824107,
+      5e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__camera__s2",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.346005,
+      -0.121641,
+      14.679117
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.362,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.29,
+      "left_toggle_1": 12.588,
+      "through": 16.49,
+      "camera_seen": 17.18,
+      "camera_query": 17.698,
+      "right_toggle_1": 17.932,
+      "drive_off": 17.932,
+      "safe_stop": 18.54,
+      "lift_tray": 21.61,
+      "placed": 25.312
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82481,
+      4.6e-05,
+      0.71525
+    ],
+    "log": "logs/032_screwdriver__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "032_screwdriver__conveyor__jam__s2",
+    "object_id": "032_screwdriver",
+    "label": "螺丝刀",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.346005,
+      -0.121641,
+      14.679117
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.998,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.84,
+      "loaded": 11.29,
+      "left_toggle_1": 12.588,
+      "right_toggle_1": 14.39,
+      "drive_off": 14.39
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087465,
+      1e-05,
+      0.68025
+    ],
+    "log": "logs/032_screwdriver__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__clean__s0",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.329657,
+      -0.12761,
+      -15.240319
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.092,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.268,
+      "left_toggle_1": 12.564,
+      "through": 16.508,
+      "camera_seen": 17.16,
+      "signal": 17.16,
+      "right_toggle_1": 17.406,
+      "drive_off": 17.406,
+      "safe_stop": 18.014,
+      "lift_tray": 21.15,
+      "placed": 25.028
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824352,
+      0.000114,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__parking__s0",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.329657,
+      -0.12761,
+      -15.240319
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.522,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.28,
+      "loaded": 12.698,
+      "left_toggle_1": 13.994,
+      "through": 17.938,
+      "camera_seen": 18.59,
+      "signal": 18.59,
+      "right_toggle_1": 18.836,
+      "drive_off": 18.836,
+      "safe_stop": 19.444,
+      "lift_tray": 22.58,
+      "placed": 26.458
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824352,
+      0.000114,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__start_miss__s0",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.329657,
+      -0.12761,
+      -15.240319
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.934,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.268,
+      "left_toggle_1": 13.406,
+      "through": 17.35,
+      "camera_seen": 18.0,
+      "signal": 18.0,
+      "right_toggle_1": 18.248,
+      "drive_off": 18.248,
+      "safe_stop": 18.856,
+      "lift_tray": 21.992,
+      "placed": 25.87
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824352,
+      0.000114,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__stop_miss__s0",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.329657,
+      -0.12761,
+      -15.240319
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.568,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.268,
+      "left_toggle_1": 12.564,
+      "through": 16.508,
+      "camera_seen": 17.16,
+      "signal": 17.16,
+      "right_toggle_1": 18.248,
+      "drive_off": 18.248,
+      "safe_stop": 18.856,
+      "lift_tray": 21.898,
+      "placed": 25.502
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824771,
+      0.000112,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__camera__s0",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.329657,
+      -0.12761,
+      -15.240319
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.364,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.268,
+      "left_toggle_1": 12.564,
+      "through": 16.508,
+      "camera_seen": 17.16,
+      "camera_query": 17.674,
+      "right_toggle_1": 17.908,
+      "drive_off": 17.908,
+      "safe_stop": 18.516,
+      "lift_tray": 21.586,
+      "placed": 25.298
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824473,
+      0.000113,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__jam__s0",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.329657,
+      -0.12761,
+      -15.240319
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.974,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.268,
+      "left_toggle_1": 12.564,
+      "right_toggle_1": 14.366,
+      "drive_off": 14.366
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.086793,
+      -7.9e-05,
+      0.67525
+    ],
+    "log": "logs/058_markpen__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__clean__s1",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.311624,
+      -0.122382,
+      6.307862
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.056,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.228,
+      "left_toggle_1": 12.524,
+      "through": 16.47,
+      "camera_seen": 17.12,
+      "signal": 17.12,
+      "right_toggle_1": 17.366,
+      "drive_off": 17.366,
+      "safe_stop": 17.974,
+      "lift_tray": 21.112,
+      "placed": 24.992
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825132,
+      0.000112,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__parking__s1",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.311624,
+      -0.122382,
+      6.307862
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.486,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.282,
+      "loaded": 12.658,
+      "left_toggle_1": 13.954,
+      "through": 17.9,
+      "camera_seen": 18.55,
+      "signal": 18.55,
+      "right_toggle_1": 18.796,
+      "drive_off": 18.796,
+      "safe_stop": 19.404,
+      "lift_tray": 22.542,
+      "placed": 26.422
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825132,
+      0.000112,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__start_miss__s1",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.311624,
+      -0.122382,
+      6.307862
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.898,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.228,
+      "left_toggle_1": 13.366,
+      "through": 17.312,
+      "camera_seen": 17.96,
+      "signal": 17.96,
+      "right_toggle_1": 18.208,
+      "drive_off": 18.208,
+      "safe_stop": 18.816,
+      "lift_tray": 21.954,
+      "placed": 25.834
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825132,
+      0.000112,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__stop_miss__s1",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.311624,
+      -0.122382,
+      6.307862
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.528,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.228,
+      "left_toggle_1": 12.524,
+      "through": 16.47,
+      "camera_seen": 17.12,
+      "signal": 17.12,
+      "right_toggle_1": 18.208,
+      "drive_off": 18.208,
+      "safe_stop": 18.816,
+      "lift_tray": 21.858,
+      "placed": 25.462
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82455,
+      0.000109,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__camera__s1",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.311624,
+      -0.122382,
+      6.307862
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.324,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.228,
+      "left_toggle_1": 12.524,
+      "through": 16.47,
+      "camera_seen": 17.12,
+      "camera_query": 17.634,
+      "right_toggle_1": 17.868,
+      "drive_off": 17.868,
+      "safe_stop": 18.476,
+      "lift_tray": 21.546,
+      "placed": 25.258
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824252,
+      0.000112,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__jam__s1",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.311624,
+      -0.122382,
+      6.307862
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.934,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.228,
+      "left_toggle_1": 12.524,
+      "right_toggle_1": 14.326,
+      "drive_off": 14.326
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087014,
+      -8.2e-05,
+      0.67525
+    ],
+    "log": "logs/058_markpen__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__clean__s2",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.322583,
+      -0.125744,
+      20.097896
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.088,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.848,
+      "loaded": 11.26,
+      "left_toggle_1": 12.556,
+      "through": 16.502,
+      "camera_seen": 17.15,
+      "signal": 17.15,
+      "right_toggle_1": 17.398,
+      "drive_off": 17.398,
+      "safe_stop": 18.006,
+      "lift_tray": 21.144,
+      "placed": 25.024
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.8251,
+      0.000105,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__parking__s2",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.322583,
+      -0.125744,
+      20.097896
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.518,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.278,
+      "loaded": 12.69,
+      "left_toggle_1": 13.986,
+      "through": 17.932,
+      "camera_seen": 18.58,
+      "signal": 18.58,
+      "right_toggle_1": 18.828,
+      "drive_off": 18.828,
+      "safe_stop": 19.436,
+      "lift_tray": 22.574,
+      "placed": 26.454
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.8251,
+      0.000105,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__start_miss__s2",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.322583,
+      -0.125744,
+      20.097896
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.93,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.848,
+      "loaded": 11.26,
+      "left_toggle_1": 13.398,
+      "through": 17.344,
+      "camera_seen": 17.99,
+      "signal": 17.99,
+      "right_toggle_1": 18.24,
+      "drive_off": 18.24,
+      "safe_stop": 18.848,
+      "lift_tray": 21.986,
+      "placed": 25.866
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.8251,
+      0.000105,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__stop_miss__s2",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.322583,
+      -0.125744,
+      20.097896
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.56,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.848,
+      "loaded": 11.26,
+      "left_toggle_1": 12.556,
+      "through": 16.502,
+      "camera_seen": 17.15,
+      "signal": 17.15,
+      "right_toggle_1": 18.24,
+      "drive_off": 18.24,
+      "safe_stop": 18.848,
+      "lift_tray": 21.89,
+      "placed": 25.494
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824517,
+      0.000104,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__camera__s2",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.322583,
+      -0.125744,
+      20.097896
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.356,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.848,
+      "loaded": 11.26,
+      "left_toggle_1": 12.556,
+      "through": 16.502,
+      "camera_seen": 17.15,
+      "camera_query": 17.666,
+      "right_toggle_1": 17.9,
+      "drive_off": 17.9,
+      "safe_stop": 18.508,
+      "lift_tray": 21.578,
+      "placed": 25.29
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82422,
+      0.000112,
+      0.71025
+    ],
+    "log": "logs/058_markpen__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "058_markpen__conveyor__jam__s2",
+    "object_id": "058_markpen",
+    "label": "记号笔",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.322583,
+      -0.125744,
+      20.097896
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.966,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.848,
+      "loaded": 11.26,
+      "left_toggle_1": 12.556,
+      "right_toggle_1": 14.358,
+      "drive_off": 14.358
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087046,
+      -8.2e-05,
+      0.67525
+    ],
+    "log": "logs/058_markpen__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__clean__s0",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.349972,
+      -0.107533,
+      5.45122
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.152,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.326,
+      "left_toggle_1": 12.622,
+      "through": 16.58,
+      "camera_seen": 17.22,
+      "signal": 17.22,
+      "right_toggle_1": 17.464,
+      "drive_off": 17.464,
+      "safe_stop": 18.072,
+      "lift_tray": 21.208,
+      "placed": 25.1
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824736,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__parking__s0",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.349972,
+      -0.107533,
+      5.45122
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.582,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.276,
+      "loaded": 12.756,
+      "left_toggle_1": 14.052,
+      "through": 18.01,
+      "camera_seen": 18.65,
+      "signal": 18.65,
+      "right_toggle_1": 18.894,
+      "drive_off": 18.894,
+      "safe_stop": 19.502,
+      "lift_tray": 22.638,
+      "placed": 26.53
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824736,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__start_miss__s0",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.349972,
+      -0.107533,
+      5.45122
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.994,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.326,
+      "left_toggle_1": 13.464,
+      "through": 17.422,
+      "camera_seen": 18.06,
+      "signal": 18.06,
+      "right_toggle_1": 18.306,
+      "drive_off": 18.306,
+      "safe_stop": 18.914,
+      "lift_tray": 22.05,
+      "placed": 25.942
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824736,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__stop_miss__s0",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.349972,
+      -0.107533,
+      5.45122
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.624,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.326,
+      "left_toggle_1": 12.622,
+      "through": 16.58,
+      "camera_seen": 17.22,
+      "signal": 17.22,
+      "right_toggle_1": 18.306,
+      "drive_off": 18.306,
+      "safe_stop": 18.914,
+      "lift_tray": 21.954,
+      "placed": 25.57
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82415,
+      -8e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__camera__s0",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.349972,
+      -0.107533,
+      5.45122
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.426,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.326,
+      "left_toggle_1": 12.622,
+      "through": 16.58,
+      "camera_seen": 17.22,
+      "camera_query": 17.732,
+      "right_toggle_1": 17.966,
+      "drive_off": 17.966,
+      "safe_stop": 18.574,
+      "lift_tray": 21.644,
+      "placed": 25.374
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824855,
+      -7e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__jam__s0",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.349972,
+      -0.107533,
+      5.45122
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 15.032,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.326,
+      "left_toggle_1": 12.622,
+      "right_toggle_1": 14.424,
+      "drive_off": 14.424
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087464,
+      0.000103,
+      0.675419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__clean__s1",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.329641,
+      -0.137267,
+      -6.032583
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.098,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.276,
+      "left_toggle_1": 12.572,
+      "through": 16.522,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "right_toggle_1": 17.414,
+      "drive_off": 17.414,
+      "safe_stop": 18.022,
+      "lift_tray": 21.156,
+      "placed": 25.046
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824482,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__parking__s1",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.329641,
+      -0.137267,
+      -6.032583
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.528,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.274,
+      "loaded": 12.706,
+      "left_toggle_1": 14.002,
+      "through": 17.952,
+      "camera_seen": 18.6,
+      "signal": 18.6,
+      "right_toggle_1": 18.844,
+      "drive_off": 18.844,
+      "safe_stop": 19.452,
+      "lift_tray": 22.586,
+      "placed": 26.476
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824482,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__start_miss__s1",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.329641,
+      -0.137267,
+      -6.032583
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.94,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.276,
+      "left_toggle_1": 13.414,
+      "through": 17.364,
+      "camera_seen": 18.01,
+      "signal": 18.01,
+      "right_toggle_1": 18.256,
+      "drive_off": 18.256,
+      "safe_stop": 18.864,
+      "lift_tray": 21.998,
+      "placed": 25.888
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824482,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__stop_miss__s1",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.329641,
+      -0.137267,
+      -6.032583
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.574,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.276,
+      "left_toggle_1": 12.572,
+      "through": 16.522,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "right_toggle_1": 18.256,
+      "drive_off": 18.256,
+      "safe_stop": 18.864,
+      "lift_tray": 21.904,
+      "placed": 25.52
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824897,
+      -8e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__camera__s1",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.329641,
+      -0.137267,
+      -6.032583
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.37,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.276,
+      "left_toggle_1": 12.572,
+      "through": 16.522,
+      "camera_seen": 17.17,
+      "camera_query": 17.682,
+      "right_toggle_1": 17.916,
+      "drive_off": 17.916,
+      "safe_stop": 18.524,
+      "lift_tray": 21.592,
+      "placed": 25.318
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824601,
+      -7e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__jam__s1",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.329641,
+      -0.137267,
+      -6.032583
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.982,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.276,
+      "left_toggle_1": 12.572,
+      "right_toggle_1": 14.374,
+      "drive_off": 14.374
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.086716,
+      0.000102,
+      0.675419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__clean__s2",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.32949,
+      -0.139346,
+      2.29888
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.106,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.28,
+      "left_toggle_1": 12.576,
+      "through": 16.536,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "right_toggle_1": 17.418,
+      "drive_off": 17.418,
+      "safe_stop": 18.026,
+      "lift_tray": 21.162,
+      "placed": 25.054
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824516,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__parking__s2",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.32949,
+      -0.139346,
+      2.29888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.536,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.274,
+      "loaded": 12.71,
+      "left_toggle_1": 14.006,
+      "through": 17.966,
+      "camera_seen": 18.6,
+      "signal": 18.6,
+      "right_toggle_1": 18.848,
+      "drive_off": 18.848,
+      "safe_stop": 19.456,
+      "lift_tray": 22.592,
+      "placed": 26.484
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824516,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__start_miss__s2",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.32949,
+      -0.139346,
+      2.29888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.948,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.28,
+      "left_toggle_1": 13.418,
+      "through": 17.378,
+      "camera_seen": 18.01,
+      "signal": 18.01,
+      "right_toggle_1": 18.26,
+      "drive_off": 18.26,
+      "safe_stop": 18.868,
+      "lift_tray": 22.004,
+      "placed": 25.896
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824516,
+      -6e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__stop_miss__s2",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.32949,
+      -0.139346,
+      2.29888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.58,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.28,
+      "left_toggle_1": 12.576,
+      "through": 16.536,
+      "camera_seen": 17.17,
+      "signal": 17.17,
+      "right_toggle_1": 18.26,
+      "drive_off": 18.26,
+      "safe_stop": 18.868,
+      "lift_tray": 21.908,
+      "placed": 25.526
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824931,
+      -8e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__camera__s2",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.32949,
+      -0.139346,
+      2.29888
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.38,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.28,
+      "left_toggle_1": 12.576,
+      "through": 16.536,
+      "camera_seen": 17.17,
+      "camera_query": 17.686,
+      "right_toggle_1": 17.92,
+      "drive_off": 17.92,
+      "safe_stop": 18.528,
+      "lift_tray": 21.598,
+      "placed": 25.328
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824635,
+      -7e-06,
+      0.710419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "079_remotecontrol__conveyor__jam__s2",
+    "object_id": "079_remotecontrol",
+    "label": "遥控器",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.32949,
+      -0.139346,
+      2.29888
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.986,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.844,
+      "loaded": 11.28,
+      "left_toggle_1": 12.576,
+      "right_toggle_1": 14.378,
+      "drive_off": 14.378
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087684,
+      0.000106,
+      0.675419
+    ],
+    "log": "logs/079_remotecontrol__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__clean__s0",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.332055,
+      -0.153982,
+      -0.23617
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.684,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.11,
+      "left_toggle_1": 12.388,
+      "through": 16.954,
+      "camera_seen": 16.98,
+      "signal": 16.98,
+      "right_toggle_1": 17.23,
+      "drive_off": 17.23,
+      "safe_stop": 17.838,
+      "lift_tray": 20.914,
+      "placed": 24.752
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824703,
+      5.9e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__parking__s0",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.332055,
+      -0.153982,
+      -0.23617
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.114,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.264,
+      "loaded": 12.54,
+      "left_toggle_1": 13.818,
+      "through": 18.384,
+      "camera_seen": 18.41,
+      "signal": 18.41,
+      "right_toggle_1": 18.66,
+      "drive_off": 18.66,
+      "safe_stop": 19.268,
+      "lift_tray": 22.344,
+      "placed": 26.182
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824703,
+      5.9e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__start_miss__s0",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.332055,
+      -0.153982,
+      -0.23617
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.526,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.11,
+      "left_toggle_1": 13.23,
+      "through": 17.796,
+      "camera_seen": 17.83,
+      "signal": 17.83,
+      "right_toggle_1": 18.072,
+      "drive_off": 18.072,
+      "safe_stop": 18.68,
+      "lift_tray": 21.756,
+      "placed": 25.594
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824703,
+      5.9e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__stop_miss__s0",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.332055,
+      -0.153982,
+      -0.23617
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.188,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.11,
+      "left_toggle_1": 12.388,
+      "through": 16.954,
+      "camera_seen": 16.98,
+      "signal": 16.98,
+      "right_toggle_1": 18.072,
+      "drive_off": 18.072,
+      "safe_stop": 18.68,
+      "lift_tray": 21.69,
+      "placed": 25.256
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825135,
+      6.4e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__camera__s0",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.332055,
+      -0.153982,
+      -0.23617
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 25.974,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.11,
+      "left_toggle_1": 12.388,
+      "through": 16.954,
+      "camera_seen": 16.98,
+      "camera_query": 17.498,
+      "right_toggle_1": 17.732,
+      "drive_off": 17.732,
+      "safe_stop": 18.34,
+      "lift_tray": 21.366,
+      "placed": 25.042
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824825,
+      6.6e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__jam__s0",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.332055,
+      -0.153982,
+      -0.23617
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.798,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.11,
+      "left_toggle_1": 12.388,
+      "right_toggle_1": 14.19,
+      "drive_off": 14.19
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087515,
+      8.1e-05,
+      0.706109
+    ],
+    "log": "logs/083_brush__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__clean__s1",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.306528,
+      -0.110587,
+      -20.91418
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.562,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 10.988,
+      "left_toggle_1": 12.266,
+      "through": 16.828,
+      "camera_seen": 16.86,
+      "signal": 16.86,
+      "right_toggle_1": 17.108,
+      "drive_off": 17.108,
+      "safe_stop": 17.716,
+      "lift_tray": 20.792,
+      "placed": 24.63
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824978,
+      5.8e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__parking__s1",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.306528,
+      -0.110587,
+      -20.91418
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 26.992,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.28,
+      "loaded": 12.418,
+      "left_toggle_1": 13.696,
+      "through": 18.258,
+      "camera_seen": 18.29,
+      "signal": 18.29,
+      "right_toggle_1": 18.538,
+      "drive_off": 18.538,
+      "safe_stop": 19.146,
+      "lift_tray": 22.222,
+      "placed": 26.06
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824978,
+      5.8e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__start_miss__s1",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.306528,
+      -0.110587,
+      -20.91418
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.404,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 10.988,
+      "left_toggle_1": 13.108,
+      "through": 17.67,
+      "camera_seen": 17.7,
+      "signal": 17.7,
+      "right_toggle_1": 17.95,
+      "drive_off": 17.95,
+      "safe_stop": 18.558,
+      "lift_tray": 21.634,
+      "placed": 25.472
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824978,
+      5.8e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__stop_miss__s1",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.306528,
+      -0.110587,
+      -20.91418
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.064,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 10.988,
+      "left_toggle_1": 12.266,
+      "through": 16.828,
+      "camera_seen": 16.86,
+      "signal": 16.86,
+      "right_toggle_1": 17.95,
+      "drive_off": 17.95,
+      "safe_stop": 18.558,
+      "lift_tray": 21.568,
+      "placed": 25.132
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824408,
+      6.3e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__camera__s1",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.306528,
+      -0.110587,
+      -20.91418
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 25.852,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 10.988,
+      "left_toggle_1": 12.266,
+      "through": 16.828,
+      "camera_seen": 16.86,
+      "camera_query": 17.376,
+      "right_toggle_1": 17.61,
+      "drive_off": 17.61,
+      "safe_stop": 18.218,
+      "lift_tray": 21.244,
+      "placed": 24.92
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.8251,
+      6.5e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__jam__s1",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.306528,
+      -0.110587,
+      -20.91418
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.676,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 10.988,
+      "left_toggle_1": 12.266,
+      "right_toggle_1": 14.068,
+      "drive_off": 14.068
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.08724,
+      6.8e-05,
+      0.706109
+    ],
+    "log": "logs/083_brush__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__clean__s2",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.340605,
+      -0.131977,
+      9.885282
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.7,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.126,
+      "left_toggle_1": 12.404,
+      "through": 16.968,
+      "camera_seen": 17.0,
+      "signal": 17.0,
+      "right_toggle_1": 17.246,
+      "drive_off": 17.246,
+      "safe_stop": 17.854,
+      "lift_tray": 20.93,
+      "placed": 24.768
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824903,
+      6.1e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__parking__s2",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.340605,
+      -0.131977,
+      9.885282
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.13,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.264,
+      "loaded": 12.556,
+      "left_toggle_1": 13.834,
+      "through": 18.398,
+      "camera_seen": 18.43,
+      "signal": 18.43,
+      "right_toggle_1": 18.676,
+      "drive_off": 18.676,
+      "safe_stop": 19.284,
+      "lift_tray": 22.36,
+      "placed": 26.198
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824903,
+      6.1e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__start_miss__s2",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.340605,
+      -0.131977,
+      9.885282
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.542,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.126,
+      "left_toggle_1": 13.246,
+      "through": 17.81,
+      "camera_seen": 17.84,
+      "signal": 17.84,
+      "right_toggle_1": 18.088,
+      "drive_off": 18.088,
+      "safe_stop": 18.696,
+      "lift_tray": 21.772,
+      "placed": 25.61
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824903,
+      6.1e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__stop_miss__s2",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.340605,
+      -0.131977,
+      9.885282
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.202,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.126,
+      "left_toggle_1": 12.404,
+      "through": 16.968,
+      "camera_seen": 17.0,
+      "signal": 17.0,
+      "right_toggle_1": 18.088,
+      "drive_off": 18.088,
+      "safe_stop": 18.696,
+      "lift_tray": 21.706,
+      "placed": 25.27
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824333,
+      6.7e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__camera__s2",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.340605,
+      -0.131977,
+      9.885282
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 25.99,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.126,
+      "left_toggle_1": 12.404,
+      "through": 16.968,
+      "camera_seen": 17.0,
+      "camera_query": 17.514,
+      "right_toggle_1": 17.748,
+      "drive_off": 17.748,
+      "safe_stop": 18.356,
+      "lift_tray": 21.382,
+      "placed": 25.058
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825025,
+      6.9e-05,
+      0.741109
+    ],
+    "log": "logs/083_brush__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "083_brush__conveyor__jam__s2",
+    "object_id": "083_brush",
+    "label": "刷子",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.340605,
+      -0.131977,
+      9.885282
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.814,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.126,
+      "left_toggle_1": 12.404,
+      "right_toggle_1": 14.206,
+      "drive_off": 14.206
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087314,
+      9e-05,
+      0.706109
+    ],
+    "log": "logs/083_brush__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__clean__s0",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.312437,
+      -0.141862,
+      -13.285472
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.766,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.084,
+      "left_toggle_1": 12.38,
+      "through": 16.34,
+      "camera_seen": 16.98,
+      "signal": 16.98,
+      "right_toggle_1": 17.222,
+      "drive_off": 17.222,
+      "safe_stop": 17.83,
+      "lift_tray": 20.952,
+      "placed": 24.784
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824515,
+      3.8e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__parking__s0",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.312437,
+      -0.141862,
+      -13.285472
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.196,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.272,
+      "loaded": 12.514,
+      "left_toggle_1": 13.81,
+      "through": 17.77,
+      "camera_seen": 18.41,
+      "signal": 18.41,
+      "right_toggle_1": 18.652,
+      "drive_off": 18.652,
+      "safe_stop": 19.26,
+      "lift_tray": 22.382,
+      "placed": 26.214
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824515,
+      3.8e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__start_miss__s0",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.312437,
+      -0.141862,
+      -13.285472
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.608,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.084,
+      "left_toggle_1": 13.222,
+      "through": 17.182,
+      "camera_seen": 17.82,
+      "signal": 17.82,
+      "right_toggle_1": 18.064,
+      "drive_off": 18.064,
+      "safe_stop": 18.672,
+      "lift_tray": 21.794,
+      "placed": 25.626
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824515,
+      3.8e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__stop_miss__s0",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.312437,
+      -0.141862,
+      -13.285472
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.24,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.084,
+      "left_toggle_1": 12.38,
+      "through": 16.34,
+      "camera_seen": 16.98,
+      "signal": 16.98,
+      "right_toggle_1": 18.064,
+      "drive_off": 18.064,
+      "safe_stop": 18.672,
+      "lift_tray": 21.698,
+      "placed": 25.258
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824925,
+      6.2e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__camera__s0",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.312437,
+      -0.141862,
+      -13.285472
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.04,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.084,
+      "left_toggle_1": 12.38,
+      "through": 16.34,
+      "camera_seen": 16.98,
+      "camera_query": 17.49,
+      "right_toggle_1": 17.724,
+      "drive_off": 17.724,
+      "safe_stop": 18.332,
+      "lift_tray": 21.388,
+      "placed": 25.058
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824631,
+      4e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__jam__s0",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.312437,
+      -0.141862,
+      -13.285472
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.79,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.084,
+      "left_toggle_1": 12.38,
+      "right_toggle_1": 14.182,
+      "drive_off": 14.182
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087765,
+      0.00012,
+      0.698103
+    ],
+    "log": "logs/095_glue__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__clean__s1",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.346289,
+      -0.1634,
+      -15.648298
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.874,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.192,
+      "left_toggle_1": 12.488,
+      "through": 16.444,
+      "camera_seen": 17.08,
+      "signal": 17.08,
+      "right_toggle_1": 17.33,
+      "drive_off": 17.33,
+      "safe_stop": 17.938,
+      "lift_tray": 21.06,
+      "placed": 24.892
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824907,
+      3.5e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__parking__s1",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.346289,
+      -0.1634,
+      -15.648298
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.304,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.264,
+      "loaded": 12.622,
+      "left_toggle_1": 13.918,
+      "through": 17.874,
+      "camera_seen": 18.51,
+      "signal": 18.51,
+      "right_toggle_1": 18.76,
+      "drive_off": 18.76,
+      "safe_stop": 19.368,
+      "lift_tray": 22.49,
+      "placed": 26.322
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824907,
+      3.5e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__start_miss__s1",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.346289,
+      -0.1634,
+      -15.648298
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.716,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.192,
+      "left_toggle_1": 13.33,
+      "through": 17.286,
+      "camera_seen": 17.93,
+      "signal": 17.93,
+      "right_toggle_1": 18.172,
+      "drive_off": 18.172,
+      "safe_stop": 18.78,
+      "lift_tray": 21.902,
+      "placed": 25.734
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824907,
+      3.5e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__stop_miss__s1",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.346289,
+      -0.1634,
+      -15.648298
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.346,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.192,
+      "left_toggle_1": 12.488,
+      "through": 16.444,
+      "camera_seen": 17.08,
+      "signal": 17.08,
+      "right_toggle_1": 18.172,
+      "drive_off": 18.172,
+      "safe_stop": 18.78,
+      "lift_tray": 21.806,
+      "placed": 25.364
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824317,
+      6.2e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__camera__s1",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.346289,
+      -0.1634,
+      -15.648298
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.148,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.192,
+      "left_toggle_1": 12.488,
+      "through": 16.444,
+      "camera_seen": 17.08,
+      "camera_query": 17.598,
+      "right_toggle_1": 17.832,
+      "drive_off": 17.832,
+      "safe_stop": 18.44,
+      "lift_tray": 21.496,
+      "placed": 25.166
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825025,
+      4e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__jam__s1",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.346289,
+      -0.1634,
+      -15.648298
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.898,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.192,
+      "left_toggle_1": 12.488,
+      "right_toggle_1": 14.29,
+      "drive_off": 14.29
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087372,
+      0.000104,
+      0.698103
+    ],
+    "log": "logs/095_glue__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__clean__s2",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.340147,
+      -0.150308,
+      -21.760482
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.838,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.156,
+      "left_toggle_1": 12.452,
+      "through": 16.406,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 17.294,
+      "drive_off": 17.294,
+      "safe_stop": 17.902,
+      "lift_tray": 21.024,
+      "placed": 24.856
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825068,
+      3.6e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__parking__s2",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.340147,
+      -0.150308,
+      -21.760482
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.268,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.264,
+      "loaded": 12.586,
+      "left_toggle_1": 13.882,
+      "through": 17.836,
+      "camera_seen": 18.48,
+      "signal": 18.48,
+      "right_toggle_1": 18.724,
+      "drive_off": 18.724,
+      "safe_stop": 19.332,
+      "lift_tray": 22.454,
+      "placed": 26.286
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825068,
+      3.6e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__start_miss__s2",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.340147,
+      -0.150308,
+      -21.760482
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.68,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.156,
+      "left_toggle_1": 13.294,
+      "through": 17.248,
+      "camera_seen": 17.89,
+      "signal": 17.89,
+      "right_toggle_1": 18.136,
+      "drive_off": 18.136,
+      "safe_stop": 18.744,
+      "lift_tray": 21.866,
+      "placed": 25.698
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825068,
+      3.6e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__stop_miss__s2",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.340147,
+      -0.150308,
+      -21.760482
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.31,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.156,
+      "left_toggle_1": 12.452,
+      "through": 16.406,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 18.136,
+      "drive_off": 18.136,
+      "safe_stop": 18.744,
+      "lift_tray": 21.77,
+      "placed": 25.328
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824478,
+      6.2e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__camera__s2",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.340147,
+      -0.150308,
+      -21.760482
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.112,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.156,
+      "left_toggle_1": 12.452,
+      "through": 16.406,
+      "camera_seen": 17.05,
+      "camera_query": 17.562,
+      "right_toggle_1": 17.796,
+      "drive_off": 17.796,
+      "safe_stop": 18.404,
+      "lift_tray": 21.46,
+      "placed": 25.13
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825186,
+      4e-05,
+      0.733103
+    ],
+    "log": "logs/095_glue__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "095_glue__conveyor__jam__s2",
+    "object_id": "095_glue",
+    "label": "胶水瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.340147,
+      -0.150308,
+      -21.760482
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.862,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.834,
+      "loaded": 11.156,
+      "left_toggle_1": 12.452,
+      "right_toggle_1": 14.254,
+      "drive_off": 14.254
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087211,
+      0.000109,
+      0.698103
+    ],
+    "log": "logs/095_glue__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__clean__s0",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.356976,
+      -0.167667,
+      1.57019
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.978,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.254,
+      "left_toggle_1": 12.564,
+      "through": 16.174,
+      "camera_seen": 17.16,
+      "signal": 17.16,
+      "right_toggle_1": 17.406,
+      "drive_off": 17.406,
+      "safe_stop": 18.014,
+      "lift_tray": 21.162,
+      "placed": 25.0
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825131,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__parking__s0",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.356976,
+      -0.167667,
+      1.57019
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.408,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.272,
+      "loaded": 12.684,
+      "left_toggle_1": 13.994,
+      "through": 17.604,
+      "camera_seen": 18.59,
+      "signal": 18.59,
+      "right_toggle_1": 18.836,
+      "drive_off": 18.836,
+      "safe_stop": 19.444,
+      "lift_tray": 22.592,
+      "placed": 26.43
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825131,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__start_miss__s0",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.356976,
+      -0.167667,
+      1.57019
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.82,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.254,
+      "left_toggle_1": 13.406,
+      "through": 17.016,
+      "camera_seen": 18.0,
+      "signal": 18.0,
+      "right_toggle_1": 18.248,
+      "drive_off": 18.248,
+      "safe_stop": 18.856,
+      "lift_tray": 22.004,
+      "placed": 25.842
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825131,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__stop_miss__s0",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.356976,
+      -0.167667,
+      1.57019
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.436,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.254,
+      "left_toggle_1": 12.564,
+      "through": 16.174,
+      "camera_seen": 17.16,
+      "signal": 17.16,
+      "right_toggle_1": 18.248,
+      "drive_off": 18.248,
+      "safe_stop": 18.856,
+      "lift_tray": 21.894,
+      "placed": 25.458
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824557,
+      8.5e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__camera__s0",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.356976,
+      -0.167667,
+      1.57019
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.244,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.254,
+      "left_toggle_1": 12.564,
+      "through": 16.174,
+      "camera_seen": 17.16,
+      "camera_query": 17.674,
+      "right_toggle_1": 17.908,
+      "drive_off": 17.908,
+      "safe_stop": 18.516,
+      "lift_tray": 21.59,
+      "placed": 25.266
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825257,
+      8.7e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__jam__s0",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.356976,
+      -0.167667,
+      1.57019
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.974,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.254,
+      "left_toggle_1": 12.564,
+      "right_toggle_1": 14.366,
+      "drive_off": 14.366
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087234,
+      0.000125,
+      0.697653
+    ],
+    "log": "logs/038_milk-box__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__clean__s1",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.340671,
+      -0.134407,
+      7.099012
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.9,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.176,
+      "left_toggle_1": 12.486,
+      "through": 16.096,
+      "camera_seen": 17.08,
+      "signal": 17.08,
+      "right_toggle_1": 17.328,
+      "drive_off": 17.328,
+      "safe_stop": 17.936,
+      "lift_tray": 21.084,
+      "placed": 24.922
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825144,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__parking__s1",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.340671,
+      -0.134407,
+      7.099012
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.33,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.266,
+      "loaded": 12.606,
+      "left_toggle_1": 13.916,
+      "through": 17.526,
+      "camera_seen": 18.51,
+      "signal": 18.51,
+      "right_toggle_1": 18.758,
+      "drive_off": 18.758,
+      "safe_stop": 19.366,
+      "lift_tray": 22.514,
+      "placed": 26.352
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825144,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__start_miss__s1",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.340671,
+      -0.134407,
+      7.099012
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.742,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.176,
+      "left_toggle_1": 13.328,
+      "through": 16.938,
+      "camera_seen": 17.92,
+      "signal": 17.92,
+      "right_toggle_1": 18.17,
+      "drive_off": 18.17,
+      "safe_stop": 18.778,
+      "lift_tray": 21.926,
+      "placed": 25.764
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825144,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__stop_miss__s1",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.340671,
+      -0.134407,
+      7.099012
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.358,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.176,
+      "left_toggle_1": 12.486,
+      "through": 16.096,
+      "camera_seen": 17.08,
+      "signal": 17.08,
+      "right_toggle_1": 18.17,
+      "drive_off": 18.17,
+      "safe_stop": 18.778,
+      "lift_tray": 21.816,
+      "placed": 25.38
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82457,
+      8.5e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__camera__s1",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.340671,
+      -0.134407,
+      7.099012
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.166,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.176,
+      "left_toggle_1": 12.486,
+      "through": 16.096,
+      "camera_seen": 17.08,
+      "camera_query": 17.596,
+      "right_toggle_1": 17.83,
+      "drive_off": 17.83,
+      "safe_stop": 18.438,
+      "lift_tray": 21.512,
+      "placed": 25.188
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82527,
+      8.7e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__jam__s1",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.340671,
+      -0.134407,
+      7.099012
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.896,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.176,
+      "left_toggle_1": 12.486,
+      "right_toggle_1": 14.288,
+      "drive_off": 14.288
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087221,
+      0.000123,
+      0.697653
+    ],
+    "log": "logs/038_milk-box__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__clean__s2",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.329074,
+      -0.122399,
+      5.980799
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.86,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.136,
+      "left_toggle_1": 12.446,
+      "through": 16.06,
+      "camera_seen": 17.04,
+      "signal": 17.04,
+      "right_toggle_1": 17.288,
+      "drive_off": 17.288,
+      "safe_stop": 17.896,
+      "lift_tray": 21.044,
+      "placed": 24.882
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824697,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__parking__s2",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.329074,
+      -0.122399,
+      5.980799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.29,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.272,
+      "loaded": 12.566,
+      "left_toggle_1": 13.876,
+      "through": 17.49,
+      "camera_seen": 18.47,
+      "signal": 18.47,
+      "right_toggle_1": 18.718,
+      "drive_off": 18.718,
+      "safe_stop": 19.326,
+      "lift_tray": 22.474,
+      "placed": 26.312
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824697,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__start_miss__s2",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.329074,
+      -0.122399,
+      5.980799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.702,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.136,
+      "left_toggle_1": 13.288,
+      "through": 16.902,
+      "camera_seen": 17.88,
+      "signal": 17.88,
+      "right_toggle_1": 18.13,
+      "drive_off": 18.13,
+      "safe_stop": 18.738,
+      "lift_tray": 21.886,
+      "placed": 25.724
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824697,
+      9.1e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__stop_miss__s2",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.329074,
+      -0.122399,
+      5.980799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.32,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.136,
+      "left_toggle_1": 12.446,
+      "through": 16.06,
+      "camera_seen": 17.04,
+      "signal": 17.04,
+      "right_toggle_1": 18.13,
+      "drive_off": 18.13,
+      "safe_stop": 18.738,
+      "lift_tray": 21.776,
+      "placed": 25.342
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825126,
+      8.7e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__camera__s2",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.329074,
+      -0.122399,
+      5.980799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.126,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.136,
+      "left_toggle_1": 12.446,
+      "through": 16.06,
+      "camera_seen": 17.04,
+      "camera_query": 17.556,
+      "right_toggle_1": 17.79,
+      "drive_off": 17.79,
+      "safe_stop": 18.398,
+      "lift_tray": 21.472,
+      "placed": 25.148
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824823,
+      8.7e-05,
+      0.732653
+    ],
+    "log": "logs/038_milk-box__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "038_milk-box__conveyor__jam__s2",
+    "object_id": "038_milk-box",
+    "label": "牛奶盒",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.329074,
+      -0.122399,
+      5.980799
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.856,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.136,
+      "left_toggle_1": 12.446,
+      "right_toggle_1": 14.248,
+      "drive_off": 14.248
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087667,
+      0.000133,
+      0.697653
+    ],
+    "log": "logs/038_milk-box__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__clean__s0",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.308376,
+      -0.100452,
+      7.264441
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.88,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.862,
+      "loaded": 11.12,
+      "left_toggle_1": 12.422,
+      "through": 16.198,
+      "camera_seen": 17.02,
+      "signal": 17.02,
+      "right_toggle_1": 17.264,
+      "drive_off": 17.264,
+      "safe_stop": 17.872,
+      "lift_tray": 21.016,
+      "placed": 24.864
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825162,
+      4.4e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__parking__s0",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.308376,
+      -0.100452,
+      7.264441
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.31,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.292,
+      "loaded": 12.55,
+      "left_toggle_1": 13.852,
+      "through": 17.628,
+      "camera_seen": 18.45,
+      "signal": 18.45,
+      "right_toggle_1": 18.694,
+      "drive_off": 18.694,
+      "safe_stop": 19.302,
+      "lift_tray": 22.446,
+      "placed": 26.294
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825162,
+      4.4e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__start_miss__s0",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.308376,
+      -0.100452,
+      7.264441
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.722,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.862,
+      "loaded": 11.12,
+      "left_toggle_1": 13.264,
+      "through": 17.04,
+      "camera_seen": 17.86,
+      "signal": 17.86,
+      "right_toggle_1": 18.106,
+      "drive_off": 18.106,
+      "safe_stop": 18.714,
+      "lift_tray": 21.858,
+      "placed": 25.706
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825162,
+      4.4e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__stop_miss__s0",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.308376,
+      -0.100452,
+      7.264441
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.34,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.862,
+      "loaded": 11.12,
+      "left_toggle_1": 12.422,
+      "through": 16.198,
+      "camera_seen": 17.02,
+      "signal": 17.02,
+      "right_toggle_1": 18.106,
+      "drive_off": 18.106,
+      "safe_stop": 18.714,
+      "lift_tray": 21.752,
+      "placed": 25.324
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824579,
+      7.2e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__camera__s0",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.308376,
+      -0.100452,
+      7.264441
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.144,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.862,
+      "loaded": 11.12,
+      "left_toggle_1": 12.422,
+      "through": 16.198,
+      "camera_seen": 17.02,
+      "camera_query": 17.532,
+      "right_toggle_1": 17.766,
+      "drive_off": 17.766,
+      "safe_stop": 18.374,
+      "lift_tray": 21.446,
+      "placed": 25.128
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824279,
+      4.8e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__jam__s0",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.308376,
+      -0.100452,
+      7.264441
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.832,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.862,
+      "loaded": 11.12,
+      "left_toggle_1": 12.422,
+      "right_toggle_1": 14.224,
+      "drive_off": 14.224
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.088104,
+      0.000122,
+      0.690077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__clean__s1",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.312473,
+      -0.138713,
+      8.384377
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.904,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.15,
+      "left_toggle_1": 12.452,
+      "through": 16.224,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 17.294,
+      "drive_off": 17.294,
+      "safe_stop": 17.902,
+      "lift_tray": 21.044,
+      "placed": 24.888
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824415,
+      4.3e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__parking__s1",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.312473,
+      -0.138713,
+      8.384377
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.334,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.282,
+      "loaded": 12.58,
+      "left_toggle_1": 13.882,
+      "through": 17.654,
+      "camera_seen": 18.48,
+      "signal": 18.48,
+      "right_toggle_1": 18.724,
+      "drive_off": 18.724,
+      "safe_stop": 19.332,
+      "lift_tray": 22.474,
+      "placed": 26.318
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824415,
+      4.3e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__start_miss__s1",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.312473,
+      -0.138713,
+      8.384377
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.746,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.15,
+      "left_toggle_1": 13.294,
+      "through": 17.066,
+      "camera_seen": 17.89,
+      "signal": 17.89,
+      "right_toggle_1": 18.136,
+      "drive_off": 18.136,
+      "safe_stop": 18.744,
+      "lift_tray": 21.886,
+      "placed": 25.73
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824415,
+      4.3e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__stop_miss__s1",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.312473,
+      -0.138713,
+      8.384377
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.37,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.15,
+      "left_toggle_1": 12.452,
+      "through": 16.224,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 18.136,
+      "drive_off": 18.136,
+      "safe_stop": 18.744,
+      "lift_tray": 21.782,
+      "placed": 25.354
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824832,
+      7.3e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__camera__s1",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.312473,
+      -0.138713,
+      8.384377
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.174,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.15,
+      "left_toggle_1": 12.452,
+      "through": 16.224,
+      "camera_seen": 17.05,
+      "camera_query": 17.562,
+      "right_toggle_1": 17.796,
+      "drive_off": 17.796,
+      "safe_stop": 18.404,
+      "lift_tray": 21.476,
+      "placed": 25.158
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824533,
+      4.8e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__jam__s1",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.312473,
+      -0.138713,
+      8.384377
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.862,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.852,
+      "loaded": 11.15,
+      "left_toggle_1": 12.452,
+      "right_toggle_1": 14.254,
+      "drive_off": 14.254
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087851,
+      0.000123,
+      0.690077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__clean__s2",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.328099,
+      -0.132361,
+      -2.659391
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.934,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.18,
+      "left_toggle_1": 12.482,
+      "through": 16.25,
+      "camera_seen": 17.08,
+      "signal": 17.08,
+      "right_toggle_1": 17.324,
+      "drive_off": 17.324,
+      "safe_stop": 17.932,
+      "lift_tray": 21.074,
+      "placed": 24.918
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824836,
+      4.4e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__parking__s2",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.328099,
+      -0.132361,
+      -2.659391
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.364,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.272,
+      "loaded": 12.61,
+      "left_toggle_1": 13.912,
+      "through": 17.68,
+      "camera_seen": 18.51,
+      "signal": 18.51,
+      "right_toggle_1": 18.754,
+      "drive_off": 18.754,
+      "safe_stop": 19.362,
+      "lift_tray": 22.504,
+      "placed": 26.348
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824836,
+      4.4e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__start_miss__s2",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.328099,
+      -0.132361,
+      -2.659391
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.776,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.18,
+      "left_toggle_1": 13.324,
+      "through": 17.092,
+      "camera_seen": 17.92,
+      "signal": 17.92,
+      "right_toggle_1": 18.166,
+      "drive_off": 18.166,
+      "safe_stop": 18.774,
+      "lift_tray": 21.916,
+      "placed": 25.76
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824836,
+      4.4e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__stop_miss__s2",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.328099,
+      -0.132361,
+      -2.659391
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.398,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.18,
+      "left_toggle_1": 12.482,
+      "through": 16.25,
+      "camera_seen": 17.08,
+      "signal": 17.08,
+      "right_toggle_1": 18.166,
+      "drive_off": 18.166,
+      "safe_stop": 18.774,
+      "lift_tray": 21.812,
+      "placed": 25.382
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824253,
+      7.3e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__camera__s2",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.328099,
+      -0.132361,
+      -2.659391
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.204,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.18,
+      "left_toggle_1": 12.482,
+      "through": 16.25,
+      "camera_seen": 17.08,
+      "camera_query": 17.592,
+      "right_toggle_1": 17.826,
+      "drive_off": 17.826,
+      "safe_stop": 18.434,
+      "lift_tray": 21.506,
+      "placed": 25.188
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824955,
+      4.9e-05,
+      0.725077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "109_hydrating-oil__conveyor__jam__s2",
+    "object_id": "109_hydrating-oil",
+    "label": "润肤油",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.328099,
+      -0.132361,
+      -2.659391
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.892,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.842,
+      "loaded": 11.18,
+      "left_toggle_1": 12.482,
+      "right_toggle_1": 14.284,
+      "drive_off": 14.284
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087429,
+      0.00011,
+      0.690077
+    ],
+    "log": "logs/109_hydrating-oil__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__clean__s0",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.351115,
+      -0.101809,
+      13.630046
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.102,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.292,
+      "left_toggle_1": 12.594,
+      "through": 16.364,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 17.436,
+      "drive_off": 17.436,
+      "safe_stop": 18.044,
+      "lift_tray": 21.192,
+      "placed": 25.062
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824347,
+      4.9e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__parking__s0",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.351115,
+      -0.101809,
+      13.630046
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.532,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.276,
+      "loaded": 12.722,
+      "left_toggle_1": 14.024,
+      "through": 17.794,
+      "camera_seen": 18.62,
+      "signal": 18.62,
+      "right_toggle_1": 18.866,
+      "drive_off": 18.866,
+      "safe_stop": 19.474,
+      "lift_tray": 22.622,
+      "placed": 26.492
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824347,
+      4.9e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__start_miss__s0",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.351115,
+      -0.101809,
+      13.630046
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.944,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.292,
+      "left_toggle_1": 13.436,
+      "through": 17.206,
+      "camera_seen": 18.03,
+      "signal": 18.03,
+      "right_toggle_1": 18.278,
+      "drive_off": 18.278,
+      "safe_stop": 18.886,
+      "lift_tray": 22.034,
+      "placed": 25.904
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824347,
+      4.9e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__stop_miss__s0",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.351115,
+      -0.101809,
+      13.630046
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.57,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.292,
+      "left_toggle_1": 12.594,
+      "through": 16.364,
+      "camera_seen": 17.19,
+      "signal": 17.19,
+      "right_toggle_1": 18.278,
+      "drive_off": 18.278,
+      "safe_stop": 18.886,
+      "lift_tray": 21.93,
+      "placed": 25.53
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824771,
+      5.4e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__camera__s0",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.351115,
+      -0.101809,
+      13.630046
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.372,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.292,
+      "left_toggle_1": 12.594,
+      "through": 16.364,
+      "camera_seen": 17.19,
+      "camera_query": 17.704,
+      "right_toggle_1": 17.938,
+      "drive_off": 17.938,
+      "safe_stop": 18.546,
+      "lift_tray": 21.624,
+      "placed": 25.332
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824471,
+      5.1e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__jam__s0",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.351115,
+      -0.101809,
+      13.630046
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 15.004,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.292,
+      "left_toggle_1": 12.594,
+      "right_toggle_1": 14.396,
+      "drive_off": 14.396
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087889,
+      0.000147,
+      0.680786
+    ],
+    "log": "logs/118_tooth-paste__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__clean__s1",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.327215,
+      -0.114236,
+      -20.379273
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.03,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.856,
+      "loaded": 11.22,
+      "left_toggle_1": 12.522,
+      "through": 16.286,
+      "camera_seen": 17.12,
+      "signal": 17.12,
+      "right_toggle_1": 17.364,
+      "drive_off": 17.364,
+      "safe_stop": 17.972,
+      "lift_tray": 21.12,
+      "placed": 24.99
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824997,
+      5e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__parking__s1",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.327215,
+      -0.114236,
+      -20.379273
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.46,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.286,
+      "loaded": 12.65,
+      "left_toggle_1": 13.952,
+      "through": 17.716,
+      "camera_seen": 18.55,
+      "signal": 18.55,
+      "right_toggle_1": 18.794,
+      "drive_off": 18.794,
+      "safe_stop": 19.402,
+      "lift_tray": 22.55,
+      "placed": 26.42
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824997,
+      5e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__start_miss__s1",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.327215,
+      -0.114236,
+      -20.379273
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.872,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.856,
+      "loaded": 11.22,
+      "left_toggle_1": 13.364,
+      "through": 17.128,
+      "camera_seen": 17.96,
+      "signal": 17.96,
+      "right_toggle_1": 18.206,
+      "drive_off": 18.206,
+      "safe_stop": 18.814,
+      "lift_tray": 21.962,
+      "placed": 25.832
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824997,
+      5e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__stop_miss__s1",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.327215,
+      -0.114236,
+      -20.379273
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.494,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.856,
+      "loaded": 11.22,
+      "left_toggle_1": 12.522,
+      "through": 16.286,
+      "camera_seen": 17.12,
+      "signal": 17.12,
+      "right_toggle_1": 18.206,
+      "drive_off": 18.206,
+      "safe_stop": 18.814,
+      "lift_tray": 21.856,
+      "placed": 25.454
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824419,
+      5.3e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__camera__s1",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.327215,
+      -0.114236,
+      -20.379273
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.3,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.856,
+      "loaded": 11.22,
+      "left_toggle_1": 12.522,
+      "through": 16.286,
+      "camera_seen": 17.12,
+      "camera_query": 17.632,
+      "right_toggle_1": 17.866,
+      "drive_off": 17.866,
+      "safe_stop": 18.474,
+      "lift_tray": 21.55,
+      "placed": 25.26
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825121,
+      5.2e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__jam__s1",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.327215,
+      -0.114236,
+      -20.379273
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.932,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.856,
+      "loaded": 11.22,
+      "left_toggle_1": 12.522,
+      "right_toggle_1": 14.324,
+      "drive_off": 14.324
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.08724,
+      0.000138,
+      0.680786
+    ],
+    "log": "logs/118_tooth-paste__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__clean__s2",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.335451,
+      -0.148372,
+      22.499166
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 26.094,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.278,
+      "left_toggle_1": 12.58,
+      "through": 16.352,
+      "camera_seen": 17.18,
+      "signal": 17.18,
+      "right_toggle_1": 17.422,
+      "drive_off": 17.422,
+      "safe_stop": 18.03,
+      "lift_tray": 21.18,
+      "placed": 25.054
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825102,
+      4.9e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__parking__s2",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.335451,
+      -0.148372,
+      22.499166
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.524,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.28,
+      "loaded": 12.708,
+      "left_toggle_1": 14.01,
+      "through": 17.782,
+      "camera_seen": 18.61,
+      "signal": 18.61,
+      "right_toggle_1": 18.852,
+      "drive_off": 18.852,
+      "safe_stop": 19.46,
+      "lift_tray": 22.61,
+      "placed": 26.484
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825102,
+      4.9e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__start_miss__s2",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.335451,
+      -0.148372,
+      22.499166
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.936,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.278,
+      "left_toggle_1": 13.422,
+      "through": 17.194,
+      "camera_seen": 18.02,
+      "signal": 18.02,
+      "right_toggle_1": 18.264,
+      "drive_off": 18.264,
+      "safe_stop": 18.872,
+      "lift_tray": 22.022,
+      "placed": 25.896
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825102,
+      4.9e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__stop_miss__s2",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.335451,
+      -0.148372,
+      22.499166
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.556,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.278,
+      "left_toggle_1": 12.58,
+      "through": 16.352,
+      "camera_seen": 17.18,
+      "signal": 17.18,
+      "right_toggle_1": 18.264,
+      "drive_off": 18.264,
+      "safe_stop": 18.872,
+      "lift_tray": 21.916,
+      "placed": 25.516
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824525,
+      5.3e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__camera__s2",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.335451,
+      -0.148372,
+      22.499166
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.362,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.278,
+      "left_toggle_1": 12.58,
+      "through": 16.352,
+      "camera_seen": 17.18,
+      "camera_query": 17.69,
+      "right_toggle_1": 17.924,
+      "drive_off": 17.924,
+      "safe_stop": 18.532,
+      "lift_tray": 21.608,
+      "placed": 25.322
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825226,
+      5.3e-05,
+      0.715787
+    ],
+    "log": "logs/118_tooth-paste__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "118_tooth-paste__conveyor__jam__s2",
+    "object_id": "118_tooth-paste",
+    "label": "牙膏",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.335451,
+      -0.148372,
+      22.499166
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.99,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.85,
+      "loaded": 11.278,
+      "left_toggle_1": 12.58,
+      "right_toggle_1": 14.382,
+      "drive_off": 14.382
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.088136,
+      0.000147,
+      0.680786
+    ],
+    "log": "logs/118_tooth-paste__conveyor__jam__s2.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__clean__s0",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 0,
+    "initial_pose": [
+      -1.347925,
+      -0.165113,
+      8.003034
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.872,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.226,
+      "left_toggle_1": 12.512,
+      "through": 16.764,
+      "camera_seen": 17.11,
+      "signal": 17.11,
+      "right_toggle_1": 17.354,
+      "drive_off": 17.354,
+      "safe_stop": 17.962,
+      "lift_tray": 21.062,
+      "placed": 24.894
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824716,
+      5.8e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__clean__s0.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__parking__s0",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 0,
+    "initial_pose": [
+      -1.347925,
+      -0.165113,
+      8.003034
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.302,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.276,
+      "loaded": 12.656,
+      "left_toggle_1": 13.942,
+      "through": 18.194,
+      "camera_seen": 18.54,
+      "signal": 18.54,
+      "right_toggle_1": 18.784,
+      "drive_off": 18.784,
+      "safe_stop": 19.392,
+      "lift_tray": 22.492,
+      "placed": 26.324
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824716,
+      5.8e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__parking__s0.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__start_miss__s0",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.347925,
+      -0.165113,
+      8.003034
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.714,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.226,
+      "left_toggle_1": 13.354,
+      "through": 17.606,
+      "camera_seen": 17.95,
+      "signal": 17.95,
+      "right_toggle_1": 18.196,
+      "drive_off": 18.196,
+      "safe_stop": 18.804,
+      "lift_tray": 21.904,
+      "placed": 25.736
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824716,
+      5.8e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__start_miss__s0.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__stop_miss__s0",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 0,
+    "initial_pose": [
+      -1.347925,
+      -0.165113,
+      8.003034
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.362,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.226,
+      "left_toggle_1": 12.512,
+      "through": 16.764,
+      "camera_seen": 17.11,
+      "signal": 17.11,
+      "right_toggle_1": 18.196,
+      "drive_off": 18.196,
+      "safe_stop": 18.804,
+      "lift_tray": 21.824,
+      "placed": 25.384
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82514,
+      6e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__stop_miss__s0.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__camera__s0",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 0,
+    "initial_pose": [
+      -1.347925,
+      -0.165113,
+      8.003034
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.154,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.226,
+      "left_toggle_1": 12.512,
+      "through": 16.764,
+      "camera_seen": 17.11,
+      "camera_query": 17.622,
+      "right_toggle_1": 17.856,
+      "drive_off": 17.856,
+      "safe_stop": 18.464,
+      "lift_tray": 21.506,
+      "placed": 25.176
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824838,
+      5.6e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__camera__s0.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__jam__s0",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 0,
+    "initial_pose": [
+      -1.347925,
+      -0.165113,
+      8.003034
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.922,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.846,
+      "loaded": 11.226,
+      "left_toggle_1": 12.512,
+      "right_toggle_1": 14.314,
+      "drive_off": 14.314
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.08752,
+      0.000162,
+      0.698741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__jam__s0.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__clean__s1",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 1,
+    "initial_pose": [
+      -1.338819,
+      -0.166151,
+      -11.73047
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.816,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.17,
+      "left_toggle_1": 12.456,
+      "through": 16.704,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 17.298,
+      "drive_off": 17.298,
+      "safe_stop": 17.906,
+      "lift_tray": 21.006,
+      "placed": 24.838
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825142,
+      5.8e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__clean__s1.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__parking__s1",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 1,
+    "initial_pose": [
+      -1.338819,
+      -0.166151,
+      -11.73047
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.246,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.266,
+      "loaded": 12.6,
+      "left_toggle_1": 13.886,
+      "through": 18.134,
+      "camera_seen": 18.48,
+      "signal": 18.48,
+      "right_toggle_1": 18.728,
+      "drive_off": 18.728,
+      "safe_stop": 19.336,
+      "lift_tray": 22.436,
+      "placed": 26.268
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825142,
+      5.8e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__parking__s1.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__start_miss__s1",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.338819,
+      -0.166151,
+      -11.73047
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.658,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.17,
+      "left_toggle_1": 13.298,
+      "through": 17.546,
+      "camera_seen": 17.89,
+      "signal": 17.89,
+      "right_toggle_1": 18.14,
+      "drive_off": 18.14,
+      "safe_stop": 18.748,
+      "lift_tray": 21.848,
+      "placed": 25.68
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.825142,
+      5.8e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__start_miss__s1.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__stop_miss__s1",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 1,
+    "initial_pose": [
+      -1.338819,
+      -0.166151,
+      -11.73047
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.302,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.17,
+      "left_toggle_1": 12.456,
+      "through": 16.704,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 18.14,
+      "drive_off": 18.14,
+      "safe_stop": 18.748,
+      "lift_tray": 21.766,
+      "placed": 25.324
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.82457,
+      5.6e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__stop_miss__s1.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__camera__s1",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 1,
+    "initial_pose": [
+      -1.338819,
+      -0.166151,
+      -11.73047
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.092,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.17,
+      "left_toggle_1": 12.456,
+      "through": 16.704,
+      "camera_seen": 17.05,
+      "camera_query": 17.566,
+      "right_toggle_1": 17.8,
+      "drive_off": 17.8,
+      "safe_stop": 18.408,
+      "lift_tray": 21.448,
+      "placed": 25.114
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824267,
+      5.2e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__camera__s1.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__jam__s1",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 1,
+    "initial_pose": [
+      -1.338819,
+      -0.166151,
+      -11.73047
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.866,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.836,
+      "loaded": 11.17,
+      "left_toggle_1": 12.456,
+      "right_toggle_1": 14.258,
+      "drive_off": 14.258
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087094,
+      0.00013,
+      0.698741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__jam__s1.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__clean__s2",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "clean",
+    "seed": 2,
+    "initial_pose": [
+      -1.345929,
+      -0.11753,
+      12.072799
+    ],
+    "success": true,
+    "triggered": false,
+    "recovered": false,
+    "recovery": "",
+    "steps": 18,
+    "sim_s": 25.818,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.172,
+      "left_toggle_1": 12.458,
+      "through": 16.712,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 17.3,
+      "drive_off": 17.3,
+      "safe_stop": 17.908,
+      "lift_tray": 21.008,
+      "placed": 24.84
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824486,
+      5.9e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__clean__s2.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__parking__s2",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "parking",
+    "seed": 2,
+    "initial_pose": [
+      -1.345929,
+      -0.11753,
+      12.072799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "小车纠偏后重新验框",
+    "steps": 20,
+    "sim_s": 27.248,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 4.61,
+      "lift_cart": 7.262,
+      "loaded": 12.602,
+      "left_toggle_1": 13.888,
+      "through": 18.142,
+      "camera_seen": 18.48,
+      "signal": 18.48,
+      "right_toggle_1": 18.73,
+      "drive_off": 18.73,
+      "safe_stop": 19.338,
+      "lift_tray": 22.438,
+      "placed": 26.27
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824487,
+      5.9e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__parking__s2.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__start_miss__s2",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "start_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.345929,
+      -0.11753,
+      12.072799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "修正下压深度再启动",
+    "steps": 20,
+    "sim_s": 26.66,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.172,
+      "left_toggle_1": 13.3,
+      "through": 17.554,
+      "camera_seen": 17.9,
+      "signal": 17.9,
+      "right_toggle_1": 18.142,
+      "drive_off": 18.142,
+      "safe_stop": 18.75,
+      "lift_tray": 21.85,
+      "placed": 25.682
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824486,
+      5.9e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__start_miss__s2.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__stop_miss__s2",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "stop_miss",
+    "seed": 2,
+    "initial_pose": [
+      -1.345929,
+      -0.11753,
+      12.072799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "重按右侧按钮并核验停带",
+    "steps": 20,
+    "sim_s": 26.308,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.172,
+      "left_toggle_1": 12.458,
+      "through": 16.712,
+      "camera_seen": 17.05,
+      "signal": 17.05,
+      "right_toggle_1": 18.142,
+      "drive_off": 18.142,
+      "safe_stop": 18.75,
+      "lift_tray": 21.77,
+      "placed": 25.33
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824911,
+      6e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__stop_miss__s2.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__camera__s2",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "camera",
+    "seed": 2,
+    "initial_pose": [
+      -1.345929,
+      -0.11753,
+      12.072799
+    ],
+    "success": true,
+    "triggered": true,
+    "recovered": true,
+    "recovery": "主动查询全局相机",
+    "steps": 19,
+    "sim_s": 26.1,
+    "reason": "全过程核验通过。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.172,
+      "left_toggle_1": 12.458,
+      "through": 16.712,
+      "camera_seen": 17.05,
+      "camera_query": 17.568,
+      "right_toggle_1": 17.802,
+      "drive_off": 17.802,
+      "safe_stop": 18.41,
+      "lift_tray": 21.452,
+      "placed": 25.122
+    },
+    "errors": [],
+    "final_xyz_m": [
+      0.824608,
+      5.6e-05,
+      0.733741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__camera__s2.jsonl"
+  },
+  {
+    "id": "065_soy-sauce__conveyor__jam__s2",
+    "object_id": "065_soy-sauce",
+    "label": "酱油瓶",
+    "route": "conveyor",
+    "condition": "jam",
+    "seed": 2,
+    "initial_pose": [
+      -1.345929,
+      -0.11753,
+      12.072799
+    ],
+    "success": false,
+    "triggered": true,
+    "recovered": false,
+    "recovery": "按停传送带并请求排障",
+    "steps": 13,
+    "sim_s": 14.868,
+    "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+    "events": {
+      "parked": 3.18,
+      "lift_cart": 5.832,
+      "loaded": 11.172,
+      "left_toggle_1": 12.458,
+      "right_toggle_1": 14.26,
+      "drive_off": 14.26
+    },
+    "errors": [],
+    "final_xyz_m": [
+      -0.087749,
+      0.000189,
+      0.698741
+    ],
+    "log": "logs/065_soy-sauce__conveyor__jam__s2.jsonl"
+  }
+]
