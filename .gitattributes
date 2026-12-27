@@ -11,4 +11,9 @@
 *.sqlite binary
 *.jsonl -diff
 *.html -diff
+*.wav binary
+*.pgm binary
+*.pcd -diff
+*.gz binary
+benchmark_release/v1_1/workshop/**/case.json -diff
 

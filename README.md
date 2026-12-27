@@ -1,79 +1,133 @@
-# AUBO 双臂递送 · MuJoCo 与 RUA
+<div align="center">
 
-## 当前版本　AUBO Bench 1.0
+<img src="docs/gallery/cover.jpg" width="100%" alt="AUBO Bench · MuJoCo 双臂协作与故障恢复评测">
 
-[正式成绩与归档](benchmark_release/v1/README.md) · [机器可读汇总](benchmark_release/v1/summary.json) · [主清单](benchmark_release/v1/episodes.jsonl) · [实验日志](EXPERIMENT_LOG.md)
+**[快速运行](#快速运行)　·　[看车间案例](docs/workshop.md)　·　[评测结构](#评测结构)　·　[能力清单](docs/coverage.md)　·　[接入策略](docs/interfaces.md)　·　[实验日志](EXPERIMENT_LOG.md)**
 
-先看 [传送带复合故障的逐步判分](docs/case_study.md)，再看 [五个工位实景](benchmark/layouts/README.md)、[评测协议](docs/protocol.md) 和 [公开基准对标](docs/benchmark_references.md)。克隆后直接打开 `benchmark_release/v1/index.html`，可以拖动录像、只看 RUA 的输入、对照裁判真值与筛选案例。
+</div>
 
-![过窗递送的决策与真值](benchmark_release/v1/reference.jpg)
+# AUBO Bench　双臂递送与故障恢复
 
-主清单含 **5 个物理工位、3 类递送工艺、11 种物体、15 个命名条件、3,300 个回合**。按任务、工位、物体、种子配对。独立的 244 次恢复记忆对照和 8 个延迟对照不计入主清单。模型示例使用原 RUA 框架及归档 DeepSeek 响应。主批次由相同框架下的脚本策略执行。
+**两只手最后都松开，物体也到了目标台。能证明它按要求交接了吗？**
 
-| 环节 | 代码 | 使用场景 |
+这里会检查谁先拿起、何时共持、是否借了桌面、交付是否放稳，以及异常发生后，策略有没有根据新证据改变动作。每个回合都保留可复核的物理证据。无需购买机械臂、小车或相机。
+
+| 版本 | 如何读成绩 | 结果和数据 |
 |---|---|---|
-| Scene Generator | [scenes](benchmark/scenes.py) | 仿真几何、速度、抓取与治具 |
-| Episode Generator | [episodes](benchmark/episodes.py) · [splits](benchmark/splits.py) | 固定种子、按物体或工位留出、组合测试 |
-| Fault Injector | [faults](benchmark/faults.py) | 在物理或技能事件上注入干预 |
-| Ground Truth Oracle | [oracle](benchmark/oracle.py) | 记录隐藏状态和物理证据 |
-| Evaluator | [evaluator](benchmark/evaluator.py) · [score](benchmark/score.py) | 离线重判，独立统计交付、有效停止和未知中止 |
+| **1.0 · 冻结基准** | 5 个工位、3 类工艺、11 种物体、15 个命名条件。共 3,300 回合 | [交付目标 2,112 / 2,640，按各自目标通过 2,772 / 3,300](benchmark_release/v1/README.md) |
+| **1.1 · 车间** | 11 种物体 × 4 种工况 × 3 组初态。99 次完整往返，33 次卡滞停机 | [首批 44 回合](benchmark_release/v1_1/workshop/summary.json) · [额外 88 回合](benchmark_release/v1_1/workshop/holdout/summary.json) |
+| **1.1 · 双臂协作** | 正反交接、定向、限抓、重抓、共抬及条件工单 | [76 次通过，另有 1 次故意违反工单被拒](docs/transfer.md) |
+| **1.1 · 接口与机体** | 四组 RUA 技能和连续控制对照，另用双龙门验证角色和判分 | [逐步重放与机体对照](docs/interfaces.md) |
 
-新电脑请从 [交接入口](AGENTS.md) 与 [Isaac Sim 2.0 工程交接](docs/ISAAC_SIM_2_HANDOFF.md) 开始。2.0 指计划中的下一代基准。当前发布实现使用 MuJoCo。复算历史批次与此版本的命令不同。
+每行都是独立实验。1.1 用脚本检验可执行性和裁判，没有把它累加到 1.0 分母。历史 [DeepSeek 对照](llm/comparison.csv) 有独立记录。当前没有训练后 VLA 成绩。详见 [14 类协作能力的覆盖范围](docs/coverage.md) 和 [1.1 数据索引](benchmark_release/v1_1/README.md)。
 
-```sh
-python -m benchmark.score --out benchmark_release/v1 --check
-python -m benchmark.demo runs/demo01
-python -m benchmark.report runs/demo01
-python -m benchmark.collect --smoke --out runs/smoke01 --jobs 3
-python -m benchmark.score --source runs/smoke01 --out runs/scored01
-```
+## 车间里的 50.788 秒
 
-第一条只需 Python 3.11 标准库。其余物理仿真步骤先在根目录安装 `requirements.txt`。烟测和演示默认离线，不访问模型服务。另有 [RGB-D 观测与伺服探针](benchmark/visual.py) 供准备视觉策略接口，未评测 VLA 模型。
+<div align="center">
+<a href="benchmark_release/v1_1/workshop/compound/cycle.mp4"><img src="docs/gallery/cycle.gif" width="800" alt="AGV 调度，绕障、装载、正送过窗、右臂接取、空盘返回的仿真加速回放"></a>
+</div>
 
-## 研究历史
+**[四重故障 · 有声录像](benchmark_release/v1_1/workshop/compound/cycle.mp4)　/　[持续卡滞 · 有声录像](benchmark_release/v1_1/workshop/jam/cycle.mp4)　/　[31 步原始证据](benchmark_release/v1_1/workshop/compound/case.json)**
 
-用遨博 i10H 和 i5H 研究一个问题。**任务中途失败后，换一个动作能否改善真实模拟结果，又能否把这段经验用于别的物体？** 本仓库保留从规则专家、在线模型对照，到同一现场分支验证的实验。当前是纯仿真研究快照，不含机器人通信配置。
+左臂还没拿到麦克风，小车已经报告“抵达”。但整车有一角越出蓝框 **54.9 mm**。规则策略先重泊，再按键。启动按空、到位通知丢失、停止按空接连发生。最终停带位置 **401.344 mm**，距离接取区上限只剩 **3.656 mm**。右臂交付，蓝键启动回程，左臂按停，空盘才算归位。
 
-[换机交接](AGENTS.md) · [完整实验日志](EXPERIMENT_LOG.md) · [同状态恢复实验](counterfactual/README.md) · [原 RUA 设计与训练计划](RESEARCH.md)
+换成持续卡滞，策略要撤销驱动并申报未完成。**这次没有交付，也可以通过停机项。** [逐步解读公开输入和隐藏真值](docs/workshop.md)
 
-![11 种递送物体](v2/run/objects.png)
+![同一时刻的车载彩色、深度与里程计实测轨迹](docs/gallery/mobile.png)
 
-## 先看结果
+车间只有一扇门，外围墙高 5 m。小车接到 `agv.dispatch` 后才驶离门口。左侧控制柜挡住直线通道。参考导航使用 5 cm 栅格与 50 Hz 跟踪控制。另测 ROS 2 Humble 的 Nav2 全局规划和无先验 SLAM Toolbox 局部建图。[传感器、点云与 ROS 教程](docs/mobile.md)
 
-| 要看什么 | 已跑结果 | 证据 |
-|---|---|---|
-| 最小双臂环境 | 11 种物体 × 2 路线 × 正常和抓空。44 回合完成交付，另有 2 个持续故障对照 | [V1](v1/run/results.json) |
-| 随机初始位置和偏航、加入过窗输送 | 462 回合中 429 次交付，363 个触发故障回合中 330 次恢复交付。其余 33 次卡滞按停 | [V2](v2/run/summary.json) |
-| 同接口下的 RUA 在线模型与脚本 | 麦克风、种子 0，共 20 对。DeepSeek Flash 与脚本各交付 14 次。卡滞按停分别为 0/2 和 2/2 | [逐例对照](llm/comparison.csv) |
-| 把模型的局部动作加入规则专家 | 麦克风提取 2 条重读记忆。相同缺样模式、另 10 种物体的 60 对测试，脚本 0/60，加入记忆 60/60 | [配对统计](counterfactual/run/summary.json) |
-| 运动时相机持续失效 | 麦克风上搜索停带后的检查动作，另外 3 种物体上原规则与立即重查各 0/3，停稳后复查 3/3。持续失效 4 例均保持停带 | [三组对照](counterfactual/scan/summary.json) |
+## 经典案例
 
-各行任务和计分口径不同。最后两行使用冻结的脚本加局部修复，均为离线实验。没有训练新权重。数据只支持指定工况下的结论。V2 的 6,864 条是逐步监督样本，按用户输入原文去重为 4,279 种，含大量相同前缀和正确中止。请先按回合及故障族隔离训练集和测试集。
+![反向递送、带方向交付、接收臂重新抓取、双臂抬梁](benchmark_release/v1_1/transfer/overview.jpg)
 
-## 从新电脑开始
+| 空中换手 · 不许触台 | 桌面中转 · 要先放稳 |
+|:---:|:---:|
+| ![空中换手](benchmark/layouts/frames/bench_direct.png) | ![桌面接力](benchmark/layouts/frames/bench_relay.png) |
+| **隔板上方 · 检查跨越路径** | **定向治具 · 检查角度** |
+| ![挡板](benchmark/layouts/frames/portal_direct.png) | ![治具](benchmark/layouts/frames/nest_relay.png) |
+| **第二机体 · 直角坐标双龙门** | **三件连续分区 · 第二次交接** |
+| ![双龙门](benchmark_release/v1_1/interfaces/gantry.png) | ![连续三物体递送](benchmark_release/v1_1/interfaces/batch/correct_second.png) |
+| **动态滑台 · 跟随编码器取物** | **动态滑台 · 冻结旧坐标抓空** |
+| ![跟随滑台](benchmark_release/v1_1/interfaces/moving/follow.png) | ![冻结位置](benchmark_release/v1_1/interfaces/moving/frozen.png) |
 
-仓库为私有，请使用有权限的 GitHub 账号。以下命令用于 Windows PowerShell。其他系统可在相同版本的 Python 虚拟环境中执行对应的 Python 命令。
+**挑战裁判**　麦克风已在 B 台，工单要求 −22°，实际却是 +21.995°。裁判给 **70 / 100，未通过**。[查看真实正反例](benchmark_release/v1_1/transfer/work_orders.json)　·　[三物体全部放对、先后次序错了会如何](benchmark_release/v1_1/interfaces/batch/summary.json)
+
+![同一弹簧箱盖，左图持续撑开，右图提前松手](benchmark_release/v1_1/transfer/assist/pair.jpg)
+
+**协助开盖**　两次都打开了约 73°。左图双臂协作保持 3.88 秒，右臂取出麦克风。右图左臂提前撤回，弹簧使箱盖复位，右指触盖受阻。[查看接触事件和两条记录](benchmark_release/v1_1/transfer/assist/summary.json)
+
+## 快速运行
+
+克隆后，先双击 `benchmark_release/v1_1/index.html`。两个有声回合都能点选步骤，对比动作前可见信息和动作后物理证据。另有 [双臂交接时间线](benchmark_release/v1_1/transfer/index.html)、[1.0 主报告](benchmark_release/v1/index.html) 和 [旧模型对照](llm/index.html)。GitHub 展示 HTML 源码，请在本地保留相邻文件打开。
+
+### 1　安装与复核
+
+在 Python 3.11 虚拟环境运行。下例适用于 Windows PowerShell。无需联网调用模型、CUDA 或 ROS。
 
 ```powershell
 git clone https://github.com/terrense/aubo-rua-mujoco-bench.git
 Set-Location aubo-rua-mujoco-bench
 py -3.11 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
-.\.venv\Scripts\python.exe tools/check.py
-.\.venv\Scripts\python.exe llm/recheck.py --jobs 2
+$py = ".\.venv\Scripts\python.exe"
+& $py -m pip install -r requirements.txt
+& $py -m benchmark.score --out benchmark_release/v1 --check
+& $py -m benchmark.workshop.suite --out benchmark_release/v1_1/workshop --check
+& $py -m benchmark.workshop.holdout --out benchmark_release/v1_1/workshop/holdout --check
 ```
 
-依赖装好后，以上两项检查无需显卡、API 密钥、ROS 或网络。检查覆盖归档计数、动作回执、状态指纹和分支结论。重放按归档响应重建 20 个模型回合，在本次原环境中 20/20 逐项一致。不同硬件和求解器版本可能引入浮点差异。
+### 2　跑一个全新的回合
 
-克隆后直接用浏览器打开 `llm/index.html` 查看逐回合模型对照，打开 `v2/run/index.html` 查看三条路线，打开 `v1/run/index.html` 查看原型。请保留相邻目录。GitHub 页面展示 HTML 源码。
+```powershell
+& $py -m benchmark.workshop --condition compound --item 018_microphone --seed 0 --out runs/factory01
+& $py -m benchmark.workshop.film runs/factory01/compound
+Start-Process .\runs\factory01\compound\cycle.mp4
+```
 
-## 两个值得追踪的失败点
+第一条执行物理仿真并保存 `case.json` 和 `motion.npz`。录像需要 OpenGL 和中文字体。换成 `--condition jam` 可以看红灯、听语音报警。`--condition all` 生成全部四种工况。重跑请更换输出目录。
 
-- [模型传送带失利回合](llm/probe/conveyor__read_gap/steps.json) 中，装载传感器没有给出结论。第 10 次模型调用提出重新读数。把它放回同一失败现场，其他决策交回原专家，25 步通过交付核验。原模型整回合仍计为失败。[查看分支](counterfactual/run/fork_conveyor.json)
-- [相机失效的麦克风回合](counterfactual/scan/018_microphone__s0__moving.json) 中，输送带已经停稳，编码器确认进站，旧光学结果为阴性。在 5 个检查技能中搜索，只有重新查相机能满足后续抓取前提。相机仍无证据时不执行抓取。[查看反例](counterfactual/scan/018_microphone__s0__permanent.json)
+### 3　按研究问题选入口
 
-## 资产与研究范围
+| 我想做什么 | 从哪里开始 |
+|---|---|
+| 跑 11 个物体的全车间批次 | `python -m benchmark.workshop.suite --out runs/shop44 --jobs 3` |
+| 把自己的 RUA 决策器接上 | [车间策略工厂与每步输入](docs/workshop.md) · [桌面技能策略](docs/interfaces.md) |
+| 接入输出动作块的 VLA | [ChunkEnv、标定、动作量纲和限幅](docs/interfaces.md) |
+| 换机械臂或移动底盘 | [角色和能力绑定](benchmark/interfaces/roles.py) · [双龙门参考实现](benchmark/interfaces/gantry.py) · [移动接口](docs/mobile.md) |
+| 对照恢复动作、查恢复记忆是否有效 | [同一现场的反事实分支](counterfactual/README.md) · [1.0 成绩](benchmark_release/v1/README.md) |
+| 复现实验或接手续做 | [交接说明](AGENTS.md) · [详细日志](EXPERIMENT_LOG.md) · [旧版教程与资产来源](GUIDE_1_0.md) |
 
-机械臂采用 [AUBO 官方 H 型号描述](v1/aubo/SOURCES.md) 和自建双指夹爪，11 类物体取自 [RoboTwin-OD](v1/assets/provenance.json)，保留原始选中资产及简化碰撞模型。框架来自 [原 RUA 项目](https://github.com/terrense/ros2-multimodal-robot-collab) 的 [固定快照](llm/upstream/sources.json)。各上游资产权利与许可分别适用。转为公开仓库前请逐项核对再分发条件。
+## 评测结构
 
-当前模型获取技能回执和结构化传感器，关节轨迹由技能执行器生成。图像感知 VLA、在线学习、跨机体验证、实机安全性均未验证。本仓库没有保存密钥、私人聊天原文、解释器及依赖缓存。
+```mermaid
+flowchart TB
+    S["① 场景 · 机体、物品、工位"] --> E["② 回合 · 工单、种子、目标"]
+    E --> W["MuJoCo · 2 ms 物理步"]
+    F["③ 故障注入 · 物理或传感事件"] --> W
+    W --> P["公开观测"]
+    P --> R["RUA · 任务、传感器、历史回执"]
+    P --> V["连续控制 · 指令、RGB-D、关节"]
+    R --> K["技能执行器"]
+    V --> A["动作块校验"]
+    K --> W
+    A --> W
+    W --> T["④ 隐藏真值 · 接触、支撑、时间、速度"]
+    T --> J["⑤ 独立裁判 · 顺序、持续时间、违规"]
+    J --> L["成绩与逐步证据"]
+```
+
+[① 场景](benchmark/scenes.py)　·　[② 回合](benchmark/episodes.py)　·　[③ 故障](benchmark/faults.py)　·　[④ 真值](benchmark/oracle.py)　·　[⑤ 判分](benchmark/evaluator.py)　·　[1.1 车间专用实现](benchmark/workshop)
+
+判分器读取可信仿真侧证据。RUA 只能通过传感器与技能回执判断是否该重试。连续控制入口在四组桌面工况中与技能入口共享物理环境和过程判分。两者的动作空间、观察权限和决策频率有差异，分别报分。车间的完整移动与输送流程目前走技能入口。
+
+## 需要同款机械臂吗
+
+**运行仿真不需要硬件。复现某项分数要用该项约定的仿真机体。** AUBO i10H 和 i5H 是本项目的参考配置。换成双龙门后，我们用相同过程判据跑了 11 物体 × 2 方向 × 2 工艺，[44 次脚本验收通过](benchmark_release/v1_1/interfaces/gantry_matrix.json)。这组脚本知道复位姿态，单列为机体可达性验证。更换小车也要重做轮廓、速度、标定和泊车验收。
+
+[RoboTwin 榜单](https://robotwin-platform.github.io/leaderboard.html) 固定 Aloha-AgileX 条件。[RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) 覆盖三种机体。这里沿用固定条件与分组报告的做法。页面组织也参考 [Terminal-Bench](https://www.tbench.ai/)，所有案例图来自本项目的 MuJoCo 仿真。
+
+### 来源与边界
+
+[AUBO 官方模型记录](v1/aubo/SOURCES.md)　·　[RoboTwin-OD 资产来源](v1/assets/provenance.json)　·　[RUA 框架快照](llm/upstream/sources.json)　·　[1.0 论文与基准对照](docs/benchmark_references.md)
+
+当前为私有研究仓库。夹爪、物体碰撞体、全向小车和 RGB-D 传感器均含仿真假设。未接实机。再分发前逐项核对上游许可。Isaac Sim 作为后续独立的 2.0 方向，当前发布与复现全部采用 MuJoCo。

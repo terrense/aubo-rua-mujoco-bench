@@ -1,6 +1,12 @@
 # 换机后从这里开始
 
-## 当前交接目标　保留 MuJoCo 1.0，开发 Isaac Sim 版 2.0
+## 当前交接目标　维护 MuJoCo 1.1 和冻结的 1.0
+
+先读 [1.1 数据与复核入口](benchmark_release/v1_1/README.md)、[覆盖范围](docs/coverage.md)、[车间回合](docs/workshop.md)、[策略与机体](docs/interfaces.md)、[导航与建图](docs/mobile.md)。当前交付仅含 MuJoCo。Isaac Sim 属于未来另行启动的 2.0。届时迁移任务描述、事件定义和负例，单独校准动力学与时间预算。
+
+从仓库根运行 `python -m benchmark.audit11` 和 `python -m unittest discover -s tests`，再依照数据索引复判 1.1 各项实验。默认脚本和离线模式。勿启动实机或将 ROS 发布到外部网络。机体可更换，赛道须分别统计。不能把 RUA 脚本、专家控制带回放、模型在线调用和跨机体演示合并计分。
+
+## 1.0 的保留与未来后端对照
 
 1. 先读 [当前协议](docs/protocol.md)、[完整案例](docs/case_study.md)、[时序边界](docs/timing.md) 与 [Isaac Sim 工程交接](docs/ISAAC_SIM_2_HANDOFF.md)。本仓库的 `v1/`、`v2/` 都是旧的 MuJoCo 原型，目录 `v2/` 与 Isaac Sim 无关。标准化版本在 `benchmark/`，发布数据在 `benchmark_release/v1/`。
 2. 从仓库根运行 `python -m benchmark.score --out benchmark_release/v1 --check`，无需 MuJoCo 或 GPU。安装依赖后再跑 `python -m unittest discover -s tests` 和 `python -m benchmark.demo runs/first_review`。原始批次只读，文件校验有差异时先定位证据。
@@ -9,7 +15,7 @@
 
 ## 旧版资料索引
 
-这是双臂递送仿真研究工作区。研究目标是比较故障后的决策、验证、恢复和安全停机，以及后续 RUA 与 VLA 的共用评测。当前 RUA 使用公开结构化反馈。VLA 图像策略、机体迁移、实机验证和模型微调还没做。默认用中文汇报，区分脚本、在线模型、离线重放和新实验。
+这是双臂递送仿真研究工作区。研究目标是比较故障后的决策、验证、恢复和安全停机，以及 RUA 与 VLA 的共用评测。当前有技能和连续控制接口，以及两种仿真机体的过程裁判验证。训练后 VLA、同策略跨机体迁移、实机验证和模型微调还没做。默认用中文汇报，区分脚本、在线模型、离线重放和新实验。
 
 ## 第一次接手
 

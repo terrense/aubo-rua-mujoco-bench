@@ -1,0 +1,106 @@
+[
+  {
+    "embodiment": "dual_cartesian_xyzyaw_v1",
+    "actors": {
+      "giver": "rail_blue",
+      "receiver": "rail_gold"
+    },
+    "policy": "scripted_reset_pose",
+    "object_id": "018_microphone",
+    "seed": 47,
+    "initial_xyz_wxyz": [
+      -0.4339627804890087,
+      -0.01912795980893367,
+      0.7228071335895673,
+      0.9860617854586069,
+      2.2775455934751424e-09,
+      3.8428823902704984e-10,
+      0.16637955180305122
+    ],
+    "final_xyz_wxyz": [
+      0.38489951638885544,
+      -9.96658734631513e-10,
+      0.7228071746347912,
+      0.9999999999999994,
+      2.3101389640095264e-09,
+      -5.0660927894584625e-15,
+      1.5562695472739813e-09
+    ],
+    "actuators": 12,
+    "equality_constraints": 0,
+    "physics_ticks": 7555,
+    "period_s": 0.002,
+    "ctrl_qpos_sha256": "4f907dd2e580831f4c3e6a160277aaf6d7597c4fe057a235497e233d59f6a006",
+    "grade": {
+      "route": "direct",
+      "success": true,
+      "events": {
+        "giver": 2.606,
+        "both": 8.5,
+        "receiver": 9.04,
+        "placed": 14.104
+      },
+      "milestones": {
+        "giver": true,
+        "both": true,
+        "receiver": true,
+        "placed": true
+      },
+      "fixture_ok": true,
+      "elapsed_s": 15.11,
+      "violations": []
+    }
+  },
+  {
+    "embodiment": "dual_cartesian_xyzyaw_v1",
+    "actors": {
+      "giver": "rail_blue",
+      "receiver": "rail_gold"
+    },
+    "policy": "scripted_reset_pose",
+    "object_id": "018_microphone",
+    "seed": 47,
+    "initial_xyz_wxyz": [
+      -0.4339627804890087,
+      -0.01912795980893367,
+      0.7228071335895673,
+      0.9860617854586069,
+      2.2775455934751424e-09,
+      3.8428823902704984e-10,
+      0.16637955180305122
+    ],
+    "final_xyz_wxyz": [
+      0.38499375101583394,
+      -8.993995216098845e-10,
+      0.7228071746347922,
+      1.0000000000000002,
+      2.310138964049317e-09,
+      -5.059385546538447e-15,
+      1.2270556277727637e-09
+    ],
+    "actuators": 12,
+    "equality_constraints": 0,
+    "physics_ticks": 7555,
+    "period_s": 0.002,
+    "ctrl_qpos_sha256": "aafd0994086e5479a862f2b8f11b473c54e00b51c01f07cdba9551b4e55c68ae",
+    "grade": {
+      "route": "relay",
+      "success": true,
+      "events": {
+        "giver": 2.606,
+        "on_A": 6.272,
+        "receiver": 10.458,
+        "placed": 14.106
+      },
+      "milestones": {
+        "giver": true,
+        "on_A": true,
+        "receiver": true,
+        "placed": true
+      },
+      "fixture_ok": true,
+      "elapsed_s": 15.11,
+      "violations": []
+    }
+  }
+]

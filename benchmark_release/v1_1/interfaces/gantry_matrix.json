@@ -1,0 +1,2388 @@
+{
+  "engine": "MuJoCo",
+  "version": "3.3.7",
+  "success_counts": {
+    "forward_direct": 11,
+    "forward_relay": 11,
+    "reverse_direct": 11,
+    "reverse_relay": 11
+  },
+  "records": [
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "018_microphone",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4339627804890087,
+        -0.01912795980893367,
+        0.7228071335895673,
+        0.9860617854586069,
+        2.2775455934751424e-09,
+        3.8428823902704984e-10,
+        0.16637955180305122
+      ],
+      "final_xyz_wxyz": [
+        0.38489951638885544,
+        -9.96658734631513e-10,
+        0.7228071746347912,
+        0.9999999999999994,
+        2.3101389640095264e-09,
+        -5.0660927894584625e-15,
+        1.5562695472739813e-09
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "4f907dd2e580831f4c3e6a160277aaf6d7597c4fe057a235497e233d59f6a006",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "both": 8.5,
+          "receiver": 9.04,
+          "placed": 14.104
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "001_bottle",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4481281274468041,
+        0.0320407863787474,
+        0.7376566247952802,
+        0.9912995608471807,
+        1.6644581525601424e-08,
+        -1.2496582013839797e-07,
+        0.1316251520955276
+      ],
+      "final_xyz_wxyz": [
+        0.38466809081251524,
+        -1.845773961106961e-06,
+        0.7376566355347896,
+        0.999999999886568,
+        5.4476255629426794e-11,
+        8.397286395353733e-16,
+        1.5062005496102848e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "df6295633469ee642433fe37620247e6c75a0d097e5cf698a9fd1d9a12eb24c8",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.616,
+          "both": 8.464,
+          "receiver": 9.064,
+          "placed": 14.128
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "032_screwdriver",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.47698262463259383,
+        -0.024128672947813963,
+        0.715249641854565,
+        0.9901159640344549,
+        -1.9349625955194593e-10,
+        -2.740950558749909e-11,
+        0.1402511239317607
+      ],
+      "final_xyz_wxyz": [
+        0.3847127597396963,
+        2.230866234337171e-06,
+        0.7152496828997895,
+        0.9999999999391898,
+        -1.954619459117324e-10,
+        -2.6822309939248007e-15,
+        1.1028126062327683e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "565978f6f19f42526386ba516ee6afd22708c3f3e351a160779fe42af55d99ef",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "both": 8.504,
+          "receiver": 9.036,
+          "placed": 14.1
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "058_markpen",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4741853819156375,
+        0.028003366263669206,
+        0.7102503701934153,
+        0.9987027098063694,
+        1.995540765675045e-06,
+        -1.0134837528182532e-07,
+        -0.05092050099344167
+      ],
+      "final_xyz_wxyz": [
+        0.3847058620134031,
+        -2.4654049934115254e-06,
+        0.7102504112382046,
+        0.999999999991643,
+        1.9984618833382545e-06,
+        4.042376933385287e-10,
+        3.5665924167024464e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "57421831a51e6af4b6ed4604762e91ee4cb8bfbdf99c84589c9e03e437b4cafa",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "both": 8.5,
+          "receiver": 9.034,
+          "placed": 14.102
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "079_remotecontrol",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.46353484263765643,
+        0.02241018380323089,
+        0.7104185399235653,
+        0.9999463220880044,
+        2.954590077165758e-10,
+        -3.0612493737924526e-12,
+        -0.0103611265156365
+      ],
+      "final_xyz_wxyz": [
+        0.38479696173773614,
+        1.4291768908687882e-06,
+        0.7104185809687898,
+        0.9999999999998687,
+        2.95526715774315e-10,
+        6.459846869769718e-17,
+        -5.128783902256444e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "172a2ad4dab6f97aff403acd99085c12114db275b53aac2f6c69b64190177001",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "both": 8.486,
+          "receiver": 9.044,
+          "placed": 14.11
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "083_brush",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4808875776513317,
+        -0.0320308638488632,
+        0.7411089482315638,
+        0.9997801769415481,
+        -2.8381374310746054e-09,
+        -5.950891087240832e-11,
+        0.020966587579450437
+      ],
+      "final_xyz_wxyz": [
+        0.3845685176422215,
+        -8.19841618924325e-09,
+        0.7411089892767879,
+        0.9999999999999947,
+        -2.839254098915385e-09,
+        9.916385697905091e-15,
+        1.0137942700081708e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "f4ba758a048b0b22a2a5a1c9b8485caf0d84b1cd072d3c734e94fda931cf9f61",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.618,
+          "both": 8.45,
+          "receiver": 9.038,
+          "placed": 14.138
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "095_glue",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.48070182265863787,
+        0.005082069929038169,
+        0.7331029261095658,
+        0.9941213846298603,
+        -2.3232960328328612e-10,
+        -2.5303708347094295e-11,
+        0.10827129177029976
+      ],
+      "final_xyz_wxyz": [
+        0.3847708886206167,
+        -2.976107745571798e-07,
+        0.7331029671547897,
+        0.9999999999946414,
+        -2.337442532155478e-10,
+        -1.086505432118405e-15,
+        3.2735804050021843e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "673bd07a91ca15d4cf07f5f4ee9228ebf210e16690cba91beba12ccd16313eb7",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "both": 8.484,
+          "receiver": 9.054,
+          "placed": 14.112
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "038_milk-box",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.43570695455355957,
+        -0.025202969083046603,
+        0.7326528771415655,
+        0.9999784886364608,
+        8.026857151749327e-11,
+        5.264706582404171e-13,
+        0.006559135944596502
+      ],
+      "final_xyz_wxyz": [
+        0.38486510620538006,
+        -6.02619203782498e-08,
+        0.7326529181867922,
+        0.9999999999994724,
+        8.028432658741254e-11,
+        2.4601684073619763e-14,
+        1.027476747368627e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "a9a9adce3a2af57414052dd9d695dc8601765619537d63e859f8ec4461943bb4",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "both": 8.474,
+          "receiver": 9.058,
+          "placed": 14.126
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "109_hydrating-oil",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4302910731620283,
+        0.008830292771583691,
+        0.7250768784617472,
+        0.9971569491730925,
+        -2.3809849649062065e-08,
+        1.8096894441372282e-09,
+        -0.07535262912341321
+      ],
+      "final_xyz_wxyz": [
+        0.38487594459962327,
+        4.4588759390041694e-08,
+        0.7250769195069714,
+        0.9999999999999851,
+        -2.3882687738492053e-08,
+        1.0415548539902164e-11,
+        -1.695319674464644e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "71fff09e403f1a88ba64ea01e4b7450502e79956e81dc7c416235f69e2eea6c5",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "both": 8.496,
+          "receiver": 9.046,
+          "placed": 14.108
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "118_tooth-paste",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.42971663295895274,
+        0.021499305525730067,
+        0.7157864932181438,
+        0.9920305461434046,
+        -2.588672015579741e-08,
+        -3.290978344549742e-09,
+        0.12599760124073078
+      ],
+      "final_xyz_wxyz": [
+        0.38476114212622164,
+        -1.401928198283871e-06,
+        0.7157865342633692,
+        0.9999999999995223,
+        -2.609964252057332e-08,
+        -3.1124672715635836e-12,
+        9.773832317389505e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "5080d5c60a0675900bf8acc09ed994d7f077c8a1cf1d2e3361589a4af2c97dd6",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "both": 8.488,
+          "receiver": 9.038,
+          "placed": 14.112
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "065_soy-sauce",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.46647365056508683,
+        0.02124363049861457,
+        0.7337412374655649,
+        0.985103852942466,
+        9.435885203946989e-11,
+        1.6471601062127816e-11,
+        0.17196045742527066
+      ],
+      "final_xyz_wxyz": [
+        0.3847033004562505,
+        -9.747148364765555e-07,
+        0.7337412785107895,
+        0.9999999999681383,
+        9.580245621611843e-11,
+        1.0230957552003275e-15,
+        7.982651576428289e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "8eb70b1b94b3cdcd66d6269ce4d5605e06c554b983ce6e2246d9fa0c8abea6d9",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.614,
+          "both": 8.48,
+          "receiver": 9.058,
+          "placed": 14.116
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "018_microphone",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4339627804890087,
+        -0.01912795980893367,
+        0.7228071335895673,
+        0.9860617854586069,
+        2.2775455934751424e-09,
+        3.8428823902704984e-10,
+        0.16637955180305122
+      ],
+      "final_xyz_wxyz": [
+        0.38499375101583394,
+        -8.993995216098845e-10,
+        0.7228071746347922,
+        1.0000000000000002,
+        2.310138964049317e-09,
+        -5.059385546538447e-15,
+        1.2270556277727637e-09
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "aafd0994086e5479a862f2b8f11b473c54e00b51c01f07cdba9551b4e55c68ae",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "on_A": 6.272,
+          "receiver": 10.458,
+          "placed": 14.106
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "001_bottle",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4481281274468041,
+        0.0320407863787474,
+        0.7376566247952802,
+        0.9912995608471807,
+        1.6644581525601424e-08,
+        -1.2496582013839797e-07,
+        0.1316251520955276
+      ],
+      "final_xyz_wxyz": [
+        0.3849973029353724,
+        -6.430105014891198e-06,
+        0.7376566355353985,
+        0.9999999989262705,
+        5.447603590128559e-11,
+        4.64783869496766e-12,
+        4.634069897594573e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "a8ab93c6987b4fc5f151431eaa0bd47cab9ba89d97e7d06e01d28bf2be52071a",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.616,
+          "on_A": 6.294,
+          "receiver": 10.466,
+          "placed": 14.132
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "032_screwdriver",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.47698262463259383,
+        -0.024128672947813963,
+        0.715249641854565,
+        0.9901159640344549,
+        -1.9349625955194593e-10,
+        -2.740950558749909e-11,
+        0.1402511239317607
+      ],
+      "final_xyz_wxyz": [
+        0.3848674569880703,
+        -1.8991289646994823e-06,
+        0.7152496828997895,
+        0.9999999997354715,
+        -1.954619463638277e-10,
+        -5.01719044982173e-15,
+        2.3001235449966993e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "e53677336a65490b9ec5f971e4dec3b0c41279fea11fdcb915bfb525fea2f982",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "on_A": 6.27,
+          "receiver": 10.454,
+          "placed": 14.104
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "058_markpen",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4741853819156375,
+        0.028003366263669206,
+        0.7102503701934153,
+        0.9987027098063694,
+        1.995540765675045e-06,
+        -1.0134837528182532e-07,
+        -0.05092050099344167
+      ],
+      "final_xyz_wxyz": [
+        0.3848581986957021,
+        3.9184887386127575e-07,
+        0.7102504112382046,
+        0.999999998789443,
+        1.9984619018730705e-06,
+        2.9885719062742573e-10,
+        -4.91642163744428e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "f6f4641c682318040ab55a7401d7f2fa2a89806f4550074ba8f4e23eae3e5937",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "on_A": 6.266,
+          "receiver": 10.452,
+          "placed": 14.106
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "079_remotecontrol",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.46353484263765643,
+        0.02241018380323089,
+        0.7104185399235653,
+        0.9999463220880044,
+        2.954590077165758e-10,
+        -3.0612493737924526e-12,
+        -0.0103611265156365
+      ],
+      "final_xyz_wxyz": [
+        0.3849165744353325,
+        -1.4181511074346553e-05,
+        0.7104185809687897,
+        0.9999999967640997,
+        2.9552671448452556e-10,
+        -2.357092332177467e-14,
+        -8.044749341299538e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "066f844eb602839f9a24bfd11a7713440183a03c762031d9636b99367ea546fa",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "on_A": 6.276,
+          "receiver": 10.452,
+          "placed": 14.116
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "083_brush",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4808875776513317,
+        -0.0320308638488632,
+        0.7411089482315638,
+        0.9997801769415481,
+        -2.8381374310746054e-09,
+        -5.950891087240832e-11,
+        0.020966587579450437
+      ],
+      "final_xyz_wxyz": [
+        0.38497751199332225,
+        -1.1422486864519972e-06,
+        0.741108989276789,
+        0.9999999999714784,
+        -2.8392540988733425e-09,
+        -1.1248435683708352e-14,
+        7.552700005054688e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "aa7c2da421349fd322c9436ba66cd6bf47dcb2f34aa7a057adf23a7649f2b0c3",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.618,
+          "on_A": 6.268,
+          "receiver": 10.468,
+          "placed": 14.144
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "095_glue",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.48070182265863787,
+        0.005082069929038169,
+        0.7331029261095658,
+        0.9941213846298603,
+        -2.3232960328328612e-10,
+        -2.5303708347094295e-11,
+        0.10827129177029976
+      ],
+      "final_xyz_wxyz": [
+        0.3849872031458288,
+        -1.8604272924438077e-06,
+        0.7331029671547897,
+        0.9999999998381,
+        -2.337442531586369e-10,
+        -4.537652711356968e-15,
+        1.799442746344204e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "c5bd5e78e7f435f20cd754f43be096896ee29df0f4bbd0c808b8ad221fffea43",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "on_A": 6.288,
+          "receiver": 10.464,
+          "placed": 14.12
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "038_milk-box",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.43570695455355957,
+        -0.025202969083046603,
+        0.7326528771415655,
+        0.9999784886364608,
+        8.026857151749327e-11,
+        5.264706582404171e-13,
+        0.006559135944596502
+      ],
+      "final_xyz_wxyz": [
+        0.384980054957305,
+        -2.393161826085302e-07,
+        0.7326529181867896,
+        0.9999999999920529,
+        8.02843347549169e-11,
+        2.7045864930823935e-16,
+        3.986733456589098e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "dcd6a017602ef729a1d0e7c22e583be02be67a5fe4b0c62997264144c925c1e2",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "on_A": 6.292,
+          "receiver": 10.464,
+          "placed": 14.128
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "109_hydrating-oil",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.4302910731620283,
+        0.008830292771583691,
+        0.7250768784617472,
+        0.9971569491730925,
+        -2.3809849649062065e-08,
+        1.8096894441372282e-09,
+        -0.07535262912341321
+      ],
+      "final_xyz_wxyz": [
+        0.384984715975295,
+        -1.2837024051354023e-08,
+        0.7250769195069714,
+        0.9999999999998979,
+        -2.3882687744866324e-08,
+        1.0400718728613674e-11,
+        4.5129731993145083e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "30a71c151b558548f2b6bbb6560e574e14d879743f024f1e4b782657577fe665",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "on_A": 6.278,
+          "receiver": 10.46,
+          "placed": 14.11
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "118_tooth-paste",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.42971663295895274,
+        0.021499305525730067,
+        0.7157864932181438,
+        0.9920305461434046,
+        -2.588672015579741e-08,
+        -3.290978344549742e-09,
+        0.12599760124073078
+      ],
+      "final_xyz_wxyz": [
+        0.38489866903570313,
+        -8.936637808877526e-06,
+        0.7157865342633691,
+        0.9999999985117581,
+        -2.6099642652782584e-08,
+        -1.66302358080826e-12,
+        -5.455714794471303e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "5faebdc37514a0c6213ed79b9c9d0571ac6998b7779b0722e6428fd6a49fdc7f",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "on_A": 6.272,
+          "receiver": 10.454,
+          "placed": 14.116
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_blue",
+        "receiver": "rail_gold"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "065_soy-sauce",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        -0.46647365056508683,
+        0.02124363049861457,
+        0.7337412374655649,
+        0.985103852942466,
+        9.435885203946989e-11,
+        1.6471601062127816e-11,
+        0.17196045742527066
+      ],
+      "final_xyz_wxyz": [
+        0.38500710914953823,
+        -4.910111239397879e-06,
+        0.7337412785107896,
+        0.9999999993037905,
+        9.580245573145967e-11,
+        3.823742039499433e-15,
+        3.7315133823794986e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "17cceebd8ac483a240d5e1b0be100646abbe5f7e726bcffb90c2a0edc1039303",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.614,
+          "on_A": 6.288,
+          "receiver": 10.464,
+          "placed": 14.12
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "forward",
+      "goal": "table_B"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "018_microphone",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.4060372195109913,
+        -0.01912795980893367,
+        0.7228071335895673,
+        0.9860617854586069,
+        2.2775455937269763e-09,
+        3.8428823864531317e-10,
+        0.16637955180305122
+      ],
+      "final_xyz_wxyz": [
+        -0.4548944347145413,
+        -2.0413799961760866e-10,
+        0.7228071746347912,
+        0.9999999999999993,
+        2.310138963698885e-09,
+        -5.07665770664306e-15,
+        -8.685011718009698e-10
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "4531c69111801f01423e4abbff1d616996028435d6d906b67a73809640a0a85a",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "both": 8.494,
+          "receiver": 9.034,
+          "placed": 14.108
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "001_bottle",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.39187188124201716,
+        0.032040788727319906,
+        0.7376565960713833,
+        0.9912995608471886,
+        9.200568680504627e-10,
+        -6.516524539473734e-09,
+        0.13162515209552855
+      ],
+      "final_xyz_wxyz": [
+        -0.45467783543402385,
+        2.0579873555398586e-06,
+        0.7376566355347896,
+        0.9999999998603138,
+        5.447625576596551e-11,
+        9.172431770512102e-16,
+        1.6714428591396795e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "60375779914494af9ceee9bbfa205cb808bc100cab4e2d694031502e36109abb",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.616,
+          "both": 8.462,
+          "receiver": 9.062,
+          "placed": 14.128
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "032_screwdriver",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3630173753674062,
+        -0.024128672947813963,
+        0.715249641854565,
+        0.9901159640344549,
+        -1.934962594474389e-10,
+        -2.7409505259701484e-11,
+        0.1402511239317607
+      ],
+      "final_xyz_wxyz": [
+        -0.45508026290420256,
+        4.543360338537665e-06,
+        0.7152496828997895,
+        0.9999999998818663,
+        -1.954619458272789e-10,
+        -3.529925428112171e-15,
+        1.5370950102764076e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "79d51e4011cec7fea63e11ef26b0235cd6e4b9f76d87bfd5c3c29c87ec6dd486",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "both": 8.496,
+          "receiver": 9.03,
+          "placed": 14.104
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "058_markpen",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3658146180843625,
+        0.028003366263669203,
+        0.7102503701934153,
+        0.9987027098063694,
+        1.9955407656756563e-06,
+        -1.0134837528032396e-07,
+        -0.05092050099344167
+      ],
+      "final_xyz_wxyz": [
+        -0.45512316385345813,
+        -2.0489517533123354e-05,
+        0.7102504112382046,
+        0.9999999959295687,
+        1.9984619124557896e-06,
+        2.1683957841949108e-10,
+        -9.020458545844505e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "c2adfca29b9d625f62177aa56529e4a0501978496acab6b596a88bd1f0bfad0d",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "both": 8.5,
+          "receiver": 9.034,
+          "placed": 14.102
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "079_remotecontrol",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3764651573623436,
+        0.02241018380323089,
+        0.7104185399235653,
+        0.9999463220880044,
+        2.9545900822307647e-10,
+        -3.0612513681005177e-12,
+        -0.0103611265156365
+      ],
+      "final_xyz_wxyz": [
+        -0.4550139520438954,
+        -4.5681525667032566e-06,
+        0.7104185809687898,
+        0.9999999997616564,
+        2.955267156849067e-10,
+        -6.24837860132903e-15,
+        -2.1833165515756075e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "c1cdf7461443e455cb7863a62b5f660b2fcb0d3b35f6b396ca35751bcb527366",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "both": 8.486,
+          "receiver": 9.044,
+          "placed": 14.11
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "083_brush",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.35911269410557717,
+        -0.03203085386534328,
+        0.7411094524874761,
+        0.9997801769025215,
+        -6.00083409052544e-08,
+        3.3432536566904782e-06,
+        0.020966589173781417
+      ],
+      "final_xyz_wxyz": [
+        -0.4545460321574126,
+        5.0707481523717e-08,
+        0.7411089892767879,
+        0.9999999999999971,
+        -2.8392540988058434e-09,
+        9.999604098325203e-15,
+        6.883799911855912e-08
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "be40f3ec6137520abf2efa23925614af04d3215c66eaad2be2c5973cbaa52666",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.618,
+          "both": 8.496,
+          "receiver": 9.074,
+          "placed": 14.102
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "095_glue",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.35929817734136216,
+        0.005082069929038169,
+        0.7331029261095658,
+        0.9941213846298603,
+        -2.3232960358001483e-10,
+        -2.5303708846556347e-11,
+        0.10827129177029976
+      ],
+      "final_xyz_wxyz": [
+        -0.454775503767773,
+        3.6891780082539815e-07,
+        0.7331029671547897,
+        0.9999999999920252,
+        -2.337442528338405e-10,
+        -1.2668135619971309e-15,
+        3.993482881200058e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "67a787621f717e1ef8bdbbcd5083f646a130040376a0bf26dde10744a41022b9",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "both": 8.474,
+          "receiver": 9.046,
+          "placed": 14.12
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "038_milk-box",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.40429304544644046,
+        -0.025202969083046606,
+        0.7326528771415655,
+        0.9999784886364608,
+        8.026857176876558e-11,
+        5.2647183892981e-13,
+        0.006559135944596502
+      ],
+      "final_xyz_wxyz": [
+        -0.4548652675529315,
+        -1.0408740857996105e-08,
+        0.7326529181867896,
+        0.9999999999999842,
+        8.028433691455924e-11,
+        -5.773514280161145e-17,
+        -1.741074607462095e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "0121cce5db5f92530b05d4e0a79230284a5036daecd3c2a4636c3509f37b2cf0",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "both": 8.47,
+          "receiver": 9.054,
+          "placed": 14.128
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "109_hydrating-oil",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.4097089268379717,
+        0.008830292771583691,
+        0.7250768784617472,
+        0.9971569491730925,
+        -2.3809849649419986e-08,
+        1.8096894437759591e-09,
+        -0.07535262912341321
+      ],
+      "final_xyz_wxyz": [
+        -0.4548757550427339,
+        2.5510957152421195e-08,
+        0.7250769195069714,
+        0.9999999999999987,
+        -2.388268773988106e-08,
+        1.041254979674443e-11,
+        -4.346924188218596e-08
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "9f8671ca0873cf1ce01cdcf7f888eb210505f5923696ef04afad6689c87fc2e1",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "both": 8.486,
+          "receiver": 9.038,
+          "placed": 14.114
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "118_tooth-paste",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.4102833670410473,
+        0.021499305525730067,
+        0.7157864932181438,
+        0.9920305461434046,
+        -2.588672015531797e-08,
+        -3.290978346382877e-09,
+        0.12599760124073078
+      ],
+      "final_xyz_wxyz": [
+        -0.4550371801920256,
+        -1.7124934063560549e-06,
+        0.7157865342633692,
+        0.9999999999996633,
+        -2.6099642525817385e-08,
+        -3.0655290803722534e-12,
+        -8.206404390099954e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "2122fd730cf833d148c85df90f6c6dc758552b020ce9ac9794ed2f8c3d87b8ca",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "both": 8.494,
+          "receiver": 9.042,
+          "placed": 14.108
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "065_soy-sauce",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3735263494349132,
+        0.021243630498614566,
+        0.7337412374655649,
+        0.985103852942466,
+        9.43588498045167e-11,
+        1.6471613638166462e-11,
+        0.17196045742527066
+      ],
+      "final_xyz_wxyz": [
+        -0.45471582046524545,
+        1.2044078207844159e-06,
+        0.7337412785107895,
+        0.9999999999515417,
+        9.580245558838149e-11,
+        1.1993090474738961e-15,
+        9.844576909644035e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "f95f3828f4371885c7687f8c36086da04092d45a54f8aacec9ae91288fa922ee",
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 2.614,
+          "both": 8.47,
+          "receiver": 9.05,
+          "placed": 14.122
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "018_microphone",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.4060372195109913,
+        -0.01912795980893367,
+        0.7228071335895673,
+        0.9860617854586069,
+        2.2775455937269763e-09,
+        3.8428823864531317e-10,
+        0.16637955180305122
+      ],
+      "final_xyz_wxyz": [
+        -0.4549908968364789,
+        1.1652201883648125e-08,
+        0.7228071746347912,
+        0.999999999999992,
+        2.310138964214425e-09,
+        -4.771149760165296e-15,
+        1.3066796055906335e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "5f9859bda943ec7c1cfdf11f88eb12a9cdac8b9936b619ee77a9b06ba6a5c568",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "on_A": 6.266,
+          "receiver": 10.458,
+          "placed": 14.112
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "001_bottle",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.39187188124201716,
+        0.032040788727319906,
+        0.7376565960713833,
+        0.9912995608471886,
+        9.200568680504627e-10,
+        -6.516524539473734e-09,
+        0.13162515209552855
+      ],
+      "final_xyz_wxyz": [
+        -0.4550087815947426,
+        1.0401943378940503e-05,
+        0.7376566355347896,
+        0.9999999991052193,
+        5.447625763121004e-11,
+        2.312326532630191e-15,
+        4.230320361255457e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "ce21e098a6f99cbc5da7e9baaf93e2d8ddcacb98df8cd2072dd65823069bf40d",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.616,
+          "on_A": 6.292,
+          "receiver": 10.466,
+          "placed": 14.134
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "032_screwdriver",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3630173753674062,
+        -0.024128672947813963,
+        0.715249641854565,
+        0.9901159640344549,
+        -1.934962594474389e-10,
+        -2.7409505259701484e-11,
+        0.1402511239317607
+      ],
+      "final_xyz_wxyz": [
+        -0.45511319808598716,
+        5.09390695840687e-07,
+        0.7152496828997895,
+        0.9999999999551347,
+        -1.9546194615228345e-10,
+        -2.3739674595418385e-15,
+        9.472588379440676e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "9e14ad33b32cebc427b635f2c4dc9db099b0c03af379306ced462e361c8c6bf2",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "on_A": 6.266,
+          "receiver": 10.454,
+          "placed": 14.11
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "058_markpen",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3658146180843625,
+        0.028003366263669203,
+        0.7102503701934153,
+        0.9987027098063694,
+        1.9955407656756563e-06,
+        -1.0134837528032396e-07,
+        -0.05092050099344167
+      ],
+      "final_xyz_wxyz": [
+        -0.45511770122512035,
+        3.919000021917408e-06,
+        0.7102504112382046,
+        0.9999999998969289,
+        1.9984618789173066e-06,
+        4.2552395237861303e-10,
+        1.4217913104928185e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "f355644e185e10c2df0e11e3627aee4e6dabd2f83c29a6e0cd7d5247b0788f35",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "on_A": 6.266,
+          "receiver": 10.452,
+          "placed": 14.106
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "079_remotecontrol",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3764651573623436,
+        0.02241018380323089,
+        0.7104185399235653,
+        0.9999463220880044,
+        2.9545900822307647e-10,
+        -3.0612513681005177e-12,
+        -0.0103611265156365
+      ],
+      "final_xyz_wxyz": [
+        -0.45505431389862994,
+        -5.486622477992275e-07,
+        0.7104185809687908,
+        0.9999999999794457,
+        2.955267152196555e-10,
+        2.1081679581453897e-15,
+        6.411618593907702e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "64dca42a0af1542bb3146a66d78bdc963c30ad552195a3870d40f854fee3248c",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.598,
+          "on_A": 6.276,
+          "receiver": 10.452,
+          "placed": 14.116
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "083_brush",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.35911269410557717,
+        -0.03203085386534328,
+        0.7411094524874761,
+        0.9997801769025215,
+        -6.00083409052544e-08,
+        3.3432536566904782e-06,
+        0.020966589173781417
+      ],
+      "final_xyz_wxyz": [
+        -0.4550096347231994,
+        2.7304927885640324e-08,
+        0.7411089892767879,
+        0.9999999999999937,
+        -2.8392540988530435e-09,
+        9.895286955055933e-15,
+        1.0773016353369759e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "04963fdd8f443a09edcd35ddd619cde269ee2f33d6f8ea1c084eb7f5e01010e7",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.618,
+          "on_A": 6.304,
+          "receiver": 10.468,
+          "placed": 14.108
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "095_glue",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.35929817734136216,
+        0.005082069929038169,
+        0.7331029261095658,
+        0.9941213846298603,
+        -2.3232960358001483e-10,
+        -2.5303708846556347e-11,
+        0.10827129177029976
+      ],
+      "final_xyz_wxyz": [
+        -0.4549745638417782,
+        2.882318651989129e-06,
+        0.7331029671547896,
+        0.9999999996835571,
+        -2.3374425308058487e-10,
+        -6.199970442466212e-15,
+        2.5157185629185197e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "3c28185f52e7fe21f834c7cbda9365359b52ccaec61b5d6ea6484d5ef1992a63",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "on_A": 6.28,
+          "receiver": 10.464,
+          "placed": 14.128
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "038_milk-box",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.40429304544644046,
+        -0.025202969083046606,
+        0.7326528771415655,
+        0.9999784886364608,
+        8.026857176876558e-11,
+        5.2647183892981e-13,
+        0.006559135944596502
+      ],
+      "final_xyz_wxyz": [
+        -0.45498133040428157,
+        -4.223834927221278e-08,
+        0.7326529181867896,
+        0.9999999999997484,
+        8.028433744379426e-11,
+        -1.0221799562475668e-16,
+        -7.085503888241962e-07
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "5cc7c7f94c8409bdb90c717639ed339a57504bb50ebef4fd4d7f0eee1f900f9f",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.612,
+          "on_A": 6.288,
+          "receiver": 10.464,
+          "placed": 14.132
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "109_hydrating-oil",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.4097089268379717,
+        0.008830292771583691,
+        0.7250768784617472,
+        0.9971569491730925,
+        -2.3809849649419986e-08,
+        1.8096894437759591e-09,
+        -0.07535262912341321
+      ],
+      "final_xyz_wxyz": [
+        -0.4549831146425157,
+        -2.667826245947127e-07,
+        0.7250769195069714,
+        0.9999999999934508,
+        -2.388268770232525e-08,
+        1.0497948762180754e-11,
+        -3.6190338972752823e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "816f89bcee4bbf955d5bf589aa464a7addfbd8316ca022e280f6ca26307750f1",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.606,
+          "on_A": 6.27,
+          "receiver": 10.46,
+          "placed": 14.118
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "118_tooth-paste",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.4102833670410473,
+        0.021499305525730067,
+        0.7157864932181438,
+        0.9920305461434046,
+        -2.588672015531797e-08,
+        -3.290978346382877e-09,
+        0.12599760124073078
+      ],
+      "final_xyz_wxyz": [
+        -0.45507941772574717,
+        -5.879008590499256e-08,
+        0.7157865342633692,
+        0.9999999999925915,
+        -2.609964253514195e-08,
+        -2.986497482204438e-12,
+        -3.849179374333308e-06
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "b0cb3c4e62708a08701228526d0f478f9e5e45b09aa8a4964f030f4f9b0fbd9a",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.6,
+          "on_A": 6.276,
+          "receiver": 10.454,
+          "placed": 14.112
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    },
+    {
+      "embodiment": "dual_cartesian_xyzyaw_v1",
+      "actors": {
+        "giver": "rail_gold",
+        "receiver": "rail_blue"
+      },
+      "policy": "scripted_reset_pose",
+      "object_id": "065_soy-sauce",
+      "seed": 47,
+      "initial_xyz_wxyz": [
+        0.3735263494349132,
+        0.021243630498614566,
+        0.7337412374655649,
+        0.985103852942466,
+        9.43588498045167e-11,
+        1.6471613638166462e-11,
+        0.17196045742527066
+      ],
+      "final_xyz_wxyz": [
+        -0.45500403964334435,
+        7.302112267119626e-06,
+        0.7337412785107895,
+        0.9999999985122185,
+        9.580245594642216e-11,
+        5.4726196116938006e-15,
+        5.45487162479074e-05
+      ],
+      "actuators": 12,
+      "equality_constraints": 0,
+      "physics_ticks": 7555,
+      "period_s": 0.002,
+      "ctrl_qpos_sha256": "8dd1ca1563f4b32dbd81d1c68ca88278d1492faafd21571b641350114061eb3a",
+      "grade": {
+        "route": "relay",
+        "success": true,
+        "events": {
+          "giver": 2.614,
+          "on_A": 6.28,
+          "receiver": 10.464,
+          "placed": 14.128
+        },
+        "milestones": {
+          "giver": true,
+          "on_A": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.11,
+        "violations": []
+      },
+      "direction": "reverse",
+      "goal": "cart"
+    }
+  ]
+}

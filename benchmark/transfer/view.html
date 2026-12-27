@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交接时序 · MuJoCo 1.1</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#e8f5fa;background:#09161f;font:16px/1.55 "Microsoft Yahei",sans-serif}
+main{max-width:1120px;margin:auto;padding:42px 28px 70px}
+header,.top,footer{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+small{color:#73e4d6;font:bold 14px/1.8 monospace;letter-spacing:2px}
+h1{font-size:clamp(24px,4vw,37px);margin:6px 0 0}
+p{color:#abc5d4;margin:8px 0 16px}
+section{border:1px solid #315067;background:#102330;padding:24px;border-radius:18px;margin:23px 0}
+button,select{background:#1b3244;border:1px solid #3a5469;color:#e9f7ff;font:inherit;border-radius:9px;padding:8px 12px;cursor:pointer}
+button[aria-pressed=true]{background:#7ee3d6;color:#052634;border-color:#7ee3d6}
+button:hover,select:hover{border-color:#aeeadc}
+#tabs{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}
+#pick{width:100%;margin-top:12px}
+.lane{display:grid;grid-template-columns:126px 1fr;align-items:center;gap:12px;margin:13px 0}
+.track{background:#233b4c;height:22px;position:relative;overflow:hidden;border-radius:4px}
+.fill{position:absolute;height:100%;min-width:1px}.axis{display:flex;justify-content:space-between;margin:-5px 0 0 138px;font:13px monospace;color:#95b4c4}
+#score{font:bold 25px monospace} #events{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0}
+#events span{padding:5px 9px;border-radius:6px;background:#1c3847;color:#afe7e6}
+footer{margin-top:24px;border-top:1px solid #325167;padding-top:18px}
+#title{font-size:20px;margin:10px 0}
+pre{overflow:auto;max-height:390px;font-size:14px;background:#0c1a24;color:#b4cedb;padding:15px}
+summary{cursor:pointer}a{color:#73e4d6}
+@media(max-width:650px){main{padding:26px 13px}section{padding:14px}body,button{font-size:14px}.lane{grid-template-columns:90px 1fr;gap:7px}.axis{margin-left:97px;font-size:11px}}
+</style>
+<main>
+<header><div><small>MUJOCO · TRANSFER 1.1</small><h1>物体是怎样交到另一只手上的？</h1></div></header>
+<p>按照 2 ms 物理采样核对夹持、支撑与放置。选择真实回合，或用下方五条合成轨迹检查裁判。</p>
+<div id="tabs"></div>
+<select id="pick" aria-label="真实 MuJoCo 轨迹"></select>
+<section>
+<div class="top"><small id="kind"></small><span id="duration"></span></div>
+<h2 id="title"></h2><p id="caption"></p>
+<div id="lanes"></div><div id="axis" class="axis"></div><div id="events"></div>
+<footer><b id="score"></b><span id="verdict"></span></footer>
+</section>
+<p>共持必须在离开支撑面后连续达到 80 ms。接收臂独立持有至少 100 ms，最终放置至少 500 ms。指定区域、重抓和共抬任务还有各自的过程约束。得分为里程碑诊断分，最终通过以裁判布尔值为准。</p>
+<details><summary>展开本回合证据与动作记录</summary><pre id="proof"></pre></details>
+<p><a href="../../../docs/transfer.md">查看协议文档</a></p>
+</main>
+<script type="application/json" id="dataset">{{payload}}</script>
+<script>
+const $=id=>document.getElementById(id);
+const {cases,examples}=JSON.parse($('dataset').textContent);
+const tabs={real:'真实仿真',normal:'正常交接',one_arm:'单臂直达',on_table:'桌面中转',early_release:'过早松手',wrong_target:'错放目标'};
+const names={forward:'正向',reverse:'反向',orientation:'定向',grip_zone:'禁区',regrasp:'重抓',joint_carry:'共抬',conditional:'工单'};
+const labels={giver:'递出独持',receiver:'接收独持',cohold:'空中共持',regrip:'换位抓取',stage:'松手中转',placed:'放稳',lift_together:'共同提起',cross_together:'共同转运'};
+const messages={released_before_overlap:'递出臂松手过早',intermediate_support:'提前依赖外部支撑',forbidden_contact:'指垫触碰禁区',giver_recontact:'递出臂再次接触',free_flight:'失去夹持',unexpected_support:'非预期支撑',unsupported_joint_lift:'共抬接触中断'};
+const add=(id,tag,str)=>{const x=document.createElement(tag);x.textContent=str;$(id).append(x);return x};
+for(const [k,v] of Object.entries(tabs)){const b=add('tabs','button',v);b.id='tab-'+k;b.onclick=()=>show(k)}
+for(const [idx,r] of cases.entries()){
+ const label=[String(idx+1).padStart(2,'0'),names[r.task],r.item,r.factor,r.order_deg!==null?r.order_deg+'°':'',r.ignore_order_control?'真实负例':'',r.score.success?'通过':'未通过'].filter(Boolean).join('  ·  ');
+ add('pick','option',label).value=idx;
+}
+$('pick').onchange=()=>show('real');
+function show(key){
+ const real=key==='real',r=real?cases[+$('pick').value]:examples[key],s=r.score;
+ $('pick').hidden=!real;
+ for(const k of Object.keys(tabs))$('tab-'+k).setAttribute('aria-pressed',String(k===key));
+ $('kind').textContent=real?(r.ignore_order_control?'物理负例 · 故意忽略负号':'MuJoCo 实测 · '+r.policy):'合成裁判自测 · 不计正式成绩';
+ $('duration').textContent=s.elapsed_s.toFixed(3)+' s';
+ $('title').textContent=real?r.instruction:tabs[key];
+ $('caption').textContent=real?'末态偏航 '+r.final_yaw_deg.toFixed(2)+'° · 目标 '+r.goal_yaw_deg+'° · 执行 '+r.steps.length+' 步': '测试片段只含接触与区域标签，没有物理运动录像。';
+ const reverse=r.task==='reverse',carry=r.task==='joint_carry';
+ $('lanes').replaceChildren();$('events').replaceChildren();$('axis').replaceChildren();
+ for(const [label,color,test] of [
+   [(reverse?'i5H':'i10H')+' 双指','#76adff',f=>f.giver],
+   [(reverse?'i10H':'i5H')+' 双指','#ffa55f',f=>f.receiver],
+   ['空中共持','#6ed6a5',f=>f.giver&&f.receiver&&f.high&&f.surface==='air'],
+   ['托面支撑','#8599ab',f=>f.surface!=='air'],
+   ['静止放对','#b9a7fd',f=>f.stable&&f.in_goal&&!f.giver_touch&&!f.receiver_touch&&f.surface!=='air'],
+   ...(r.task==='regrasp'?[['中央抓区','#8de6df',f=>f.second_grip]]:[])
+ ]){
+   const lane=add('lanes','div',label);lane.className='lane';
+   const track=document.createElement('div');track.className='track';lane.append(track);
+   let at=0;
+   for(const f of r.segments){
+    const dur=f.ticks*.002;
+    if(test(f)){
+      const el=document.createElement('div');el.className='fill';el.style.background=color;
+      el.style.left=100*at/s.elapsed_s+'%';el.style.width=100*dur/s.elapsed_s+'%';
+      el.title=at.toFixed(3)+' – '+(at+dur).toFixed(3)+' s';track.append(el);
+    }
+    at+=dur;
+   }
+ }
+ for(let i=0;i<=4;i++)add('axis','span',(s.elapsed_s*i/4).toFixed(2)+'s');
+ for(const [k,t] of Object.entries(s.milestones_s))add('events','span',labels[k]+' · '+t.toFixed(3)+' s');
+ $('score').textContent=s.points+' / 100';$('score').style.color=s.success?'#6ed6a5':'#ffa55f';
+ const why=[...s.violations.map(k=>messages[k]||k),...s.missing.map(k=>'缺少'+labels[k])];
+ $('verdict').textContent=s.success?'通过 · 全部必要条件满足':'未通过 · '+why.join('、');
+ $('proof').textContent=JSON.stringify(r,null,2);
+}
+$('pick').value=1;show('real');
+</script>
+</html>

@@ -1,0 +1,77 @@
+{
+  "episodes": 76,
+  "successes": 76,
+  "failed": [],
+  "physical_negative_controls": 1,
+  "synthetic_examples": 5,
+  "grouped": {
+    "task": {
+      "conditional": {
+        "cases": 4,
+        "passed": 4
+      },
+      "forward": {
+        "cases": 27,
+        "passed": 27
+      },
+      "grip_zone": {
+        "cases": 11,
+        "passed": 11
+      },
+      "joint_carry": {
+        "cases": 1,
+        "passed": 1
+      },
+      "orientation": {
+        "cases": 11,
+        "passed": 11
+      },
+      "regrasp": {
+        "cases": 11,
+        "passed": 11
+      },
+      "reverse": {
+        "cases": 11,
+        "passed": 11
+      }
+    },
+    "factor": {
+      "camera": {
+        "cases": 2,
+        "passed": 2
+      },
+      "com": {
+        "cases": 2,
+        "passed": 2
+      },
+      "combined": {
+        "cases": 2,
+        "passed": 2
+      },
+      "friction": {
+        "cases": 2,
+        "passed": 2
+      },
+      "illumination": {
+        "cases": 2,
+        "passed": 2
+      },
+      "joint_start": {
+        "cases": 2,
+        "passed": 2
+      },
+      "mass": {
+        "cases": 2,
+        "passed": 2
+      },
+      "nominal": {
+        "cases": 60,
+        "passed": 60
+      },
+      "scale": {
+        "cases": 2,
+        "passed": 2
+      }
+    }
+  }
+}

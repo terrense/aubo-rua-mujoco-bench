@@ -1,0 +1,496 @@
+{
+  "engine": "MuJoCo",
+  "version": "3.3.7",
+  "object_id": "018_microphone",
+  "policy": "scripted_stage_encoder",
+  "embodiment": "dual_cartesian_xyzyaw_v1",
+  "target_speed_m_s": 0.049,
+  "period_s": 0.002,
+  "columns": [
+    "time_s",
+    "stage_y_m",
+    "stage_v_m_s",
+    "payload_y_m",
+    "payload_v_m_s",
+    "payload_z_m",
+    "tool_y_m",
+    "tool_v_m_s",
+    "source_support",
+    "giver_grip"
+  ],
+  "records": {
+    "follow": {
+      "grade": {
+        "route": "direct",
+        "success": true,
+        "events": {
+          "giver": 3.174,
+          "both": 9.18,
+          "receiver": 9.72,
+          "placed": 14.784
+        },
+        "milestones": {
+          "giver": true,
+          "both": true,
+          "receiver": true,
+          "placed": true
+        },
+        "fixture_ok": true,
+        "elapsed_s": 15.79,
+        "violations": [],
+        "intercept_s": 2.618,
+        "longest_moving_grip_s": 0.362
+      },
+      "initial_qpos": [
+        -0.08567925196397312,
+        -0.58,
+        -0.09,
+        1.11,
+        0.0,
+        0.054,
+        0.054,
+        0.46,
+        0.0,
+        1.11,
+        0.0,
+        0.054,
+        0.054,
+        -0.4550000000004675,
+        -0.08560991415402318,
+        0.7228070764309691,
+        0.9999999999891394,
+        4.66063492240468e-06,
+        -1.0271444031849667e-11,
+        -4.15354521227793e-16
+      ],
+      "physics_ticks": 7895,
+      "evidence": [
+        {
+          "ticks": 1176,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "source",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 1,
+          "contact": {
+            "rail_blue": [
+              true,
+              false
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "source",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 1,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "source",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 1,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "air",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 181,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "source",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 87,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "air",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 1226,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 81,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": true,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 388,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 1318,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": true,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 260,
+          "contact": {
+            "rail_blue": [
+              true,
+              true
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": true,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 611,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": true,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 364,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 67,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": true,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 1067,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "air",
+          "lifted": true,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 104,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "air",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 1,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "destination",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        },
+        {
+          "ticks": 118,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              true,
+              true
+            ]
+          },
+          "support": "destination",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": true,
+          "errors": []
+        },
+        {
+          "ticks": 843,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "destination",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": true,
+          "errors": []
+        }
+      ],
+      "final_xyz_wxyz": [
+        0.3848872947695249,
+        9.391382659299718e-07,
+        0.7228071746347912,
+        0.9999999999999998,
+        2.3101389647429175e-09,
+        -5.061411102392926e-15,
+        1.5621913850099407e-09
+      ],
+      "ctrl_qpos_sha256": "f17748681cffe9eebef956a0392664ab690ed6e05240ad6e2ac7ba995984e3b6",
+      "measured_sha256": "9d14743d6ceb2c4813001b5becec358ffde3e8e6943fbe4e444bfd74b98b065b"
+    },
+    "frozen": {
+      "grade": {
+        "route": "direct",
+        "success": false,
+        "events": {},
+        "milestones": {
+          "giver": false,
+          "both": false,
+          "receiver": false,
+          "placed": false
+        },
+        "fixture_ok": false,
+        "elapsed_s": 4.15,
+        "violations": [],
+        "intercept_s": null,
+        "longest_moving_grip_s": 0.0
+      },
+      "initial_qpos": [
+        -0.08567925196397312,
+        -0.58,
+        -0.09,
+        1.11,
+        0.0,
+        0.054,
+        0.054,
+        0.46,
+        0.0,
+        1.11,
+        0.0,
+        0.054,
+        0.054,
+        -0.4550000000004675,
+        -0.08560991415402318,
+        0.7228070764309691,
+        0.9999999999891394,
+        4.66063492240468e-06,
+        -1.0271444031849667e-11,
+        -4.15354521227793e-16
+      ],
+      "physics_ticks": 2075,
+      "evidence": [
+        {
+          "ticks": 2075,
+          "contact": {
+            "rail_blue": [
+              false,
+              false
+            ],
+            "rail_gold": [
+              false,
+              false
+            ]
+          },
+          "support": "source",
+          "lifted": false,
+          "settled_intermediate": false,
+          "settled_destination": false,
+          "errors": []
+        }
+      ],
+      "final_xyz_wxyz": [
+        -0.45499999999999935,
+        0.09138280525526922,
+        0.7228071174639428,
+        1.0,
+        2.3584869874735987e-09,
+        -5.127835773285077e-15,
+        6.808438830100285e-18
+      ],
+      "ctrl_qpos_sha256": "70c22bff561a8bd136433c43e7dd6631157069c2d62d6368801320875d476c05",
+      "measured_sha256": "30315f5abd4669c6b194514bbfdd092b3135ad1b4b55cc0b715d54b0ab763d87"
+    }
+  }
+}

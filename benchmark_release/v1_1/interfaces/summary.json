@@ -1,0 +1,675 @@
+{
+  "engine": "MuJoCo",
+  "version": "3.3.7",
+  "condition": "clean",
+  "description": "Controller parity check, not a trained visual policy result.",
+  "pairs": [
+    {
+      "task": {
+        "scene": "bench",
+        "route": "direct",
+        "item": "018_microphone",
+        "seed": 47,
+        "wording": "original"
+      },
+      "rua": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "30e932d2af56d37cd331bb9b6123c2996bcc4bb643983a6802e27d94333779a5",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "62bdc0e2ed36153ccaf4346106bf2146187f78ef8d7e811836f354aa6256e448",
+        "physics_ticks": 8293,
+        "fixture": {
+          "ok": true
+        },
+        "grade": {
+          "route": "direct",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "both": 8.258,
+            "receiver": 8.8,
+            "placed": 15.086
+          },
+          "milestones": {
+            "giver": true,
+            "both": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 16.586,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "both": 8.258,
+          "receiver": 8.8,
+          "placed": 15.086
+        },
+        "track": "rua_skills",
+        "actions": [
+          "i10h.observe",
+          "i10h.pick",
+          "i10h.verify_grasp",
+          "i10h.present",
+          "i5h.observe",
+          "i5h.pick",
+          "i5h.verify_grasp",
+          "i10h.release",
+          "i5h.deliver",
+          "station.verify_delivery"
+        ],
+        "claim": true,
+        "framework": true,
+        "termination": null
+      },
+      "continuous": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "30e932d2af56d37cd331bb9b6123c2996bcc4bb643983a6802e27d94333779a5",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "62bdc0e2ed36153ccaf4346106bf2146187f78ef8d7e811836f354aa6256e448",
+        "physics_ticks": 8293,
+        "fixture": {
+          "ok": true
+        },
+        "grade": {
+          "route": "direct",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "both": 8.258,
+            "receiver": 8.8,
+            "placed": 15.086
+          },
+          "milestones": {
+            "giver": true,
+            "both": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 16.586,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "both": 8.258,
+          "receiver": 8.8,
+          "placed": 15.086
+        },
+        "track": "action_chunk",
+        "termination": "actor_stop",
+        "chunks": 65
+      },
+      "policy": "open_loop_command_replay",
+      "artifact": "bench_direct.npz",
+      "readings": 66
+    },
+    {
+      "task": {
+        "scene": "bench",
+        "route": "relay",
+        "item": "018_microphone",
+        "seed": 47,
+        "wording": "original"
+      },
+      "rua": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "bce2e81177fdcba9f1933b9b7247adfe97d9b0414f3e8b5f12997d1bb6f86d09",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "4bf5c734682cc757ff1dd99c84dacd0dcfc50e8150237b2a2731cd80347443f4",
+        "physics_ticks": 8915,
+        "fixture": {
+          "ok": true
+        },
+        "grade": {
+          "route": "relay",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "on_A": 6.388,
+            "receiver": 12.606,
+            "placed": 16.33
+          },
+          "milestones": {
+            "giver": true,
+            "on_A": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 17.83,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "on_A": 6.388,
+          "receiver": 12.606,
+          "placed": 16.33
+        },
+        "track": "rua_skills",
+        "actions": [
+          "i10h.observe",
+          "i10h.pick",
+          "i10h.verify_grasp",
+          "i10h.stage",
+          "i5h.observe",
+          "i5h.pick",
+          "i5h.verify_grasp",
+          "i5h.deliver",
+          "station.verify_delivery"
+        ],
+        "claim": true,
+        "framework": true,
+        "termination": null
+      },
+      "continuous": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "bce2e81177fdcba9f1933b9b7247adfe97d9b0414f3e8b5f12997d1bb6f86d09",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "4bf5c734682cc757ff1dd99c84dacd0dcfc50e8150237b2a2731cd80347443f4",
+        "physics_ticks": 8915,
+        "fixture": {
+          "ok": true
+        },
+        "grade": {
+          "route": "relay",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "on_A": 6.388,
+            "receiver": 12.606,
+            "placed": 16.33
+          },
+          "milestones": {
+            "giver": true,
+            "on_A": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 17.83,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "on_A": 6.388,
+          "receiver": 12.606,
+          "placed": 16.33
+        },
+        "track": "action_chunk",
+        "termination": "actor_stop",
+        "chunks": 70
+      },
+      "policy": "open_loop_command_replay",
+      "artifact": "bench_relay.npz",
+      "readings": 71
+    },
+    {
+      "task": {
+        "scene": "portal",
+        "route": "direct",
+        "item": "018_microphone",
+        "seed": 47,
+        "wording": "original"
+      },
+      "rua": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "a9d3272c3a6b07c8a671cf66038f9e597f22be4113f6a1bd1f8ad0bf29ee8332",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "988b85225fe8755a07777902b0578beea7fdfa50602adb43b29acd3643019dee",
+        "physics_ticks": 8275,
+        "fixture": {
+          "ok": true,
+          "minimum_bottom_m": 0.865255272713707,
+          "shield_top_m": 0.844,
+          "samples": 26
+        },
+        "grade": {
+          "route": "direct",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "both": 8.274,
+            "receiver": 8.816,
+            "placed": 15.05
+          },
+          "milestones": {
+            "giver": true,
+            "both": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 16.55,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "both": 8.274,
+          "receiver": 8.816,
+          "placed": 15.05
+        },
+        "track": "rua_skills",
+        "actions": [
+          "i10h.observe",
+          "i10h.pick",
+          "i10h.verify_grasp",
+          "i10h.present",
+          "i5h.observe",
+          "i5h.pick",
+          "i5h.verify_grasp",
+          "i10h.release",
+          "i5h.deliver",
+          "station.verify_delivery"
+        ],
+        "claim": true,
+        "framework": true,
+        "termination": null
+      },
+      "continuous": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "a9d3272c3a6b07c8a671cf66038f9e597f22be4113f6a1bd1f8ad0bf29ee8332",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "988b85225fe8755a07777902b0578beea7fdfa50602adb43b29acd3643019dee",
+        "physics_ticks": 8275,
+        "fixture": {
+          "ok": true,
+          "minimum_bottom_m": 0.865255272713707,
+          "shield_top_m": 0.844,
+          "samples": 26
+        },
+        "grade": {
+          "route": "direct",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "both": 8.274,
+            "receiver": 8.816,
+            "placed": 15.05
+          },
+          "milestones": {
+            "giver": true,
+            "both": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 16.55,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "both": 8.274,
+          "receiver": 8.816,
+          "placed": 15.05
+        },
+        "track": "action_chunk",
+        "termination": "actor_stop",
+        "chunks": 65
+      },
+      "policy": "open_loop_command_replay",
+      "artifact": "portal_direct.npz",
+      "readings": 66
+    },
+    {
+      "task": {
+        "scene": "nest",
+        "route": "relay",
+        "item": "018_microphone",
+        "seed": 47,
+        "wording": "original"
+      },
+      "rua": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "92f971641d434676e18fa2e858f005c925eb6d830950f7b1756897679103cdcb",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "c9b8a3810a462135cb2ab51a94a97afb2250765e5425880c3ef7e04f3958b478",
+        "physics_ticks": 8854,
+        "fixture": {
+          "ok": true,
+          "yaw_deg": 22.034394238269016,
+          "target_deg": 22.0,
+          "bottom_m": 0.7199972673772396
+        },
+        "grade": {
+          "route": "relay",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "on_A": 6.396,
+            "receiver": 12.472,
+            "placed": 16.208
+          },
+          "milestones": {
+            "giver": true,
+            "on_A": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 17.708,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "on_A": 6.396,
+          "receiver": 12.472,
+          "placed": 16.208
+        },
+        "track": "rua_skills",
+        "actions": [
+          "i10h.observe",
+          "i10h.pick",
+          "i10h.verify_grasp",
+          "i10h.stage",
+          "i5h.observe",
+          "i5h.pick",
+          "i5h.verify_grasp",
+          "i5h.deliver",
+          "station.verify_delivery"
+        ],
+        "claim": true,
+        "framework": true,
+        "termination": null
+      },
+      "continuous": {
+        "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+        "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+        "integration_history_sha256": "92f971641d434676e18fa2e858f005c925eb6d830950f7b1756897679103cdcb",
+        "reset_time_s": 0.18000000000000013,
+        "controls_sha256": "c9b8a3810a462135cb2ab51a94a97afb2250765e5425880c3ef7e04f3958b478",
+        "physics_ticks": 8854,
+        "fixture": {
+          "ok": true,
+          "yaw_deg": 22.034394238269016,
+          "target_deg": 22.0,
+          "bottom_m": 0.7199972673772396
+        },
+        "grade": {
+          "route": "relay",
+          "success": true,
+          "events": {
+            "giver": 2.746,
+            "on_A": 6.396,
+            "receiver": 12.472,
+            "placed": 16.208
+          },
+          "milestones": {
+            "giver": true,
+            "on_A": true,
+            "receiver": true,
+            "placed": true
+          },
+          "fixture_ok": true,
+          "elapsed_s": 17.708,
+          "violations": []
+        },
+        "native_events": {
+          "giver": 2.746,
+          "on_A": 6.396,
+          "receiver": 12.472,
+          "placed": 16.208
+        },
+        "track": "action_chunk",
+        "termination": "actor_stop",
+        "chunks": 70
+      },
+      "policy": "open_loop_command_replay",
+      "artifact": "nest_relay.npz",
+      "readings": 71
+    }
+  ],
+  "gallery": [
+    {
+      "variant": "nominal",
+      "path": "frames/nominal.png",
+      "png_sha256": "b81c0f307c81dcc3de316f9ae982ebdd3b3101a69461dae122d81eedc31483ea",
+      "time_s": 8.258,
+      "calibration": {
+        "name": "wide",
+        "width": 640,
+        "height": 360,
+        "K": [
+          [
+            537.9632932937208,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            537.9632932937208,
+            179.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "position_m": [
+          -0.106,
+          -2.48,
+          1.87
+        ],
+        "quaternion_wxyz": [
+          0.8275468110254355,
+          0.5613967185169791,
+          0.0,
+          0.0
+        ],
+        "axes": "MuJoCo: right +X, up +Y, view -Z"
+      },
+      "prefix_state_sha256": "e15865b2b30fb85f929a50cceeb7dfd7165d515d7a6bf9d0bcb7f583284a037e",
+      "depth_sha256": "190d6bac6c610ea0d953176bf01dd388ce4d1354b3c268a635d8093ee929dfbe",
+      "mean_absolute_rgb_change": 0.0
+    },
+    {
+      "variant": "reduced_light",
+      "path": "frames/reduced_light.png",
+      "png_sha256": "af63806fbbb2c951ce579e35be114a61851df98bb6af2d504b59dabe82b2d1b2",
+      "time_s": 8.258,
+      "calibration": {
+        "name": "wide",
+        "width": 640,
+        "height": 360,
+        "K": [
+          [
+            537.9632932937208,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            537.9632932937208,
+            179.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "position_m": [
+          -0.106,
+          -2.48,
+          1.87
+        ],
+        "quaternion_wxyz": [
+          0.8275468110254355,
+          0.5613967185169791,
+          0.0,
+          0.0
+        ],
+        "axes": "MuJoCo: right +X, up +Y, view -Z"
+      },
+      "prefix_state_sha256": "e15865b2b30fb85f929a50cceeb7dfd7165d515d7a6bf9d0bcb7f583284a037e",
+      "depth_sha256": "190d6bac6c610ea0d953176bf01dd388ce4d1354b3c268a635d8093ee929dfbe",
+      "mean_absolute_rgb_change": 39.38070601851852
+    },
+    {
+      "variant": "shifted_camera",
+      "path": "frames/shifted_camera.png",
+      "png_sha256": "4a001172b1cdd3a59cdbf920df49c1d19e5879dbeee1f08f9e4f733a878f6081",
+      "time_s": 8.258,
+      "calibration": {
+        "name": "wide",
+        "width": 640,
+        "height": 360,
+        "K": [
+          [
+            537.9632932937208,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            537.9632932937208,
+            179.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "position_m": [
+          0.034000000000000016,
+          -2.48,
+          1.87
+        ],
+        "quaternion_wxyz": [
+          0.8275468110254355,
+          0.5613967185169791,
+          0.0,
+          0.0
+        ],
+        "axes": "MuJoCo: right +X, up +Y, view -Z"
+      },
+      "prefix_state_sha256": "e15865b2b30fb85f929a50cceeb7dfd7165d515d7a6bf9d0bcb7f583284a037e",
+      "depth_sha256": "07ff20d07a5bb56b65076ccde80b1fb66e2f63f9f7d47dd53030b96f32816b41",
+      "mean_absolute_rgb_change": 14.755690104166666
+    },
+    {
+      "variant": "blue_table",
+      "path": "frames/blue_table.png",
+      "png_sha256": "f1dcd6ef6b516bf6a9b53353acb73d9beab421d9d140dcf066d9e5092ffc829e",
+      "time_s": 8.258,
+      "calibration": {
+        "name": "wide",
+        "width": 640,
+        "height": 360,
+        "K": [
+          [
+            537.9632932937208,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            537.9632932937208,
+            179.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "position_m": [
+          -0.106,
+          -2.48,
+          1.87
+        ],
+        "quaternion_wxyz": [
+          0.8275468110254355,
+          0.5613967185169791,
+          0.0,
+          0.0
+        ],
+        "axes": "MuJoCo: right +X, up +Y, view -Z"
+      },
+      "prefix_state_sha256": "e15865b2b30fb85f929a50cceeb7dfd7165d515d7a6bf9d0bcb7f583284a037e",
+      "depth_sha256": "190d6bac6c610ea0d953176bf01dd388ce4d1354b3c268a635d8093ee929dfbe",
+      "mean_absolute_rgb_change": 1.1452430555555555
+    },
+    {
+      "variant": "combined",
+      "path": "frames/combined.png",
+      "png_sha256": "1d2ec73f8a93770d859809954c2e6cd262d23ee327470f7577e6f76a60c59336",
+      "time_s": 8.258,
+      "calibration": {
+        "name": "wide",
+        "width": 640,
+        "height": 360,
+        "K": [
+          [
+            537.9632932937208,
+            0.0,
+            319.5
+          ],
+          [
+            0.0,
+            537.9632932937208,
+            179.5
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "position_m": [
+          0.034000000000000016,
+          -2.48,
+          1.87
+        ],
+        "quaternion_wxyz": [
+          0.8275468110254355,
+          0.5613967185169791,
+          0.0,
+          0.0
+        ],
+        "axes": "MuJoCo: right +X, up +Y, view -Z"
+      },
+      "prefix_state_sha256": "e15865b2b30fb85f929a50cceeb7dfd7165d515d7a6bf9d0bcb7f583284a037e",
+      "depth_sha256": "07ff20d07a5bb56b65076ccde80b1fb66e2f63f9f7d47dd53030b96f32816b41",
+      "mean_absolute_rgb_change": 40.74909577546296
+    }
+  ],
+  "negative": {
+    "embodiment": "aubo_i10h_i5h_parallel_jaws_v1",
+    "start_state_sha256": "94862cf7155525539fc52c2268e95e162a33b23cc28f16b375ce2e497eb979fb",
+    "integration_history_sha256": "0d499a41e5c5840af277765156113dcdb4b82a7647bcc719a3fd0ab31a2c151d",
+    "reset_time_s": 0.18000000000000013,
+    "controls_sha256": "4d5cb7f6133b8ed26ce5904cb9112def8dca6c1432d94900e9114f76db5be1ac",
+    "physics_ticks": 100,
+    "fixture": {
+      "ok": true
+    },
+    "grade": {
+      "route": "direct",
+      "success": false,
+      "events": {},
+      "milestones": {
+        "giver": false,
+        "both": false,
+        "receiver": false,
+        "placed": false
+      },
+      "fixture_ok": true,
+      "elapsed_s": 0.2,
+      "violations": []
+    },
+    "native_events": {},
+    "track": "action_chunk",
+    "termination": "budget"
+  }
+}

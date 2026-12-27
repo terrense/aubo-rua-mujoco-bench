@@ -1,0 +1,44 @@
+{
+  "hold": {
+    "success": true,
+    "violations": [],
+    "events_s": {
+      "opened": 3.274,
+      "grasped": 6.112,
+      "raised": 7.114,
+      "clear": 8.162,
+      "delivered": 10.392
+    },
+    "maximum_deg": 72.96,
+    "duration_s": 13.826,
+    "cover_contact_ms": 0,
+    "joint_hold_ms": 3880,
+    "final_m": [
+      0.384618,
+      8.3e-05,
+      0.722807
+    ]
+  },
+  "release": {
+    "success": false,
+    "violations": [
+      "right_hit_cover",
+      "no_grasp_in_bin",
+      "no_extraction",
+      "delivery_unstable"
+    ],
+    "events_s": {
+      "opened": 3.274,
+      "obstructed": 7.762
+    },
+    "maximum_deg": 72.953,
+    "duration_s": 8.716,
+    "cover_contact_ms": 22,
+    "joint_hold_ms": 0,
+    "final_m": [
+      0.035,
+      -0.0,
+      0.722807
+    ]
+  }
+}

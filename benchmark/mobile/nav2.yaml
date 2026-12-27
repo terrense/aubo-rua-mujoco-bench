@@ -1,0 +1,24 @@
+# Isolated Nav2 planner smoke test. Occupancy has already been expanded
+# by the footprint of the AGV; do not apply a second inflation layer.
+/**:
+  ros__parameters:
+    use_sim_time: false
+    robot_base_frame: base_link
+    global_frame: map
+    robot_radius: 0.01
+    track_unknown_space: true
+    transform_tolerance: 1.0
+    update_frequency: 8.0
+    publish_frequency: 4.0
+    resolution: 0.05
+    plugins: ["static_layer"]
+    static_layer:
+      plugin: "nav2_costmap_2d::StaticLayer"
+      map_topic: /aubo_bench_sim/map
+      map_subscribe_transient_local: true
+    planner_plugins: ["GridBased"]
+    GridBased:
+      plugin: "nav2_navfn_planner/NavfnPlanner"
+      tolerance: 0.02
+      use_astar: true
+      allow_unknown: false

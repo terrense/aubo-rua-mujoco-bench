@@ -1,0 +1,21 @@
+{
+  "package": "slam_toolbox",
+  "node": "async_slam_toolbox_node",
+  "prior": false,
+  "depth_frames_sent": 64,
+  "odometry": "ideal",
+  "frame": "map",
+  "last_update_s": 12.64,
+  "size_wh": [
+    73,
+    73
+  ],
+  "resolution_m": 0.05,
+  "origin_xy": [
+    0.23799999999999638,
+    -1.368280538433368
+  ],
+  "free": 1740,
+  "occupied": 129,
+  "unknown": 3460
+}

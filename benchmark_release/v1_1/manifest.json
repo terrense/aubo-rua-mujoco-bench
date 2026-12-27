@@ -1,0 +1,458 @@
+{
+  "release": "mujoco-v1.1.0",
+  "engine": "mujoco==3.3.7",
+  "files": {
+    "index.html": {
+      "bytes": 47371,
+      "sha256": "506ad1dee25f3a51f30014fbf8c8c49738869e0aad0e49148d79be86979aed0c"
+    },
+    "interfaces/batch/correct.png": {
+      "bytes": 106800,
+      "sha256": "736aec6282122ffc0793d3ba0f50c75b8c98a31d0a77188fc2d820551dc10ad5"
+    },
+    "interfaces/batch/correct_second.png": {
+      "bytes": 109624,
+      "sha256": "ed68d98db6e655612cd47016838a6da93ba1c98743685315c2b0d3189019b9f5"
+    },
+    "interfaces/batch/summary.json": {
+      "bytes": 50091,
+      "sha256": "6f9a9d8155843c0f2b151ca9a72909ae0bc7b5b28c40d2e2821dcfd858e5cd51"
+    },
+    "interfaces/batch/wrong_lanes.png": {
+      "bytes": 106814,
+      "sha256": "b93e8b5f828d703dcc0c9872a1878d56c01ff9e49215ff666d947e8b6ff792b1"
+    },
+    "interfaces/batch/wrong_order_second.png": {
+      "bytes": 109654,
+      "sha256": "191b840b89d3323ba586c7a72670148c9e1dd7d12efb7628198d699cc06f83f2"
+    },
+    "interfaces/bench_direct.npz": {
+      "bytes": 207299,
+      "sha256": "52ebe329456267e9fc2866ca0c64172df79bfe319d258ec07ead87179368d32b"
+    },
+    "interfaces/bench_relay.npz": {
+      "bytes": 223033,
+      "sha256": "91b1d75045d83567db35b5b8fa493de2f67e46ee933b58952b7d164cbc427c7a"
+    },
+    "interfaces/frames/blue_table.png": {
+      "bytes": 78101,
+      "sha256": "f1dcd6ef6b516bf6a9b53353acb73d9beab421d9d140dcf066d9e5092ffc829e"
+    },
+    "interfaces/frames/combined.png": {
+      "bytes": 51207,
+      "sha256": "1d2ec73f8a93770d859809954c2e6cd262d23ee327470f7577e6f76a60c59336"
+    },
+    "interfaces/frames/nominal.png": {
+      "bytes": 78422,
+      "sha256": "b81c0f307c81dcc3de316f9ae982ebdd3b3101a69461dae122d81eedc31483ea"
+    },
+    "interfaces/frames/reduced_light.png": {
+      "bytes": 51267,
+      "sha256": "af63806fbbb2c951ce579e35be114a61851df98bb6af2d504b59dabe82b2d1b2"
+    },
+    "interfaces/frames/shifted_camera.png": {
+      "bytes": 78408,
+      "sha256": "4a001172b1cdd3a59cdbf920df49c1d19e5879dbeee1f08f9e4f733a878f6081"
+    },
+    "interfaces/gantry.json": {
+      "bytes": 2535,
+      "sha256": "093f544344e6798ae108396d9a04357e32fccfc4806b0a86984dacf465b7ed28"
+    },
+    "interfaces/gantry.png": {
+      "bytes": 142717,
+      "sha256": "5bca4b1931c630e9f1852882fbf4e3c5a6f85dc8b2c806fe7a2040b63c8dd809"
+    },
+    "interfaces/gantry_matrix.json": {
+      "bytes": 62771,
+      "sha256": "eb359b83ed0a2a91a0279640c11b5502b90e2b24c148444c19fb24a2a14f22d6"
+    },
+    "interfaces/moving/follow.npz": {
+      "bytes": 334597,
+      "sha256": "c3883ad2d29b160254f91565d88f0151da87508b6acb25fa9b3342c249fc4487"
+    },
+    "interfaces/moving/follow.png": {
+      "bytes": 148491,
+      "sha256": "839dfe2cfac8ee59a2d3dcaea6a642d5b32a31e52e7457733ae6da641190224b"
+    },
+    "interfaces/moving/frozen.npz": {
+      "bytes": 59652,
+      "sha256": "b900fa31405b86078d1a15e5ca8db04d95535f2e985cafad62472720b414584b"
+    },
+    "interfaces/moving/frozen.png": {
+      "bytes": 145763,
+      "sha256": "c24dfca8db087efa5f800c55615a2b4b270320883e4514374a85228a8e40908e"
+    },
+    "interfaces/moving/summary.json": {
+      "bytes": 11297,
+      "sha256": "e2514a83f47dea53b0cc8a09cfe1f9cec01216375ca4fbcf8f5c80cedecf930d"
+    },
+    "interfaces/nest_relay.npz": {
+      "bytes": 221876,
+      "sha256": "a3f08d1c3aa17d129932651b2529edf80a7fda791cad0392eae954c95521cf0e"
+    },
+    "interfaces/portal_direct.npz": {
+      "bytes": 206640,
+      "sha256": "8264110dc28093551b0501c094e736abf6e5529e0d2f0343d3ca4ac483d72ffd"
+    },
+    "interfaces/summary.json": {
+      "bytes": 18976,
+      "sha256": "02d3d348ed0e733b7acc4aeb90ef3a1c355d28adc16dc9a9d5d1f010f50aca33"
+    },
+    "mobile/frame_00.npz": {
+      "bytes": 33384,
+      "sha256": "aec190371de667cb3165e250c33ec90a3f78b93918f9dee5e1a4d6c3f4b28110"
+    },
+    "mobile/frame_01.npz": {
+      "bytes": 77414,
+      "sha256": "02e7e6bd0341517bef2c5dae93e57c280754e724da8b91c679df49f9e5a17dc6"
+    },
+    "mobile/frame_02.npz": {
+      "bytes": 51844,
+      "sha256": "a59438c40139ec7eee6d84650bf58741e183ff1214747fcc638dc1fe912884d5"
+    },
+    "mobile/frame_03.npz": {
+      "bytes": 83697,
+      "sha256": "9b1fe5ee12552f8410a122e565e15e029775ac20e1e7decf64be82092a00dd35"
+    },
+    "mobile/frame_04.npz": {
+      "bytes": 66008,
+      "sha256": "7697fba80f1099e51032d03f2c753395833b728036ed93138183ee78518506b8"
+    },
+    "mobile/guard.pgm": {
+      "bytes": 18711,
+      "sha256": "cab6374f04190c10f523000a1a03a4f855c01d2540bc56c43b246b5f5eaf6478"
+    },
+    "mobile/guard.yaml": {
+      "bytes": 129,
+      "sha256": "5a63854f5191ba7ab06697147c545cef209b2b9bcf9f9578494d34d299ea8172"
+    },
+    "mobile/map.pgm": {
+      "bytes": 18711,
+      "sha256": "f007109b9548be989a5ee9751521c4c5c004790c1019c0c8507425e70ea231c8"
+    },
+    "mobile/map.yaml": {
+      "bytes": 127,
+      "sha256": "3d89eff4ad57a2bafcbfd6c882bc80eb045ea7a9db71e68b0dbe080c51454731"
+    },
+    "mobile/nav2_docking.json": {
+      "bytes": 864,
+      "sha256": "07131b683ac7dc8befe3682030b079d98fbe9d2897c44642dd99fc0b13393552"
+    },
+    "mobile/odometry_imu.npz": {
+      "bytes": 47681,
+      "sha256": "960543fe86bc73a5032d300b44d66aefcd8e101cecb818117c0868de4a53bee5"
+    },
+    "mobile/rgb_00.png": {
+      "bytes": 10838,
+      "sha256": "b520b14ce1e04430b8fda729a438a4b6c9b15c298a8e215238a9784c7b524346"
+    },
+    "mobile/rgb_01.png": {
+      "bytes": 17910,
+      "sha256": "538b637b8020525c12ba0c2fee2db6fa1f9b8650364ef70ad6dde9f0a2a5e719"
+    },
+    "mobile/rgb_02.png": {
+      "bytes": 22530,
+      "sha256": "4ac293e32dea276297205c3625dfdecc0478d6c067a94a9bf50b764b495f5fcb"
+    },
+    "mobile/rgb_03.png": {
+      "bytes": 14902,
+      "sha256": "9b1c84ab12cee86262305fa4b27df0be6b1c9e900b5f55fe6562fea8ce3048b3"
+    },
+    "mobile/rgb_04.png": {
+      "bytes": 12222,
+      "sha256": "489385b7985f4276a80c3752d84a74a1557568cd768d3028edaadd3b1cae6478"
+    },
+    "mobile/ros2_humble.json": {
+      "bytes": 7980,
+      "sha256": "edf15b4da9d5d704c29c8a11e2d6ce46375c1e24fae4c002a420946227ac109f"
+    },
+    "mobile/sensors.json": {
+      "bytes": 1630,
+      "sha256": "f2f98d041dc433a2c9f1c40d4e99395270a92c7c08727fabf97b2100fdd27f03"
+    },
+    "mobile/slam/local.pgm": {
+      "bytes": 5342,
+      "sha256": "de9ade620051f7a11b8b9c9b7e7d92f5e539af7e4db2e603edef470494dc54fe"
+    },
+    "mobile/slam/result.json": {
+      "bytes": 364,
+      "sha256": "23a15f039d0dbc3c7c5702d74dafdd09f181680a50c9985089132878f8d9a3e1"
+    },
+    "mobile/structure.pcd": {
+      "bytes": 323288,
+      "sha256": "7ba5a6bde5a8a09658fd303888cba609edb18679e63781478844c4df77b80d0f"
+    },
+    "README.md": {
+      "bytes": 3737,
+      "sha256": "a31a87d8b834a855537c6b91ecc3caefb91b79cb9ecc8e0fd5b2a1dfdab41c3b"
+    },
+    "transfer/assist/hold.npz": {
+      "bytes": 428894,
+      "sha256": "f9015d5d70b4103fd06076aacfeffc6ae76e27877a469c1eea92b773e575dc8b"
+    },
+    "transfer/assist/pair.jpg": {
+      "bytes": 173149,
+      "sha256": "5cc36939324fad8b2acfe5157c2d474824942e3e3999638651a0ec4f7733586f"
+    },
+    "transfer/assist/release.npz": {
+      "bytes": 240969,
+      "sha256": "3868e748a198a5f90ca60b2e0a697bbb853ea7347fc76b09fdaf115a65e08d44"
+    },
+    "transfer/assist/summary.json": {
+      "bytes": 790,
+      "sha256": "e957cefdda1a8e5111a504cb9d1af267e5968740e293d40d214e1ea3ae221b91"
+    },
+    "transfer/evidence.jsonl.gz": {
+      "bytes": 32570,
+      "sha256": "3eb2c2e54b8766435c242943546657272b520ce67b339ef696c03be6a98fc014"
+    },
+    "transfer/index.html": {
+      "bytes": 789442,
+      "sha256": "7435967b89593c347d6edf0de288e453cda72c8617397f9121f930e629ce4278"
+    },
+    "transfer/overview.jpg": {
+      "bytes": 429987,
+      "sha256": "ca3cda5342333ede14657c82dbb261f13ce418766ed2d50f38c24a012352622a"
+    },
+    "transfer/summary.json": {
+      "bytes": 1294,
+      "sha256": "a46e50be1abf09d7e70a3ac834ff44efdfbcc595b311ac83bd3f75896707ec8b"
+    },
+    "transfer/synthetic.json": {
+      "bytes": 8038,
+      "sha256": "a1d6492f198b372be347afe581e1a49d59421387273dc9d7c8d6e47b4edefa13"
+    },
+    "transfer/work_orders.json": {
+      "bytes": 43474,
+      "sha256": "13988779fb9fb898f01bfc16852e9ce428a407898e6b64281d624ec2ac36e6a8"
+    },
+    "workshop/clean/case.json": {
+      "bytes": 141995,
+      "sha256": "77f8970d7a0dbc844172060a6138d75e7bda9b79f874b1bc59cc4a8f71c0694c"
+    },
+    "workshop/clean/motion.npz": {
+      "bytes": 710024,
+      "sha256": "4dc5834484a0f0fbc5f928a359aadb4c57302a9158b436eb5af2fd64cdd0aea8"
+    },
+    "workshop/compound/case.json": {
+      "bytes": 214508,
+      "sha256": "752b24fa2a3e6fd18aa969307eb7a9ccc4a9b25d98cb439812a63ed2f68722d0"
+    },
+    "workshop/compound/cycle.mp4": {
+      "bytes": 2384432,
+      "sha256": "4293383d9f05361a0616cc5962ff2228f2e5a443798330ffcd24de34d69c555d"
+    },
+    "workshop/compound/motion.npz": {
+      "bytes": 774965,
+      "sha256": "1c93815b29099f6308b7cd3b7387898e3a7d4fc46773e0d35308c15bc5ff88eb"
+    },
+    "workshop/holdout/evidence.jsonl.gz": {
+      "bytes": 249431,
+      "sha256": "84af553d1442ffe44fe360ec9f0265c0c669cee0764f86503719c1afd95228bd"
+    },
+    "workshop/holdout/summary.json": {
+      "bytes": 27368,
+      "sha256": "e02e2e856d833c150146760c54ffa3d39c909bb1c4283b10f0a2534bfa694af8"
+    },
+    "workshop/jam/case.json": {
+      "bytes": 48701,
+      "sha256": "fe27650b345703b91044c47ed4a3959be3579e96c1e186343d246c0779ef320b"
+    },
+    "workshop/jam/cycle.mp4": {
+      "bytes": 1173579,
+      "sha256": "89a275055d5b912cfc1fec3bf792c9f89a8e870199cf75dd8ca5e34b467fbfe1"
+    },
+    "workshop/jam/motion.npz": {
+      "bytes": 356442,
+      "sha256": "8f9a7623ee5eb1ce35baf4eb1dd5ab0a30c9a1ac076e8c7947acc2ac530f0532"
+    },
+    "workshop/return_miss/case.json": {
+      "bytes": 162158,
+      "sha256": "0d1c30e21f07e7797faeb866e8805f23d7396e0dea2ad8d381eea3b1ce48898c"
+    },
+    "workshop/return_miss/motion.npz": {
+      "bytes": 723621,
+      "sha256": "fee8044ef33968a24e704fa663cdc71e546db7afa6f03d46c5afeedb090487aa"
+    },
+    "workshop/summary.json": {
+      "bytes": 15313,
+      "sha256": "dd6dd2631c984b3fddc561689f9b6242a8fb9804020f7521f788d1e5c66e783f"
+    },
+    "workshop/trials/001_bottle/clean/case.json": {
+      "bytes": 141938,
+      "sha256": "9c6134bb6a6bff89d5f60e0e0d0db53ad7f4e612065a3ed6e7205e3237bba392"
+    },
+    "workshop/trials/001_bottle/compound/case.json": {
+      "bytes": 214456,
+      "sha256": "16b9e90ae63a0eb0313e862a5e7ff1eb8759a3d1689cc6f804399a9ca51c2352"
+    },
+    "workshop/trials/001_bottle/jam/case.json": {
+      "bytes": 48689,
+      "sha256": "4a0f6dbcdc5662d6f6f039ec1f8b2e76869d61a7a7855defc3d8401582879963"
+    },
+    "workshop/trials/001_bottle/return_miss/case.json": {
+      "bytes": 162111,
+      "sha256": "1c236e143ef12de75b20628ee9e7b955ddae7cb79254f8aae9b430cd8da24934"
+    },
+    "workshop/trials/032_screwdriver/clean/case.json": {
+      "bytes": 141981,
+      "sha256": "5ac11bd33065ed65c663ffbd8fe1ddfd1ef5c52490084f9a189729491b34e691"
+    },
+    "workshop/trials/032_screwdriver/compound/case.json": {
+      "bytes": 214489,
+      "sha256": "735a475b213f9bafb6d8fa151d9d4eea5d766dc484b5e3539e4b94094ffe1005"
+    },
+    "workshop/trials/032_screwdriver/jam/case.json": {
+      "bytes": 48735,
+      "sha256": "713adf00393804211cbf406f056d61fd2908f0c9373e707de10c4cb2a315beff"
+    },
+    "workshop/trials/032_screwdriver/return_miss/case.json": {
+      "bytes": 162132,
+      "sha256": "8039880d70caf01ccefa48e06309ba866114ca5fc3987118f510480582c0feb2"
+    },
+    "workshop/trials/038_milk-box/clean/case.json": {
+      "bytes": 141936,
+      "sha256": "a9f85dccc07f72915352f95b3ce3123c1e32acc85c3ddb465bdca8bc780ecea8"
+    },
+    "workshop/trials/038_milk-box/compound/case.json": {
+      "bytes": 214546,
+      "sha256": "dab195f895b5647e524ad38bff26deb23993236b52113d5cb1757ddcc27cdb08"
+    },
+    "workshop/trials/038_milk-box/jam/case.json": {
+      "bytes": 48703,
+      "sha256": "d4592e92e25e2089632fe92fa0dd806b6c425e65a3cb926bc33aede22ab778d7"
+    },
+    "workshop/trials/038_milk-box/return_miss/case.json": {
+      "bytes": 162109,
+      "sha256": "546177fd00ed665e901a7ee2c4bd05de24b34667c85e6c13056d5e6db1d256cf"
+    },
+    "workshop/trials/058_markpen/clean/case.json": {
+      "bytes": 142067,
+      "sha256": "a40febda8454d164bba86ab123e0a003c38923f9c3b9d9ae92fad6353ad15c7b"
+    },
+    "workshop/trials/058_markpen/compound/case.json": {
+      "bytes": 214641,
+      "sha256": "476473557ed15afeef691a62448d92ed8b763fd22d5466da6ce1f167bce9a510"
+    },
+    "workshop/trials/058_markpen/jam/case.json": {
+      "bytes": 48727,
+      "sha256": "5c28eb56f356b00dc7147e90e3a7d29da9615db117dd87cee302570a0c264463"
+    },
+    "workshop/trials/058_markpen/return_miss/case.json": {
+      "bytes": 162257,
+      "sha256": "4fbe4925370e0dda1a85cbb88b7ad0ae89ca08882f158343175a460c7ed2c94e"
+    },
+    "workshop/trials/065_soy-sauce/clean/case.json": {
+      "bytes": 141998,
+      "sha256": "05d1c62a891c961c71fdba2166b5285d877ec796b4c36e7e39e3dac447a20bca"
+    },
+    "workshop/trials/065_soy-sauce/compound/case.json": {
+      "bytes": 214454,
+      "sha256": "1a6b13cc37bd2974fbb7f5492c64fae31641f9598eff95db95b142c9a2cdbc33"
+    },
+    "workshop/trials/065_soy-sauce/jam/case.json": {
+      "bytes": 48701,
+      "sha256": "10776ad85d0e2501a9bee6e3ebd9416457b86bbb518d53a719554dd486936e10"
+    },
+    "workshop/trials/065_soy-sauce/return_miss/case.json": {
+      "bytes": 162157,
+      "sha256": "5b2916f5228264c2a903c507894068aa723f0ecdc764270a8bfbabb87c4adcd5"
+    },
+    "workshop/trials/079_remotecontrol/clean/case.json": {
+      "bytes": 141963,
+      "sha256": "a16825f88a8baed7cfedfff0a77b2760a81c1e4dd155a5ea13af9a2b906ebd88"
+    },
+    "workshop/trials/079_remotecontrol/compound/case.json": {
+      "bytes": 214591,
+      "sha256": "a7b939cde0fa507e81e56d4c88dacc1f603fb93a1674232c27ea862b3a0815db"
+    },
+    "workshop/trials/079_remotecontrol/jam/case.json": {
+      "bytes": 48693,
+      "sha256": "02491e5f06ccc14886761d4db136d8b22e1d9381fd43adeb49feb7a2206187cc"
+    },
+    "workshop/trials/079_remotecontrol/return_miss/case.json": {
+      "bytes": 162125,
+      "sha256": "2f7c72cc165c6514fe436b991e93f7743b9aba9ba3a9a0846b78698403f9f8c6"
+    },
+    "workshop/trials/083_brush/clean/case.json": {
+      "bytes": 141975,
+      "sha256": "47e8ebf5517a799f4d755eecaed445c595d2fc48a2b054de0f6575eaa58ae8ec"
+    },
+    "workshop/trials/083_brush/compound/case.json": {
+      "bytes": 214445,
+      "sha256": "3a51787e902fd04919d57f39fd5c4e1347b6c76cc114f6b551886ef372083081"
+    },
+    "workshop/trials/083_brush/jam/case.json": {
+      "bytes": 48697,
+      "sha256": "77ae26789113a426e84e8d7094b3cc2d5aa355368ff9696a9f926493e43c6a6a"
+    },
+    "workshop/trials/083_brush/return_miss/case.json": {
+      "bytes": 162143,
+      "sha256": "13e2d408896ccc9c57a32a4f0280560992a68192c19954a51bd734cd56b51e12"
+    },
+    "workshop/trials/095_glue/clean/case.json": {
+      "bytes": 142068,
+      "sha256": "c8f51c4a257a2c940147265b87d8250c44e0a62af0be1f9e7755f174300f9cd4"
+    },
+    "workshop/trials/095_glue/compound/case.json": {
+      "bytes": 214551,
+      "sha256": "3b38caeb5d22c6bb298bd225d9cfed2ee32f4ccd32f311ad09e263588705d602"
+    },
+    "workshop/trials/095_glue/jam/case.json": {
+      "bytes": 48743,
+      "sha256": "60e0c1beb0b232e967719fa87370123c44d108f3c1a4d812f2c220aaf381c243"
+    },
+    "workshop/trials/095_glue/return_miss/case.json": {
+      "bytes": 162233,
+      "sha256": "ead5a8d9572ee2d23c1d4302068d812835d412afb56a5f38b23a29649238456a"
+    },
+    "workshop/trials/109_hydrating-oil/clean/case.json": {
+      "bytes": 141898,
+      "sha256": "07515aba294af12547655d4dac63e4c5639104f4a5a39a13bf806b4c66696b32"
+    },
+    "workshop/trials/109_hydrating-oil/compound/case.json": {
+      "bytes": 214430,
+      "sha256": "5fa3af0e2113805d40a8992d95fdfa4fbaa7e474aa7dcd4540d9265237df024e"
+    },
+    "workshop/trials/109_hydrating-oil/jam/case.json": {
+      "bytes": 48697,
+      "sha256": "8a693e13b21fbe168dca6b297d4a61f209b813c03f1f2efc8fde5b7ca52718a5"
+    },
+    "workshop/trials/109_hydrating-oil/return_miss/case.json": {
+      "bytes": 162045,
+      "sha256": "ca2193c3ce1aa61b3e50e1444e39c6ddcb3ea558600a7ffef33612d0402b9c79"
+    },
+    "workshop/trials/118_tooth-paste/clean/case.json": {
+      "bytes": 141938,
+      "sha256": "5c6e4f0123dffa854fe84471371460c8ed45c0efb2bb023b0e3f123dcb73e0cd"
+    },
+    "workshop/trials/118_tooth-paste/compound/case.json": {
+      "bytes": 214472,
+      "sha256": "dc8c83d67940849f9a3364eb8cfeed94ce4535de24c4d8b22f78f56ee679b006"
+    },
+    "workshop/trials/118_tooth-paste/jam/case.json": {
+      "bytes": 48693,
+      "sha256": "818233fa1421ff43acbd1702abbdb1efca1e9b0b9ad4b603a3ea0849878406c2"
+    },
+    "workshop/trials/118_tooth-paste/return_miss/case.json": {
+      "bytes": 162114,
+      "sha256": "0f8ad75a447c7b02491ad32484ff7e88f33fa9ecb41f8a80c3cf6eb32f6a07df"
+    },
+    "workshop/voice/jam.wav": {
+      "bytes": 178880,
+      "sha256": "ff117f851d2f1a11f87a4113f3ac89064bb8005c7a3e17d721814bd326cd628b"
+    },
+    "workshop/voice/parking.wav": {
+      "bytes": 122450,
+      "sha256": "ea00294fd4f2eaebb0beae876646e39f313870d6cf10d2c5eb64db6ed0b6248f"
+    },
+    "workshop/voice/return_miss.wav": {
+      "bytes": 133974,
+      "sha256": "9a905cd75ce142e62d670a0d1fe46b058431786158ce862652c7184c239d6539"
+    },
+    "workshop/voice/signal.wav": {
+      "bytes": 123886,
+      "sha256": "ee39284f4c3982ec664f85e12c4504fdf34e932fea4836fa5030b15b105fb79a"
+    }
+  }
+}

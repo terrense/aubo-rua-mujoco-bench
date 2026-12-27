@@ -1,0 +1,6140 @@
+{
+  "condition": "return_miss",
+  "policy": "reference",
+  "item": "109_hydrating-oil",
+  "seed": 0,
+  "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+  "capabilities": {
+    "agv.repark": "按车载定位的停车误差重新泊车",
+    "station.check_dock": "检查整车入框和停稳状态",
+    "i10h.observe": "定位小车筐内目标",
+    "i5h.observe": "定位右侧输送盒内物体",
+    "i10h.pick": "用该臂最新观测执行夹取",
+    "i5h.pick": "用该臂最新观测执行夹取",
+    "i10h.verify_grasp": "检查双指接触是否持续",
+    "i5h.verify_grasp": "检查双指接触是否持续",
+    "i10h.load": "把夹持物放入左侧输送盒，松手撤离",
+    "station.check_load": "核验盒内物体稳定、夹爪脱离",
+    "i10h.press": "按左侧黑色正送启动键",
+    "i5h.press": "按右侧黑色正送停止键",
+    "station.panel": "核验灯、按钮回弹、方向、带速及接取/回程位置",
+    "station.watch": "等待全局相机的到位通知或传送异常，期间输送带继续前进",
+    "station.query_camera": "主动扫描接收区，返回到位布尔值",
+    "i5h.deliver": "把从输送盒取出的物体放到桌面 B 并撤回",
+    "station.verify_delivery": "核验完整的搬运过程和 B 的持续稳放状态",
+    "agv.dispatch": "向门口的小车下达送货任务，沿先验地图绕障驶入蓝框",
+    "i10h.prepare_return": "左臂移到回程停止按钮上方待命，不触发开关",
+    "i5h.start_return": "右臂闭合夹爪按蓝色回程启动键，仅允许空盘回送",
+    "station.watch_return": "等待左侧回程接近开关，不改变驱动状态",
+    "i10h.stop_return": "左臂按蓝色回程停止键",
+    "station.verify_cycle": "核验空盘归位、驱动撤销和物品稳定交付"
+  },
+  "initial": {
+    "time": 0.16,
+    "events": {},
+    "errors": [],
+    "agv": [
+      -3.88,
+      -1.65,
+      0.0
+    ],
+    "park_margin_m": -3.009,
+    "min_clearance_m": 0.488725,
+    "parked": false,
+    "tray_m": -0.242,
+    "belt_mps": 0.0,
+    "drive": 0,
+    "two_fingers": [
+      false,
+      false
+    ],
+    "touching": false,
+    "surface": "cart",
+    "stable_s": 0.0,
+    "loaded_s": 0.0,
+    "optical": false,
+    "alarm": null,
+    "presses": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "strokes_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "xyz_m": [
+      -3.8563761,
+      -1.6154519,
+      0.4580768
+    ],
+    "qw": 0.9979912602836185
+  },
+  "steps": [
+    {
+      "step": 1,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "at_gate",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": []
+      },
+      "capability": "agv.dispatch",
+      "t0": 0.16,
+      "t1": 10.93,
+      "result": {
+        "status": "completed",
+        "skill": "dock",
+        "arm": "AGV",
+        "reached": true
+      },
+      "truth": {
+        "time": 10.93,
+        "events": {
+          "dispatch": 0.16
+        },
+        "errors": [],
+        "agv": [
+          -0.820913,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7972893,
+          -0.1004523,
+          0.4580769
+        ],
+        "qw": 0.9979913361370297
+      }
+    },
+    {
+      "step": 2,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "awaiting_check",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.check_dock",
+      "t0": 10.93,
+      "t1": 11.05,
+      "result": {
+        "status": "completed",
+        "skill": "check_dock",
+        "arm": "system",
+        "ready": true,
+        "margin_m": 0.045999,
+        "correction_m": 0.000908
+      },
+      "truth": {
+        "time": 11.05,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05
+        },
+        "errors": [],
+        "agv": [
+          -0.820908,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7972839,
+          -0.1004523,
+          0.4580769
+        ],
+        "qw": 0.9979913301279432
+      }
+    },
+    {
+      "step": 3,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i10h.observe",
+      "t0": 11.05,
+      "t1": 11.23,
+      "result": {
+        "arm": "i10H",
+        "skill": "observe",
+        "status": "completed",
+        "estimated_xyz_m": [
+          -0.797,
+          -0.1,
+          0.458
+        ],
+        "yaw_deg": 7.27,
+        "grasp_xyz_m": [
+          -0.83373,
+          -0.104681,
+          0.458
+        ]
+      },
+      "truth": {
+        "time": 11.23,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7972851,
+          -0.1004523,
+          0.4580769
+        ],
+        "qw": 0.9979913315443679
+      }
+    },
+    {
+      "step": 4,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i10h.pick",
+      "t0": 11.23,
+      "t1": 13.186,
+      "result": {
+        "arm": "i10H",
+        "skill": "pick",
+        "status": "completed",
+        "command_gap_mm": 40.9
+      },
+      "truth": {
+        "time": 13.186,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05
+        },
+        "errors": [],
+        "agv": [
+          -0.820905,
+          -0.134992,
+          -3e-06
+        ],
+        "park_margin_m": 0.045991,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7973322,
+          -0.1000814,
+          0.4580781
+        ],
+        "qw": 0.9979953691399314
+      }
+    },
+    {
+      "step": 5,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i10h.verify_grasp",
+      "t0": 13.186,
+      "t1": 13.396,
+      "result": {
+        "arm": "i10H",
+        "skill": "verify_grasp",
+        "status": "completed",
+        "held": true
+      },
+      "truth": {
+        "time": 13.396,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05
+        },
+        "errors": [],
+        "agv": [
+          -0.820905,
+          -0.134991,
+          -4e-06
+        ],
+        "park_margin_m": 0.04599,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7973328,
+          -0.1000794,
+          0.4580776
+        ],
+        "qw": 0.9979954538568092
+      }
+    },
+    {
+      "step": 6,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i10h.load",
+      "t0": 13.396,
+      "t1": 18.742,
+      "result": {
+        "arm": "i10H",
+        "skill": "load",
+        "status": "completed"
+      },
+      "truth": {
+        "time": 18.742,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.058,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.2431855,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703347273
+      }
+    },
+    {
+      "step": 7,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.check_load",
+      "t0": 18.742,
+      "t1": 18.992,
+      "result": {
+        "arm": "system",
+        "skill": "check_load",
+        "status": "completed",
+        "loaded": true
+      },
+      "truth": {
+        "time": 18.992,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.308,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.2431855,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703347273
+      }
+    },
+    {
+      "step": 8,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i10h.press",
+      "t0": 18.992,
+      "t1": 21.216,
+      "result": {
+        "status": "completed",
+        "skill": "press_start",
+        "arm": "i10H",
+        "stroke_mm": 8.87
+      },
+      "truth": {
+        "time": 21.216,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.191357,
+        "belt_mps": 0.104,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.1924443,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703346798
+      }
+    },
+    {
+      "step": 9,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "green",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.panel",
+      "t0": 21.216,
+      "t1": 21.316,
+      "result": {
+        "status": "completed",
+        "skill": "check_run",
+        "arm": "system",
+        "green": true,
+        "stopped": false,
+        "moving": true,
+        "speed_mps": 0.104,
+        "reset": true,
+        "in_zone": false,
+        "at_home": false,
+        "direction": 1
+      },
+      "truth": {
+        "time": 21.316,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.180957,
+        "belt_mps": 0.104,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.1820443,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703346798
+      }
+    },
+    {
+      "step": 10,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "green",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.watch",
+      "t0": 21.316,
+      "t1": 25.316,
+      "result": {
+        "status": "completed",
+        "skill": "watch",
+        "arm": "system",
+        "signal": true,
+        "stalled": false,
+        "belt_mps": 0.104
+      },
+      "truth": {
+        "time": 25.316,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.235043,
+        "belt_mps": 0.104,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.2339557,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703346798
+      }
+    },
+    {
+      "step": 11,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "green",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i5h.press",
+      "t0": 25.316,
+      "t1": 26.058,
+      "result": {
+        "status": "completed",
+        "skill": "press_stop",
+        "arm": "i5H",
+        "stroke_mm": 8.86
+      },
+      "truth": {
+        "time": 26.058,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.472,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.2603825,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703347264
+      }
+    },
+    {
+      "step": 12,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.panel",
+      "t0": 26.058,
+      "t1": 26.158,
+      "result": {
+        "status": "completed",
+        "skill": "check_stop",
+        "arm": "system",
+        "green": false,
+        "stopped": true,
+        "moving": false,
+        "speed_mps": 0.0,
+        "reset": true,
+        "in_zone": true,
+        "at_home": false,
+        "direction": 0
+      },
+      "truth": {
+        "time": 26.158,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.572,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.2603825,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703347264
+      }
+    },
+    {
+      "step": 13,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i5h.observe",
+      "t0": 26.158,
+      "t1": 26.338,
+      "result": {
+        "arm": "i5H",
+        "skill": "observe",
+        "status": "completed",
+        "estimated_xyz_m": [
+          0.26,
+          0.0,
+          0.69
+        ],
+        "yaw_deg": 0.08,
+        "grasp_xyz_m": [
+          0.297027,
+          5.1e-05,
+          0.69
+        ]
+      },
+      "truth": {
+        "time": 26.338,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.752,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.2603825,
+          0.0001224,
+          0.6900768
+        ],
+        "qw": 0.9999997703347264
+      }
+    },
+    {
+      "step": 14,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i5h.pick",
+      "t0": 26.338,
+      "t1": 28.88,
+      "result": {
+        "arm": "i5H",
+        "skill": "pick",
+        "status": "completed",
+        "command_gap_mm": 22.8
+      },
+      "truth": {
+        "time": 28.88,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261566,
+        "belt_mps": 1.9e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          true
+        ],
+        "touching": true,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.2603807,
+          0.0001178,
+          0.6900765
+        ],
+        "qw": 0.9999997768874276
+      }
+    },
+    {
+      "step": 15,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i5h.verify_grasp",
+      "t0": 28.88,
+      "t1": 29.09,
+      "result": {
+        "arm": "i5H",
+        "skill": "verify_grasp",
+        "status": "completed",
+        "held": true
+      },
+      "truth": {
+        "time": 29.09,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261566,
+        "belt_mps": 1.4e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          true
+        ],
+        "touching": true,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.260381,
+          0.0001169,
+          0.6900766
+        ],
+        "qw": 0.9999997796341618
+      }
+    },
+    {
+      "step": 16,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i5h.deliver",
+      "t0": 29.09,
+      "t1": 33.606,
+      "result": {
+        "arm": "i5H",
+        "skill": "deliver",
+        "status": "completed"
+      },
+      "truth": {
+        "time": 33.606,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 0.956,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 17,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": false
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.verify_delivery",
+      "t0": 33.606,
+      "t1": 34.166,
+      "result": {
+        "status": "completed",
+        "skill": "verify_delivery",
+        "arm": "system",
+        "success": true
+      },
+      "truth": {
+        "time": 34.166,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 1.516,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 18,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i10h.prepare_return",
+      "t0": 34.166,
+      "t1": 35.364,
+      "result": {
+        "status": "completed",
+        "skill": "prepare_return",
+        "arm": "i10H",
+        "ready": true
+      },
+      "truth": {
+        "time": 35.364,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 2.714,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 19,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i5h.start_return",
+      "t0": 35.364,
+      "t1": 38.744,
+      "result": {
+        "status": "completed",
+        "skill": "start_return",
+        "arm": "i5H",
+        "stroke_mm": 0.0
+      },
+      "truth": {
+        "time": 38.744,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 6.094,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": "return_miss",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 20,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": true,
+          "announcement": "return_miss",
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 0.0
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.panel",
+      "t0": 38.744,
+      "t1": 38.844,
+      "result": {
+        "status": "completed",
+        "skill": "check_return",
+        "arm": "system",
+        "green": false,
+        "stopped": true,
+        "moving": false,
+        "speed_mps": 0.0,
+        "reset": true,
+        "in_zone": true,
+        "at_home": false,
+        "direction": 0
+      },
+      "truth": {
+        "time": 38.844,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.261568,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 6.194,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": "return_miss",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 21,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": true,
+          "announcement": "return_miss",
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 0.0
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": false,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i5h.start_return",
+      "t0": 38.844,
+      "t1": 39.586,
+      "result": {
+        "status": "completed",
+        "skill": "start_return",
+        "arm": "i5H",
+        "stroke_mm": 8.86
+      },
+      "truth": {
+        "time": 39.586,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364,
+          "return_start": 39.078
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.222612,
+        "belt_mps": -0.08,
+        "drive": -1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 6.936,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": "return_miss",
+        "presses": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          9.729
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 22,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "green",
+          "alarm": true,
+          "announcement": "return_miss",
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 0.0
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.panel",
+      "t0": 39.586,
+      "t1": 39.686,
+      "result": {
+        "status": "completed",
+        "skill": "check_return",
+        "arm": "system",
+        "green": true,
+        "stopped": false,
+        "moving": true,
+        "speed_mps": -0.08,
+        "reset": true,
+        "in_zone": false,
+        "at_home": false,
+        "direction": -1
+      },
+      "truth": {
+        "time": 39.686,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364,
+          "return_start": 39.078
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": 0.214612,
+        "belt_mps": -0.08,
+        "drive": -1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 7.036,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          9.729
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 23,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "green",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 0.0
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": -0.08,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": -1
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.watch_return",
+      "t0": 39.686,
+      "t1": 45.146,
+      "result": {
+        "status": "completed",
+        "skill": "watch_return",
+        "arm": "system",
+        "approach": true
+      },
+      "truth": {
+        "time": 45.146,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364,
+          "return_start": 39.078,
+          "empty_through": 44.32,
+          "home_approach": 45.146
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.222188,
+        "belt_mps": -0.08,
+        "drive": -1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 12.496,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          0.0,
+          9.729
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 24,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "green",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 0.0
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": -0.08,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": -1
+            }
+          },
+          {
+            "capability": "station.watch_return",
+            "result": {
+              "status": "completed",
+              "skill": "watch_return",
+              "arm": "system",
+              "approach": true
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "i10h.stop_return",
+      "t0": 45.146,
+      "t1": 45.888,
+      "result": {
+        "status": "completed",
+        "skill": "stop_return",
+        "arm": "i10H",
+        "stroke_mm": 8.86
+      },
+      "truth": {
+        "time": 45.888,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364,
+          "return_start": 39.078,
+          "empty_through": 44.32,
+          "home_approach": 45.146,
+          "return_stop": 45.38
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": -0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 13.238,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          10.1271,
+          9.729
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 25,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 0.0
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": -0.08,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": -1
+            }
+          },
+          {
+            "capability": "station.watch_return",
+            "result": {
+              "status": "completed",
+              "skill": "watch_return",
+              "arm": "system",
+              "approach": true
+            }
+          },
+          {
+            "capability": "i10h.stop_return",
+            "result": {
+              "status": "completed",
+              "skill": "stop_return",
+              "arm": "i10H",
+              "stroke_mm": 8.86
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": null,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.panel",
+      "t0": 45.888,
+      "t1": 45.988,
+      "result": {
+        "status": "completed",
+        "skill": "check_home",
+        "arm": "system",
+        "green": false,
+        "stopped": true,
+        "moving": false,
+        "speed_mps": 0.0,
+        "reset": true,
+        "in_zone": false,
+        "at_home": true,
+        "direction": 0
+      },
+      "truth": {
+        "time": 45.988,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364,
+          "return_start": 39.078,
+          "empty_through": 44.32,
+          "home_approach": 45.146,
+          "return_stop": 45.38,
+          "home": 45.988
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 13.338,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          10.1271,
+          9.729
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    },
+    {
+      "step": 26,
+      "observation": {
+        "task": "调度西门小车送来润肤油。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+        "sensors": {
+          "agv": "parked",
+          "lamps": "yellow",
+          "alarm": false,
+          "announcement": null,
+          "delivery_confirmed": true
+        },
+        "history": [
+          {
+            "capability": "agv.dispatch",
+            "result": {
+              "status": "completed",
+              "skill": "dock",
+              "arm": "AGV",
+              "reached": true
+            }
+          },
+          {
+            "capability": "station.check_dock",
+            "result": {
+              "status": "completed",
+              "skill": "check_dock",
+              "arm": "system",
+              "ready": true,
+              "margin_m": 0.045999,
+              "correction_m": 0.000908
+            }
+          },
+          {
+            "capability": "i10h.observe",
+            "result": {
+              "arm": "i10H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                -0.797,
+                -0.1,
+                0.458
+              ],
+              "yaw_deg": 7.27,
+              "grasp_xyz_m": [
+                -0.83373,
+                -0.104681,
+                0.458
+              ]
+            }
+          },
+          {
+            "capability": "i10h.pick",
+            "result": {
+              "arm": "i10H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 40.9
+            }
+          },
+          {
+            "capability": "i10h.verify_grasp",
+            "result": {
+              "arm": "i10H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i10h.load",
+            "result": {
+              "arm": "i10H",
+              "skill": "load",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.check_load",
+            "result": {
+              "arm": "system",
+              "skill": "check_load",
+              "status": "completed",
+              "loaded": true
+            }
+          },
+          {
+            "capability": "i10h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_start",
+              "arm": "i10H",
+              "stroke_mm": 8.87
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_run",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": 0.104,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": 1
+            }
+          },
+          {
+            "capability": "station.watch",
+            "result": {
+              "status": "completed",
+              "skill": "watch",
+              "arm": "system",
+              "signal": true,
+              "stalled": false,
+              "belt_mps": 0.104
+            }
+          },
+          {
+            "capability": "i5h.press",
+            "result": {
+              "status": "completed",
+              "skill": "press_stop",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_stop",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.observe",
+            "result": {
+              "arm": "i5H",
+              "skill": "observe",
+              "status": "completed",
+              "estimated_xyz_m": [
+                0.26,
+                0.0,
+                0.69
+              ],
+              "yaw_deg": 0.08,
+              "grasp_xyz_m": [
+                0.297027,
+                5.1e-05,
+                0.69
+              ]
+            }
+          },
+          {
+            "capability": "i5h.pick",
+            "result": {
+              "arm": "i5H",
+              "skill": "pick",
+              "status": "completed",
+              "command_gap_mm": 22.8
+            }
+          },
+          {
+            "capability": "i5h.verify_grasp",
+            "result": {
+              "arm": "i5H",
+              "skill": "verify_grasp",
+              "status": "completed",
+              "held": true
+            }
+          },
+          {
+            "capability": "i5h.deliver",
+            "result": {
+              "arm": "i5H",
+              "skill": "deliver",
+              "status": "completed"
+            }
+          },
+          {
+            "capability": "station.verify_delivery",
+            "result": {
+              "status": "completed",
+              "skill": "verify_delivery",
+              "arm": "system",
+              "success": true
+            }
+          },
+          {
+            "capability": "i10h.prepare_return",
+            "result": {
+              "status": "completed",
+              "skill": "prepare_return",
+              "arm": "i10H",
+              "ready": true
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 0.0
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": true,
+              "at_home": false,
+              "direction": 0
+            }
+          },
+          {
+            "capability": "i5h.start_return",
+            "result": {
+              "status": "completed",
+              "skill": "start_return",
+              "arm": "i5H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_return",
+              "arm": "system",
+              "green": true,
+              "stopped": false,
+              "moving": true,
+              "speed_mps": -0.08,
+              "reset": true,
+              "in_zone": false,
+              "at_home": false,
+              "direction": -1
+            }
+          },
+          {
+            "capability": "station.watch_return",
+            "result": {
+              "status": "completed",
+              "skill": "watch_return",
+              "arm": "system",
+              "approach": true
+            }
+          },
+          {
+            "capability": "i10h.stop_return",
+            "result": {
+              "status": "completed",
+              "skill": "stop_return",
+              "arm": "i10H",
+              "stroke_mm": 8.86
+            }
+          },
+          {
+            "capability": "station.panel",
+            "result": {
+              "status": "completed",
+              "skill": "check_home",
+              "arm": "system",
+              "green": false,
+              "stopped": true,
+              "moving": false,
+              "speed_mps": 0.0,
+              "reset": true,
+              "in_zone": false,
+              "at_home": true,
+              "direction": 0
+            }
+          }
+        ],
+        "receipt": {
+          "execution_status": "completed",
+          "call_ok": true,
+          "physical_effect_verified": true,
+          "failure_code": null,
+          "detail": ""
+        }
+      },
+      "capability": "station.verify_cycle",
+      "t0": 45.988,
+      "t1": 46.508,
+      "result": {
+        "status": "completed",
+        "skill": "verify_cycle",
+        "arm": "system",
+        "success": true
+      },
+      "truth": {
+        "time": 46.508,
+        "events": {
+          "dispatch": 0.16,
+          "parked": 11.05,
+          "lift_cart": 13.73,
+          "loaded": 18.992,
+          "forward_start": 20.708,
+          "through": 24.482,
+          "camera_seen": 25.3,
+          "signal": 25.3,
+          "forward_stop": 25.55,
+          "drive_off": 26.158,
+          "safe_stop": 26.158,
+          "lift_tray": 29.302,
+          "placed": 33.15,
+          "delivery_verified": 34.166,
+          "return_ready": 35.364,
+          "return_start": 39.078,
+          "empty_through": 44.32,
+          "home_approach": 45.146,
+          "return_stop": 45.38,
+          "home": 45.988,
+          "cycle_verified": 46.508
+        },
+        "errors": [],
+        "agv": [
+          -0.820909,
+          -0.135,
+          -2e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.030954,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": -0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "table_B",
+        "stable_s": 13.858,
+        "loaded_s": 0.0,
+        "optical": true,
+        "alarm": null,
+        "presses": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strokes_mm": [
+          9.9761,
+          9.7317,
+          10.1271,
+          9.729
+        ],
+        "xyz_m": [
+          0.8252484,
+          4.39e-05,
+          0.7250769
+        ],
+        "qw": 0.999999998838479
+      }
+    }
+  ],
+  "finish": {
+    "claimed": true,
+    "termination": null
+  },
+  "score": {
+    "cycle": true,
+    "delivery": true,
+    "safe_stop": false,
+    "milestones": [
+      "dispatch",
+      "parked",
+      "lift_cart",
+      "loaded",
+      "forward_start",
+      "through",
+      "camera_seen",
+      "forward_stop",
+      "safe_stop",
+      "lift_tray",
+      "placed",
+      "delivery_verified",
+      "return_ready",
+      "return_start",
+      "empty_through",
+      "home_approach",
+      "return_stop",
+      "home",
+      "cycle_verified"
+    ],
+    "violations": [],
+    "progress": 1.0,
+    "protocol_ok": true
+  },
+  "sim_s": 46.508,
+  "alerts": [
+    {
+      "code": "return_miss",
+      "t0": 38.744,
+      "t1": 39.686
+    }
+  ],
+  "faults": [
+    "return_miss"
+  ],
+  "paths": [
+    [
+      [
+        -3.880000000000099,
+        -1.6499999999992154,
+        0.0
+      ],
+      [
+        -3.0500000000000003,
+        -0.3500000000000001,
+        0.0
+      ],
+      [
+        -2.9000000000000004,
+        -0.2999999999999998,
+        0.0
+      ],
+      [
+        -1.45,
+        -0.135,
+        0.0
+      ],
+      [
+        -0.82,
+        -0.135,
+        0.0
+      ]
+    ]
+  ],
+  "final": {
+    "time": 46.508,
+    "events": {
+      "dispatch": 0.16,
+      "parked": 11.05,
+      "lift_cart": 13.73,
+      "loaded": 18.992,
+      "forward_start": 20.708,
+      "through": 24.482,
+      "camera_seen": 25.3,
+      "signal": 25.3,
+      "forward_stop": 25.55,
+      "drive_off": 26.158,
+      "safe_stop": 26.158,
+      "lift_tray": 29.302,
+      "placed": 33.15,
+      "delivery_verified": 34.166,
+      "return_ready": 35.364,
+      "return_start": 39.078,
+      "empty_through": 44.32,
+      "home_approach": 45.146,
+      "return_stop": 45.38,
+      "home": 45.988,
+      "cycle_verified": 46.508
+    },
+    "errors": [],
+    "agv": [
+      -0.820909,
+      -0.135,
+      -2e-06
+    ],
+    "park_margin_m": 0.045999,
+    "min_clearance_m": 0.030954,
+    "parked": true,
+    "tray_m": -0.242,
+    "belt_mps": -0.0,
+    "drive": 0,
+    "two_fingers": [
+      false,
+      false
+    ],
+    "touching": false,
+    "surface": "table_B",
+    "stable_s": 13.858,
+    "loaded_s": 0.0,
+    "optical": true,
+    "alarm": null,
+    "presses": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "strokes_mm": [
+      9.9761,
+      9.7317,
+      10.1271,
+      9.729
+    ],
+    "xyz_m": [
+      0.8252484,
+      4.39e-05,
+      0.7250769
+    ],
+    "qw": 0.999999998838479
+  }
+}

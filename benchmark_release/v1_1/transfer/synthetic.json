@@ -1,0 +1,360 @@
+{
+  "normal": {
+    "source": "synthetic_judge_test",
+    "segments": [
+      {
+        "ticks": 300,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 100,
+        "giver": true,
+        "receiver": true,
+        "giver_touch": true,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 300,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 320,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      }
+    ],
+    "score": {
+      "success": true,
+      "points": 100,
+      "elapsed_s": 2.04,
+      "milestones_s": {
+        "giver": 0.1,
+        "cohold": 0.68,
+        "receiver": 0.9,
+        "placed": 1.9
+      },
+      "violations": [],
+      "missing": []
+    }
+  },
+  "one_arm": {
+    "source": "synthetic_judge_test",
+    "segments": [
+      {
+        "ticks": 700,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 320,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      }
+    ],
+    "score": {
+      "success": false,
+      "points": 20,
+      "elapsed_s": 2.04,
+      "milestones_s": {
+        "giver": 0.1
+      },
+      "violations": [
+        "released_before_overlap",
+        "intermediate_support",
+        "free_flight"
+      ],
+      "missing": [
+        "cohold",
+        "receiver",
+        "placed"
+      ]
+    }
+  },
+  "on_table": {
+    "source": "synthetic_judge_test",
+    "segments": [
+      {
+        "ticks": 300,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 200,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "table_A",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 300,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 320,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      }
+    ],
+    "score": {
+      "success": false,
+      "points": 20,
+      "elapsed_s": 2.24,
+      "milestones_s": {
+        "giver": 0.1
+      },
+      "violations": [
+        "released_before_overlap",
+        "intermediate_support",
+        "free_flight"
+      ],
+      "missing": [
+        "cohold",
+        "receiver",
+        "placed"
+      ]
+    }
+  },
+  "early_release": {
+    "source": "synthetic_judge_test",
+    "segments": [
+      {
+        "ticks": 300,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 20,
+        "giver": true,
+        "receiver": true,
+        "giver_touch": true,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 300,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 320,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      }
+    ],
+    "score": {
+      "success": false,
+      "points": 20,
+      "elapsed_s": 1.88,
+      "milestones_s": {
+        "giver": 0.1
+      },
+      "violations": [
+        "released_before_overlap",
+        "intermediate_support",
+        "free_flight"
+      ],
+      "missing": [
+        "cohold",
+        "receiver",
+        "placed"
+      ]
+    }
+  },
+  "wrong_target": {
+    "source": "synthetic_judge_test",
+    "segments": [
+      {
+        "ticks": 300,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 100,
+        "giver": true,
+        "receiver": true,
+        "giver_touch": true,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 300,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 320,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      }
+    ],
+    "score": {
+      "success": false,
+      "points": 70,
+      "elapsed_s": 2.04,
+      "milestones_s": {
+        "giver": 0.1,
+        "cohold": 0.68,
+        "receiver": 0.9
+      },
+      "violations": [],
+      "missing": [
+        "placed"
+      ]
+    }
+  }
+}
