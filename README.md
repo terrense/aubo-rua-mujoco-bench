@@ -6,13 +6,25 @@
 
 </div>
 
-# AUBO Bench　双臂递送与故障恢复
+# RUA-FactoryBench　工业协作与故障恢复评测
+
+**[96 秒浏览 48 项任务](benchmark_release/stage2/overview.mp4)　·　[本地交互回放](benchmark_release/stage2/index.html)　·　[任务清单与复跑](benchmark_release/stage2/README.md)　·　[研究范围](PROJECT_CHARTER.md)**
+
+[![MuJoCo 八类任务的真实渲染帧。上排为工作台、交接、物流、传送。下排为货架、装箱、装配、质检。](benchmark_release/stage2/contact.jpg)](benchmark_release/stage2/overview.mp4)
+
+## 1.0 开发进度　MuJoCo 第二阶段
+
+遨博 i10H、i5H 与按工艺选配的小车。八个场景族各六项工单。27 项单臂、21 项双臂，其中九项调度或使用小车。每项三个随机初态均已找到规则专家可行路径并从初态重新执行。另有 144 条证据变异检查。完整视频、回放与实测证据按工单编号一一对应。用浏览器本地打开 `benchmark_release/stage2/index.html` 即可按任务和种子查看。
+
+这是**开发集可解性检查**。本轮没有模型排名、正式盲测或 Isaac Sim 数据。规划将 1.0 的 MuJoCo 和 2.0 的 Isaac Sim 纳入同一篇论文。下文各 AUBO Bench 历史实验均保留原分母与版本，双龙门退出主表。
+
+## 前序研究　双臂递送与故障恢复
 
 **两只手最后都松开，物体也到了目标台。能证明它按要求交接了吗？**
 
 这里会检查谁先拿起、何时共持、是否借了桌面、交付是否放稳，以及异常发生后，策略有没有根据新证据改变动作。每个回合都保留可复核的物理证据。无需购买机械臂、小车或相机。
 
-## 当前主实验　遨博双臂与双向传送车间
+## 计时样板　遨博双臂与双向传送车间
 
 **[逐步回放页](benchmark_release/shopfloor/index.html)　·　[四重故障对比](benchmark_release/shopfloor/videos/pair-realtime-compound.mp4)　·　[持续卡滞对比](benchmark_release/shopfloor/videos/pair-realtime-jam.mp4)　·　[反事实接管](benchmark_release/shopfloor/videos/counterfactual-realtime-compound.mp4)　·　[协议和复跑](benchmark_release/shopfloor/README.md)**
 
@@ -30,7 +42,7 @@
 
 当前为开发试点。麦克风、锤子、遥控器、牛奶盒和水瓶各测试三种起始位置与偏航，两条路线共 30 次参考执行，全部重新积分通过。只比较同一批初态，不外推到全部物体或在线模型。下面的双龙门是独立的工业设备实验，成绩和物体覆盖分开统计。
 
-## Factory 1.2　工业任务与计时
+## 历史旁线　Factory 1.2 工业任务与计时
 
 **[复现实验](benchmark_release/factory_v1/README.md)　·　[逐步看 1,200 个案例](docs/factory/explorer.html)　·　[100 类载荷](docs/assets100.md)　·　[四档计时实测](benchmark_release/factory_v1/timing/report.json)**
 
@@ -186,4 +198,4 @@ flowchart TB
 
 [AUBO 官方模型记录](v1/aubo/SOURCES.md)　·　[RoboTwin-OD 资产来源](v1/assets/provenance.json)　·　[RUA 框架快照](llm/upstream/sources.json)　·　[1.0 论文与基准对照](docs/benchmark_references.md)
 
-当前为私有研究仓库。夹爪、物体碰撞体、全向小车和 RGB-D 传感器均含仿真假设。未接实机。再分发前逐项核对上游许可。Isaac Sim 作为后续独立的 2.0 方向，当前发布与复现全部采用 MuJoCo。
+当前为私有研究仓库。夹爪、物体碰撞体、全向小车和 RGB-D 传感器均含仿真假设。未接实机。再分发前逐项核对上游许可。Isaac Sim 属于未来 2.0 研究，与当前 MuJoCo 工作共同支撑一篇论文。

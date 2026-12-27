@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>RUA-FactoryBench 1.0 · 第二阶段（开发）</title>
+<style>
+:root{--bg:#0b1016;--panel:#121b25;--sub:#192632;--line:#2a3845;--ink:#f0f5f9;--low:#a1b1c1;--mint:#74e7bd;--blue:#a0caff;--amber:#ffd08b;--red:#ff9c89;--mono:ui-monospace,Consolas,"SFMono-Regular",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.58 system-ui,"Segoe UI","Microsoft YaHei",sans-serif;letter-spacing:.1px}
+button,select,input{font:inherit;color:inherit;outline-offset:4px}button,select,a{cursor:pointer}
+button{border:1px solid var(--line);background:var(--panel);border-radius:8px;transition:background .16s,border-color .16s,color .16s}
+button:hover{background:#223545;border-color:#5a758d}button:disabled{opacity:.4;cursor:default}
+a{color:var(--blue);text-underline-offset:4px;text-decoration:none}a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--mint)}
+main{width:min(1500px,94vw);margin:0 auto;padding:20px 0 36px}
+header,.brand,.row,.stats,.filters,.tools,.toggles,.count{display:flex;align-items:center;gap:12px}
+header,.row,.filters{justify-content:space-between}
+header{border-bottom:1px solid var(--line);padding:0 0 20px;flex-wrap:wrap}
+.logo{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:#13352f;border:1px solid #28574d;color:var(--mint)}
+.brand h1{font-size:clamp(19px,1.7vw,26px);line-height:1.35;margin:0 0 3px;font-weight:620;letter-spacing:-.5px}
+.tagline,footer,.light,.meta{color:var(--low);font-size:13px}
+.label,.mono,time,.pct{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.label,.eyebrow{font-size:12px;letter-spacing:1px;color:var(--mint);font-weight:600}
+.stats{gap:22px}
+.stats .count{gap:8px;color:var(--low);font-size:13px}
+.count b{font:600 22px var(--mono);color:var(--ink);letter-spacing:-.6px}
+.count:last-child b{color:var(--mint)}
+.filters{margin:18px 0 12px;flex-wrap:wrap}
+.tools{gap:8px;flex-wrap:wrap}
+select,input{padding:7px 10px;background:var(--panel);border-radius:8px;border:1px solid var(--line);font-size:13px;max-width:100%}
+input{width:200px}input::placeholder{color:#8fa7b9}
+#families{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:7px;margin-bottom:10px}
+#families button{display:flex;gap:10px;align-items:center;justify-content:center;padding:10px 5px;color:#c1d1df;font-size:14px}
+#families button[aria-pressed=true],.seed[aria-pressed=true]{background:#204339;color:#ebfff5;border-color:#54c39e}
+#families button b{font:600 14px var(--mono);color:var(--mint)}
+#cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:17px}
+.card{overflow:hidden;position:relative;padding:0;text-align:left;line-height:1.45}
+.card img{display:block;width:100%;aspect-ratio:2.55;object-fit:cover;object-position:50% 49%;background:#1b2936;filter:brightness(.85)}
+.card:hover img,.card[aria-pressed=true] img{filter:brightness(1.08)}
+.card[aria-pressed=true]{border-color:var(--mint);box-shadow:inset 0 0 0 1px var(--mint)}
+.card[aria-pressed=true] .code{background:var(--mint);color:#102621}
+.code{position:absolute;top:7px;left:7px;padding:3px 7px;font:600 12px var(--mono);background:#09151fe0;border-radius:4px;color:#def0fc}
+.card .caption{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:9px 11px;color:#e9f0f6;font-size:14px}
+.caption span:first-child{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pct{font-size:12px;flex-shrink:0}
+.ok{color:var(--mint)}.fail{color:var(--red)}
+.grid{display:grid;grid-template-columns:1.9fr 1fr;gap:17px;align-items:start}
+.panel,.timeline{border:1px solid var(--line);border-radius:14px;background:var(--panel);overflow:hidden;min-width:0}
+.video{display:block;aspect-ratio:16/9;width:100%;background:#070b0f}
+.topbar,.control,.timeline{padding:13px 17px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:9px;border-bottom:1px solid var(--line);font-size:13px}
+.control{border-top:1px solid var(--line);font-size:14px;background:#14222f;flex-wrap:wrap}
+#cue{color:var(--mint);font-size:15px;font-weight:550}
+.control a{font-size:13px}
+aside{padding:18px 20px}
+h2{margin:6px 0 5px;font-size:clamp(21px,1.8vw,30px);line-height:1.35}p{margin:7px 0 10px}
+#goal{color:#d0dee9;min-height:46px}
+.meta{display:flex;gap:8px;flex-wrap:wrap}
+.meta span{background:var(--sub);padding:4px 9px;border-radius:5px}
+.separate{border-top:1px solid var(--line);padding-top:15px;margin-top:16px}
+#seeds{display:flex;gap:7px;margin:10px 0}
+.seed{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;background:#17242f;padding:9px 4px;font:600 14px var(--mono)}
+#seedStatus{font-size:13px}
+#advice{color:var(--amber);font-size:13px}
+#fact{font:600 19px var(--mono)}
+#checks{list-style:none;padding:0;margin:8px 0 13px}
+#checks li{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin:6px 0}
+#checks .sign{border-radius:50%;width:18px;height:18px;font:600 13px/18px var(--mono);display:block;text-align:center;background:var(--sub);flex-shrink:0;margin-top:2px}
+details{background:#0d1721;border-radius:9px;border:1px solid var(--line);padding:9px 12px}
+summary{cursor:pointer;font-size:13px;color:var(--blue)}
+pre{overflow-wrap:anywhere;white-space:pre-wrap;max-height:280px;overflow:auto;font:13px/1.6 var(--mono);color:#c8d9e8;margin:10px 0 0}
+.timeline{margin-top:15px}
+#chapters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:6px;margin-top:9px}
+#chapters button{display:flex;gap:9px;align-items:center;text-align:left;padding:7px 10px;color:#c9d9e7;font-size:13px;background:#16232e;border-color:transparent}
+#chapters button:hover{background:#1e3141}
+#chapters button[aria-current=true]{background:#1d4039;color:#e9fff4;border-color:#437d70}
+time{color:var(--mint);white-space:nowrap;font-size:12px;flex-shrink:0}
+.switch{padding:4px 10px;font-size:15px}
+#empty{font-size:16px;color:var(--low);padding:35px;text-align:center;border:1px dashed var(--line);border-radius:12px}
+footer{margin-top:20px;border-top:1px solid var(--line);padding-top:16px;line-height:1.8}
+[hidden]{display:none!important}
+@media(max-width:1100px){#families{grid-template-columns:repeat(4,minmax(0,1fr))}.card .caption{font-size:13px;padding:8px}.pct{display:none}.grid{grid-template-columns:1.55fr 1fr}}
+@media(max-width:840px){.grid{grid-template-columns:1fr}.stats{gap:14px}.card .caption{padding:9px 10px}.pct{display:inline}#cards{grid-template-columns:repeat(3,minmax(0,1fr))}.stats .count{font-size:12px}.count b{font-size:18px}.topbar,.control,.timeline,aside{padding:12px}.logo{width:45px;height:45px}}
+@media(max-width:560px){#families{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}#families button{font-size:13px;padding:7px 2px}#cards{gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}.card img{aspect-ratio:2.8}.caption .pct{display:none}.card .caption{padding:6px 8px}.tools{width:100%;gap:5px}.tools input{width:100%}.topbar .light{font-size:12px}.brand h1{font-size:18px}.tagline{font-size:12px}.control{gap:8px}.count b{font-size:16px}.stats{gap:12px}#chapters{grid-template-columns:1fr 1fr}#chapters button{flex-wrap:wrap;gap:4px}}
+</style></head>
+<body>
+<main>
+<header>
+ <div class="brand">
+ <div class="logo" aria-hidden="true"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M3 30h11M5 27l2-5h4l2 5M8 21l-2-9 8-6 6 5-7 5-1 5M22 30h11M24 27l1-5h5l1 5M28 21l2-8-6-4-6 6 5 3 1 3"/><circle cx="9" cy="13" r="1.2"/><circle cx="27" cy="14" r="1.2"/></svg></div>
+ <div><h1>RUA-FactoryBench <span class="light">1.0</span></h1><div class="tagline">第二阶段（开发）　·　MuJoCo　/　AUBO i10H + i5H</div></div></div>
+ <div class="stats" id="stats"></div>
+</header>
+<div class="filters">
+ <div><span class="label">TASK LIBRARY</span> <span class="light" id="matched"></span></div>
+ <div class="tools">
+ <input id="search" placeholder="搜索任务编号或关键词" type="search" aria-label="搜索任务" autocomplete="off">
+ <select id="arm" aria-label="按执行机械臂筛选"><option value="all">全部机械臂</option><option value="one">单臂操作</option><option value="two">双臂协作</option></select>
+ <select id="agv" aria-label="按小车筛选"><option value="all">全部工位</option><option value="yes">含小车</option><option value="no">无需小车</option></select>
+ <button id="reset" class="switch">重置</button>
+ </div>
+</div>
+<nav id="families" aria-label="工位类别"></nav>
+<div id="cards" aria-label="当前工位的任务"></div>
+<div id="empty" hidden>没有符合条件的任务。请更改筛选或重置。</div>
+<div id="detail">
+<div class="grid">
+ <section class="panel">
+ <div class="topbar"><span class="label" id="filmTitle"></span><span class="light">规则专家　·　录像种子 11</span></div>
+ <video class="video" id="vid" preload="metadata" playsinline controls aria-label="种子 11 的完整仿真录像"></video>
+ <div class="row control"><span id="cue"></span><a id="videoLink" target="_blank" rel="noopener">单独打开 MP4 ↗</a></div>
+ </section>
+ <aside class="panel">
+ <div class="row"><span class="eyebrow" id="code"></span><div class="toggles"><button class="switch" id="prev" aria-label="上一个任务">←</button><button class="switch" id="next" aria-label="下一个任务">→</button></div></div>
+ <h2 id="title"></h2><p id="goal"></p>
+ <div class="meta" id="meta"></div>
+ <div class="separate">
+ <div class="row"><b>规则专家验证</b><span class="light" id="seedStatus"></span></div>
+ <div id="seeds" role="group" aria-label="按初态种子查看结果"></div>
+ <div id="advice"></div>
+ <div class="row"><span id="result"></span><span id="fact"></span></div>
+ <ul id="checks"></ul>
+ <details id="parameters"><summary id="initTitle">实际初始化参数</summary><pre id="initial"></pre></details>
+ </div>
+ </aside>
+</div>
+<section class="timeline">
+ <div class="row"><b>按阶段跳转</b><span class="light">种子 11　·　仿真时间（秒）</span></div>
+ <div id="chapters"></div>
+</section>
+</div>
+<footer>所有结果均来自仿真规则专家，用于验证初态可解性。每项任务展示一条种子 11 的录像，切换种子可查看对应的判据、时长和初态。通过率按独立回合计算，尚无语言模型或视觉动作模型成绩。</footer>
+</main>
+<script>
+"use strict";
+const tasks=@@DATA@@;
+const $=id=>document.getElementById(id);
+const el=(tag,txt,cl)=>{const x=document.createElement(tag);if(txt!==undefined)x.textContent=txt;if(cl)x.className=cl;return x};
+const nav=$('families'),cards=$('cards'),video=$('vid'),chapters=$('chapters');
+const families=Array.from(new Map(tasks.map(t=>[t.code[0],t.family]))).sort((a,b)=>a[0].localeCompare(b[0]));
+const shortCode=t=>t.code[0];
+const allCases=tasks.flatMap(t=>t.cases);
+const passed=items=>items.filter(x=>x.passed).length;
+const isPair=t=>/i10h/i.test(t.arms)&&/i5h/i.test(t.arms)||/双/.test(t.arms);
+const groups=[[families.length,"类工位"],[tasks.length,"项任务"],[allCases.length,"个回合"],[passed(allCases)+"/"+allCases.length,"通过"]];
+for(const [number,unit] of groups){
+    const s=el('span',undefined,'count');s.append(el('b',number),el('span',unit));$('stats').append(s)
+}
+let current=null,seed=11,filtered=[],last=-1;
+const select=(b,yes)=>b.setAttribute('aria-pressed',String(yes));
+const heading=t=>t.code+'　'+t.title;
+const active=()=>current&&current.cases.find(c=>c.seed===seed);
+function filter(){
+    const q=$('search').value.trim().toLowerCase(),arms=$('arm').value,cart=$('agv').value;
+    return tasks.filter(t=>{
+        const match=[t.code,t.title,t.goal,t.family,t.arms].join(' ').toLowerCase().includes(q);
+        return match&&(arms==='all'||(arms==='two')===isPair(t))&&(cart==='all'||(cart==='yes')===!!t.agv)
+    }).sort((a,b)=>a.code.localeCompare(b.code))
+}
+function update(){
+    if(!current||!current.events.length)return;
+    let n=0;
+    current.events.forEach(([s],i)=>{if(+s<=video.currentTime+.001)n=i});
+    if(n===last)return;
+    if(last>=0&&chapters.children[last])chapters.children[last].removeAttribute('aria-current');
+    last=n;
+    chapters.children[n].setAttribute('aria-current','true');
+    $('cue').textContent=current.events[n][1]
+}
+function jump(time){
+    const seek=()=>{video.currentTime=Math.max(0,+time);update()};
+    if(video.readyState>=1)seek();else video.onloadedmetadata=seek
+}
+function result(){
+    const t=current;
+    if(!active())seed=t.cases[0].seed;
+    const trial=active();
+    const hash='#'+t.code+'-'+seed;
+    if(location.hash!==hash){try{history.replaceState(null,'',hash)}catch(err){location.hash=hash}}
+    $('seedStatus').textContent=passed(t.cases)+' / '+t.cases.length+' 初态通过';
+    $('seeds').replaceChildren(...t.cases.map(c=>{
+        const b=el('button',undefined,'seed');
+        b.append(el('span',c.passed?'✓':'×',c.passed?'ok':'fail'),el('span',c.seed));
+        select(b,c.seed===seed);b.onclick=()=>{seed=c.seed;result()};return b
+    }));
+    $('advice').textContent=+seed===11?'':'当前显示种子 '+seed+' 的结果，录像和阶段表仍为种子 11。';
+    $('result').textContent=trial.passed?'全部判据通过':'回合未通过';
+    $('result').className=trial.passed?'ok':'fail';
+    $('fact').textContent=Number(trial.duration_s).toFixed(2)+' s';
+    $('checks').replaceChildren(...Object.entries(trial.checks).map(([name,v])=>{
+        const li=el('li');li.append(el('span',v?'✓':'×','sign '+(v?'ok':'fail')),el('span',name));return li
+    }));
+    $('initTitle').textContent='查看实际初态　·　种子 '+seed;
+    $('initial').textContent=JSON.stringify(trial.initial,null,2)
+}
+function book(t){
+    filtered=filter();
+    if(!filtered.includes(t))t=filtered[0];
+    const family=t?shortCode(t):'';
+    $('matched').textContent='　'+filtered.length+' 项匹配';
+    nav.replaceChildren(...families.map(([id,name])=>{
+        const subset=filtered.filter(k=>shortCode(k)===id);
+        const b=el('button');b.append(el('b',id),el('span',name));
+        b.disabled=!subset.length;b.title=name+' · '+subset.length+' 项';
+        select(b,id===family);b.onclick=()=>book(subset[0]);
+        return b
+    }));
+    cards.replaceChildren(...filtered.filter(k=>shortCode(k)===family).map(k=>{
+        const b=el('button',undefined,'card'),im=el('img');
+        im.src='posters/'+k.code+'.jpg';im.alt='';
+        const caption=el('div',undefined,'caption'),n=passed(k.cases);
+        caption.append(el('span',k.title),el('span',n+'/'+k.cases.length,'pct '+(n===k.cases.length?'ok':'fail')));
+        b.append(im,el('span',k.code,'code'),caption);
+        b.title=heading(k);select(b,k===t);b.onclick=()=>book(k);
+        return b
+    }));
+    $('empty').hidden=!!t;$('detail').hidden=!t;
+    if(!t){video.pause();current=null;return}
+    if(t!==current){
+        current=t;last=-1;video.pause();video.onloadedmetadata=null;
+        const path='videos/'+t.code+'.mp4';
+        video.poster='posters/'+t.code+'.jpg';video.src=path;$('videoLink').href=path;
+        $('filmTitle').textContent=heading(t);
+        $('code').textContent=t.code+'　/　'+t.family;
+        $('title').textContent=t.title;
+        $('goal').textContent=t.goal;
+        $('meta').replaceChildren(el('span',t.arms),el('span',t.agv?'含小车':'无需小车'));
+        chapters.replaceChildren(...t.events.map(([sec,label])=>{
+            const b=el('button');b.append(el('time',Number(sec).toFixed(2)+' s'),el('span',label));
+            b.onclick=()=>jump(sec);return b
+        }));
+        $('cue').textContent='';
+        update()
+    }
+    $('prev').disabled=$('next').disabled=filtered.length<2;
+    result()
+}
+function move(d){
+    if(filtered.length<2)return;
+    book(filtered[(filtered.indexOf(current)+d+filtered.length)%filtered.length])
+}
+function route(reset=false){
+    $('search').value='';$('agv').value='all';$('arm').value='all';
+    const bits=reset?[]:location.hash.slice(1).split('-');
+    const target=tasks.find(t=>t.code===bits[0])||tasks.find(t=>t.code==='D02')||tasks[0];
+    seed=Number(bits[1])||11;book(target)
+}
+$('next').onclick=()=>move(1);$('prev').onclick=()=>move(-1);
+$('search').oninput=$('arm').onchange=$('agv').onchange=()=>book(current);
+$('reset').onclick=()=>route(true);
+video.ontimeupdate=video.onseeked=update;
+window.addEventListener('hashchange',()=>route());
+window.addEventListener('keydown',e=>{
+    if(e.altKey||e.metaKey||e.ctrlKey||e.shiftKey||/INPUT|SELECT|VIDEO|BUTTON|SUMMARY/.test(e.target.tagName))return;
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}
+});
+route();
+</script>
+</body>
+</html>

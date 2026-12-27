@@ -1,6 +1,12 @@
 # 换机后从这里开始
 
-## 当前主实验　原传送车间的标准样板
+## 长期主线　RUA-FactoryBench
+
+先读 [用户确认的项目约定](PROJECT_CHARTER.md)，再读 [1.0 第二阶段入口](benchmark_release/stage2/README.md) 与 [日志](EXPERIMENT_LOG.md)。研究工业环境下 RUA 和 VLA 的实时协作操作、故障恢复与决策评测。最多两台六轴机械臂，单臂可用，小车可选，允许传送带、按钮、抽屉、料架、夹具等设备。双龙门仅保留历史档案。当前用 MuJoCo 做 1.0，未来用 Isaac Sim 做 2.0，用户计划联合两版写一篇论文。以下旧版本号、旧范围和旧里程碑为历史说明。
+
+当前代码在 `benchmark/stage2`，开发集 8 族、48 项、144 次规则可解性验证。换机后先在数据盘运行 `python -B -m unittest discover -s tests -p test_stage2.py` 和 `python -B -m benchmark.stage2.run --verify`。后者重跑完整物理过程。原车间的四档 RUA 实验仍用于时钟与接口参考，尚未覆盖新题库全量。下一阶段优先新增留出布局、更多自由物体和传感器变体，保持分离评测。不要用规则满分代替 VLA 或 LLM 实验。
+
+## 历史样板　原传送车间
 
 先读 [单车间协议与复现](benchmark_release/shopfloor/README.md)。限定 AUBO i10H、i5H、西门小车、正送过窗与空盘回程。沿用 MuJoCo 500 Hz、用户 RUA 快照与源尺寸自由物体。代码入口为 `benchmark.shopfloor`。当前五物体离线资格 20 次，麦克风对照 16 次、18 次反事实干预，3 次额外轮询诊断。默认不调用模型或扩场景。单初态开发记录，不能解释为论文测试集表现。只改初态或动作也要新建记录，保留实测失败，恢复接管不能记作模型成功。所有工作放在数据盘。
 
@@ -8,7 +14,7 @@
 
 先看 [试点与复跑](benchmark_release/duopilot/README.md)。i10H 和 i5H 操作自由物体，主入口为 benchmark.duopilot.run。双龙门仅作独立工位。当前仅这五件开发样本，待用户查看对照视频并确认，再扩到 100 类。保留既有基准、分支数据与判分门槛。
 
-## 1.2　先查 Factory
+## 历史旁线　Factory 1.2
 
 阅读 [发布协议与复跑](benchmark_release/factory_v1/README.md)和[校验日志](EXPERIMENT_LOG.md)。在 D 盘实体仓库运行 `python -B -m benchmark.factory.release`，再用 `python -B -m benchmark.factory.suite --split test` 查看 960 个计划条件。单条入口是 `benchmark.factory.run`。模型只接收结构化快照。测试集按配置保留，禁止向策略转发 witness、浏览器或评估端文件。默认不调用外部模型。新增策略只在 train 和 dev 开发，评测按模型独立新目录留档。上游 RUA 快照不动。新工位共 30 个，独立于旧版 1.0 和 1.1。已完成参考资格审查和四档开发集抽测，未完成外部模型跑分。不要提前把参考成绩解释为 LLM 性能或实机成功率。
 
@@ -16,7 +22,7 @@
 
 先读 [RUA × DeepSeek](docs/online_workshop.md)、[时间对照](docs/latency_study.md)、[新装配工位](docs/industrial.md)和[对标记录](docs/research_gap.md)。数据位于 `benchmark_release/research`。复验默认离线，不主动请求模型。避免将真值和回执日志作为完整输入传给策略。新运行请使用独立的输出目录，并将工作区、大文件、临时目录和依赖缓存放到用户指定的数据盘。本机已迁移至 D 盘，优先在该盘的实体仓库内操作，避免从旧的兼容入口创建大文件。
 
-## 当前交接目标　维护 MuJoCo 1.1 和冻结的 1.0
+## 历史交接　维护 MuJoCo 1.1 和冻结的 1.0
 
 先读 [1.1 数据与复核入口](benchmark_release/v1_1/README.md)、[覆盖范围](docs/coverage.md)、[车间回合](docs/workshop.md)、[策略与机体](docs/interfaces.md)、[导航与建图](docs/mobile.md)。当前交付仅含 MuJoCo。Isaac Sim 属于未来另行启动的 2.0。届时迁移任务描述、事件定义和负例，单独校准动力学与时间预算。
 
@@ -49,6 +55,6 @@
 - `counterfactual/study.py` 做同状态分支和基于公开条件的单步记忆检索。`counterfactual/search.py` 在停带后搜索检查动作，借用成功示范末段。二者均为本仓库的 MuJoCo 实验，不要改上游平台标签来冒充原项目验收。
 - 历史证据在 `v1/run`、`v2/run`、`llm/{deepseek,probe,rules}` 和 `counterfactual/{run,scan}`。新增实验放入独立目录。正式归档时带上配置、代码版本、种子、逐步回执、失败例、裁决、统计和复现命令。报告不要只挑成功视频。
 
-## 下一轮建议
+## 早期建议（历史）
 
 先冻结故障族和留出集，再做对照。比较规则、有限重读、无验证记忆、验证记忆与在线模型。优先加入真实推理等待期间的连续输送、传感器冲突、窗口错过与持续遮挡，给不可恢复情况定义正确停机条件。记忆按公开条件召回，复查当前能力与互锁，写入前做同状态分支和独立复验。将命中但无增益、错误放行和拒绝也计入分母。冻结测试集后再做 SFT 与偏好训练，按物体、布局、种子和故障组合分组隔离。

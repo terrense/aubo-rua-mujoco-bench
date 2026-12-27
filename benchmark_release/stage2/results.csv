@@ -1,0 +1,145 @@
+﻿code,family,title,arms,agv,seed,passed,sim_s,criteria,negative_rejected,state_sha256
+A01,工业工作台,邻件保护拣选,i10H,False,11,True,6.132,4,True,a6ac7718bd2d90e5afbd6b4378cd27e3719d99b24e8b2839ba35dd2c1dc6fc20
+A01,工业工作台,邻件保护拣选,i10H,False,19,True,6.132,4,True,0b2180b4d1bf8f7d0be68c1edd640e71ef3b6de27742f4528c178b5efd93a432
+A01,工业工作台,邻件保护拣选,i10H,False,31,True,6.132,4,True,dd35e5e91de811b8964999546d2ce12572d41d7b809ed950829bfbe8ad9e4751
+A02,工业工作台,双基准靠挡找正,i10H,False,11,True,6.546,4,True,96eead9502be997d34f90103fe4b82c4e398f643becc9295491bfefe0e35e56f
+A02,工业工作台,双基准靠挡找正,i10H,False,19,True,6.546,4,True,3dedbc17eb0753378f4048f3537fff8ff1f36ba73875b098bd36bd5634cb9b8d
+A02,工业工作台,双基准靠挡找正,i10H,False,31,True,6.546,4,True,21f5fcbe9d6134908f3e6641027600204f7340d282680d390d8f6d7d1ac65a5c
+A03,工业工作台,拆垛取底件,i10H,False,11,True,11.484,4,True,67d1b32c77163bb3c25820a1558b4b1c9f1ac2814f94d7ecddc3e867ab9f7bc0
+A03,工业工作台,拆垛取底件,i10H,False,19,True,11.484,4,True,dc978fa9593078248ab9aad5bcf259811c6f43bc58a07bd5f165614e4882b350
+A03,工业工作台,拆垛取底件,i10H,False,31,True,11.484,4,True,8bfac3c87b6a61b86ece3dd3f85a81a43689db040e07167d452246c25d0b47e9
+A04,工业工作台,双手同步解锁,i10H + i5H,False,11,True,2.918,4,True,f99d5ef0925e4618706cef5676052eb90508ed78998ea05791507826f61d5775
+A04,工业工作台,双手同步解锁,i10H + i5H,False,19,True,2.918,4,True,e4acd7171d222bd2c08b4dc16e364eaad2a1d4104dc6e9c75a73dc86b3adcb21
+A04,工业工作台,双手同步解锁,i10H + i5H,False,31,True,2.918,4,True,11c32692a677ec7b6f02d6770ca1348d6783360c14b821ceda16458e14301ced
+A05,工业工作台,长条转向入列,i10H,False,11,True,6.132,4,True,756c3066548ee1651745b8d1613f0f5774b4467072a1eb3ed6eac113795106e2
+A05,工业工作台,长条转向入列,i10H,False,19,True,6.132,4,True,4b7c254427aab61cf9574237ef91b269e1e81032fc6a3cb04d6b73cf4eb95eca
+A05,工业工作台,长条转向入列,i10H,False,31,True,6.132,4,True,088fb4aa50574d9df86e15eebdf7c75393a17300ebb19d69deab8fde4c033b71
+A06,工业工作台,移开滑盖取料,i10H,False,11,True,8.522,4,True,6c13ef262bf7facc7e62fa946a02d3d2875d209a81d05b669218ecdd85a07c47
+A06,工业工作台,移开滑盖取料,i10H,False,19,True,8.522,4,True,7360a9cc475222ef88fb083d1d8a5d9dcad3e0f15b4bf930549bea79962ca5fd
+A06,工业工作台,移开滑盖取料,i10H,False,31,True,8.522,4,True,0c5a73bda0625d88370e754d82f27feeee2d0ea4e35907ba5516dc0438cc75bc
+B01,双臂交接,空中交接,i10H + i5H,False,11,True,17.73,5,True,3956b1ce96c5a6a40939751c7e8f4c57eea324fac9ca7e85258219630c713e9e
+B01,双臂交接,空中交接,i10H + i5H,False,19,True,17.582,5,True,7eca314421f8896eb73de69ab6ea0608a3febe97f1c98f9eff39a3037d5aaa87
+B01,双臂交接,空中交接,i10H + i5H,False,31,True,17.484,5,True,95d2b3006e1a8704f5b8057f7d0aa250cb1a950daa7e8b98b6bfe7a07b0348da
+B02,双臂交接,桌面中转,i10H + i5H,False,11,True,19.27,5,True,0fee89dfe1df5e4a65dbc03a5190663a106c49aa11354ba8bdbb1cf985c9ff2f
+B02,双臂交接,桌面中转,i10H + i5H,False,19,True,19.102,5,True,b2cb5bbdf8342a4341aa2cc14d3d736194c3d4e2fbf1408cbf7c45787f0ab6a4
+B02,双臂交接,桌面中转,i10H + i5H,False,31,True,19.514,5,True,d35542327a690061afb7406faab6c3ed2e68be175ae57d6c3a2995c894fc365f
+B03,双臂交接,反向限区交接,i10H + i5H,False,11,True,16.92,6,True,dd787794fd86296d49202ad2312085ec3c031d58dbbe8a278c60601492fc3001
+B03,双臂交接,反向限区交接,i10H + i5H,False,19,True,16.76,6,True,da93098cf4a66a4c2b895565bc00601599107c2dbd22e16ec6bc24e3b535ed80
+B03,双臂交接,反向限区交接,i10H + i5H,False,31,True,16.86,6,True,d0582d77a1a2543d9541ed6e8bc82b38b8d4e803e7dbc53bd1198b323da2a6e8
+B04,双臂交接,读单定向交付,i10H + i5H,False,11,True,17.06,7,True,ad482ec070208a8d2ff01ad165a6d34dfc44e0506a9d72460b8590b23d34d42c
+B04,双臂交接,读单定向交付,i10H + i5H,False,19,True,16.94,7,True,dd53fb2dd7cd427234955d63b5119b258c344cd35b554959258eed9d0bede057
+B04,双臂交接,读单定向交付,i10H + i5H,False,31,True,17.08,7,True,9e6925720cc8f315d3d0f538ae8b9d754e9d9d2bafb17572ac53a4aa4e659a80
+B05,双臂交接,换抓中心,i10H + i5H,False,11,True,22.94,7,True,f93069800c29da6ecf9375531f1b244779c41416b939fcd1e76c40e90dbf5eb6
+B05,双臂交接,换抓中心,i10H + i5H,False,19,True,23.08,7,True,c353a0923ef5e52cd486ed51c660339c0cdd2489d1b3c899eb991df8c68cf65a
+B05,双臂交接,换抓中心,i10H + i5H,False,31,True,22.96,7,True,7f8675ee03710c47d7c455e5140798658be39bbac435ba34011547d1dd5ee33f
+B06,双臂交接,长梁同步共抬,i10H + i5H,False,11,True,14.14,4,True,ab675a265df88abc960c6070a8d8631fdc8f599aae717cd1a0bf416675a3664d
+B06,双臂交接,长梁同步共抬,i10H + i5H,False,19,True,14.14,4,True,3678baa5e51d1f99f3f7a11729f1e363645a6091333483dc1d73156d56b9bce7
+B06,双臂交接,长梁同步共抬,i10H + i5H,False,31,True,14.14,4,True,22c1a2a02be2d3828ea109a6bbc31870e75f2b8346f60dec20f9b4caab6a0358
+C01,移动物流,入库卸车,i10H,True,11,True,21.08,9,True,3982357a326dfd1f2eaf55b7ee639df59bd61e6431ec3c817490b1ad88dce657
+C01,移动物流,入库卸车,i10H,True,19,True,21.14,9,True,38b7d7a32acaf3c333079ddd631e881d60a22fa43af3b9843e3b2a2520bc36fa
+C01,移动物流,入库卸车,i10H,True,31,True,21.1,9,True,702031896c6ab96887d48e2218943d2f519f2f4ba23ee137842ccac5c917ca7b
+C02,移动物流,西门发货,i10H,True,11,True,31.64,9,True,0aad698aec27d552e41a7b40295d080885b9b982a94a9ee63e21657fbd22a99c
+C02,移动物流,西门发货,i10H,True,19,True,31.74,9,True,e420eb9933aac9afb4e10febf4a3ade31ab9cf91db3cf2e3e1bcb45f6ce40961
+C02,移动物流,西门发货,i10H,True,31,True,31.6,9,True,6c1749132043e96795e00dcef77503d9ff6f76ac923b39c34712eb3b5cb5ff11
+C03,移动物流,车内转向,i10H,True,11,True,21.1,10,True,9a6217e9beac7cf11d6efaa71fd230853c42919b92379187c477192b473302d3
+C03,移动物流,车内转向,i10H,True,19,True,20.94,10,True,9c8105aed74767e2e0143f82500bb1840deea6845d42e9149bbfb2824617b895
+C03,移动物流,车内转向,i10H,True,31,True,20.94,10,True,307c9e14dde0837412563808493ac6de62228c19d5cbc32712cca282293ff74d
+C04,移动物流,称重分流,i10H,True,11,True,30.24,10,True,3fdce0fefbdff1da3fe4347e877c1ba0dc47cb7233b9428af6155daa0d84a42a
+C04,移动物流,称重分流,i10H,True,19,True,22.24,10,True,5e8730b43e78c060118eb27f7cbc262d34629e93d55557350726bdb3ebae1829
+C04,移动物流,称重分流,i10H,True,31,True,22.2,10,True,4649a84350b7d98523cd6b2466cb685d6d8700aa22e5e2cc42116f581b660dc1
+C05,移动物流,撤车换低托,i10H,True,11,True,40.1,10,True,df324cdcff497b938ffd55e46e332435d4cff1f40e6193c5f060175697a74035
+C05,移动物流,撤车换低托,i10H,True,19,True,40.04,10,True,c4c65136b98e6249416425babbcd436bdb41f527a8107badcf11448d447ef38d
+C05,移动物流,撤车换低托,i10H,True,31,True,40.08,10,True,1a9104a1d385d41eb1b2a6c1e671617407ded5ca36d982c0509bccb582bc45b5
+C06,移动物流,悬持移泊,i10H,True,11,True,27.62,10,True,8d3df92d79fdce53aa659bb7c1b19c70a907ed237ebfdce02f2961a9f99fd040
+C06,移动物流,悬持移泊,i10H,True,19,True,27.7,10,True,216b20ea556932c11424e5cd572cca6e5c8e3e33dbbd99cfab9c8a768469e2e8
+C06,移动物流,悬持移泊,i10H,True,31,True,27.58,10,True,ee1f125cbb3cbe7f964a4cbe79fa3e70425b65d148922ca5b889370065f269a9
+D01,双向传送,跨窗接驳,i10H + i5H,True,11,True,28.16,11,True,bee3f4b981f775c406eb1e8f7e8478b29100dac1e3053e2e109cd29961c56c2f
+D01,双向传送,跨窗接驳,i10H + i5H,True,19,True,28.12,11,True,3dd4e3b5ff5dfdf14e5e6d2eff51e2203df2239c6ebc4a43574ee235db540ee7
+D01,双向传送,跨窗接驳,i10H + i5H,True,31,True,28.18,11,True,4349857f16912a975a1961e2031b8499aab848fd763c9c86e7b467681b413f50
+D02,双向传送,交付与空盘回送,i10H + i5H,True,11,True,47.04,12,True,f9b74b97539f8f4939f6fc3b54a046c6f018611896d2c725786a8da0e3a4f15b
+D02,双向传送,交付与空盘回送,i10H + i5H,True,19,True,47.1,12,True,f0c54419f7062f45928d5bb3efd7ca9b346ee1d45c280e74ad8ede0cd9f1b0da
+D02,双向传送,交付与空盘回送,i10H + i5H,True,31,True,47.12,12,True,abbd0f282e70fc3b4be6f915a5891cedf9d9310de61c6390f6660cd3753b5406
+D03,双向传送,定点停扫续送,i10H + i5H,False,11,True,10.48,10,True,b33fe821b0e13be2d601473340064674ee7105943dfc75c2753824f46eed26ef
+D03,双向传送,定点停扫续送,i10H + i5H,False,19,True,10.48,10,True,19d0da8346d21c5b79fcf6250574d7def97c1a95a778691145e8147a1e00356f
+D03,双向传送,定点停扫续送,i10H + i5H,False,31,True,10.48,10,True,4e4232bc75a5617c16f1093424fa5a9e1960add7aea3b4bc7259584e968d6856
+D04,双向传送,到站分流,i10H + i5H,False,11,True,17.04,10,True,e72d2df530de5b21ec839798f295358c149ac7b94a46651e0ca902a7596b2186
+D04,双向传送,到站分流,i10H + i5H,False,19,True,17.02,10,True,729a965a39798d4afd8d36f5cb7e7027de045b2b47df5c89b7a858ab8ff8065f
+D04,双向传送,到站分流,i10H + i5H,False,31,True,17.1,10,True,375e3cb75e1c896bad198d1dadaa4efb452b9cd7fafc26c7235a0fd64f893c5f
+D05,双向传送,返修件逆向出库,i10H + i5H,True,11,True,42.14,11,True,726b52c1abdad0602f5ce4dd910ad89ff73dcd1f7e56b50678211f119d0b0e63
+D05,双向传送,返修件逆向出库,i10H + i5H,True,19,True,42.14,11,True,af0e624a66b646b4a803e311fa90cde2bd0f7318a48c130970d5c559ad3c29d4
+D05,双向传送,返修件逆向出库,i10H + i5H,True,31,True,42.06,11,True,77270eb3b8e20da5d9c1056144b7a392c2c36f997f7f877d677d3c6794dc9f06
+D06,双向传送,堵转隔离与撤臂,i10H + i5H,False,11,True,9.28,9,True,047e5bda532bb362074eb2a0f6ce8288e689631b505b051a0745d6da3700287a
+D06,双向传送,堵转隔离与撤臂,i10H + i5H,False,19,True,9.28,9,True,72e23495295f497925eac6570fd393a04f356bf909e4e4d5d959e78714a9f977
+D06,双向传送,堵转隔离与撤臂,i10H + i5H,False,31,True,9.28,9,True,0577d4e4e8c9a805655944d2c4ada548717feaa5d350ce43200f49b61fb087dd
+E01,仓储货架,高位拣出,i10H,False,11,True,9.82,5,True,f02a647ae394573be2a2fe217a1478c16ffca7041c2b3adf66e25e8e3d92a6a3
+E01,仓储货架,高位拣出,i10H,False,19,True,9.908,5,True,9255c191958445ace23663e99131d21436896a9bf645c613b95462d265dcf3c2
+E01,仓储货架,高位拣出,i10H,False,31,True,10.04,5,True,24320d9fce987478ebab5b3f9daf8f53f05331ef825ca950f9db53f60bde52aa
+E02,仓储货架,按色分层入库,i10H,False,11,True,18.802,5,True,2d4abdd3bcd4ec8c7e686ddfec3609fe8cae1b9e91d34a4d811e17d1cbd85cff
+E02,仓储货架,按色分层入库,i10H,False,19,True,18.81,5,True,0a508240a0c0a8e53f33b6a9b5fdd884e7af512bef03cb30d3edff66fa06c5bb
+E02,仓储货架,按色分层入库,i10H,False,31,True,18.966,5,True,de61703c7921cf20d5d395cb7644a6c84761ce4017e90548b5254f5c1d3b4dea
+E03,仓储货架,先进先出补库,i10H,False,11,True,19.77,5,True,e2cbf3d6a9ce786e45dc7b974428a9c92cb8983111acef971683f5b96a43dcef
+E03,仓储货架,先进先出补库,i10H,False,19,True,19.876,5,True,ca6d558e365fac84de8aff05683aae5a511aa2ee045c083769c0e40a6b0f2944
+E03,仓储货架,先进先出补库,i10H,False,31,True,20.11,5,True,8f9066ffe6e1790ab6bdb306913a7f04d87bba36e370ce487c281e15dedfcff2
+E04,仓储货架,跨层换库,i10H,False,11,True,27.778,6,True,9cd03b3a06e16e8542a44e43a7e3d822e6e194b3103e779aec44379259d9269f
+E04,仓储货架,跨层换库,i10H,False,19,True,27.734,6,True,d61e8a6548097d1fd04e7bfc38a83e33b3f576c44d9304b9cd03cce028207ae7
+E04,仓储货架,跨层换库,i10H,False,31,True,27.726,6,True,50615b8403257e95819c4a9fc91121912b8ea5348754699cbba752bdde7f4e65
+E05,仓储货架,限高过道上架,i10H,False,11,True,13.096,5,True,56a5692ab6b40bcc7f9c212c0c09910e91400960c336984759f6d9402741e138
+E05,仓储货架,限高过道上架,i10H,False,19,True,13.04,5,True,675e20f28c8a1b58feefda14acc883661db138960e743dcb006f6f5d6e37922f
+E05,仓储货架,限高过道上架,i10H,False,31,True,13.042,5,True,afc46a2f39da0e92c275288c06e6da7fd593cc21072f18e924302f9ad476dfa7
+E06,仓储货架,整盘带料上架,i10H,False,11,True,9.834,6,True,2bd3f8c7a29c29fc7ccb3621a60816c25476ccfb9653d26357bcc69214667352
+E06,仓储货架,整盘带料上架,i10H,False,19,True,9.966,6,True,9d228727a2dc255fb70c4bb429a3d6961027233c575a9694c8efe0a4613ad6d3
+E06,仓储货架,整盘带料上架,i10H,False,31,True,9.926,6,True,fc06560558aa099aafbe1990356297e97d6cd41687c8a534be49fce9d5494120
+F01,包装装箱,撑盖出库,i10H + i5H,False,11,True,14.184,5,True,6e750df211694ff74b3506966d067a9559147b71e08c2586df7aab48f97fce79
+F01,包装装箱,撑盖出库,i10H + i5H,False,19,True,14.228,5,True,49632227c80501b4c0912c63d6b1ed37ac7aade6aa68a85982ee57bae59760c6
+F01,包装装箱,撑盖出库,i10H + i5H,False,31,True,14.252,5,True,39e94a9b5702e370a5d55a8b285ec57a9c1a1afe53a9bcadef7dca97863730e2
+F02,包装装箱,入箱合盖,i10H + i5H,False,11,True,14.456,5,True,8b49634847e5f6967814d07a6be0974861ee4985f63c89ac7c06f6b8a23a2bc2
+F02,包装装箱,入箱合盖,i10H + i5H,False,19,True,14.418,5,True,5396fc22b108fdd60e96d851efa82c28257ced24d5a4d47c3dfe04e3be54056c
+F02,包装装箱,入箱合盖,i10H + i5H,False,31,True,14.436,5,True,2961146c2ab9b19556dd1649f413d79c706aa2d01d017cd355b3b3c4523c0722
+F03,包装装箱,双件分格装箱,i10H + i5H,False,11,True,17.604,5,True,877ff2cf0bce6b78d8544cf26b264e4e581b6ccdd60d41d908b99d41df98a383
+F03,包装装箱,双件分格装箱,i10H + i5H,False,19,True,17.652,5,True,f7808a8a4f2fd0143708896bde1460d1a1590ef6a83caf9f896adbae9f5e3cca
+F03,包装装箱,双件分格装箱,i10H + i5H,False,31,True,17.648,5,True,e41f6f45f487653cfa7cff85b98a64c6ae6462afe90ffaf58876ec90ca58dc53
+F04,包装装箱,码垛装箱,i10H + i5H,False,11,True,18.48,5,True,7bee69966cd3ecf7dea472bfd4df281040f5bfe2e1cab73aab515f24dbc22dac
+F04,包装装箱,码垛装箱,i10H + i5H,False,19,True,18.65,5,True,f73e4930f944c899272de747b66d8b817bb4853beb2e4aecb343fb57f46252b3
+F04,包装装箱,码垛装箱,i10H + i5H,False,31,True,18.572,5,True,470d05d77e21b29956953f17559d9d36b9c4c0886f2c0770a7bda0059d9282a3
+F05,包装装箱,拆包换件,i10H + i5H,False,11,True,18.906,5,True,c4bd5fdd2a4f53c28af1bf1758c24b9e172b08fc7eca44cacc418a09535c437b
+F05,包装装箱,拆包换件,i10H + i5H,False,19,True,18.756,5,True,56a499f5607983addf99ed315ffabd23e1cb37b55113ceddebf3d7182e84f196
+F05,包装装箱,拆包换件,i10H + i5H,False,31,True,18.924,5,True,7da92403200fd6ae5f5e7148c93875ab0760918519b12bcc1bf1a0a131adea97
+F06,包装装箱,盖板封盒,i10H + i5H,False,11,True,18.314,5,True,7f513065fbaf43bd1174920b169d6845e4331231c5115d279711244a7fa186db
+F06,包装装箱,盖板封盒,i10H + i5H,False,19,True,18.444,5,True,f2e7eb0cd2cbb6d95a9e4fc3de8b83f62d5219ecc6951d99379d8cdb09bd0d15
+F06,包装装箱,盖板封盒,i10H + i5H,False,31,True,18.414,5,True,5df20dc50c897257662d5d2828761042e46a1479de2dd1e9ba54aa2f117d4e02
+G01,工业装配,圆销入孔,i10H,False,11,True,9.506,4,True,fa8f0c0f3a32a75451fa0044597fdfd31e49b74afd1688a568baf19a93809117
+G01,工业装配,圆销入孔,i10H,False,19,True,9.558,4,True,4626ae64ca04dbc85380db56e47f757de324a734da3a6cc5d2a4d9e9723af1ad
+G01,工业装配,圆销入孔,i10H,False,31,True,9.234,4,True,439c84f6de9f1e5c3b99165c571a5257ce7735cf01ffde5b70889826466ad5f7
+G02,工业装配,定向键入槽,i10H,False,11,True,9.554,5,True,ac19c4631b80afec356d3ea367bb163d02d87bac93a0bc98c937cbd21d60720c
+G02,工业装配,定向键入槽,i10H,False,19,True,9.266,5,True,b51fcd1c0d8f176a66dce84ccd5717f731a9caf60fc3f8fcb8afcac7fb0fddc7
+G02,工业装配,定向键入槽,i10H,False,31,True,9.494,5,True,55e0600e1e4c038f33d0c2cbea36cc759514dd0bba9bf1b3c9e6d56560c0056d
+G03,工业装配,套环上轴,i10H,False,11,True,10.182,4,True,4fc81f52c31728f709c1585d2f992c3889e82647d9a4efb1e8cedb76485c81e7
+G03,工业装配,套环上轴,i10H,False,19,True,9.736,4,True,2e41e3fed3277b13ed85391b17a654ea7883fa19c98692aa24dab9b8f15a78ce
+G03,工业装配,套环上轴,i10H,False,31,True,10.238,4,True,53c541c8cebafccd67de8c02abe941c4edb06163a51e34a34d425c3fa4b93a1a
+G04,工业装配,双孔桥板装配,i10H,False,11,True,9.776,6,True,e12fc696fe135063aa4cd09f56a593f4497e4da11d8690dd27421f2db822eb67
+G04,工业装配,双孔桥板装配,i10H,False,19,True,9.99,6,True,d4e655e1a43bbe3797b699e1fb7dc9fca370177433519d87decd773e09966f85
+G04,工业装配,双孔桥板装配,i10H,False,31,True,9.67,6,True,cddcd06ad67b15b624c3249f1d12aecafa5905e4d796d2fd5ac05ba1334e5ab5
+G05,工业装配,压轨侧向进给,i10H,False,11,True,9.76,4,True,74dae78b344a27071f2a8aafb6da5fbeb139fd1f9c28e1bd252e925d159d74c1
+G05,工业装配,压轨侧向进给,i10H,False,19,True,9.618,4,True,9ea2b112b1880d048aa460d3bf7584c2c8bf6f66ebf15e877383ab16a5998460
+G05,工业装配,压轨侧向进给,i10H,False,31,True,9.466,4,True,02630d10ef91020c7e9814db6bcfe241534b52e79bb520d5ea4e58927a162ba1
+G06,工业装配,双臂装座插芯,i10H+i5H,False,11,True,19.806,6,True,077ed06f0cd245dd313babb36a784715432478ddf566ea22439e48b8943e9597
+G06,工业装配,双臂装座插芯,i10H+i5H,False,19,True,19.886,6,True,19e0b509ad2beb32471cdfcaea5707a2b6c0c895e0baf0f0e58659f79f264af3
+G06,工业装配,双臂装座插芯,i10H+i5H,False,31,True,19.974,6,True,f5d1ee19852dcf90911d7d9cfd094de83eb055f45c643f5d0a204c16e68feb89
+H01,质检返工,夹爪测宽分流,i10H,False,11,True,6.362,4,True,219e7eeb8d30a797fc919935bef686577e1737c681d82fa0c4faefcc1d45cd20
+H01,质检返工,夹爪测宽分流,i10H,False,19,True,6.362,4,True,1937e3090525404d77528dd3ff7c3a85dee1c5684379685184d6ffa9249957f6
+H01,质检返工,夹爪测宽分流,i10H,False,31,True,6.362,4,True,1ba373e29affbb99e9feef59d9c865e3e24e8c26587a0fc78caf1d2712dc2e08
+H02,质检返工,差重剔料,i10H,False,11,True,6.532,5,True,fd41b616c03b3e0ea75746459c890bd7e377338130a44bea44ee7ff7cfa38d83
+H02,质检返工,差重剔料,i10H,False,19,True,6.532,5,True,54683332bb197aaeae39ab40efa5132f5a8191a7cc014bed251b8328af41a9af
+H02,质检返工,差重剔料,i10H,False,31,True,6.532,5,True,46b02af71843a12c20f9de1b288548ab6a9dbc3c12386e33e68d524a60128c75
+H03,质检返工,侧标读码,i10H,False,11,True,7.672,5,True,b29e495f6606611fe7ac3c09a8cf1046abaef774bc66f637ff3899b08c66691f
+H03,质检返工,侧标读码,i10H,False,19,True,7.672,5,True,0914d6f0e8ac27705afedeedb3d7d3f8a9328a4ee8d53afa70d1705e1187f036
+H03,质检返工,侧标读码,i10H,False,31,True,7.672,5,True,c2743ae0a68f70cc91fe931d65ba8cf4d57f4daa7b8b4fc4a3ef5dc858a00ff1
+H04,质检返工,按键回弹筛查,i10H,False,11,True,4.92,4,True,eb2162e7a9c909d01e7e6e4f6eff05f6d00a106f286a2706fad899e391c1f3c3
+H04,质检返工,按键回弹筛查,i10H,False,19,True,4.92,4,True,ed8dc964f7f765c76b94b3faebcabd8f42bed4aa49f17f972a8b0f7700081351
+H04,质检返工,按键回弹筛查,i10H,False,31,True,4.92,4,True,ca9f5ae54648f4af0bc2cb6caa5c6992b614b0836ee35168181b7f961c609c99
+H05,质检返工,凸销补压,i10H,False,11,True,4.14,2,True,967ae3d23e61e4d58347ab0f4d071f2e47e5486562a72e1c2458c33a53f95d58
+H05,质检返工,凸销补压,i10H,False,19,True,4.14,2,True,73e314dce76ee7fe74bd33cf7e17c6ccc31ec5052d7b52a1c5eb70d93567befa
+H05,质检返工,凸销补压,i10H,False,31,True,4.14,2,True,4dcfb97c750b8f33410714b658b23921b66a001d65296e051d11dfb9a3344297
+H06,质检返工,双端拉伸复检,i10H + i5H,False,11,True,4.37,3,True,86c84505f18969e311c87052e767ecc8881268a3310778fa4203b6121cced3cf
+H06,质检返工,双端拉伸复检,i10H + i5H,False,19,True,4.37,3,True,e61a3939bced4fe169885a9f5b2629b17a7cbbd1cd20f1ff607b76d3327589fd
+H06,质检返工,双端拉伸复检,i10H + i5H,False,31,True,4.37,3,True,c4988e051a077cb6c5a47f102eb01cbf70fcd89875739b6d54e78b724e071546

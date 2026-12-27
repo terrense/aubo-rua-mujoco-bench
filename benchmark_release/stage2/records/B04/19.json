@@ -1,0 +1,536 @@
+{
+  "initial": {
+    "item": "079_remotecontrol",
+    "x_y_yaw_deg": [
+      -0.4442998,
+      -0.0198529,
+      5.46998
+    ],
+    "order_deg": -22
+  },
+  "events": [
+    [
+      0.0,
+      "定位工件"
+    ],
+    [
+      0.18,
+      "i10H 定位"
+    ],
+    [
+      0.43,
+      "i10H 抓取"
+    ],
+    [
+      2.05,
+      "i10H 核验夹持"
+    ],
+    [
+      2.31,
+      "i10H 递出"
+    ],
+    [
+      5.69,
+      "i5H 定位"
+    ],
+    [
+      5.94,
+      "i5H 抓取"
+    ],
+    [
+      8.342,
+      "i5H 核验夹持"
+    ],
+    [
+      8.602,
+      "i10H 撤离"
+    ],
+    [
+      11.382,
+      "读取工单"
+    ],
+    [
+      11.532,
+      "i5H 负向 22° 放置"
+    ],
+    [
+      16.354,
+      "核验终态"
+    ]
+  ],
+  "evidence": {
+    "item": "079_remotecontrol",
+    "segments": [
+      {
+        "ticks": 5,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": false,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 914,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "cart",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 2,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "cart",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 240,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "cart",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 1,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 1,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "cart",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 12,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": false,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 105,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": false,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 257,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 65,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 837,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 64,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 214,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 1349,
+        "giver": true,
+        "receiver": false,
+        "giver_touch": true,
+        "receiver_touch": false,
+        "surface": "air",
+        "high": true,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 269,
+        "giver": true,
+        "receiver": true,
+        "giver_touch": true,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 1445,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 182,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 51,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 589,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": false
+      },
+      {
+        "ticks": 130,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 66,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": true,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 315,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": true,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 73,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": false,
+        "stable": false,
+        "in_goal": false,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 39,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "air",
+        "high": false,
+        "stable": false,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 2,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "table_B",
+        "high": false,
+        "stable": false,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 145,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 1,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 2,
+        "giver": false,
+        "receiver": true,
+        "giver_touch": false,
+        "receiver_touch": true,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      },
+      {
+        "ticks": 1102,
+        "giver": false,
+        "receiver": false,
+        "giver_touch": false,
+        "receiver_touch": false,
+        "surface": "table_B",
+        "high": false,
+        "stable": true,
+        "in_goal": true,
+        "valid_grip": true,
+        "second_grip": false,
+        "over_goal": true
+      }
+    ],
+    "errors": [],
+    "measured_span": {
+      "0": [
+        -0.30773876687632556,
+        -0.17156986625514312
+      ],
+      "1": [
+        0.1726687165923455,
+        0.3084716437607032
+      ]
+    },
+    "order_deg": -22,
+    "read_deg": -22,
+    "read_s": 11.532,
+    "yaw_deg": -21.914292888145035,
+    "final_m": [
+      0.384613879204467,
+      0.00022337268493222688,
+      0.7104185809687897
+    ],
+    "controller_error": "",
+    "success": true,
+    "points": 100,
+    "elapsed_s": 16.954,
+    "milestones_s": {
+      "giver": 2.66,
+      "cohold": 8.212,
+      "receiver": 8.77,
+      "placed": 15.25
+    },
+    "violations": [],
+    "missing": []
+  },
+  "camera": [
+    -0.08,
+    0.05,
+    0.84,
+    1.88,
+    90,
+    -24
+  ],
+  "code": "B04",
+  "family": "双臂交接",
+  "seed": 19,
+  "task": {
+    "title": "读单定向交付",
+    "goal": "接收臂独持遥控器后读取工单，按正负 22 度指示定向放置，姿态误差小于 3 度。",
+    "arms": "i10H + i5H",
+    "agv": false
+  },
+  "solver": "rule",
+  "mujoco": "3.3.7",
+  "duration_s": 16.94,
+  "checks": {
+    "递出臂独持": true,
+    "空中共持": true,
+    "接收臂独持": true,
+    "落点释放稳放": true,
+    "全程无违规": true,
+    "先独持后读取": true,
+    "定向误差小于3度": true
+  },
+  "passed": true,
+  "frames": 848,
+  "trajectory_sha256": "dd53fb2dd7cd427234955d63b5119b258c344cd35b554959258eed9d0bede057"
+}
