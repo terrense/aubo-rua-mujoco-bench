@@ -1,0 +1,112 @@
+{
+  "repository": "https://github.com/AuboRobot/aubo_description",
+  "revision": "47fa5e02fa873f27f7e812d31f31e3f4cf5e56b1",
+  "resolved_links": {
+    "meshes/aubo_i10H/collision": "../aubo_i10/collision/",
+    "meshes/aubo_i5H/collision": "../aubo_i5/collision/"
+  },
+  "files": [
+    {
+      "file": "meshes/aubo_i10H/collision/link0.STL",
+      "upstream": "meshes/aubo_i10/collision/link0.STL",
+      "git_object": "3a313f8dcdca6631c350e5b169f65d3d2d6e3dcb",
+      "sha256": "296dfac69ceae4c2010bb6a74228c4a64ed94c71fb192f6df82c40e7d7112ade"
+    },
+    {
+      "file": "meshes/aubo_i10H/collision/link1.STL",
+      "upstream": "meshes/aubo_i10/collision/link1.STL",
+      "git_object": "de299a249c81d592a931f1c677ee75640035b015",
+      "sha256": "8cc505666e8b1e3e8c246084a4c06f6b6689b3bd66d802e16644e03ac9feaaac"
+    },
+    {
+      "file": "meshes/aubo_i10H/collision/link2.STL",
+      "upstream": "meshes/aubo_i10/collision/link2.STL",
+      "git_object": "96734f84216c3ba498654cbd754ba57c1906046a",
+      "sha256": "c78dae93f7f467dd7bd69e1333b9ef1517e71e1143895847ae5dae3cabba0901"
+    },
+    {
+      "file": "meshes/aubo_i10H/collision/link3.STL",
+      "upstream": "meshes/aubo_i10/collision/link3.STL",
+      "git_object": "fc728268cc89e2c86ae09eea9f404b98f33358b0",
+      "sha256": "3726167293081bd6285ae782020457566d7f1b48db6810c46b6bcbe796a6984a"
+    },
+    {
+      "file": "meshes/aubo_i10H/collision/link4.STL",
+      "upstream": "meshes/aubo_i10/collision/link4.STL",
+      "git_object": "c9ca7646f5c765344e5cd0292b9bb977973bb33c",
+      "sha256": "7919a692e69b3f008245cee9a5991d9a8aac74449ab6eb61d82918b7eb374c1e"
+    },
+    {
+      "file": "meshes/aubo_i10H/collision/link5.STL",
+      "upstream": "meshes/aubo_i10/collision/link5.STL",
+      "git_object": "065253cce817ec0f5cb3b873aa2e15c21704b8ff",
+      "sha256": "c0f0149a002ba9ec09f923b14d1bfcb398659c82cf189ef8903698392b60cb82"
+    },
+    {
+      "file": "meshes/aubo_i10H/collision/link6.STL",
+      "upstream": "meshes/aubo_i10/collision/link6.STL",
+      "git_object": "7a6a9ebf6f697a816ef879022d1e81844143000b",
+      "sha256": "3bf3e6602b2bd415f474e438f59324f82c9e2348662f35e57630038c2a5fbc2f"
+    },
+    {
+      "file": "meshes/aubo_i5H/collision/link0.STL",
+      "upstream": "meshes/aubo_i5/collision/link0.STL",
+      "git_object": "8ee490cced5acc62c85b23bbe88624ce399309fd",
+      "sha256": "fc70e195eeb2e9281e17fc2f32bb418fbca28f7460919902ea2b86a3eef62d6c"
+    },
+    {
+      "file": "meshes/aubo_i5H/collision/link1.STL",
+      "upstream": "meshes/aubo_i5/collision/link1.STL",
+      "git_object": "00bf11a8b41728f098f46339baf0ae5208bbe346",
+      "sha256": "b068360a0c5241568ea8f78a2523c059e96cc954b5a4f4e06c184189bcb6095b"
+    },
+    {
+      "file": "meshes/aubo_i5H/collision/link2.STL",
+      "upstream": "meshes/aubo_i5/collision/link2.STL",
+      "git_object": "44fedeb0098a1ad422c221778a4db51200974ba7",
+      "sha256": "a887276a3c3241c06cca8b41e86c6dd77496991a9fe29aaec7e83ec5aee0c361"
+    },
+    {
+      "file": "meshes/aubo_i5H/collision/link3.STL",
+      "upstream": "meshes/aubo_i5/collision/link3.STL",
+      "git_object": "35e7f691864f0a3b1e145ce3477e858e6ffc777a",
+      "sha256": "92b2a48d0e3df35c344725066ccc00e8eb302d83a8037776915482c37ce91ce6"
+    },
+    {
+      "file": "meshes/aubo_i5H/collision/link4.STL",
+      "upstream": "meshes/aubo_i5/collision/link4.STL",
+      "git_object": "36a9e4a54f321518714369aacdf0fe49e6ed9e37",
+      "sha256": "8922499305bc14a58823b3726b540c5e809a7771ef418823db915bc0b224db1b"
+    },
+    {
+      "file": "meshes/aubo_i5H/collision/link5.STL",
+      "upstream": "meshes/aubo_i5/collision/link5.STL",
+      "git_object": "e527bb6be9593812604c0c25891e9d25298393ef",
+      "sha256": "859f746bf0ab64a84db7ffe52f04a346be03bd075b6f1b18b2a267fc57bc0ae2"
+    },
+    {
+      "file": "meshes/aubo_i5H/collision/link6.STL",
+      "upstream": "meshes/aubo_i5/collision/link6.STL",
+      "git_object": "2e9c032e5ef9830d13190285898f0b11f74971cc",
+      "sha256": "e319fd5d4e51c1a5289cc79abafcb5b2a7952897059df428855dad5d60ebd2ab"
+    },
+    {
+      "file": "package.xml",
+      "upstream": "package.xml",
+      "git_object": "67d3dd5222e85fe87ea046acd5c8833d9c6e693f",
+      "sha256": "2f0fa992a99df5c5c5852395c86189cdc6368639d3390fe02275ff381d8568b4"
+    },
+    {
+      "file": "urdf/aubo_i10H.urdf",
+      "upstream": "urdf/aubo_i10H.urdf",
+      "git_object": "75575feb646f48f43bdd444afd29187354d5fd72",
+      "sha256": "fc08d135833de765710719a4cb7c77f95fa9d9ba0b29a6ac094026f7fa299fca"
+    },
+    {
+      "file": "urdf/aubo_i5H.urdf",
+      "upstream": "urdf/aubo_i5H.urdf",
+      "git_object": "14895d96e8d7181e3234fd56ed680e8dffd5171e",
+      "sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80"
+    }
+  ]
+}
