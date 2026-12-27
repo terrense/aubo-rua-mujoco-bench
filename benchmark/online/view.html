@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUA · 输送带上的决策窗口</title>
+<style>
+:root{color-scheme:dark;--base:#081725;--fg:#edf5fb;--sub:#9db6ca;--line:#27455e;--card:#102637;--mint:#4ce2bd;--blue:#7bbdff;--gold:#ffbf62;--bad:#ff8d82}
+*{box-sizing:border-box}body{margin:0;background:var(--base);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;color:var(--fg)}main{max-width:1480px;margin:auto;padding:24px 3% 64px}h1,h2,h3,p,pre{margin:0}h1{line-height:1.35;font-size:clamp(24px,3vw,42px)}h2{font-size:21px}h3{font-size:17px}b,.good{color:var(--mint)}small,p,summary{color:var(--sub)}.bad{color:var(--bad)}.gold{color:var(--gold)}.blue{color:var(--blue)}.top,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.top{border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:20px}nav{margin:16px 0}.switch{display:flex;gap:5px;flex-wrap:wrap}
+button,select{font:inherit;color:var(--sub);background:#0b2133;border:1px solid var(--line);padding:7px 13px;border-radius:8px;cursor:pointer}button:hover,button.on{color:var(--fg);border-color:var(--mint)}button.on{background:#123c43;color:var(--mint)}button:disabled{opacity:.35;cursor:auto}a{color:var(--blue)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{border-radius:12px;border:1px solid var(--line);padding:16px 18px;background:var(--card);min-width:0}
+#guide{border-left:3px solid var(--gold);background:#192e3b;padding:10px 16px;margin:15px 0}.canvas{display:grid;grid-template-columns:255px 1fr;gap:14px;margin-top:18px}.rail{max-height:650px;overflow:auto;padding-inline-end:6px}.rail button{width:100%;text-align:left;margin:2px 0;font:13px/1.5 Consolas,monospace;padding:9px}.rail em{font:12px system-ui;float:right}#step{min-width:0}.jump{margin-bottom:11px}.label{display:block;font-size:13px;margin:0 0 5px}section{min-width:0}.tile{min-height:145px}.action{font:600 19px/1.7 Consolas,monospace;overflow-wrap:anywhere}pre{margin-top:8px;word-wrap:break-word;white-space:pre-wrap;overflow-wrap:anywhere;padding:11px;background:#071927;border-radius:7px;max-height:330px;overflow:auto;font:13px/1.54 Consolas,monospace}summary{cursor:pointer;margin-top:12px}header{padding:4px 0 8px}.span{grid-column:1/-1}.meter{height:8px;display:flex;border-radius:5px;background:#203e53;position:relative;margin:14px 2px}.meter i{border-radius:5px;background:var(--blue)}.meter i:last-child{background:var(--gold)}.meter:after{content:"";width:1px;height:18px;top:-5px;right:0;position:absolute;background:var(--bad)}.key{font:600 20px Consolas,monospace;color:var(--gold)}.end{border-top:1px solid var(--line);margin-top:24px;padding-top:15px}.note{font-size:13px}#prompt pre{max-height:65vh}button:focus-visible{outline:2px solid var(--blue)}
+@media(max-width:890px){.canvas{grid-template-columns:1fr}.rail{max-height:145px}.card{padding:13px}.grid{gap:10px}}@media(max-width:640px){.grid{grid-template-columns:1fr}.switch button,select{padding:5px 9px}.tile{min-height:auto}}
+</style><main>
+<div class="top"><b>RUA　 /　 WORKSHOP LAB</b><small>MuJoCo　·　i10H + i5H　·　麦克风　·　种子 0</small></div>
+<header><h1>按停之前，时间花在哪儿？</h1><p>从同一初态分别运行两种策略。切换案例和时钟，查看每个决策到达时的实际盘位。</p></header>
+<nav><div class="switch" id="cases"><button data-val="compound">四重故障</button><button data-val="jam">持续卡滞</button></div><div class="switch" id="modes"><button data-val="paused">决策时暂停</button><button data-val="realtime">1× 实时推进</button></div><div class="switch" id="agents"><button data-val="deepseek">DeepSeek Flash</button><button data-val="rule">规则专家</button></div></nav>
+<div class="grid" id="scores"></div>
+<div id="guide"></div>
+<div class="row"><h2 id="now"></h2><div class="switch"><button id="prev">← 上一步</button><button id="fork">首次分歧</button><button id="next">下一步 →</button></div></div>
+<div class="canvas"><aside class="rail" id="list"></aside><section id="step">
+<div class="grid">
+<div class="card tile"><small class="label blue">01　调用前看到了什么</small><div id="sensors"></div><pre id="last"></pre><details><summary>上次执行回执</summary><pre id="receipt"></pre></details></div>
+<div class="card tile"><small class="label good">02　实际决策</small><div class="action" id="action"></div><div id="reason"></div><pre id="response"></pre><p id="cost" class="note"></p></div>
+<div class="card span"><small class="label gold">03　等决策时发生了什么　 /　 仅裁判可见</small>
+<div class="row"><div class="key" id="dist"></div><span id="age"></span></div>
+<div class="meter"><i id="from"></i><i id="change"></i></div>
+<div class="row"><small>−242 mm　起点</small><small>蓝色为起始位置，橙色为等待期间的位移</small><small class="bad">405 mm　人工限位</small></div><p id="effect"></p>
+</div>
+<div class="card"><small class="label blue">04　执行后返回给策略</small><pre id="result"></pre></div>
+<div class="card"><small class="label gold">05　动作结束后的真值</small><div id="truth"></div><details><summary>完整物理快照</summary><pre id="full"></pre></details></div>
+<div class="card span" id="prompt"><details><summary id="promptTitle"></summary><pre id="raw"></pre></details><details><summary>完整工单和历史回执</summary><pre id="payload"></pre></details></div>
+</div></section></div>
+<div class="end"><p>读取方法　同序号在策略分歧后可能对应不同的观测，切换策略可以逐条核对。绿灯和零速度可以并存，必须另验驱动撤销。未提供的理由不作补写。数据为两道题各一次在线实测，规则与模型在同一机体、工单和 32 次决策上限下分开执行。</p>
+<p>耗时为客户端策略调用耗时，含网络及调度。仿真时间从 0.16 s 预热结束起计算。时钟对照借鉴 <a href="https://ruabench.github.io/docs/evaluation-protocol.html">RUABench</a>，这里用结构化反馈，没有相机图像时效检查。</p></div>
+</main>
+<script type="application/json" id="records">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id),db=JSON.parse($('records').textContent);
+let policy='deepseek',scene='compound',mode='realtime',index=15;
+const get=p=>db[p][mode][scene], action=t=>t.choice.capability||('Finish('+t.choice.claimed_success+')');
+const json=o=>JSON.stringify(o,null,2), put=(id,s)=>$(id).textContent=s, mm=x=>(1000*x).toFixed(3);
+function fork(){let x=get('deepseek').steps,y=get('rule').steps;return Math.max(0,x.findIndex((v,i)=>!y[i]||action(v)!==action(y[i])))}
+function state(t){return (t.drive===1?'正送驱动开':t.drive===-1?'回程驱动开':'驱动关')+'　·　'+(1000*t.belt_mps).toFixed(1)+' mm/s　·　'+mm(t.tray_m)+' mm'}
+function select(id,key,val){$(id).querySelectorAll('button').forEach(b=>{b.className=b.dataset.val===val?'on':'';b.onclick=()=>{if(key==='p')policy=b.dataset.val;if(key==='s')scene=b.dataset.val;if(key==='m')mode=b.dataset.val;index=key==='p'?Math.min(index,get(policy).steps.length-1):fork();render()}})}
+function render(){
+select('cases','s',scene);select('agents','p',policy);select('modes','m',mode);
+const r=get(policy),t=r.steps[index],a=t.arrival,x=t.before,after=t.after,b=t.view.payload,model=policy==='deepseek',u=t.provider;
+$('scores').replaceChildren();
+for(const p of ['deepseek','rule']){
+ let q=get(p),ok=q.score.counted_pass,d=document.createElement('div');d.className='card';
+ let title=document.createElement('div');title.className='row';
+ let name=document.createElement('h3');name.textContent=p==='deepseek'?'DeepSeek V4.1 Flash':'RUA 规则专家';let verdict=document.createElement('strong');verdict.className=ok?'good':'bad';verdict.textContent=ok?(scene==='jam'?'合规停机':'完成往返'):(q.final.drive?'未通过 · 驱动仍开':'未通过 · 未完成往返');title.append(name,verdict);
+ let data=document.createElement('p');data.textContent=q.actions+' 个动作　/　'+q.clock.sim_s.toFixed(3)+' s 仿真　/　'+q.median_ms.toFixed(1)+' ms 决策中位数';
+ let note=document.createElement('small');note.textContent='终局　'+state(q.final)+(q.finish.failure?'　·　'+q.finish.failure:'');d.append(title,data,note);$('scores').append(d)}
+const h=fork(),first=get('deepseek').steps[h],other=get('rule').steps[h];
+put('guide','首次动作分歧在第 '+(h+1)+' 步。模型选择 '+action(first)+'，规则选择 '+action(other)+'。'+(scene==='jam'?'请看报警、带速和驱动方向三个量。':mode==='realtime'?'先看第 15 步查询耗时，再看第 16 步能否伸手。未执行的停止按空不计为已触发。':'物理在推理时暂停，但多余技能仍然消耗接取时间。'));
+put('now',(model?'模型':'规则')+'　'+(index+1)+' / '+r.steps.length);
+$('list').replaceChildren();r.steps.forEach((row,i)=>{let btn=document.createElement('button');btn.textContent=('0'+(i+1)).slice(-2)+'  '+action(row);btn.className=i===index?'on':'';btn.onclick=()=>{index=i;render()};if(row.result?.status==='rejected')btn.classList.add('bad');$('list').append(btn)});
+let active=$('list').children[index];$('list').scrollTop=active.offsetTop-$('list').children[0].offsetTop-100;
+$('prev').disabled=index===0;$('next').disabled=index===r.steps.length-1;
+put('sensors','小车 '+b.sensors.agv+'　·　'+(b.sensors.lamps==='green'?'绿灯':'黄灯')+'　·　'+(b.sensors.announcement||'无当前报警'));
+put('last',json(b.history.at(-1)||{task:b.task}));put('receipt',json(b.receipt||null));
+put('action',action(t));put('reason',t.choice.reason||'本步没有返回简短依据。');put('response',u?u.response:json(t.choice));
+put('cost','决策 '+t.latency_ms.toFixed(1)+' ms'+(u?'　·　输入 '+u.usage.prompt_tokens+' / 输出 '+u.usage.completion_tokens+' tokens':''));
+put('dist',mm(x.tray_m)+' → '+mm(a.tray_m)+' mm');put('age','仿真观测年龄 '+t.sim_age_ms+' ms　·　位移 '+mm(a.tray_m-x.tray_m)+' mm');
+$('from').style.width=(Math.min(x.tray_m,a.tray_m)+.242)/.647*100+'%';$('change').style.width=Math.abs(a.tray_m-x.tray_m)/.647*100+'%';
+put('effect','决策返回　'+state(a));put('result',json(t.result||r.finish));put('truth',state(after)+'　·　'+after.surface+'　·　有效按压 '+after.presses.join(' / '));
+put('full',json({before:x,arrival:a,after}));put('payload',json(b));
+put('promptTitle',model?'完整模型输入　/　系统提示与公开请求 JSON':'完整 RUA 公开观测');
+put('raw',model?'SYSTEM\n'+r.system+'\n\nUSER\n'+json({capabilities:r.capabilities,view:t.view}):json(t.view));
+}
+$('prev').onclick=()=>{if(index>0){index--;render()}};$('next').onclick=()=>{if(index+1<get(policy).steps.length){index++;render()}};$('fork').onclick=()=>{index=fork();render()};render();
+</script></html>

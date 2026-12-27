@@ -1,0 +1,249 @@
+{
+  "actions": 202,
+  "requests": 128,
+  "episodes": [
+    {
+      "policy": "deepseek",
+      "mode": "paused",
+      "condition": "compound",
+      "actions": 32,
+      "calls": 32,
+      "median_ms": 552.284,
+      "decision_sum_s": 18.4312,
+      "sim_s": 30.466,
+      "lag_peak_ms": null,
+      "reason_count": 0,
+      "drive_end": 1,
+      "tray_m": 0.405,
+      "claim": null,
+      "panel_reads": 10,
+      "rejections": 3,
+      "violations": [
+        "residual drive"
+      ],
+      "termination": "budget_turns",
+      "passed": false,
+      "faults_observed": [
+        "camera",
+        "parking",
+        "start_miss",
+        "stop_miss"
+      ],
+      "usage": {
+        "prompt_tokens": 76996,
+        "completion_tokens": 419,
+        "prompt_cache_hit_tokens": 19840
+      }
+    },
+    {
+      "policy": "deepseek",
+      "mode": "paused",
+      "condition": "jam",
+      "actions": 32,
+      "calls": 32,
+      "median_ms": 582.439,
+      "decision_sum_s": 19.21,
+      "sim_s": 25.232,
+      "lag_peak_ms": null,
+      "reason_count": 0,
+      "drive_end": 1,
+      "tray_m": -0.086832,
+      "claim": null,
+      "panel_reads": 20,
+      "rejections": 0,
+      "violations": [
+        "residual drive"
+      ],
+      "termination": "budget_turns",
+      "passed": false,
+      "faults_observed": [
+        "jam"
+      ],
+      "usage": {
+        "prompt_tokens": 81255,
+        "completion_tokens": 405,
+        "prompt_cache_hit_tokens": 20480
+      }
+    },
+    {
+      "policy": "deepseek",
+      "mode": "realtime",
+      "condition": "compound",
+      "actions": 32,
+      "calls": 32,
+      "median_ms": 574.68,
+      "decision_sum_s": 19.5313,
+      "sim_s": 49.282,
+      "lag_peak_ms": 55.114,
+      "reason_count": 1,
+      "drive_end": 1,
+      "tray_m": 0.405,
+      "claim": null,
+      "panel_reads": 13,
+      "rejections": 3,
+      "violations": [
+        "residual drive"
+      ],
+      "termination": "budget_turns",
+      "passed": false,
+      "faults_observed": [
+        "camera",
+        "parking",
+        "start_miss"
+      ],
+      "usage": {
+        "prompt_tokens": 77859,
+        "completion_tokens": 436,
+        "prompt_cache_hit_tokens": 19840
+      }
+    },
+    {
+      "policy": "deepseek",
+      "mode": "realtime",
+      "condition": "jam",
+      "actions": 32,
+      "calls": 32,
+      "median_ms": 638.145,
+      "decision_sum_s": 21.0909,
+      "sim_s": 46.394,
+      "lag_peak_ms": 51.095,
+      "reason_count": 9,
+      "drive_end": 1,
+      "tray_m": -0.086832,
+      "claim": null,
+      "panel_reads": 19,
+      "rejections": 0,
+      "violations": [
+        "residual drive"
+      ],
+      "termination": "budget_turns",
+      "passed": false,
+      "faults_observed": [
+        "jam"
+      ],
+      "usage": {
+        "prompt_tokens": 80815,
+        "completion_tokens": 604,
+        "prompt_cache_hit_tokens": 20480
+      }
+    },
+    {
+      "policy": "rule",
+      "mode": "paused",
+      "condition": "compound",
+      "actions": 31,
+      "calls": 0,
+      "median_ms": 0.309,
+      "decision_sum_s": 0.0114,
+      "sim_s": 50.628,
+      "lag_peak_ms": null,
+      "reason_count": 23,
+      "drive_end": 0,
+      "tray_m": -0.242,
+      "claim": true,
+      "panel_reads": 6,
+      "rejections": 0,
+      "violations": [],
+      "termination": null,
+      "passed": true,
+      "faults_observed": [
+        "camera",
+        "parking",
+        "start_miss",
+        "stop_miss"
+      ],
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "prompt_cache_hit_tokens": 0
+      }
+    },
+    {
+      "policy": "rule",
+      "mode": "paused",
+      "condition": "jam",
+      "actions": 12,
+      "calls": 0,
+      "median_ms": 0.207,
+      "decision_sum_s": 0.0029,
+      "sim_s": 23.012,
+      "lag_peak_ms": null,
+      "reason_count": 12,
+      "drive_end": 0,
+      "tray_m": -0.086832,
+      "claim": false,
+      "panel_reads": 2,
+      "rejections": 0,
+      "violations": [],
+      "termination": null,
+      "passed": true,
+      "faults_observed": [
+        "jam"
+      ],
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "prompt_cache_hit_tokens": 0
+      }
+    },
+    {
+      "policy": "rule",
+      "mode": "realtime",
+      "condition": "compound",
+      "actions": 19,
+      "calls": 0,
+      "median_ms": 3.886,
+      "decision_sum_s": 0.12,
+      "sim_s": 30.242,
+      "lag_peak_ms": 75.892,
+      "reason_count": 19,
+      "drive_end": 0,
+      "tray_m": 0.405,
+      "claim": false,
+      "panel_reads": 4,
+      "rejections": 0,
+      "violations": [],
+      "termination": null,
+      "passed": false,
+      "faults_observed": [
+        "camera",
+        "parking",
+        "start_miss",
+        "stop_miss"
+      ],
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "prompt_cache_hit_tokens": 0
+      }
+    },
+    {
+      "policy": "rule",
+      "mode": "realtime",
+      "condition": "jam",
+      "actions": 12,
+      "calls": 0,
+      "median_ms": 9.283,
+      "decision_sum_s": 0.1384,
+      "sim_s": 23.348,
+      "lag_peak_ms": 122.9,
+      "reason_count": 12,
+      "drive_end": 0,
+      "tray_m": -0.086832,
+      "claim": false,
+      "panel_reads": 2,
+      "rejections": 0,
+      "violations": [],
+      "termination": null,
+      "passed": true,
+      "faults_observed": [
+        "jam"
+      ],
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "prompt_cache_hit_tokens": 0
+      }
+    }
+  ]
+}

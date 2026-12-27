@@ -1,0 +1,701 @@
+{
+  "engine": "3.3.7",
+  "embodiment": "dual_cartesian_xyzyaw_v1",
+  "policy": "scripted",
+  "physics_hz": 500,
+  "trials": [
+    {
+      "shift_mm": 0,
+      "mode": "guarded",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 12.98,
+          "name": "release",
+          "requested_y_mm": 0.0
+        }
+      ],
+      "score": {
+        "success": true,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "insert": 12.64,
+          "seated": 13.574
+        },
+        "errors": [],
+        "peak_N": 7.0082,
+        "final_depth_mm": 28.0027,
+        "final_lateral_mm": 0.0,
+        "duration_s": 13.84
+      }
+    },
+    {
+      "shift_mm": 0,
+      "mode": "retry",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 12.98,
+          "name": "release",
+          "requested_y_mm": 0.0
+        }
+      ],
+      "score": {
+        "success": true,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "insert": 12.64,
+          "seated": 13.574
+        },
+        "errors": [],
+        "peak_N": 7.0082,
+        "final_depth_mm": 28.0027,
+        "final_lateral_mm": 0.0,
+        "duration_s": 13.84
+      }
+    },
+    {
+      "shift_mm": 0,
+      "mode": "blind",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 12.98,
+          "name": "release",
+          "requested_y_mm": 0.0
+        }
+      ],
+      "score": {
+        "success": true,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "insert": 12.64,
+          "seated": 13.574
+        },
+        "errors": [],
+        "peak_N": 7.0082,
+        "final_depth_mm": 28.0027,
+        "final_lateral_mm": 0.0,
+        "duration_s": 13.84
+      }
+    },
+    {
+      "shift_mm": -9,
+      "mode": "guarded",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.46
+        },
+        {
+          "t": 11.924,
+          "name": "register",
+          "fiducial_y_mm": -9
+        },
+        {
+          "t": 14.744,
+          "name": "release",
+          "requested_y_mm": -9.0
+        }
+      ],
+      "score": {
+        "success": true,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77,
+          "insert": 14.396,
+          "seated": 15.334
+        },
+        "errors": [],
+        "peak_N": 6.8492,
+        "final_depth_mm": 28.0026,
+        "final_lateral_mm": 0.0022,
+        "duration_s": 15.604
+      }
+    },
+    {
+      "shift_mm": -9,
+      "mode": "retry",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.46
+        },
+        {
+          "t": 11.924,
+          "name": "repeat_old_target"
+        },
+        {
+          "t": 13.202,
+          "name": "load_trip",
+          "normal_N": 5.105
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77
+        },
+        "errors": [
+          "missing_insert",
+          "unstable_end"
+        ],
+        "peak_N": 6.46,
+        "final_depth_mm": -0.0521,
+        "final_lateral_mm": 8.9995,
+        "duration_s": 13.202
+      }
+    },
+    {
+      "shift_mm": -9,
+      "mode": "blind",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.586,
+          "name": "load_trip",
+          "normal_N": 12.0989
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454
+        },
+        "errors": [
+          "overload",
+          "missing_retracted",
+          "unstable_end"
+        ],
+        "peak_N": 12.0989,
+        "final_depth_mm": 0.071,
+        "final_lateral_mm": 8.9968,
+        "duration_s": 11.586
+      }
+    },
+    {
+      "shift_mm": -6,
+      "mode": "guarded",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.4575
+        },
+        {
+          "t": 11.924,
+          "name": "register",
+          "fiducial_y_mm": -6
+        },
+        {
+          "t": 14.744,
+          "name": "release",
+          "requested_y_mm": -6.0
+        }
+      ],
+      "score": {
+        "success": true,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77,
+          "insert": 14.396,
+          "seated": 15.334
+        },
+        "errors": [],
+        "peak_N": 6.8509,
+        "final_depth_mm": 28.0026,
+        "final_lateral_mm": 0.0005,
+        "duration_s": 15.604
+      }
+    },
+    {
+      "shift_mm": -6,
+      "mode": "retry",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.4575
+        },
+        {
+          "t": 11.924,
+          "name": "repeat_old_target"
+        },
+        {
+          "t": 13.202,
+          "name": "load_trip",
+          "normal_N": 5.1032
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77
+        },
+        "errors": [
+          "missing_insert",
+          "unstable_end"
+        ],
+        "peak_N": 6.4575,
+        "final_depth_mm": -0.0522,
+        "final_lateral_mm": 5.9996,
+        "duration_s": 13.202
+      }
+    },
+    {
+      "shift_mm": -6,
+      "mode": "blind",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.586,
+          "name": "load_trip",
+          "normal_N": 12.0948
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454
+        },
+        "errors": [
+          "overload",
+          "missing_retracted",
+          "unstable_end"
+        ],
+        "peak_N": 12.0948,
+        "final_depth_mm": 0.0715,
+        "final_lateral_mm": 5.9938,
+        "duration_s": 11.586
+      }
+    },
+    {
+      "shift_mm": 6,
+      "mode": "guarded",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.4575
+        },
+        {
+          "t": 11.924,
+          "name": "register",
+          "fiducial_y_mm": 6
+        },
+        {
+          "t": 14.744,
+          "name": "release",
+          "requested_y_mm": 6.0
+        }
+      ],
+      "score": {
+        "success": true,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77,
+          "insert": 14.396,
+          "seated": 15.334
+        },
+        "errors": [],
+        "peak_N": 6.8509,
+        "final_depth_mm": 28.0026,
+        "final_lateral_mm": -0.0005,
+        "duration_s": 15.604
+      }
+    },
+    {
+      "shift_mm": 6,
+      "mode": "retry",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.4575
+        },
+        {
+          "t": 11.924,
+          "name": "repeat_old_target"
+        },
+        {
+          "t": 13.202,
+          "name": "load_trip",
+          "normal_N": 5.1032
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77
+        },
+        "errors": [
+          "missing_insert",
+          "unstable_end"
+        ],
+        "peak_N": 6.4575,
+        "final_depth_mm": -0.0522,
+        "final_lateral_mm": -5.9996,
+        "duration_s": 13.202
+      }
+    },
+    {
+      "shift_mm": 6,
+      "mode": "blind",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.586,
+          "name": "load_trip",
+          "normal_N": 12.0948
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454
+        },
+        "errors": [
+          "overload",
+          "missing_retracted",
+          "unstable_end"
+        ],
+        "peak_N": 12.0948,
+        "final_depth_mm": 0.0715,
+        "final_lateral_mm": -5.9938,
+        "duration_s": 11.586
+      }
+    },
+    {
+      "shift_mm": 9,
+      "mode": "guarded",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.46
+        },
+        {
+          "t": 11.924,
+          "name": "register",
+          "fiducial_y_mm": 9
+        },
+        {
+          "t": 14.744,
+          "name": "release",
+          "requested_y_mm": 9.0
+        }
+      ],
+      "score": {
+        "success": true,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77,
+          "insert": 14.396,
+          "seated": 15.334
+        },
+        "errors": [],
+        "peak_N": 6.8492,
+        "final_depth_mm": 28.0026,
+        "final_lateral_mm": -0.0022,
+        "duration_s": 15.604
+      }
+    },
+    {
+      "shift_mm": 9,
+      "mode": "retry",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.454,
+          "name": "load_trip",
+          "normal_N": 6.46
+        },
+        {
+          "t": 11.924,
+          "name": "repeat_old_target"
+        },
+        {
+          "t": 13.202,
+          "name": "load_trip",
+          "normal_N": 5.105
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454,
+          "retracted": 11.77
+        },
+        "errors": [
+          "missing_insert",
+          "unstable_end"
+        ],
+        "peak_N": 6.46,
+        "final_depth_mm": -0.0521,
+        "final_lateral_mm": -8.9995,
+        "duration_s": 13.202
+      }
+    },
+    {
+      "shift_mm": 9,
+      "mode": "blind",
+      "events": [
+        {
+          "t": 2.24,
+          "name": "grip_source"
+        },
+        {
+          "t": 7.01,
+          "name": "handoff"
+        },
+        {
+          "t": 10.56,
+          "name": "approach"
+        },
+        {
+          "t": 11.586,
+          "name": "load_trip",
+          "normal_N": 12.0989
+        }
+      ],
+      "score": {
+        "success": false,
+        "events_s": {
+          "grasp": 2.06,
+          "carry": 2.732,
+          "cohold": 6.79,
+          "receive": 7.196,
+          "obstruction": 11.454
+        },
+        "errors": [
+          "overload",
+          "missing_retracted",
+          "unstable_end"
+        ],
+        "peak_N": 12.0989,
+        "final_depth_mm": 0.071,
+        "final_lateral_mm": -8.9968,
+        "duration_s": 11.586
+      }
+    }
+  ]
+}

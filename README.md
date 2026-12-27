@@ -21,6 +21,23 @@
 
 每行都是独立实验。1.1 用脚本检验可执行性和裁判，没有把它累加到 1.0 分母。历史 [DeepSeek 对照](llm/comparison.csv) 有独立记录。当前没有训练后 VLA 成绩。详见 [14 类协作能力的覆盖范围](docs/coverage.md) 和 [1.1 数据索引](benchmark_release/v1_1/README.md)。
 
+## 实测更新　让输送带在推理时继续运行
+
+**[DeepSeek 和规则专家的现场对照](docs/online_workshop.md)　·　[逐步查看器](benchmark_release/research/online/index.html)　·　[延迟实验](docs/latency_study.md)　·　[论文差距](docs/research_gap.md)**
+
+麦克风入站后，模型在第 15 步主动复查相机。请求期间盘心从 278.307 mm 移到了 337.379 mm。第 16 步它选择右臂定位，绿灯仍亮，互锁拒绝。规则选择按停，也错过了这次实时接取窗口。七个同状态分支说明，接管时机和接管后的动作都重要。
+
+| 工况 | 规则暂停 | 模型暂停 | 规则实时 | 模型实时 |
+|---|---|---|---|---|
+| 四重故障 | 完成往返 | 超出轮数 | 关闭驱动，错过接取 | 超出轮数 |
+| 持续卡滞 | 正确停机 | 未关驱动 | 正确停机 | 未关驱动 |
+
+每格一次，主实验有 128 次全新 DeepSeek Flash 请求。各项只回答一个开发案例中的问题，不能代表模型的整体成功率。下载仓库后打开 `benchmark_release/research/online/index.html`，可逐步查看模型收到的公开输入、原始答复、执行回执及独立物理证据。
+
+![交接以后插入带偏移的插座，对比重新定位和继续施力](benchmark_release/research/industrial/press.jpg)
+
+**[新工业工艺 · 交接后插销](docs/industrial.md)**　五种孔位、三个控制脚本，15 次独立运行。先退回再定位成功 5 次，原位再试和继续下压各成功 1 次。该组不含语言模型，独立于冻结榜单。
+
 ## 车间里的 50.788 秒
 
 <div align="center">

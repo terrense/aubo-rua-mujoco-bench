@@ -1,5 +1,9 @@
 # 换机后从这里开始
 
+## 1.1 之后的独立研究
+
+先读 [RUA × DeepSeek](docs/online_workshop.md)、[时间对照](docs/latency_study.md)、[新装配工位](docs/industrial.md)和[对标记录](docs/research_gap.md)。数据位于 `benchmark_release/research`。复验默认离线，不主动请求模型。避免将真值和回执日志作为完整输入传给策略。新运行请使用独立的输出目录，并将工作区、大文件、临时目录和依赖缓存放到用户指定的数据盘。本机已迁移至 D 盘，优先在该盘的实体仓库内操作，避免从旧的兼容入口创建大文件。
+
 ## 当前交接目标　维护 MuJoCo 1.1 和冻结的 1.0
 
 先读 [1.1 数据与复核入口](benchmark_release/v1_1/README.md)、[覆盖范围](docs/coverage.md)、[车间回合](docs/workshop.md)、[策略与机体](docs/interfaces.md)、[导航与建图](docs/mobile.md)。当前交付仅含 MuJoCo。Isaac Sim 属于未来另行启动的 2.0。届时迁移任务描述、事件定义和负例，单独校准动力学与时间预算。

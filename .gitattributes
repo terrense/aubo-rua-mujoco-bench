@@ -16,4 +16,5 @@
 *.pcd -diff
 *.gz binary
 benchmark_release/v1_1/workshop/**/case.json -diff
-
+benchmark_release/research/**/record.json -diff
+benchmark_release/research/online/branches.json -diff
