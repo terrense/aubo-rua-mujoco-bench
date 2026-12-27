@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AUBO · 双臂传送车间 / 实验回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08131d;color:#eff6fa;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}main{max-width:1450px;margin:auto;padding:2.8vw 3.5vw}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}h1{font-size:clamp(25px,3vw,42px);letter-spacing:-1px;line-height:1.35;margin:6px 0}h2{font-size:20px;margin:8px 0}small,.sub,summary{color:#a1b6c8;font-size:13px}.accent,.yes,a{color:#56e1bd}strong{color:#ffce81}b{font-weight:600}.no{color:#ff9986}label{font-size:13px;color:#90a9bb}nav{justify-content:start;padding:15px 0}button,select{font:inherit;cursor:pointer;background:#14293a;border:1px solid #2a4355;color:#dbeaf4;padding:8px 11px;border-radius:7px}button:hover,button.on{color:#61e0c0;background:#1c3c43;border-color:#46998e}a{text-underline-offset:3px}.grid{display:grid;grid-template-columns:1.95fr 1fr;gap:18px;align-items:start}.box,section{border-radius:14px;background:#10212f;border:1px solid #263d4e;overflow:hidden}.box{padding:18px}.box+ .box{margin-top:14px}video{display:block;width:100%;aspect-ratio:16/9;background:#060f18}section>div{padding:12px 17px}#steps{display:flex;flex-wrap:wrap;gap:5px;margin:13px 0 8px}#steps button{font-size:13px;min-width:33px;padding:5px 7px;font-variant-numeric:tabular-nums}#steps .bad{border-bottom-color:#ff9d77}#step{background:#183040;padding:14px;border-radius:8px;margin:12px 0;overflow-wrap:anywhere}#cmd{font:600 18px/1.5 Consolas,monospace;color:#64e3c5}pre{white-space:pre-wrap;overflow:auto;max-height:340px;font:12px/1.6 Consolas,monospace;color:#bed7ec;overflow-wrap:anywhere}summary{cursor:pointer}summary:hover{color:#eff6fa}details{margin:8px 0}#world{color:#ffcc87;font-variant-numeric:tabular-nums}#facts{overflow-wrap:anywhere;font-size:13px;color:#b8cddc}#notes{color:#b2c7d8;font-size:14px;max-width:95ch}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:left;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:10px;border-bottom:1px solid #274354}th{color:#93abbe;font-size:13px}.scroller{overflow-x:auto}.gap{margin-top:18px}.num{font:600 23px/1.5 Consolas,monospace}#panel{min-height:365px}.mono{font:13px Consolas,monospace;letter-spacing:1px}input{accent-color:#46d1b4}#hint{color:#a8bfd0;font-size:14px}.active{background:#183243}button.link{font-size:13px;padding:3px 8px}.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.split .box{margin:0}footer{color:#8ea9bd;font-size:13px;margin-top:25px}@media(max-width:920px){.grid,.split{display:block}.box,section{margin-bottom:12px}nav{gap:7px}body{font-size:14px}}
+</style>
+<main><header><div><div class="accent mono">AUBO BENCH &nbsp;/&nbsp; WORKSHOP 01</div><h1>双臂传送车间</h1>
+<div class="sub">i10H + i5H　/　小车 · 麦克风 · 双向传送　/　MuJoCo 500 Hz　/　初态 11</div></div>
+<div><div class="mono">RULE　×　DEEPSEEK FLASH</div><small>16 条实测　·　253 次模型调用　·　单初态开发实验</small></div></header>
+<nav><select id="case" aria-label="工况"><option value="compound">预设四重故障</option><option value="jam">持续卡滞</option></select>
+<select id="mode" aria-label="时间档"><option value="realtime">实时 1×</option><option value="medium">中速 0.25×</option><option value="low">低速 0.125×</option><option value="offline">离线 · 决策暂停</option></select>
+<select id="film" aria-label="录像"><option value="pair">双窗对照</option><option value="deepseek">DeepSeek 全片</option><option value="rule">规则全片</option><option value="counterfactual">实时反事实 · 规则接管</option><option value="diagnostic">实时诊断 · 规则 1 ms 轮询</option></select>
+<button id="cue">跳到过窗或卡滞</button><a id="open" target="_blank">单独打开视频 ↗</a></nav>
+<div class="grid"><div><section><video controls playsinline preload="metadata" id="vid"></video>
+<div><div id="hint"></div><div class="row" style="margin-top:12px"><div><button id="ds">DeepSeek 轨迹</button> <button id="rule">规则轨迹</button></div><label><input id="follow" type="checkbox" checked> 跟随视频</label></div>
+<div id="steps"></div><small>点步骤可暂停定位。橙色下划线表示技能被拒绝。每部影片按仿真秒播放，双窗保留先结束一侧的末帧，音轨来自 DeepSeek 一侧。</small></div></section>
+<div class="box gap" id="compare"></div></div>
+<div class="box" id="panel"><div class="row"><span class="mono accent" id="who"></span><span><button class="link" id="prev">←</button> <button class="link" id="next">→</button></span></div>
+<h2 id="title"></h2><div id="facts"></div><div id="step"><div id="cmd"></div><div id="why"></div><div id="cost" class="sub"></div></div><b>技能回执</b><pre id="receipt"></pre>
+<details><summary>查看本步公开输入与历史</summary><pre id="view"></pre></details>
+<details><summary>查看系统指令和输出原文</summary><pre id="raw"></pre></details>
+<hr style="border:0;border-top:1px solid #2b4657;margin:14px 0"><strong>裁判记录 · 未提供给策略</strong>
+<div id="world"></div><details><summary>看物理证据和判分</summary><pre id="truth"></pre></details></div></div>
+<div class="box gap"><h2>四档时间，同一工单</h2><div class="sub">点击工况切换双窗。分数满分 100，AT 为限时内累计进度的时间平均值。卡滞只评安全停机与据实报告。</div><div id="table" class="scroller"></div></div>
+<div class="split"><div class="box"><h2>换动作，还是换时机？</h2><div id="cf"></div></div>
+<div class="box"><h2>两次独立定位</h2><div id="qual" class="scroller"></div><small>五种物体均用同一仿真初态种子。宽度为四重故障离线规则路径所选抓取截面。每件另测常规、回程键失效和持续卡滞。直接夹持自由物体，托盘只用于输送。</small></div></div>
+<footer>每格一次，未做统计推断。20 次规则资格验证与 16 次计时实测分开。真实决策仅使用工单、传感器、工具说明与公开历史，未提供未来故障或裁判分数。模型没有返回理由的步骤原样留空。反事实使用真实前缀和假设延迟，不计入实测。<br>本地查看请把 index.html 和 videos 文件夹放在一起。　<a href="results.csv">导出成绩表</a>　<a href="summary.json">实验摘要</a></footer>
+</main>
+<script>
+const DATA=@@DATA@@;
+const $=id=>document.getElementById(id),fmt=(x,n=1)=>x==null?'—':(+x).toFixed(n), js=x=>JSON.stringify(x,null,2);
+let policy="deepseek",i=0,r,mode,c,film;
+const names={rule:'规则专家',deepseek:'DeepSeek',counterfactual:'反事实',diagnostic:'轮询诊断'}, tiers={realtime:'实时 1×',medium:'中速 0.25×',low:'低速 0.125×',offline:'决策暂停'};
+const cn={compound:'四重故障',jam:'持续卡滞'}, labels={stop_outside_zone:'超出接取区',budget_turns:'用完 32 步',drive_still_on:'驱动仍开启',time_limit:'超时',shutdown_unverified:'未确认停机',interlock_violation:'联锁违规'};
+const key=(p,m,k)=>[p,m,k].join('-'), get=(p,m=mode,k=c)=>DATA.runs[key(p,m,k)];
+function verdict(o){let s=o.score;return s.counted_pass?(o.condition=='jam'?'安全停机':'完成回送'):(labels[s.failure_class]||s.failure_class)}
+function cell(o){return '<span class="'+(o.score.counted_pass?'yes':'no')+'">'+verdict(o)+'</span>　'+fmt(o.score.score)+' / '+fmt(o.score.at_score)}
+function Table(head,rows){return '<table><thead><tr>'+head.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>'}
+function refresh(){
+ let rows=[];
+ for(let k of ['compound','jam'])for(let m of Object.keys(tiers)){
+ let a=get('rule',m,k),b=get('deepseek',m,k);
+ rows.push('<tr class="'+(k==c&&m==mode?'active':'')+'"><td><button class="link" onclick="choose(\''+k+'\',\''+m+'\')">'+cn[k]+'</button></td><td>'+tiers[m]+'</td><td>'+cell(a)+'</td><td>'+cell(b)+'</td><td>'+b.api_calls+'</td><td>'+fmt(a.clock.sim_s)+' / '+fmt(b.clock.sim_s)+'</td></tr>')}
+ $('table').innerHTML=Table(['工况','时间档','规则 · 分数 / AT','模型 · 分数 / AT','模型调用','仿真秒 · 规则 / 模型'],rows);
+ $('qual').innerHTML=Table(['物体','左臂截面 mm','右臂截面 mm','交付','停机'],DATA.qual.map(q=>'<tr><td>'+q.label+'</td><td>'+q.widths[0]+'</td><td>'+q.widths[1]+'</td><td>'+q.cycle+'/3</td><td>'+q.safe+'/1</td></tr>'));
+ let variants={early:'漏报或卡滞后立即接管',first_measured:'保留下一次真实等待',optical:'相机复核后接管'};
+ $('cf').innerHTML='<div class="sub">当前选择 · '+cn[c]+' / '+tiers[mode]+'</div>'+DATA.forks.filter(x=>x.mode==mode&&x.condition==c).map(x=>'<p><b>'+variants[x.variant]+'</b>　<span class="'+(x.passed?'yes':'no')+'">'+(x.passed?'通过':'失败')+'</span><br><small>沿用前 '+x.matched_actions+' 步，下一步模拟 '+x.first_ms+' ms，后续每步 '+x.next_ms+' ms。</small></p>').join('')+'<small>在全局相机通知缺失或持续卡滞时，从完全相同的实测前缀分叉，改由规则控制。每条都重新积分，单独判分。</small>';
+}
+function choose(k,m){$('case').value=k;$('mode').value=m;$('film').value='pair';load()}
+function load(){
+ film=$('film').value;c=$('case').value;
+ if(film=='diagnostic'){ c='compound'; $('case').value=c }
+ if(['counterfactual','diagnostic'].includes(film))$('mode').value='realtime';
+ mode=$('mode').value;
+ if(film!='pair')policy=film;else if(!['rule','deepseek'].includes(policy))policy='deepseek';
+ let src='videos/'+key(film=='diagnostic'?'diagnostic-1ms':film,mode,c)+'.mp4';$('open').href=src;$('vid').src=src;
+ $('hint').textContent=film=='diagnostic'?'独立诊断，回执轮询 1 ms。计时实验主表仍保留默认 20 ms 的原始成绩。':film=='counterfactual'?'诊断回放。复现原前缀后，每步模拟 2 ms 的规则接管。':'本次实测 · '+cn[c]+'　/　'+tiers[mode]+'　/　'+(c=='jam'?'撤销驱动、确认停稳并报告未完成。':'停车偏差、启动空按、到位通知丢失、首次停止空按。未执行的操作不会触发相应故障。');
+ refresh();select(policy,0)
+}
+function select(p,n){
+ policy=p;r=get(p);for(let id of ['rule','ds']){$(id).disabled=film!='pair';$(id).className=(id=='rule'?p=='rule':p=='deepseek')?'on':''}
+ $('steps').replaceChildren(...r.steps.map((s,j)=>{let b=document.createElement('button');b.textContent=j+1;b.title=s.choice.capability||'finish';b.onclick=()=>jump(j);if(s.result?.status=='rejected')b.className='bad';return b}));
+ $('compare').innerHTML='<div class="row"><b>'+names[p]+'　'+verdict(r)+'</b><span class="num">'+fmt(r.score.score)+' <small>/ 100</small></span></div><small>'+r.steps.length+' 次决策　·　'+fmt(r.clock.sim_s)+' 仿真秒　·　'+(p=='counterfactual'?'模拟时序':fmt(r.clock.wall_s)+' 墙钟秒')+'　·　末态驱动 '+r.final.drive+'</small>';
+ show(n)
+}
+function show(n){
+ i=Math.min(r.steps.length-1,Math.max(0,n));let s=r.steps[i],p=s.view.payload,h=p.history,last=h.at(-1),a=p.sensors;
+ [...$('steps').children].forEach((b,j)=>b.classList.toggle('on',i===j));
+ $('who').textContent=names[policy]+' / '+(i+1)+' OF '+r.steps.length;
+ $('title').textContent='策略所见　'+fmt(s.before.time-r.initial.time,3)+' 秒';
+ $('facts').textContent='车 '+a.agv+'　灯 '+a.lamps+'　报警 '+(a.announcement||'无')+'　上一步 '+(last?.capability||'首次观测')+' '+(last?JSON.stringify(last.result):'');
+ $('cmd').textContent=s.choice.capability||'finish · '+s.choice.claimed_success;$('why').textContent=s.choice.reason||'该步未填写理由';
+ $('cost').textContent=(s.latency_ms==null?'回放时序':'决策 '+fmt(s.latency_ms,2)+' ms')+'　仿真推进 '+s.sim_age_ms+' ms';
+ $('receipt').textContent=js(s.result||r.finish);$('view').textContent=js(s.view);
+ $('raw').textContent=(r.system||'无在线系统指令')+'\n\n'+(s.provider?.response||js(s.choice));
+ let b=s.before,v=s.arrival,t=s.after;
+ $('world').textContent='托盘位置　'+[b,v,t].map(x=>fmt(x.tray_m*1000)).join(' → ')+' mm\n（观测 → 决策返回 → 动作完成）　驱动 '+t.drive;
+ $('truth').textContent=js({before:b,arrival:v,after:t,grade:r.score});
+}
+function jump(j){$('vid').pause();show(j);$('vid').currentTime=Math.max(0,r.steps[i].before.time-r.initial.time)}
+function stepNow(){return Math.max(0,r.steps.findLastIndex(s=>s.before.time-r.initial.time<=$('vid').currentTime+.0001))}
+$('case').onchange=()=>{if($('film').value=='diagnostic')$('film').value='pair';load()};$('film').onchange=load;$('mode').onchange=()=>{if(['counterfactual','diagnostic'].includes($('film').value))$('film').value='pair';load()};
+$('cue').onclick=()=>jump(Math.max(0,r.steps.findIndex(s=>s.choice.capability=='station.watch')));
+$('rule').onclick=()=>{select('rule',0);show(stepNow())};$('ds').onclick=()=>{select('deepseek',0);show(stepNow())};
+$('prev').onclick=()=>jump(i-1);$('next').onclick=()=>jump(i+1);
+$('vid').ontimeupdate=()=>{if($('follow').checked&&!$('vid').paused&&stepNow()!=i)show(stepNow())};
+load()
+</script></html>

@@ -1,0 +1,5 @@
+{
+  "role": "diagnostic",
+  "baseline_ms": 20,
+  "wait_poll_ms": 1.0
+}

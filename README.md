@@ -12,7 +12,15 @@
 
 这里会检查谁先拿起、何时共持、是否借了桌面、交付是否放稳，以及异常发生后，策略有没有根据新证据改变动作。每个回合都保留可复核的物理证据。无需购买机械臂、小车或相机。
 
-## 当前主实验　遨博 i10H + i5H 直接抓取
+## 当前主实验　遨博双臂与双向传送车间
+
+**[逐步回放页](benchmark_release/shopfloor/index.html)　·　[四重故障对比](benchmark_release/shopfloor/videos/pair-realtime-compound.mp4)　·　[持续卡滞对比](benchmark_release/shopfloor/videos/pair-realtime-jam.mp4)　·　[反事实接管](benchmark_release/shopfloor/videos/counterfactual-realtime-compound.mp4)　·　[协议和复跑](benchmark_release/shopfloor/README.md)**
+
+[![西门小车与双臂车间的同初态实测对照](benchmark_release/shopfloor/pair-realtime-compound.jpg)](benchmark_release/shopfloor/videos/pair-realtime-compound.mp4)
+
+规则专家和 DeepSeek Flash 使用同一份 RUA 技能与回执。小车从西门出发，i10H 直接夹取物体，i5H 负责停带、交付和发回空盘。持续卡滞时，带速为零仍需撤销驱动。麦克风的两个工况各跑四档时间，16 次实测分别通过 7/8 与 0/8。另有五种物体的 20 次离线资格检验，18 次反事实干预与 3 次轮询诊断。下载整个 `benchmark_release/shopfloor` 目录后打开回放页，查看当时的输入、动作和判分。以上均为单初态开发实验。
+
+## 前序实验　遨博 i10H + i5H 直接抓取
 
 **[38 秒并排合辑](benchmark_release/duopilot/overview.mp4)　·　[五件物体与复跑](benchmark_release/duopilot/README.md)　·　[下载后本地打开对照页](benchmark_release/duopilot/index.html)**
 

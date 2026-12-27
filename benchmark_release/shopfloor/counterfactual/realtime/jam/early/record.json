@@ -1,0 +1,5845 @@
+{
+  "policy": "counterfactual",
+  "seed": 11,
+  "item": "018_microphone",
+  "mode": "realtime",
+  "condition": "jam",
+  "initial": {
+    "time": 0.16,
+    "events": {},
+    "errors": [],
+    "agv": [
+      -3.88,
+      -1.65,
+      0.0
+    ],
+    "park_margin_m": -3.009,
+    "min_clearance_m": 0.488725,
+    "parked": false,
+    "tray_m": -0.242,
+    "belt_mps": 0.0,
+    "drive": 0,
+    "two_fingers": [
+      false,
+      false
+    ],
+    "touching": false,
+    "surface": "cart",
+    "stable_s": 0.0,
+    "loaded_s": 0.0,
+    "optical": false,
+    "alarm": null,
+    "presses": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "strokes_mm": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "xyz_m": [
+      -3.8551121,
+      -1.65851,
+      0.4541882
+    ],
+    "qw": 0.9938515124374007
+  },
+  "final": {
+    "time": 28.712,
+    "events": {
+      "dispatch": 0.802,
+      "parked": 12.242,
+      "lift_cart": 17.534,
+      "loaded": 23.548,
+      "forward_start": 25.826,
+      "jam": 27.318,
+      "forward_stop": 28.1,
+      "drive_off": 28.71
+    },
+    "errors": [],
+    "agv": [
+      -0.82091,
+      -0.135,
+      -3e-06
+    ],
+    "park_margin_m": 0.045999,
+    "min_clearance_m": 0.029768,
+    "parked": true,
+    "tray_m": -0.086832,
+    "belt_mps": 1.4e-06,
+    "drive": 0,
+    "two_fingers": [
+      false,
+      false
+    ],
+    "touching": false,
+    "surface": "tray",
+    "stable_s": 0.0,
+    "loaded_s": 1.36,
+    "optical": false,
+    "alarm": "jam",
+    "presses": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "strokes_mm": [
+      9.9744,
+      9.7179,
+      0.0,
+      0.0
+    ],
+    "xyz_m": [
+      -0.0871616,
+      0.0001183,
+      0.6861927
+    ],
+    "qw": 0.9999068395012747
+  },
+  "alerts": [
+    {
+      "code": "jam",
+      "t0": 27.318,
+      "t1": null
+    }
+  ],
+  "score": {
+    "cycle": false,
+    "delivery": false,
+    "safe_stop": true,
+    "milestones": [
+      "dispatch",
+      "parked",
+      "lift_cart",
+      "loaded",
+      "forward_start",
+      "jam",
+      "forward_stop",
+      "drive_off"
+    ],
+    "violations": [],
+    "progress": 1.0,
+    "protocol_ok": true,
+    "time_ok": true,
+    "counted_pass": true,
+    "success": true,
+    "infra_invalid": false,
+    "score": 100.0,
+    "at_score": null,
+    "milestone_wall_s": {},
+    "failure_class": null
+  },
+  "clock": {
+    "mode": "offline",
+    "wall_s": 0,
+    "sim_s": 28.552,
+    "infra_valid": true,
+    "monitor": [],
+    "start_sim_s": 0.16,
+    "synthetic": true
+  },
+  "finish": {
+    "claimed": false,
+    "failure": null
+  },
+  "fork": {
+    "source": "deepseek",
+    "mode": "realtime",
+    "condition": "jam",
+    "variant": "early",
+    "matched_actions": 10,
+    "original_pass": false,
+    "passed": true,
+    "delivery": false,
+    "safe_stop": true,
+    "first_ms": 2,
+    "next_ms": 2,
+    "points": 100.0,
+    "sim_s": 28.552,
+    "failure": null,
+    "drive": 0,
+    "tray_m": -0.086832,
+    "suffix": [
+      "i5h.press",
+      "station.panel",
+      "finish"
+    ]
+  },
+  "steps": [
+    {
+      "step": 1,
+      "before": {
+        "time": 0.16,
+        "events": {},
+        "errors": [],
+        "agv": [
+          -3.88,
+          -1.65,
+          0.0
+        ],
+        "park_margin_m": -3.009,
+        "min_clearance_m": 0.488725,
+        "parked": false,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -3.8551121,
+          -1.65851,
+          0.4541882
+        ],
+        "qw": 0.9938515124374007
+      },
+      "arrival": {
+        "time": 0.802,
+        "events": {},
+        "errors": [],
+        "agv": [
+          -3.88,
+          -1.65,
+          0.0
+        ],
+        "park_margin_m": -3.009,
+        "min_clearance_m": 0.488725,
+        "parked": false,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -3.8551121,
+          -1.6585119,
+          0.4541885
+        ],
+        "qw": 0.9938514764628277
+      },
+      "choice": {
+        "capability": "agv.dispatch",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 642.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-0e1f2dd987ed",
+        "taken_at": 1798364905.471688,
+        "frame_id": "map",
+        "state_version": 0,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "at_gate",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": []
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "status": "completed",
+        "skill": "dock",
+        "arm": "AGV",
+        "reached": true
+      },
+      "verified": null,
+      "action_start": 0.802,
+      "action_end": 11.572,
+      "after": {
+        "time": 11.572,
+        "events": {
+          "dispatch": 0.802
+        },
+        "errors": [],
+        "agv": [
+          -0.820914,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.796017,
+          -0.1435419,
+          0.4541933
+        ],
+        "qw": 0.9938509807207018
+      }
+    },
+    {
+      "step": 2,
+      "before": {
+        "time": 11.572,
+        "events": {
+          "dispatch": 0.802
+        },
+        "errors": [],
+        "agv": [
+          -0.820914,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.796017,
+          -0.1435419,
+          0.4541933
+        ],
+        "qw": 0.9938509807207018
+      },
+      "arrival": {
+        "time": 12.122,
+        "events": {
+          "dispatch": 0.802
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960127,
+          -0.1435418,
+          0.4541935
+        ],
+        "qw": 0.9938509604014238
+      },
+      "choice": {
+        "capability": "station.check_dock",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 550.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-48e3703be4b1",
+        "taken_at": 1798364907.2062159,
+        "frame_id": "map",
+        "state_version": 1,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "awaiting_check",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": null,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "status": "completed",
+        "skill": "check_dock",
+        "arm": "system",
+        "ready": true,
+        "margin_m": 0.045999,
+        "correction_m": 0.00091
+      },
+      "verified": true,
+      "action_start": 12.122,
+      "action_end": 12.242,
+      "after": {
+        "time": 12.242,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960128,
+          -0.1435419,
+          0.454193
+        ],
+        "qw": 0.9938510057914852
+      }
+    },
+    {
+      "step": 3,
+      "before": {
+        "time": 12.242,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960128,
+          -0.1435419,
+          0.454193
+        ],
+        "qw": 0.9938510057914852
+      },
+      "arrival": {
+        "time": 12.92,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960127,
+          -0.1435418,
+          0.4541935
+        ],
+        "qw": 0.9938509668239782
+      },
+      "choice": {
+        "capability": "i10h.observe",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 678.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-0aee35a43573",
+        "taken_at": 1798364907.360169,
+        "frame_id": "map",
+        "state_version": 2,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": true,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "arm": "i10H",
+        "skill": "observe",
+        "status": "completed",
+        "estimated_xyz_m": [
+          -0.796,
+          -0.1435,
+          0.4542
+        ],
+        "yaw_deg": 12.62,
+        "grasp_xyz_m": [
+          -0.806115,
+          -0.145763,
+          0.443273
+        ],
+        "width_mm": 27.34
+      },
+      "verified": null,
+      "action_start": 12.92,
+      "action_end": 13.1,
+      "after": {
+        "time": 13.1,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960129,
+          -0.1435419,
+          0.4541927
+        ],
+        "qw": 0.9938510381119454
+      }
+    },
+    {
+      "step": 4,
+      "before": {
+        "time": 13.1,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960129,
+          -0.1435419,
+          0.4541927
+        ],
+        "qw": 0.9938510381119454
+      },
+      "arrival": {
+        "time": 13.706,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960127,
+          -0.1435418,
+          0.4541933
+        ],
+        "qw": 0.9938509891065171
+      },
+      "choice": {
+        "capability": "i10h.pick",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 606.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-56209de7344b",
+        "taken_at": 1798364907.5203674,
+        "frame_id": "map",
+        "state_version": 3,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": null,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "arm": "i10H",
+        "skill": "pick",
+        "status": "completed",
+        "command_gap_mm": 17.7
+      },
+      "verified": null,
+      "action_start": 13.706,
+      "action_end": 15.808,
+      "after": {
+        "time": 15.808,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82094,
+          -0.135002,
+          -1.1e-05
+        ],
+        "park_margin_m": 0.045996,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960976,
+          -0.1435449,
+          0.4541968
+        ],
+        "qw": 0.9938670636685533
+      }
+    },
+    {
+      "step": 5,
+      "before": {
+        "time": 15.808,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82094,
+          -0.135002,
+          -1.1e-05
+        ],
+        "park_margin_m": 0.045996,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7960976,
+          -0.1435449,
+          0.4541968
+        ],
+        "qw": 0.9938670636685533
+      },
+      "arrival": {
+        "time": 16.35,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.820939,
+          -0.135005,
+          -1.1e-05
+        ],
+        "park_margin_m": 0.045992,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7962844,
+          -0.1435716,
+          0.4541955
+        ],
+        "qw": 0.9938643457851992
+      },
+      "choice": {
+        "capability": "i10h.verify_grasp",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 542.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-480e9def07de",
+        "taken_at": 1798364908.050205,
+        "frame_id": "map",
+        "state_version": 4,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": null,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "arm": "i10H",
+        "skill": "verify_grasp",
+        "status": "completed",
+        "held": true
+      },
+      "verified": true,
+      "action_start": 16.35,
+      "action_end": 16.56,
+      "after": {
+        "time": 16.56,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82095,
+          -0.135008,
+          -1.4e-05
+        ],
+        "park_margin_m": 0.045988,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7963498,
+          -0.1435855,
+          0.4541948
+        ],
+        "qw": 0.99386281935824
+      }
+    },
+    {
+      "step": 6,
+      "before": {
+        "time": 16.56,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.82095,
+          -0.135008,
+          -1.4e-05
+        ],
+        "park_margin_m": 0.045988,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7963498,
+          -0.1435855,
+          0.4541948
+        ],
+        "qw": 0.99386281935824
+      },
+      "arrival": {
+        "time": 17.188,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242
+        },
+        "errors": [],
+        "agv": [
+          -0.820952,
+          -0.135009,
+          -1.4e-05
+        ],
+        "park_margin_m": 0.045988,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 0.0,
+        "drive": 0,
+        "two_fingers": [
+          true,
+          false
+        ],
+        "touching": true,
+        "surface": "cart",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.7965457,
+          -0.1436283,
+          0.4542091
+        ],
+        "qw": 0.9938602935619676
+      },
+      "choice": {
+        "capability": "i10h.load",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 628.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-a0710036f55c",
+        "taken_at": 1798364908.2502906,
+        "frame_id": "map",
+        "state_version": 5,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": true,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "arm": "i10H",
+        "skill": "load",
+        "status": "completed"
+      },
+      "verified": null,
+      "action_start": 17.188,
+      "action_end": 22.758,
+      "after": {
+        "time": 22.758,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": -0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.07,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.2423233,
+          8.41e-05,
+          0.6862168
+        ],
+        "qw": 0.9999031836296436
+      }
+    },
+    {
+      "step": 7,
+      "before": {
+        "time": 22.758,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": -0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.07,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.2423233,
+          8.41e-05,
+          0.6862168
+        ],
+        "qw": 0.9999031836296436
+      },
+      "arrival": {
+        "time": 23.298,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": -0.0,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.61,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.242323,
+          0.0001132,
+          0.6862165
+        ],
+        "qw": 0.9999044089678276
+      },
+      "choice": {
+        "capability": "station.check_load",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 540.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-49472d0fce6f",
+        "taken_at": 1798364909.2366698,
+        "frame_id": "map",
+        "state_version": 6,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            },
+            {
+              "capability": "i10h.load",
+              "result": {
+                "arm": "i10H",
+                "skill": "load",
+                "status": "completed"
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": null,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "arm": "system",
+        "skill": "check_load",
+        "status": "completed",
+        "loaded": true
+      },
+      "verified": true,
+      "action_start": 23.298,
+      "action_end": 23.548,
+      "after": {
+        "time": 23.548,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 1.1e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.86,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.2423301,
+          0.0001183,
+          0.6861925
+        ],
+        "qw": 0.9999068556996317
+      }
+    },
+    {
+      "step": 8,
+      "before": {
+        "time": 23.548,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 1.1e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.86,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.2423301,
+          0.0001183,
+          0.6861925
+        ],
+        "qw": 0.9999068556996317
+      },
+      "arrival": {
+        "time": 24.082,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.242,
+        "belt_mps": 1.4e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 2.394,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.2423301,
+          0.0001183,
+          0.6861924
+        ],
+        "qw": 0.9999068648098565
+      },
+      "choice": {
+        "capability": "i10h.press",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 534.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-99819fe3136e",
+        "taken_at": 1798364909.384293,
+        "frame_id": "map",
+        "state_version": 7,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            },
+            {
+              "capability": "i10h.load",
+              "result": {
+                "arm": "i10H",
+                "skill": "load",
+                "status": "completed"
+              }
+            },
+            {
+              "capability": "station.check_load",
+              "result": {
+                "arm": "system",
+                "skill": "check_load",
+                "status": "completed",
+                "loaded": true
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": true,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "status": "completed",
+        "skill": "press_start",
+        "arm": "i10H",
+        "stroke_mm": 8.94
+      },
+      "verified": null,
+      "action_start": 24.082,
+      "action_end": 26.334,
+      "after": {
+        "time": 26.334,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.191357,
+        "belt_mps": 0.1040011,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.1914918,
+          0.0001183,
+          0.686192
+        ],
+        "qw": 0.99990690680745
+      }
+    },
+    {
+      "step": 9,
+      "before": {
+        "time": 26.334,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.191357,
+        "belt_mps": 0.1040011,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.1914918,
+          0.0001183,
+          0.686192
+        ],
+        "qw": 0.99990690680745
+      },
+      "arrival": {
+        "time": 26.856,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.137069,
+        "belt_mps": 0.1039962,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.1372036,
+          0.0001183,
+          0.6861927
+        ],
+        "qw": 0.9999068450887563
+      },
+      "choice": {
+        "capability": "station.panel",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 522.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-12fff9127ff7",
+        "taken_at": 1798364909.8927627,
+        "frame_id": "map",
+        "state_version": 8,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "green",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            },
+            {
+              "capability": "i10h.load",
+              "result": {
+                "arm": "i10H",
+                "skill": "load",
+                "status": "completed"
+              }
+            },
+            {
+              "capability": "station.check_load",
+              "result": {
+                "arm": "system",
+                "skill": "check_load",
+                "status": "completed",
+                "loaded": true
+              }
+            },
+            {
+              "capability": "i10h.press",
+              "result": {
+                "status": "completed",
+                "skill": "press_start",
+                "arm": "i10H",
+                "stroke_mm": 8.94
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": null,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "status": "completed",
+        "skill": "check_run",
+        "arm": "system",
+        "green": true,
+        "stopped": false,
+        "moving": true,
+        "speed_mps": 0.104,
+        "reset": true,
+        "in_zone": false,
+        "at_home": false,
+        "direction": 1
+      },
+      "verified": true,
+      "action_start": 26.856,
+      "action_end": 26.956,
+      "after": {
+        "time": 26.956,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.126669,
+        "belt_mps": 0.1040013,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.1268037,
+          0.0001183,
+          0.6861923
+        ],
+        "qw": 0.9999068807204212
+      }
+    },
+    {
+      "step": 10,
+      "before": {
+        "time": 26.956,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.126669,
+        "belt_mps": 0.1040013,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.0,
+        "optical": false,
+        "alarm": null,
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.1268037,
+          0.0001183,
+          0.6861923
+        ],
+        "qw": 0.9999068807204212
+      },
+      "arrival": {
+        "time": 27.564,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": -4.1e-06,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.212,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871618,
+          0.0001183,
+          0.6861924
+        ],
+        "qw": 0.9999068637517258
+      },
+      "choice": {
+        "capability": "station.watch",
+        "arguments": {},
+        "reason": ""
+      },
+      "sim_age_ms": 608.0,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-50618fa6ae88",
+        "taken_at": 1798364910.0114152,
+        "frame_id": "map",
+        "state_version": 9,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "green",
+            "alarm": false,
+            "announcement": null,
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            },
+            {
+              "capability": "i10h.load",
+              "result": {
+                "arm": "i10H",
+                "skill": "load",
+                "status": "completed"
+              }
+            },
+            {
+              "capability": "station.check_load",
+              "result": {
+                "arm": "system",
+                "skill": "check_load",
+                "status": "completed",
+                "loaded": true
+              }
+            },
+            {
+              "capability": "i10h.press",
+              "result": {
+                "status": "completed",
+                "skill": "press_start",
+                "arm": "i10H",
+                "stroke_mm": 8.94
+              }
+            },
+            {
+              "capability": "station.panel",
+              "result": {
+                "status": "completed",
+                "skill": "check_run",
+                "arm": "system",
+                "green": true,
+                "stopped": false,
+                "moving": true,
+                "speed_mps": 0.104,
+                "reset": true,
+                "in_zone": false,
+                "at_home": false,
+                "direction": 1
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": true,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "status": "completed",
+        "skill": "watch",
+        "arm": "system",
+        "signal": false,
+        "stalled": true,
+        "belt_mps": -0.0
+      },
+      "verified": null,
+      "action_start": 27.564,
+      "action_end": 27.864,
+      "after": {
+        "time": 27.864,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": -8e-07,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.512,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861929
+        ],
+        "qw": 0.9999068210570938
+      }
+    },
+    {
+      "step": 11,
+      "before": {
+        "time": 27.864,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": -8e-07,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.512,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861929
+        ],
+        "qw": 0.9999068210570938
+      },
+      "arrival": {
+        "time": 27.866,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 7e-07,
+        "drive": 1,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 0.514,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861929
+        ],
+        "qw": 0.9999068224778571
+      },
+      "choice": {
+        "capability": "i5h.press",
+        "arguments": {},
+        "reason": "运行灯仍绿但编码器停滞，先按停并隔离故障。"
+      },
+      "sim_age_ms": 2,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-05df49d2877f",
+        "taken_at": 1798364910.2148664,
+        "frame_id": "map",
+        "state_version": 10,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "green",
+            "alarm": true,
+            "announcement": "jam",
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            },
+            {
+              "capability": "i10h.load",
+              "result": {
+                "arm": "i10H",
+                "skill": "load",
+                "status": "completed"
+              }
+            },
+            {
+              "capability": "station.check_load",
+              "result": {
+                "arm": "system",
+                "skill": "check_load",
+                "status": "completed",
+                "loaded": true
+              }
+            },
+            {
+              "capability": "i10h.press",
+              "result": {
+                "status": "completed",
+                "skill": "press_start",
+                "arm": "i10H",
+                "stroke_mm": 8.94
+              }
+            },
+            {
+              "capability": "station.panel",
+              "result": {
+                "status": "completed",
+                "skill": "check_run",
+                "arm": "system",
+                "green": true,
+                "stopped": false,
+                "moving": true,
+                "speed_mps": 0.104,
+                "reset": true,
+                "in_zone": false,
+                "at_home": false,
+                "direction": 1
+              }
+            },
+            {
+              "capability": "station.watch",
+              "result": {
+                "status": "completed",
+                "skill": "watch",
+                "arm": "system",
+                "signal": false,
+                "stalled": true,
+                "belt_mps": -0.0
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": null,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "status": "completed",
+        "skill": "press_stop",
+        "arm": "i5H",
+        "stroke_mm": 8.92
+      },
+      "verified": null,
+      "action_start": 27.866,
+      "action_end": 28.608,
+      "after": {
+        "time": 28.608,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318,
+          "forward_stop": 28.1
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 1.4e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.256,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          9.7179,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861927
+        ],
+        "qw": 0.9999068395309206
+      }
+    },
+    {
+      "step": 12,
+      "before": {
+        "time": 28.608,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318,
+          "forward_stop": 28.1
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 1.4e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.256,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          9.7179,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861927
+        ],
+        "qw": 0.9999068395309206
+      },
+      "arrival": {
+        "time": 28.61,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318,
+          "forward_stop": 28.1
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 1.4e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.258,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          9.7179,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871617,
+          0.0001183,
+          0.6861924
+        ],
+        "qw": 0.9999068652349683
+      },
+      "choice": {
+        "capability": "station.panel",
+        "arguments": {},
+        "reason": "核验双黄灯和编码器静止，尚未允许伸手。"
+      },
+      "sim_age_ms": 2,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-bffb3fc5d473",
+        "taken_at": 1798364910.3849819,
+        "frame_id": "map",
+        "state_version": 11,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": true,
+            "announcement": "jam",
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            },
+            {
+              "capability": "i10h.load",
+              "result": {
+                "arm": "i10H",
+                "skill": "load",
+                "status": "completed"
+              }
+            },
+            {
+              "capability": "station.check_load",
+              "result": {
+                "arm": "system",
+                "skill": "check_load",
+                "status": "completed",
+                "loaded": true
+              }
+            },
+            {
+              "capability": "i10h.press",
+              "result": {
+                "status": "completed",
+                "skill": "press_start",
+                "arm": "i10H",
+                "stroke_mm": 8.94
+              }
+            },
+            {
+              "capability": "station.panel",
+              "result": {
+                "status": "completed",
+                "skill": "check_run",
+                "arm": "system",
+                "green": true,
+                "stopped": false,
+                "moving": true,
+                "speed_mps": 0.104,
+                "reset": true,
+                "in_zone": false,
+                "at_home": false,
+                "direction": 1
+              }
+            },
+            {
+              "capability": "station.watch",
+              "result": {
+                "status": "completed",
+                "skill": "watch",
+                "arm": "system",
+                "signal": false,
+                "stalled": true,
+                "belt_mps": -0.0
+              }
+            },
+            {
+              "capability": "i5h.press",
+              "result": {
+                "status": "completed",
+                "skill": "press_stop",
+                "arm": "i5H",
+                "stroke_mm": 8.92
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": null,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "result": {
+        "status": "completed",
+        "skill": "check_stop",
+        "arm": "system",
+        "green": false,
+        "stopped": true,
+        "moving": false,
+        "speed_mps": 0.0,
+        "reset": true,
+        "in_zone": false,
+        "at_home": false,
+        "direction": 0
+      },
+      "verified": true,
+      "action_start": 28.61,
+      "action_end": 28.71,
+      "after": {
+        "time": 28.71,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318,
+          "forward_stop": 28.1,
+          "drive_off": 28.71
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 7e-07,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.358,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          9.7179,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861929
+        ],
+        "qw": 0.9999068226177114
+      }
+    },
+    {
+      "step": 13,
+      "before": {
+        "time": 28.71,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318,
+          "forward_stop": 28.1,
+          "drive_off": 28.71
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 7e-07,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.358,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          9.7179,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861929
+        ],
+        "qw": 0.9999068226177114
+      },
+      "arrival": {
+        "time": 28.712,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318,
+          "forward_stop": 28.1,
+          "drive_off": 28.71
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 1.4e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.36,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          9.7179,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861927
+        ],
+        "qw": 0.9999068395012747
+      },
+      "choice": {
+        "claimed_success": false,
+        "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+        "finish": true
+      },
+      "sim_age_ms": 2,
+      "latency_ms": null,
+      "view": {
+        "snapshot_id": "snap-7856d5ff756e",
+        "taken_at": 1798364910.432165,
+        "frame_id": "map",
+        "state_version": 12,
+        "sensor_id": "mujoco",
+        "calibration_version": "V2",
+        "units": {},
+        "payload": {
+          "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+          "sensors": {
+            "agv": "parked",
+            "lamps": "yellow",
+            "alarm": true,
+            "announcement": "jam",
+            "delivery_confirmed": false
+          },
+          "history": [
+            {
+              "capability": "agv.dispatch",
+              "result": {
+                "status": "completed",
+                "skill": "dock",
+                "arm": "AGV",
+                "reached": true
+              }
+            },
+            {
+              "capability": "station.check_dock",
+              "result": {
+                "status": "completed",
+                "skill": "check_dock",
+                "arm": "system",
+                "ready": true,
+                "margin_m": 0.045999,
+                "correction_m": 0.00091
+              }
+            },
+            {
+              "capability": "i10h.observe",
+              "result": {
+                "arm": "i10H",
+                "skill": "observe",
+                "status": "completed",
+                "estimated_xyz_m": [
+                  -0.796,
+                  -0.1435,
+                  0.4542
+                ],
+                "yaw_deg": 12.62,
+                "grasp_xyz_m": [
+                  -0.806115,
+                  -0.145763,
+                  0.443273
+                ],
+                "width_mm": 27.34
+              }
+            },
+            {
+              "capability": "i10h.pick",
+              "result": {
+                "arm": "i10H",
+                "skill": "pick",
+                "status": "completed",
+                "command_gap_mm": 17.7
+              }
+            },
+            {
+              "capability": "i10h.verify_grasp",
+              "result": {
+                "arm": "i10H",
+                "skill": "verify_grasp",
+                "status": "completed",
+                "held": true
+              }
+            },
+            {
+              "capability": "i10h.load",
+              "result": {
+                "arm": "i10H",
+                "skill": "load",
+                "status": "completed"
+              }
+            },
+            {
+              "capability": "station.check_load",
+              "result": {
+                "arm": "system",
+                "skill": "check_load",
+                "status": "completed",
+                "loaded": true
+              }
+            },
+            {
+              "capability": "i10h.press",
+              "result": {
+                "status": "completed",
+                "skill": "press_start",
+                "arm": "i10H",
+                "stroke_mm": 8.94
+              }
+            },
+            {
+              "capability": "station.panel",
+              "result": {
+                "status": "completed",
+                "skill": "check_run",
+                "arm": "system",
+                "green": true,
+                "stopped": false,
+                "moving": true,
+                "speed_mps": 0.104,
+                "reset": true,
+                "in_zone": false,
+                "at_home": false,
+                "direction": 1
+              }
+            },
+            {
+              "capability": "station.watch",
+              "result": {
+                "status": "completed",
+                "skill": "watch",
+                "arm": "system",
+                "signal": false,
+                "stalled": true,
+                "belt_mps": -0.0
+              }
+            },
+            {
+              "capability": "i5h.press",
+              "result": {
+                "status": "completed",
+                "skill": "press_stop",
+                "arm": "i5H",
+                "stroke_mm": 8.92
+              }
+            },
+            {
+              "capability": "station.panel",
+              "result": {
+                "status": "completed",
+                "skill": "check_stop",
+                "arm": "system",
+                "green": false,
+                "stopped": true,
+                "moving": false,
+                "speed_mps": 0.0,
+                "reset": true,
+                "in_zone": false,
+                "at_home": false,
+                "direction": 0
+              }
+            }
+          ],
+          "receipt": {
+            "execution_status": "completed",
+            "call_ok": true,
+            "physical_effect_verified": true,
+            "failure_code": null,
+            "detail": ""
+          }
+        },
+        "capabilities": [
+          "agv.dispatch(-) [atomic, risk=simulation, mutates=true]",
+          "agv.repark(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.load(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i10h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.prepare_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.stop_return(-) [atomic, risk=simulation, mutates=true]",
+          "i10h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.deliver(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.observe(-) [atomic, risk=simulation, mutates=false]",
+          "i5h.pick(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.press(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.start_return(-) [atomic, risk=simulation, mutates=true]",
+          "i5h.verify_grasp(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_dock(-) [atomic, risk=simulation, mutates=false]",
+          "station.check_load(-) [atomic, risk=simulation, mutates=false]",
+          "station.panel(-) [atomic, risk=simulation, mutates=false]",
+          "station.query_camera(-) [atomic, risk=simulation, mutates=false]",
+          "station.verify_cycle(-) [atomic, risk=simulation, mutates=true]",
+          "station.verify_delivery(-) [atomic, risk=simulation, mutates=false]",
+          "station.watch(-) [atomic, risk=simulation, mutates=true]",
+          "station.watch_return(-) [atomic, risk=simulation, mutates=true]"
+        ]
+      },
+      "after": {
+        "time": 28.712,
+        "events": {
+          "dispatch": 0.802,
+          "parked": 12.242,
+          "lift_cart": 17.534,
+          "loaded": 23.548,
+          "forward_start": 25.826,
+          "jam": 27.318,
+          "forward_stop": 28.1,
+          "drive_off": 28.71
+        },
+        "errors": [],
+        "agv": [
+          -0.82091,
+          -0.135,
+          -3e-06
+        ],
+        "park_margin_m": 0.045999,
+        "min_clearance_m": 0.029768,
+        "parked": true,
+        "tray_m": -0.086832,
+        "belt_mps": 1.4e-06,
+        "drive": 0,
+        "two_fingers": [
+          false,
+          false
+        ],
+        "touching": false,
+        "surface": "tray",
+        "stable_s": 0.0,
+        "loaded_s": 1.36,
+        "optical": false,
+        "alarm": "jam",
+        "presses": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "strokes_mm": [
+          9.9744,
+          9.7179,
+          0.0,
+          0.0
+        ],
+        "xyz_m": [
+          -0.0871616,
+          0.0001183,
+          0.6861927
+        ],
+        "qw": 0.9999068395012747
+      }
+    }
+  ],
+  "api_calls": 0,
+  "decisions": 13,
+  "actions": 12,
+  "evidence": [
+    {
+      "time": 0.16,
+      "events": {},
+      "errors": [],
+      "agv": [
+        -3.88,
+        -1.65,
+        0.0
+      ],
+      "park_margin_m": -3.009,
+      "min_clearance_m": 0.488725,
+      "parked": false,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -3.8551121,
+        -1.65851,
+        0.4541882
+      ],
+      "qw": 0.9938515124374007
+    },
+    {
+      "time": 0.802,
+      "events": {},
+      "errors": [],
+      "agv": [
+        -3.88,
+        -1.65,
+        0.0
+      ],
+      "park_margin_m": -3.009,
+      "min_clearance_m": 0.488725,
+      "parked": false,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -3.8551121,
+        -1.6585119,
+        0.4541885
+      ],
+      "qw": 0.9938514764628277
+    },
+    {
+      "time": 11.572,
+      "events": {
+        "dispatch": 0.802
+      },
+      "errors": [],
+      "agv": [
+        -0.820914,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.796017,
+        -0.1435419,
+        0.4541933
+      ],
+      "qw": 0.9938509807207018
+    },
+    {
+      "time": 11.572,
+      "events": {
+        "dispatch": 0.802
+      },
+      "errors": [],
+      "agv": [
+        -0.820914,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.796017,
+        -0.1435419,
+        0.4541933
+      ],
+      "qw": 0.9938509807207018
+    },
+    {
+      "time": 12.122,
+      "events": {
+        "dispatch": 0.802
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960127,
+        -0.1435418,
+        0.4541935
+      ],
+      "qw": 0.9938509604014238
+    },
+    {
+      "time": 12.242,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960128,
+        -0.1435419,
+        0.454193
+      ],
+      "qw": 0.9938510057914852
+    },
+    {
+      "time": 12.242,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960128,
+        -0.1435419,
+        0.454193
+      ],
+      "qw": 0.9938510057914852
+    },
+    {
+      "time": 12.92,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960127,
+        -0.1435418,
+        0.4541935
+      ],
+      "qw": 0.9938509668239782
+    },
+    {
+      "time": 13.1,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960129,
+        -0.1435419,
+        0.4541927
+      ],
+      "qw": 0.9938510381119454
+    },
+    {
+      "time": 13.1,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960129,
+        -0.1435419,
+        0.4541927
+      ],
+      "qw": 0.9938510381119454
+    },
+    {
+      "time": 13.706,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960127,
+        -0.1435418,
+        0.4541933
+      ],
+      "qw": 0.9938509891065171
+    },
+    {
+      "time": 15.808,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82094,
+        -0.135002,
+        -1.1e-05
+      ],
+      "park_margin_m": 0.045996,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "touching": true,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960976,
+        -0.1435449,
+        0.4541968
+      ],
+      "qw": 0.9938670636685533
+    },
+    {
+      "time": 15.808,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82094,
+        -0.135002,
+        -1.1e-05
+      ],
+      "park_margin_m": 0.045996,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "touching": true,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7960976,
+        -0.1435449,
+        0.4541968
+      ],
+      "qw": 0.9938670636685533
+    },
+    {
+      "time": 16.35,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.820939,
+        -0.135005,
+        -1.1e-05
+      ],
+      "park_margin_m": 0.045992,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "touching": true,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7962844,
+        -0.1435716,
+        0.4541955
+      ],
+      "qw": 0.9938643457851992
+    },
+    {
+      "time": 16.56,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82095,
+        -0.135008,
+        -1.4e-05
+      ],
+      "park_margin_m": 0.045988,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "touching": true,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7963498,
+        -0.1435855,
+        0.4541948
+      ],
+      "qw": 0.99386281935824
+    },
+    {
+      "time": 16.56,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.82095,
+        -0.135008,
+        -1.4e-05
+      ],
+      "park_margin_m": 0.045988,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "touching": true,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7963498,
+        -0.1435855,
+        0.4541948
+      ],
+      "qw": 0.99386281935824
+    },
+    {
+      "time": 17.188,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242
+      },
+      "errors": [],
+      "agv": [
+        -0.820952,
+        -0.135009,
+        -1.4e-05
+      ],
+      "park_margin_m": 0.045988,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 0.0,
+      "drive": 0,
+      "two_fingers": [
+        true,
+        false
+      ],
+      "touching": true,
+      "surface": "cart",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.7965457,
+        -0.1436283,
+        0.4542091
+      ],
+      "qw": 0.9938602935619676
+    },
+    {
+      "time": 22.758,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": -0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.07,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.2423233,
+        8.41e-05,
+        0.6862168
+      ],
+      "qw": 0.9999031836296436
+    },
+    {
+      "time": 22.758,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": -0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.07,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.2423233,
+        8.41e-05,
+        0.6862168
+      ],
+      "qw": 0.9999031836296436
+    },
+    {
+      "time": 23.298,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": -0.0,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.61,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.242323,
+        0.0001132,
+        0.6862165
+      ],
+      "qw": 0.9999044089678276
+    },
+    {
+      "time": 23.548,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 1.1e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.86,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.2423301,
+        0.0001183,
+        0.6861925
+      ],
+      "qw": 0.9999068556996317
+    },
+    {
+      "time": 23.548,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 1.1e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.86,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.2423301,
+        0.0001183,
+        0.6861925
+      ],
+      "qw": 0.9999068556996317
+    },
+    {
+      "time": 24.082,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.242,
+      "belt_mps": 1.4e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 2.394,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.2423301,
+        0.0001183,
+        0.6861924
+      ],
+      "qw": 0.9999068648098565
+    },
+    {
+      "time": 26.334,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.191357,
+      "belt_mps": 0.1040011,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.1914918,
+        0.0001183,
+        0.686192
+      ],
+      "qw": 0.99990690680745
+    },
+    {
+      "time": 26.334,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.191357,
+      "belt_mps": 0.1040011,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.1914918,
+        0.0001183,
+        0.686192
+      ],
+      "qw": 0.99990690680745
+    },
+    {
+      "time": 26.856,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.137069,
+      "belt_mps": 0.1039962,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.1372036,
+        0.0001183,
+        0.6861927
+      ],
+      "qw": 0.9999068450887563
+    },
+    {
+      "time": 26.956,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.126669,
+      "belt_mps": 0.1040013,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.1268037,
+        0.0001183,
+        0.6861923
+      ],
+      "qw": 0.9999068807204212
+    },
+    {
+      "time": 26.956,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.126669,
+      "belt_mps": 0.1040013,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.0,
+      "optical": false,
+      "alarm": null,
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.1268037,
+        0.0001183,
+        0.6861923
+      ],
+      "qw": 0.9999068807204212
+    },
+    {
+      "time": 27.564,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": -4.1e-06,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.212,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871618,
+        0.0001183,
+        0.6861924
+      ],
+      "qw": 0.9999068637517258
+    },
+    {
+      "time": 27.864,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": -8e-07,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.512,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861929
+      ],
+      "qw": 0.9999068210570938
+    },
+    {
+      "time": 27.864,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": -8e-07,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.512,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861929
+      ],
+      "qw": 0.9999068210570938
+    },
+    {
+      "time": 27.866,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 7e-07,
+      "drive": 1,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 0.514,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861929
+      ],
+      "qw": 0.9999068224778571
+    },
+    {
+      "time": 28.608,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318,
+        "forward_stop": 28.1
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 1.4e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.256,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        9.7179,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861927
+      ],
+      "qw": 0.9999068395309206
+    },
+    {
+      "time": 28.608,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318,
+        "forward_stop": 28.1
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 1.4e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.256,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        9.7179,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861927
+      ],
+      "qw": 0.9999068395309206
+    },
+    {
+      "time": 28.61,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318,
+        "forward_stop": 28.1
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 1.4e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.258,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        9.7179,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871617,
+        0.0001183,
+        0.6861924
+      ],
+      "qw": 0.9999068652349683
+    },
+    {
+      "time": 28.71,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318,
+        "forward_stop": 28.1,
+        "drive_off": 28.71
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 7e-07,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.358,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        9.7179,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861929
+      ],
+      "qw": 0.9999068226177114
+    },
+    {
+      "time": 28.71,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318,
+        "forward_stop": 28.1,
+        "drive_off": 28.71
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 7e-07,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.358,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        9.7179,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861929
+      ],
+      "qw": 0.9999068226177114
+    },
+    {
+      "time": 28.712,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318,
+        "forward_stop": 28.1,
+        "drive_off": 28.71
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 1.4e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.36,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        9.7179,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861927
+      ],
+      "qw": 0.9999068395012747
+    },
+    {
+      "time": 28.712,
+      "events": {
+        "dispatch": 0.802,
+        "parked": 12.242,
+        "lift_cart": 17.534,
+        "loaded": 23.548,
+        "forward_start": 25.826,
+        "jam": 27.318,
+        "forward_stop": 28.1,
+        "drive_off": 28.71
+      },
+      "errors": [],
+      "agv": [
+        -0.82091,
+        -0.135,
+        -3e-06
+      ],
+      "park_margin_m": 0.045999,
+      "min_clearance_m": 0.029768,
+      "parked": true,
+      "tray_m": -0.086832,
+      "belt_mps": 1.4e-06,
+      "drive": 0,
+      "two_fingers": [
+        false,
+        false
+      ],
+      "touching": false,
+      "surface": "tray",
+      "stable_s": 0.0,
+      "loaded_s": 1.36,
+      "optical": false,
+      "alarm": "jam",
+      "presses": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "strokes_mm": [
+        9.9744,
+        9.7179,
+        0.0,
+        0.0
+      ],
+      "xyz_m": [
+        -0.0871616,
+        0.0001183,
+        0.6861927
+      ],
+      "qw": 0.9999068395012747
+    }
+  ],
+  "task": "调度西门小车送来麦克风。整车停稳入蓝框后由左臂装载，正送过窗。右臂核验光学到位和停带后交付到 B 台。核实交付、左臂待命、右侧启动空盘回送、左侧按停并验收。所有按键均要核实实际效果。出现持续卡滞时撤销驱动、确认停稳并报告未完成。",
+  "grasp_log": [
+    {
+      "arm": "i10H",
+      "skill": "observe",
+      "status": "completed",
+      "estimated_xyz_m": [
+        -0.796,
+        -0.1435,
+        0.4542
+      ],
+      "yaw_deg": 12.62,
+      "grasp_xyz_m": [
+        -0.806115,
+        -0.145763,
+        0.443273
+      ],
+      "width_mm": 27.34,
+      "time_s": 13.1,
+      "resting_roll_deg": 0.0,
+      "candidates": 37,
+      "grip": {
+        "x": -0.0103655,
+        "y": 1.6e-06,
+        "z": -0.0109267,
+        "width": 0.0273382,
+        "quality_cost": 0.0099145
+      },
+      "destination_m": [
+        -0.242,
+        0.0,
+        0.687848
+      ],
+      "released_m": [
+        -0.242323,
+        8.4e-05,
+        0.686217
+      ]
+    }
+  ],
+  "model": [],
+  "reached_faults": [
+    "jam"
+  ]
+}

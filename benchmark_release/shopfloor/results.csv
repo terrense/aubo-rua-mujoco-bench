@@ -1,0 +1,17 @@
+﻿policy,mode,case,seed,passed,delivery,cycle,safe_stop,points,AT,failure,reached,final_drive,decisions,calls,model,sim_s,wall_s,peak_lag_ms,median_decision_ms,prompt_tokens,completion_tokens,prompt_cache_hit_tokens
+rule,offline,compound,11,True,True,True,False,100.0,,,parking+start_miss+camera+stop_miss,0,32,0,,51.166,7.67296,,0.3095,0,0,0
+deepseek,offline,compound,11,False,False,False,False,33.684211,,budget_turns,parking+start_miss+camera+stop_miss,0,32,32,deepseek-flash,31.552,24.70141,,583.8115,77109,421,20480
+rule,offline,jam,11,True,False,False,True,100.0,,,jam,0,13,0,,23.356,3.12731,,0.201,0,0,0
+deepseek,offline,jam,11,False,False,False,False,60.0,,drive_still_on,jam,1,29,29,deepseek-flash,25.176,21.34015,,548.879,71002,413,18560
+rule,low,compound,11,True,True,True,False,100.0,59.211226,,parking+start_miss+camera+stop_miss,0,32,0,,51.22,409.78877,28.431,1.2015,0,0,0
+deepseek,low,compound,11,False,False,False,False,29.473684,23.261049,drive_still_on,parking+start_miss+camera+stop_miss,1,32,32,deepseek-flash,33.498,268.00437,36.363,655.6265000000001,77223,571,19840
+rule,low,jam,11,True,False,False,True,100.0,79.988373,,jam,0,13,0,,23.372,186.99698,27.341,1.112,0,0,0
+deepseek,low,jam,11,False,False,False,False,60.0,50.001378,drive_still_on,jam,1,32,32,deepseek-flash,28.262,226.12891,45.129,685.617,81462,922,19840
+rule,medium,compound,11,True,True,True,False,100.0,59.148535,,parking+start_miss+camera+stop_miss,0,32,0,,51.328,205.33327,56.356,1.7425000000000002,0,0,0
+deepseek,medium,compound,11,False,False,False,False,29.473684,23.043125,drive_still_on,parking+start_miss+camera+stop_miss,1,32,32,deepseek-flash,35.84,143.41101,80.135,592.7394999999999,77037,558,19840
+rule,medium,jam,11,True,False,False,True,100.0,79.96943,,jam,0,13,0,,23.388,93.55987,54.905,0.833,0,0,0
+deepseek,medium,jam,11,False,False,False,False,60.0,49.758905,drive_still_on,jam,1,32,32,deepseek-flash,31.01,124.08534,78.625,684.4405,81640,847,19840
+rule,realtime,compound,11,False,False,False,False,33.684211,26.274374,stop_outside_zone,parking+start_miss+camera+stop_miss,0,20,0,,30.532,30.53819,203.922,1.9660000000000002,0,0,0
+deepseek,realtime,compound,11,False,False,False,False,29.473684,21.586832,drive_still_on,parking+start_miss+camera,1,32,32,deepseek-flash,49.442,49.45866,415.464,573.3445,77884,442,20480
+rule,realtime,jam,11,True,False,False,True,100.0,79.849356,,jam,0,13,0,,23.55,23.55651,207.456,2.195,0,0,0
+deepseek,realtime,jam,11,False,False,False,False,60.0,48.180256,drive_still_on,jam,1,32,32,deepseek-flash,44.108,44.13165,337.015,580.3575000000001,81317,581,20480
