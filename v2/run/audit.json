@@ -1,0 +1,26 @@
+{
+  "base": {
+    "episodes": 264,
+    "success": 264,
+    "recovered": {
+      "miss": 66,
+      "occluded": 66,
+      "uncertain": 66
+    },
+    "paired_groups": 66,
+    "unique_initials": 33,
+    "frames": 241776,
+    "decisions": 3234,
+    "mean_xy_mm": 0.3451,
+    "max_xy_mm": 0.823,
+    "errors": []
+  },
+  "line": {
+    "episodes": 198,
+    "unique_initials": 33,
+    "success": 165,
+    "decisions": 3630,
+    "samples": 243395,
+    "errors": []
+  }
+}

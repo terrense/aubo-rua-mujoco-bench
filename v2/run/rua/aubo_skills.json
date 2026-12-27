@@ -1,0 +1,378 @@
+{
+  "version": "2.0.0",
+  "description": "MuJoCo 双臂仿真，供离线决策训练和验证。",
+  "actions": {
+    "aubo.check_dock": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "检查车身入框且已停稳"
+    },
+    "aubo.check_load": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "核验放稳、夹爪已撤离"
+    },
+    "aubo.check_run": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "核验带速、灯色和按钮回弹"
+    },
+    "aubo.check_stop": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "核验停带和接取区到位"
+    },
+    "aubo.deliver": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "送到桌面 B 并释放"
+    },
+    "aubo.dock": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "小车驶入停车区"
+    },
+    "aubo.finish": {
+      "required": [
+        "arm",
+        "object_id",
+        "outcome",
+        "route",
+        "success"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer",
+        "outcome": "success | failure | unknown",
+        "success": "boolean | null"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "结束回合并报告结果"
+    },
+    "aubo.load": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "把物体放进输送盒并撤离"
+    },
+    "aubo.observe": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer",
+        "camera": "overhead | oblique"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "定位目标并计算抓点"
+    },
+    "aubo.pick": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "按本次定位闭合夹爪"
+    },
+    "aubo.present": {
+      "required": [
+        "arm",
+        "object_id",
+        "retry",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "移动至空中交接区并保持夹持"
+    },
+    "aubo.press_start": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "按左侧启动按钮"
+    },
+    "aubo.press_stop": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "按右侧停止按钮"
+    },
+    "aubo.query_camera": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "主动查询全局相机"
+    },
+    "aubo.query_gripper": {
+      "required": [
+        "arm",
+        "object_id",
+        "retry",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "独立查询夹爪开度和接触"
+    },
+    "aubo.release": {
+      "required": [
+        "arm",
+        "object_id",
+        "retry",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "接收臂夹稳后松手并撤离"
+    },
+    "aubo.repark": {
+      "required": [
+        "arm",
+        "correction_m",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "correction_m": "number"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "按纠偏量重新停车"
+    },
+    "aubo.retreat": {
+      "required": [
+        "arm",
+        "object_id",
+        "retry",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "张开夹爪并撤离"
+    },
+    "aubo.stage": {
+      "required": [
+        "arm",
+        "object_id",
+        "retry",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "放在桌面 A 并撤离"
+    },
+    "aubo.switch_view": {
+      "required": [
+        "arm",
+        "camera",
+        "object_id",
+        "retry",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer",
+        "camera": "overhead | oblique"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "切换到斜视相机"
+    },
+    "aubo.verify_delivery": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "核验交接顺序和最终放置"
+    },
+    "aubo.verify_grasp": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor",
+        "retry": "integer"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "核验是否持续持物"
+    },
+    "aubo.watch": {
+      "required": [
+        "arm",
+        "object_id",
+        "route"
+      ],
+      "args": {
+        "arm": "i10H | i5H | system | AGV",
+        "object_id": "string",
+        "route": "direct | relay | conveyor"
+      },
+      "risk": "simulation_only",
+      "requires_confirmation": false,
+      "effect": "等待到位信号并监测输送状态"
+    }
+  }
+}

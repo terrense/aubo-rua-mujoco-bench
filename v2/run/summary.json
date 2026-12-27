@@ -1,0 +1,425 @@
+{
+  "overall": {
+    "episodes": 462,
+    "successes": 429,
+    "success_rate": 0.9285714285714286,
+    "triggered": 363,
+    "recovered": 330,
+    "recovery_rate": 0.9090909090909091,
+    "steps": 6864
+  },
+  "by_route": [
+    {
+      "suite": "base",
+      "route": "direct",
+      "episodes": 132,
+      "successes": 132,
+      "success_rate": 1.0,
+      "triggered": 99,
+      "recovered": 99,
+      "recovery_rate": 1.0,
+      "steps": 1683
+    },
+    {
+      "suite": "base",
+      "route": "relay",
+      "episodes": 132,
+      "successes": 132,
+      "success_rate": 1.0,
+      "triggered": 99,
+      "recovered": 99,
+      "recovery_rate": 1.0,
+      "steps": 1551
+    },
+    {
+      "suite": "line",
+      "route": "conveyor",
+      "episodes": 198,
+      "successes": 165,
+      "success_rate": 0.8333333333333334,
+      "triggered": 165,
+      "recovered": 132,
+      "recovery_rate": 0.8,
+      "steps": 3630
+    }
+  ],
+  "rates": [
+    {
+      "suite": "base",
+      "route": "direct",
+      "condition": "clean",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 0,
+      "recovered": 0,
+      "recovery_rate": null,
+      "steps": 363
+    },
+    {
+      "suite": "base",
+      "route": "direct",
+      "condition": "miss",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 495
+    },
+    {
+      "suite": "base",
+      "route": "direct",
+      "condition": "occluded",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 429
+    },
+    {
+      "suite": "base",
+      "route": "direct",
+      "condition": "uncertain",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 396
+    },
+    {
+      "suite": "base",
+      "route": "relay",
+      "condition": "clean",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 0,
+      "recovered": 0,
+      "recovery_rate": null,
+      "steps": 330
+    },
+    {
+      "suite": "base",
+      "route": "relay",
+      "condition": "miss",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 462
+    },
+    {
+      "suite": "base",
+      "route": "relay",
+      "condition": "occluded",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 396
+    },
+    {
+      "suite": "base",
+      "route": "relay",
+      "condition": "uncertain",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 363
+    },
+    {
+      "suite": "line",
+      "route": "conveyor",
+      "condition": "camera",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 627
+    },
+    {
+      "suite": "line",
+      "route": "conveyor",
+      "condition": "clean",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 0,
+      "recovered": 0,
+      "recovery_rate": null,
+      "steps": 594
+    },
+    {
+      "suite": "line",
+      "route": "conveyor",
+      "condition": "jam",
+      "episodes": 33,
+      "successes": 0,
+      "success_rate": 0.0,
+      "triggered": 33,
+      "recovered": 0,
+      "recovery_rate": 0.0,
+      "steps": 429
+    },
+    {
+      "suite": "line",
+      "route": "conveyor",
+      "condition": "parking",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 660
+    },
+    {
+      "suite": "line",
+      "route": "conveyor",
+      "condition": "start_miss",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 660
+    },
+    {
+      "suite": "line",
+      "route": "conveyor",
+      "condition": "stop_miss",
+      "episodes": 33,
+      "successes": 33,
+      "success_rate": 1.0,
+      "triggered": 33,
+      "recovered": 33,
+      "recovery_rate": 1.0,
+      "steps": 660
+    }
+  ],
+  "audit": {
+    "groups": 99,
+    "pose_pairs_checked": 363,
+    "parking_exempt": 0,
+    "incomplete_groups": [],
+    "untriggered": [],
+    "unique_prompts": 4279
+  },
+  "failures": [
+    {
+      "suite": "line",
+      "id": "018_microphone__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/018_microphone__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "018_microphone__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/018_microphone__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "018_microphone__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/018_microphone__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "001_bottle__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/001_bottle__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "001_bottle__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/001_bottle__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "001_bottle__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/001_bottle__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "032_screwdriver__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/032_screwdriver__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "032_screwdriver__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/032_screwdriver__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "032_screwdriver__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/032_screwdriver__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "058_markpen__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/058_markpen__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "058_markpen__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/058_markpen__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "058_markpen__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/058_markpen__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "079_remotecontrol__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/079_remotecontrol__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "079_remotecontrol__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/079_remotecontrol__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "079_remotecontrol__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/079_remotecontrol__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "083_brush__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/083_brush__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "083_brush__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/083_brush__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "083_brush__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/083_brush__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "095_glue__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/095_glue__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "095_glue__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/095_glue__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "095_glue__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/095_glue__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "038_milk-box__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/038_milk-box__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "038_milk-box__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/038_milk-box__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "038_milk-box__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/038_milk-box__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "109_hydrating-oil__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/109_hydrating-oil__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "109_hydrating-oil__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/109_hydrating-oil__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "109_hydrating-oil__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/109_hydrating-oil__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "118_tooth-paste__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/118_tooth-paste__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "118_tooth-paste__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/118_tooth-paste__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "118_tooth-paste__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/118_tooth-paste__conveyor__jam__s2.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "065_soy-sauce__conveyor__jam__s0",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/065_soy-sauce__conveyor__jam__s0.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "065_soy-sauce__conveyor__jam__s1",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/065_soy-sauce__conveyor__jam__s1.jsonl"
+    },
+    {
+      "suite": "line",
+      "id": "065_soy-sauce__conveyor__jam__s2",
+      "reason": "带已停，盒子未确认到位，禁止越墙取物并请求排障。",
+      "log": "logs/065_soy-sauce__conveyor__jam__s2.jsonl"
+    }
+  ],
+  "samples": 6864
+}

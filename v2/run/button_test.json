@@ -1,0 +1,38 @@
+[
+  {
+    "side": "left",
+    "stroke_mm": 8.87,
+    "green": true,
+    "stopped": false,
+    "moving": true,
+    "speed_mps": 0.104,
+    "reset": true
+  },
+  {
+    "side": "left",
+    "stroke_mm": 8.87,
+    "green": false,
+    "stopped": true,
+    "moving": false,
+    "speed_mps": 0.0,
+    "reset": true
+  },
+  {
+    "side": "right",
+    "stroke_mm": 8.86,
+    "green": true,
+    "stopped": false,
+    "moving": true,
+    "speed_mps": 0.104,
+    "reset": true
+  },
+  {
+    "side": "right",
+    "stroke_mm": 8.86,
+    "green": false,
+    "stopped": true,
+    "moving": false,
+    "speed_mps": 0.0,
+    "reset": true
+  }
+]

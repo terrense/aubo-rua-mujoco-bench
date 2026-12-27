@@ -1,0 +1,15 @@
+﻿suite,route,condition,episodes,successes,success_rate,triggered,recovered,recovery_rate,steps
+base,direct,clean,33,33,1.0,0,0,,363
+base,direct,miss,33,33,1.0,33,33,1.0,495
+base,direct,occluded,33,33,1.0,33,33,1.0,429
+base,direct,uncertain,33,33,1.0,33,33,1.0,396
+base,relay,clean,33,33,1.0,0,0,,330
+base,relay,miss,33,33,1.0,33,33,1.0,462
+base,relay,occluded,33,33,1.0,33,33,1.0,396
+base,relay,uncertain,33,33,1.0,33,33,1.0,363
+line,conveyor,camera,33,33,1.0,33,33,1.0,627
+line,conveyor,clean,33,33,1.0,0,0,,594
+line,conveyor,jam,33,0,0.0,33,0,0.0,429
+line,conveyor,parking,33,33,1.0,33,33,1.0,660
+line,conveyor,start_miss,33,33,1.0,33,33,1.0,660
+line,conveyor,stop_miss,33,33,1.0,33,33,1.0,660
