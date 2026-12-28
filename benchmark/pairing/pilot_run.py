@@ -40,7 +40,7 @@ PROTOCOL = api.REV
 PILOT_RATE = "1/4"
 VARIANTS = ("normal", "miss", "jam")
 SCOPES = ("qualify", "pilot", "stage", "matrix")
-MIN_TESTS = 54
+MIN_TESTS = 56
 
 
 def specs(scope):

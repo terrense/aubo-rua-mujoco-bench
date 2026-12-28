@@ -74,7 +74,7 @@ def motion(folder, fps):
         c["task"] == "D01"
         and c["episode_id"] == folder.name
         and c["policy_family"] in WHO
-        and c["protocol"] in (run.REV, "rfb-sensor-D01-v2",api.REV),
+        and c["protocol"] in (run.REV, "rfb-sensor-D01-v2","rfb-sensor-D01-v2.1",api.REV),
         "not a D01 pilot",
     )
     env = Plant(c)

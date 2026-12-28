@@ -1,5 +1,5 @@
 import unittest
-from benchmark.pairing.pilot_plant import DIGITAL, SCHEMA, switches, wait_on_bus
+from benchmark.pairing.pilot_plant import DIGITAL, SCHEMA, switches, wait_on_bus, heartbeat
 
 
 class TestPanelSubscription(unittest.TestCase):
@@ -40,3 +40,15 @@ class TestPanelSubscription(unittest.TestCase):
         first = switches(dict(self.frame, left_pad_b=True))
         self.assertEqual(wait_on_bus(first, 99, self.frame.copy, self.step), 0)
         self.assertFalse(any(switches(self.frame)))
+
+    def test_heartbeat_has_no_station_inputs(self):
+        self.assertEqual([heartbeat(n) for n in (1, 249, 250, 251, 2500)], [1, 249, 250, 250, 250])
+        for travel in (0, 150, 475, 550, 650):
+            self.frame["travel_mm"] = travel
+            self.assertEqual(wait_on_bus(self.first, heartbeat(2500), self.frame.copy, self.step), 250)
+
+    def test_digital_change_precedes_heartbeat(self):
+        def read():
+            return dict(self.frame, dock_switch=self.clock >= 111)
+
+        self.assertEqual(wait_on_bus(self.first, heartbeat(1000), read, self.step), 111)

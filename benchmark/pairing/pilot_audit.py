@@ -55,7 +55,7 @@ def private_replay(folder):
         if req.get("skill") != "wait":
             continue
         begin = step["tick"]
-        limit = begin + req["args"]["ticks"]
+        limit = begin + min(req["args"]["ticks"], 250)  # public 500 ms heartbeat
         view = step["obs"]["sensors"]
         for t in range(begin, step["end_tick"] + 1):
             now = raw["sensors"][t // 5][1]

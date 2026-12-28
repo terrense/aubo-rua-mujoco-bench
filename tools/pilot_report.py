@@ -106,6 +106,8 @@ def export(root, target):
         }
         row.update(
             first_missed_stage=next((x["name"] for x in phase["stages"] if x["status"] == "fail"), None),
+            blocked=sum(x["reply"]["status"]=="blocked" for x in h),
+            blocked_skills="|".join(x["request"]["skill"] for x in h if x["reply"]["status"]=="blocked"),
             miss_tick=authority["miss_tick"],
             miss_seen_tick=authority["miss_seen_tick"],
             retry_tick=authority["retry_tick"],
@@ -148,6 +150,10 @@ def export(root, target):
         code=identity(cfg["sources"]),
         contract=cfg["contract"],
         counts=tallies,
+        blocked=sum(r["blocked"] for r in valid),
+        with_blocked=sum(r["blocked"]>0 for r in valid),
+        passed_no_blocks=sum(r["passed"] and not r["blocked"] for r in valid),
+        power_after_report=sum(bool(r["drive_enabled"]) for r in rows if r["valid"]),
         ran=len(rows),
         valid=len(valid),
         passed=sum(x["passed"] for x in valid),
