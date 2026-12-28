@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>物理分歧与时钟 · RUA-FactoryBench</title>
+<style>
+:root{color-scheme:light dark;--a:light-dark(#04695e,#65d5c0);--b:light-dark(#895420,#f5b459);--line:color-mix(in srgb,CanvasText 15%,Canvas);--muted:color-mix(in srgb,CanvasText 73%,Canvas)}
+body{font:15px/1.62 system-ui,"Microsoft YaHei",sans-serif;margin:auto;padding:4vw;max-width:950px;font-variant-numeric:tabular-nums}
+main{margin:24px 0 36px}section{border-top:1px solid var(--line);padding:22px 0 32px}h1,h2,p{margin:0 0 12px}h1{font-size:clamp(24px,4vw,38px)}h2{font-size:20px}
+header,small,label{color:var(--muted)}header{letter-spacing:2px;font-size:13px}strong{color:var(--a)}select{padding:8px 12px;font:inherit;color:CanvasText;background:Canvas;border:1px solid var(--line);border-radius:6px}
+.controls{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0}label{display:grid;gap:5px;font-size:14px}
+.barrow{display:grid;grid-template-columns:95px 1fr 185px;align-items:center;gap:14px;padding:11px 0}
+.axis,.track{position:relative;display:block;background:var(--line);height:4px}
+.track i,.track b{display:block;position:absolute;width:11px;height:11px;background:var(--a);border-radius:50%;transform:translate(-50%,-32%)}
+.track i{background:var(--b);border-radius:1px;transform:translate(-50%,-32%) rotate(45deg)}
+.scale{display:flex;justify-content:space-between;gap:6px;color:var(--muted);font-size:12px}
+.axis{background:none;height:auto}.clock{display:grid;gap:4px;grid-template-columns:repeat(23,minmax(5px,1fr));align-items:end;height:109px;position:relative;margin-top:22px;border-bottom:1px solid var(--line)}
+.clock .col{display:block;background:var(--a);border-radius:3px 3px 0 0}.clock .bad{background:var(--b)}.limit{position:absolute;width:100%;border-top:2px dashed CanvasText}
+.stats{font-size:16px;margin:12px 0}.warn{color:var(--b)}.fine{font-size:13px;color:var(--muted)}
+@media(max-width:600px){.barrow{grid-template-columns:80px 1fr;gap:10px 14px}.note{grid-column:2}.clock{gap:2px}}
+</style>
+<main>
+<header>RUA-FACTORYBENCH　/　ISAAC SIM</header>
+<h1>从哪一步开始出现分歧？</h1>
+<section>
+<h2>01　麦克风静置 · PhysX 与 MuJoCo</h2>
+<p class="fine">每步 2 ms，观察 250 步。对比同一初态的关节保持实验，不计入策略成绩。首帧含复位差异。</p>
+<div class="controls">
+<label>工单与初态<select id="case"></select></label>
+<label>比较口径<select id="mode"><option value="from_initial">各自从首帧起算</option><option value="simultaneous">同一步的绝对差</option><option value="one_step">相邻两步的运动增量差</option></select></label>
+</div>
+<div id="details" aria-live="polite"></div>
+<p class="fine"><span class="warn">◆ 首次超限</span>　<strong>● 连续三步确认</strong>　横轴为物理步号</p>
+</section>
+<section>
+<h2>02　D01 单站 · 决策等待的跟时误差</h2>
+<p class="fine">仅 Isaac Sim。每个柱对应一次实际请求，虚线为 4 ms 上限。档位使用不同的注入延迟，逐档验收。</p>
+<div class="controls"><label>仿真速率与注入延迟<select id="rate"></select></label></div>
+<div id="readout" aria-live="polite"></div>
+<label>检查单次请求<select id="request"></select></label>
+<div id="sample" class="stats" aria-live="polite"></div>
+</section>
+<section>
+<h2>03　双端策略配对</h2>
+<div id="pairing"></div>
+</section>
+</main>
+<script type="application/json" id="measurements">__MEASUREMENTS__</script>
+<script>
+const el=id=>document.getElementById(id)
+const data=JSON.parse(el("measurements").textContent)
+const add=(id,key,title)=>el(id).add(new Option(title,key))
+const fmt=x=>Number(x).toFixed(2)
+const cases=data.resets
+cases.forEach((r,i)=>add("case",i,r.case_id+" · "+r.mass_g+" g"))
+function plot(){
+ const r=cases[el("case").value], rec=r.separation[el("mode").value]
+ let html='<div class="barrow"><small>诊断阈值</small><div class="axis scale"><span>0</span><span>125</span><span>250</span></div></div>'
+ for(const [key,label] of [["angle_1deg","姿态 > 1°"],["position_1mm","位置 > 1 mm"],["angle_10deg","姿态 > 10°"]]){
+  const m=rec.events[key],a=m.first_tick,b=m.confirmed_tick
+  let markers="",text="未超限"
+  if(a!==null){markers+='<i style="left:'+a*.4+'%"></i>'; text="第 "+a+" 步，未连续三步"}
+  if(b!==null){markers+='<b style="left:'+b*.4+'%"></b>';text="第 "+a+" → "+b+" 步<br><small>"+2*a+" → "+2*b+" ms</small>"}
+  html+='<div class="barrow"><span>'+label+'</span><span class="track">'+markers+'</span><span class="note">'+text+'</span></div>'
+ }
+ el("details").innerHTML=html+'<p class="stats">峰值差　'+fmt(rec.peaks.angle_deg.value)+'°　·　'+fmt(rec.peaks.position_mm.value)+' mm</p>'
+}
+el("mode").onchange=el("case").onchange=plot
+plot()
+for(const [k,label] of [["full","全速"],["quarter","1/4 速"],["eighth","1/8 速"]])add("rate",k,label+" · "+data.clock[k].delay_ms+" ms")
+function sample(){
+ const r=data.clock[el("rate").value].per_request[el("request").value]
+ el("sample").textContent="采样步 "+r.sampled_tick+" → 提交步 "+r.submit_tick+"　·　决策 "+fmt(r.latency_ms)+" ms　·　误差 "+fmt(r.lag_ms)+" ms"
+}
+function clock(){
+ const s=data.clock[el("rate").value],t=s.tracking_error_ms,y=Math.max(5,Math.ceil(t.max))
+ let bars='<span class="limit" style="bottom:'+400/y+'%"></span>'
+ el("request").replaceChildren()
+ s.per_request.forEach((r,i)=>{
+   bars+='<span class="col '+(r.lag_ms>4?"bad":"")+'" style="height:'+100*r.lag_ms/y+'%"></span>'
+   add("request",i,"请求 "+(i+1)+" · "+fmt(r.lag_ms)+" ms")
+ })
+ el("readout").innerHTML='<p class="stats">超限 <strong class="'+(s.violation_obs_seq.length?'warn':'')+'">'+s.violation_obs_seq.length+' / '+t.n+'</strong>　中位数 '+fmt(t.p50)+' ms　最大 '+fmt(t.max)+' ms</p><div class="clock" aria-hidden="true">'+bars+'</div><p class="scale"><span>请求 1</span><span>纵轴 0 – '+y+' ms</span><span>请求 '+t.n+'</span></p>'
+ sample()
+}
+el("rate").onchange=clock
+el("request").onchange=sample
+clock()
+el("pairing").textContent=data.pairs.paired?"已配对 "+data.pairs.paired+" 条。逐例见 differences.csv 的首个分歧步与通道。":"已匹配 0 条。"+data.pairs.unpaired+" 条记录待配对，尚无可报告的策略分歧步。"
+</script>
+</html>

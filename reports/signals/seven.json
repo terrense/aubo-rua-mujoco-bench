@@ -1,0 +1,2353 @@
+{
+ "original_batch": "live08",
+ "seven_batch": "seven",
+ "instrumented_batch": "proof01",
+ "replay_sha256": "143b1158147f23f454ff2d0397e9336aa49220596d0d1c9a2b152302d4809dda",
+ "rows": {
+  "B01": {
+   "case_id": "B01/L0-1000",
+   "live08_signals": {
+    "code": "B01",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "B01/L0-1000",
+    "steps": 8831,
+    "status": "pass",
+    "passed": true,
+    "variant": "original",
+    "checks": {
+     "giver": true,
+     "cohold": true,
+     "receiver": true,
+     "placed": true,
+     "no_forbidden": true
+    },
+    "provenance": {
+     "giver": "derived",
+     "cohold": "derived",
+     "receiver": "derived",
+     "placed": "derived",
+     "no_forbidden": "derived"
+    },
+    "metrics": {
+     "jaw_points": 14135,
+     "jaw_changes": 0,
+     "first_jaw_change": null,
+     "giver_ticks": 2990,
+     "giver_s": 5.98,
+     "cohold_ticks": 259,
+     "cohold_s": 0.518,
+     "receiver_ticks": 2763,
+     "receiver_s": 5.526,
+     "placed_ticks": 1227,
+     "placed_s": 2.454,
+     "violations": [],
+     "left_grip_ticks": 3540,
+     "right_grip_ticks": 3283,
+     "first_lift": 1320
+    },
+    "events": [
+     {
+      "kind": "giver",
+      "start": 1320,
+      "end": 4310,
+      "source": "derived"
+     },
+     {
+      "kind": "cohold",
+      "start": 4310,
+      "end": 4569,
+      "source": "derived"
+     },
+     {
+      "kind": "receiver",
+      "start": 4571,
+      "end": 7334,
+      "source": "derived"
+     },
+     {
+      "kind": "placed",
+      "start": 7604,
+      "end": 8831,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "7fe34f6289d770f9fa5a09fd9b864b14ab35be26c8fa1fc82b5d07625fa321ab",
+     "physics.npz": "d505d6c76136ad545354e0a3edea440ddaaf1084449b71163f55e71bffec455e",
+     "end.json": "00a75fd3fc83abcebf7ffdbe639f08559c2b95031a8848f6b0a667a68825b82c",
+     "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f"
+    },
+    "pinned": true,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.002,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "seven_receipt": true,
+   "seven_checks": {
+    "左臂独立举升": true,
+    "空中共持至少80ms": true,
+    "右臂接管": true,
+    "B台释放稳放500ms": true,
+    "无碰撞掉落或违规借力": true
+   },
+   "seven_replayed": true,
+   "seven_signals": {
+    "code": "B01",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "B01/L0-1000",
+    "steps": 8830,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "giver": true,
+     "cohold": true,
+     "receiver": true,
+     "placed": true,
+     "no_forbidden": true,
+     "unpinned_implicit_axis": null
+    },
+    "provenance": {
+     "giver": "derived",
+     "cohold": "derived",
+     "receiver": "derived",
+     "placed": "derived",
+     "no_forbidden": "derived",
+     "unpinned_implicit_axis": "missing"
+    },
+    "metrics": {
+     "jaw_points": 13864,
+     "jaw_changes": 0,
+     "first_jaw_change": null,
+     "giver_ticks": 2990,
+     "giver_s": 5.98,
+     "cohold_ticks": 259,
+     "cohold_s": 0.518,
+     "receiver_ticks": 2763,
+     "receiver_s": 5.526,
+     "placed_ticks": 1224,
+     "placed_s": 2.448,
+     "violations": [],
+     "left_grip_ticks": 3540,
+     "right_grip_ticks": 3283,
+     "first_lift": 1320
+    },
+    "events": [
+     {
+      "kind": "giver",
+      "start": 1320,
+      "end": 4310,
+      "source": "derived"
+     },
+     {
+      "kind": "cohold",
+      "start": 4310,
+      "end": 4569,
+      "source": "derived"
+     },
+     {
+      "kind": "receiver",
+      "start": 4571,
+      "end": 7334,
+      "source": "derived"
+     },
+     {
+      "kind": "placed",
+      "start": 7606,
+      "end": 8830,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "unpinned_implicit_axis"
+    ],
+    "hashes": {
+     "input.json": "b58a6829c1d72edca263b18c6abe1fa2399e28e4f60a485297b7ad605d7d17ae",
+     "physics.npz": "fa1e8d479d59d8d5c75c4595058e55604d8489a8b1af7c1f287b09b5120ad844",
+     "end.json": "166a3d0ac40f918b0fcf69536867efe60c29367c3007fabfdff03b907c68449c",
+     "backend.json": "6a78cc095478f5317dba7b0a90f011ef020762419193d33d3459a4c32fb1d90b"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.002,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "proof_episode": "B01-977e421c03c01aa467ae",
+   "proof_signals": {
+    "code": "B01",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "B01/L0-1000",
+    "steps": 8830,
+    "status": "pass",
+    "passed": true,
+    "variant": "base",
+    "checks": {
+     "giver": true,
+     "cohold": true,
+     "receiver": true,
+     "placed": true,
+     "no_forbidden": true
+    },
+    "provenance": {
+     "giver": "derived",
+     "cohold": "derived",
+     "receiver": "derived",
+     "placed": "derived",
+     "no_forbidden": "derived"
+    },
+    "metrics": {
+     "jaw_points": 13838,
+     "jaw_changes": 0,
+     "first_jaw_change": null,
+     "giver_ticks": 2990,
+     "giver_s": 5.98,
+     "cohold_ticks": 259,
+     "cohold_s": 0.518,
+     "receiver_ticks": 2763,
+     "receiver_s": 5.526,
+     "placed_ticks": 1225,
+     "placed_s": 2.45,
+     "violations": [],
+     "left_grip_ticks": 3540,
+     "right_grip_ticks": 3283,
+     "first_lift": 1320
+    },
+    "events": [
+     {
+      "kind": "giver",
+      "start": 1320,
+      "end": 4310,
+      "source": "derived"
+     },
+     {
+      "kind": "cohold",
+      "start": 4310,
+      "end": 4569,
+      "source": "derived"
+     },
+     {
+      "kind": "receiver",
+      "start": 4571,
+      "end": 7334,
+      "source": "derived"
+     },
+     {
+      "kind": "placed",
+      "start": 7605,
+      "end": 8830,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": false,
+     "initial_state_unrecorded": false,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "558a6fe6e8d3e3c0768c3e1f309b3eeaee33297a74466fc9a18a3307339f6414",
+     "physics.npz": "8c3ceec54aca72312d7e5827de4f4e02a2ee6ec7b5b0597708be4e8c3df2ab32",
+     "end.json": "f3ad5b3545a87aa47260beb19522f44afdb73999383a5ff3e6035e3b7ec47808",
+     "backend.json": "4e55dccaffbe5279ad078646d5b16cc7d6da40b4b78e46349d35687167885b89"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.002,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": 2,
+     "world_reset_time_s": 0.004000000189989805,
+     "first_step_delta": 0.00011771917343424607
+    }
+   },
+   "public_policy": null
+  },
+  "C04": {
+   "case_id": "C04/L0-1000",
+   "live08_signals": {
+    "code": "C04",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "C04/L0-1000",
+    "steps": 11081,
+    "status": "pass",
+    "passed": true,
+    "variant": "original",
+    "checks": {
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "agv_arrival": true,
+     "agv_end_no_drive": true,
+     "weigh_after_settle": true,
+     "weight_accuracy": true,
+     "weight_routing": true,
+     "grip_sequence": true,
+     "dual_pad_lift": true
+    },
+    "provenance": {
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "agv_arrival": "derived",
+     "agv_end_no_drive": "derived",
+     "weigh_after_settle": "derived",
+     "weight_accuracy": "derived",
+     "weight_routing": "derived",
+     "grip_sequence": "derived",
+     "dual_pad_lift": "derived"
+    },
+    "metrics": {
+     "loaded_ticks": 1815,
+     "stable_ticks": 1815,
+     "final_tray_x_m": -0.2420000025056097,
+     "final_belt_m_s": 5.218349087954266e-06,
+     "final_xyz_m": [
+      -0.24195289611816406,
+      -1.1444091796875e-05,
+      0.6971889734268188
+     ],
+     "final_angle_deg": 0.9151361746724136,
+     "lift_sequence": [
+      [
+       6804,
+       0,
+       1,
+       1439
+      ]
+     ],
+     "strokes": [],
+     "key_edges": [],
+     "drive_source": "button_reconstruction",
+     "minimum_clearance_m": 0.02975444739205091,
+     "scale_g": 65.00070586457049,
+     "mass_g": 65.0,
+     "weigh_samples": 150,
+     "scale_gate": "derived"
+    },
+    "events": [
+     {
+      "kind": "agv_docked",
+      "start": 5300,
+      "end": 5301,
+      "source": "derived"
+     },
+     {
+      "kind": "lift_i10H",
+      "start": 7481,
+      "end": 8920,
+      "source": "derived"
+     },
+     {
+      "kind": "weigh",
+      "start": 9386,
+      "end": 9536,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "3649a6eaafa97d4c680c067d78897d32d115518e1593d02261ddd7244088b57e",
+     "physics.npz": "21beafc31d10de5a60f262561730460b3c33701bd54dd48aa243d24516c61ed8",
+     "end.json": "1f172cd95087e6d64b4a036a2560c59646b9df66fe7e0893b19146d8dc0ed404",
+     "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f"
+    },
+    "pinned": true,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "seven_receipt": true,
+   "seven_checks": {
+    "正确的上料支撑": true,
+    "无碰撞与联锁违规": true,
+    "末端停机且无残留驱动": true,
+    "自由物稳定释放半秒": true,
+    "依次从指定表面抓取": true,
+    "双指接触后离面提起": true,
+    "西门调度、整车入框与停靠核验": true,
+    "车辆到指定终点、无输送驱动": true,
+    "实测称重误差两克以内": true,
+    "重件留检、轻件回装": true
+   },
+   "seven_replayed": true,
+   "seven_signals": {
+    "code": "C04",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "C04/L0-1000",
+    "steps": 11081,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "agv_arrival": true,
+     "agv_end_no_drive": true,
+     "weigh_after_settle": true,
+     "weight_accuracy": true,
+     "weight_routing": true,
+     "grip_sequence": true,
+     "dual_pad_lift": true,
+     "unpinned_implicit_axis": null
+    },
+    "provenance": {
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "agv_arrival": "derived",
+     "agv_end_no_drive": "derived",
+     "weigh_after_settle": "derived",
+     "weight_accuracy": "derived",
+     "weight_routing": "derived",
+     "grip_sequence": "derived",
+     "dual_pad_lift": "derived",
+     "unpinned_implicit_axis": "missing"
+    },
+    "metrics": {
+     "loaded_ticks": 1814,
+     "stable_ticks": 1814,
+     "final_tray_x_m": -0.24199999727357335,
+     "final_belt_m_s": 9.52575010160217e-06,
+     "final_xyz_m": [
+      -0.2419595718383789,
+      -1.3030217814957723e-05,
+      0.6971890330314636
+     ],
+     "final_angle_deg": 0.9134240290664777,
+     "lift_sequence": [
+      [
+       6804,
+       0,
+       1,
+       1439
+      ]
+     ],
+     "strokes": [],
+     "key_edges": [],
+     "drive_source": "button_reconstruction",
+     "minimum_clearance_m": 0.029980877945136042,
+     "scale_g": 65.00137275212448,
+     "mass_g": 65.0,
+     "weigh_samples": 150,
+     "scale_gate": "derived"
+    },
+    "events": [
+     {
+      "kind": "agv_docked",
+      "start": 5303,
+      "end": 5304,
+      "source": "derived"
+     },
+     {
+      "kind": "lift_i10H",
+      "start": 7481,
+      "end": 8920,
+      "source": "derived"
+     },
+     {
+      "kind": "weigh",
+      "start": 9387,
+      "end": 9537,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "unpinned_implicit_axis"
+    ],
+    "hashes": {
+     "input.json": "e5b4dc1094e03afa31f8a572a94226df07c4ae9a8922f9cd989a5e72ce1eb860",
+     "physics.npz": "59bf240130ad518f78941323717909de36bfa93ea39d8a998012ec97711f3edb",
+     "end.json": "9b2652059180c5ca9e654ddbe35bf7a8975373910ea437d49e820777243f0088",
+     "backend.json": "6a78cc095478f5317dba7b0a90f011ef020762419193d33d3459a4c32fb1d90b"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "proof_episode": "C04-dbb3e5548c812226314c",
+   "proof_signals": {
+    "code": "C04",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "C04/L0-1000",
+    "steps": 11081,
+    "status": "pass",
+    "passed": true,
+    "variant": "base",
+    "checks": {
+     "drive_edges": true,
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "agv_arrival": true,
+     "agv_end_no_drive": true,
+     "weigh_after_settle": true,
+     "weight_accuracy": true,
+     "weight_routing": true,
+     "grip_sequence": true,
+     "dual_pad_lift": true
+    },
+    "provenance": {
+     "drive_edges": "measured",
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "agv_arrival": "derived",
+     "agv_end_no_drive": "derived",
+     "weigh_after_settle": "derived",
+     "weight_accuracy": "derived",
+     "weight_routing": "derived",
+     "grip_sequence": "derived",
+     "dual_pad_lift": "derived"
+    },
+    "metrics": {
+     "loaded_ticks": 1814,
+     "stable_ticks": 1814,
+     "final_tray_x_m": -0.24199999380204051,
+     "final_belt_m_s": 4.931627245241543e-06,
+     "final_xyz_m": [
+      -0.2419595718383789,
+      -1.3400898751569912e-05,
+      0.6971890926361084
+     ],
+     "final_angle_deg": 0.9142805026464783,
+     "lift_sequence": [
+      [
+       6804,
+       0,
+       1,
+       1439
+      ]
+     ],
+     "strokes": [],
+     "key_edges": [],
+     "drive_source": "recorded",
+     "minimum_clearance_m": 0.029980877945136042,
+     "scale_g": 64.99778642182136,
+     "mass_g": 65.0,
+     "weigh_samples": 150,
+     "scale_gate": "derived"
+    },
+    "events": [
+     {
+      "kind": "agv_docked",
+      "start": 5303,
+      "end": 5304,
+      "source": "derived"
+     },
+     {
+      "kind": "lift_i10H",
+      "start": 7481,
+      "end": 8920,
+      "source": "derived"
+     },
+     {
+      "kind": "weigh",
+      "start": 9387,
+      "end": 9537,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": false,
+     "initial_state_unrecorded": false,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "7f5ee6a6ef0c38229a63c81b567713e5379c3d0e280a5939e73c32e0fbc070ad",
+     "physics.npz": "9d6367151de22deb78f53aae5caf30b37c352e68c753a574417807fc77d2b08d",
+     "end.json": "a2b53d5ad866394fff51a7563bb692e74408b12a53624b0d20d449430dc848d5",
+     "backend.json": "4e55dccaffbe5279ad078646d5b16cc7d6da40b4b78e46349d35687167885b89"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": 2,
+     "world_reset_time_s": 0.004000000189989805,
+     "first_step_delta": 0.0004202654234158046
+    }
+   },
+   "public_policy": null
+  },
+  "D01": {
+   "case_id": "D01/L0-1000",
+   "live08_signals": {
+    "code": "D01",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "D01/L0-1000",
+    "steps": 16378,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "agv_arrival": true,
+     "effective_strokes": true,
+     "loaded_before_start": true,
+     "actual_motion": true,
+     "explicit_drive_latch": null,
+     "window_rim_stop": true,
+     "observed_rim": null,
+     "stopped_in_window": true,
+     "ready_for_pickup": true,
+     "grip_sequence": true,
+     "dual_pad_lift": true
+    },
+    "provenance": {
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "agv_arrival": "derived",
+     "effective_strokes": "measured",
+     "loaded_before_start": "derived",
+     "actual_motion": "measured",
+     "explicit_drive_latch": "legacy_only",
+     "window_rim_stop": "derived",
+     "observed_rim": "missing",
+     "stopped_in_window": "derived",
+     "ready_for_pickup": "derived",
+     "grip_sequence": "derived",
+     "dual_pad_lift": "derived"
+    },
+    "metrics": {
+     "loaded_ticks": 1890,
+     "stable_ticks": 564,
+     "final_tray_x_m": 0.26156298685073853,
+     "final_belt_m_s": 0.00018934985564555973,
+     "final_xyz_m": [
+      0.26155853271484375,
+      3.910064697265625e-05,
+      0.6862567067146301
+     ],
+     "final_angle_deg": 2.032511754806763,
+     "lift_sequence": [
+      [
+       8996,
+       0,
+       1,
+       1471
+      ]
+     ],
+     "strokes": [
+      [
+       0,
+       13367,
+       13466,
+       0.009773178026080132
+      ],
+      [
+       1,
+       15788,
+       15887,
+       0.009642720222473145
+      ]
+     ],
+     "key_edges": [
+      [
+       13373,
+       0
+      ],
+      [
+       15794,
+       1
+      ]
+     ],
+     "drive_source": "button_reconstruction",
+     "minimum_clearance_m": 0.028688748599274394,
+     "reprojected_rim_count": 13,
+     "reprojected_rim_first": 15669,
+     "stable_in_window_ticks": 554
+    },
+    "events": [
+     {
+      "kind": "agv_docked",
+      "start": 7468,
+      "end": 7469,
+      "source": "derived"
+     },
+     {
+      "kind": "lift_i10H",
+      "start": 9675,
+      "end": 11146,
+      "source": "derived"
+     },
+     {
+      "kind": "button_0",
+      "start": 13373,
+      "end": 13374,
+      "source": "measured"
+     },
+     {
+      "kind": "through",
+      "start": 15254,
+      "end": 15255,
+      "source": "derived"
+     },
+     {
+      "kind": "rim_visible",
+      "start": 15669,
+      "end": 15670,
+      "source": "derived"
+     },
+     {
+      "kind": "button_1",
+      "start": 15794,
+      "end": 15795,
+      "source": "measured"
+     },
+     {
+      "kind": "stopped_arrival",
+      "start": 15824,
+      "end": 15825,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "explicit_drive_latch",
+     "observed_rim"
+    ],
+    "hashes": {
+     "input.json": "45ef8b36c1ba5c220e7bba3549d713587e8b91ee5b1e949923e559e1056b1148",
+     "physics.npz": "d1e0a7cfe0635b81319a8c4feb15ce29d87979ac3f995dcefd9d502eaf1c4177",
+     "end.json": "f0c948de1081d572713d7ecce836ff6bac64961c35fb50514e0e84f3db9e3c3f",
+     "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f"
+    },
+    "pinned": true,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "seven_receipt": true,
+   "seven_checks": {
+    "正确的上料支撑": true,
+    "无碰撞与联锁违规": true,
+    "末端停机且无残留驱动": true,
+    "自由物稳定释放半秒": true,
+    "依次从指定表面抓取": true,
+    "双指接触后离面提起": true,
+    "西门调度、整车入框与停靠核验": true,
+    "实际触键次数与行程": true,
+    "载盘稳定且按序换向": true,
+    "带料过窗、光学到站、停带": true,
+    "交接区载盘稳定待取": true
+   },
+   "seven_replayed": true,
+   "seven_signals": {
+    "code": "D01",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "D01/L0-1000",
+    "steps": 16378,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "agv_arrival": true,
+     "effective_strokes": true,
+     "loaded_before_start": true,
+     "actual_motion": true,
+     "explicit_drive_latch": null,
+     "window_rim_stop": true,
+     "observed_rim": null,
+     "stopped_in_window": true,
+     "ready_for_pickup": true,
+     "grip_sequence": true,
+     "dual_pad_lift": true,
+     "unpinned_implicit_axis": null
+    },
+    "provenance": {
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "agv_arrival": "derived",
+     "effective_strokes": "measured",
+     "loaded_before_start": "derived",
+     "actual_motion": "measured",
+     "explicit_drive_latch": "legacy_only",
+     "window_rim_stop": "derived",
+     "observed_rim": "missing",
+     "stopped_in_window": "derived",
+     "ready_for_pickup": "derived",
+     "grip_sequence": "derived",
+     "dual_pad_lift": "derived",
+     "unpinned_implicit_axis": "missing"
+    },
+    "metrics": {
+     "loaded_ticks": 1888,
+     "stable_ticks": 564,
+     "final_tray_x_m": 0.26156292724609376,
+     "final_belt_m_s": 0.00020102251437492669,
+     "final_xyz_m": [
+      0.2611740529537201,
+      -0.00047346032806672156,
+      0.6862576603889465
+     ],
+     "final_angle_deg": 1.66831245375908,
+     "lift_sequence": [
+      [
+       8997,
+       0,
+       1,
+       1471
+      ]
+     ],
+     "strokes": [
+      [
+       0,
+       13367,
+       13466,
+       0.009772978723049164
+      ],
+      [
+       1,
+       15788,
+       15888,
+       0.009643889963626862
+      ]
+     ],
+     "key_edges": [
+      [
+       13373,
+       0
+      ],
+      [
+       15794,
+       1
+      ]
+     ],
+     "drive_source": "button_reconstruction",
+     "minimum_clearance_m": 0.028673960545283594,
+     "reprojected_rim_count": 13,
+     "reprojected_rim_first": 15669,
+     "stable_in_window_ticks": 554
+    },
+    "events": [
+     {
+      "kind": "agv_docked",
+      "start": 7469,
+      "end": 7470,
+      "source": "derived"
+     },
+     {
+      "kind": "lift_i10H",
+      "start": 9675,
+      "end": 11146,
+      "source": "derived"
+     },
+     {
+      "kind": "button_0",
+      "start": 13373,
+      "end": 13374,
+      "source": "measured"
+     },
+     {
+      "kind": "through",
+      "start": 15256,
+      "end": 15257,
+      "source": "derived"
+     },
+     {
+      "kind": "rim_visible",
+      "start": 15669,
+      "end": 15670,
+      "source": "derived"
+     },
+     {
+      "kind": "button_1",
+      "start": 15794,
+      "end": 15795,
+      "source": "measured"
+     },
+     {
+      "kind": "stopped_arrival",
+      "start": 15824,
+      "end": 15825,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "explicit_drive_latch",
+     "observed_rim",
+     "unpinned_implicit_axis"
+    ],
+    "hashes": {
+     "input.json": "91dcff76314e35849eae5bfae38c0f15dc6a5cd14024f99377c1995eaacac960",
+     "physics.npz": "764eb07f8d9f455526da2ef6a03e8d03cc858343edc7704d1a3a53fe922209a7",
+     "end.json": "b3aabcfc2039cd80edb7e1122ab50490fbc79c6b5b85a466e860f8da700a523c",
+     "backend.json": "6a78cc095478f5317dba7b0a90f011ef020762419193d33d3459a4c32fb1d90b"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "proof_episode": "D01-d8ce53b05a89c5327021",
+   "proof_signals": {
+    "code": "D01",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "D01/L0-1000",
+    "steps": 16378,
+    "status": "pass",
+    "passed": true,
+    "variant": "base",
+    "checks": {
+     "drive_edges": true,
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "agv_arrival": true,
+     "effective_strokes": true,
+     "loaded_before_start": true,
+     "actual_motion": true,
+     "window_rim_stop": true,
+     "observed_rim": true,
+     "stopped_in_window": true,
+     "ready_for_pickup": true,
+     "grip_sequence": true,
+     "dual_pad_lift": true
+    },
+    "provenance": {
+     "drive_edges": "measured",
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "agv_arrival": "derived",
+     "effective_strokes": "measured",
+     "loaded_before_start": "derived",
+     "actual_motion": "measured",
+     "window_rim_stop": "derived",
+     "observed_rim": "measured",
+     "stopped_in_window": "derived",
+     "ready_for_pickup": "derived",
+     "grip_sequence": "derived",
+     "dual_pad_lift": "derived"
+    },
+    "metrics": {
+     "loaded_ticks": 1888,
+     "stable_ticks": 564,
+     "final_tray_x_m": 0.26156292724609376,
+     "final_belt_m_s": 0.00020102251437492669,
+     "final_xyz_m": [
+      0.2611740529537201,
+      -0.00047346032806672156,
+      0.6862576603889465
+     ],
+     "final_angle_deg": 1.66831245375908,
+     "lift_sequence": [
+      [
+       8997,
+       0,
+       1,
+       1471
+      ]
+     ],
+     "strokes": [
+      [
+       0,
+       13367,
+       13466,
+       0.009772978723049164
+      ],
+      [
+       1,
+       15788,
+       15888,
+       0.009643889963626862
+      ]
+     ],
+     "key_edges": [
+      [
+       13373,
+       0
+      ],
+      [
+       15794,
+       1
+      ]
+     ],
+     "drive_source": "recorded",
+     "minimum_clearance_m": 0.028673960545283594,
+     "reprojected_rim_count": 13,
+     "reprojected_rim_first": 15669,
+     "stable_in_window_ticks": 554
+    },
+    "events": [
+     {
+      "kind": "agv_docked",
+      "start": 7469,
+      "end": 7470,
+      "source": "derived"
+     },
+     {
+      "kind": "lift_i10H",
+      "start": 9675,
+      "end": 11146,
+      "source": "derived"
+     },
+     {
+      "kind": "button_0",
+      "start": 13373,
+      "end": 13374,
+      "source": "measured"
+     },
+     {
+      "kind": "through",
+      "start": 15256,
+      "end": 15257,
+      "source": "derived"
+     },
+     {
+      "kind": "rim_visible",
+      "start": 15669,
+      "end": 15670,
+      "source": "derived"
+     },
+     {
+      "kind": "button_1",
+      "start": 15794,
+      "end": 15795,
+      "source": "measured"
+     },
+     {
+      "kind": "stopped_arrival",
+      "start": 15824,
+      "end": 15825,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": false,
+     "initial_state_unrecorded": false,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "2398e3eefcb6b1d5375a1a583d604e60257b921d8b8d2522d84ed7271ac36309",
+     "physics.npz": "4f514ce036c86c706ff4ff70c538ed250ddc668e1527f6fa0e8723e742f910f5",
+     "end.json": "b3aabcfc2039cd80edb7e1122ab50490fbc79c6b5b85a466e860f8da700a523c",
+     "backend.json": "4e55dccaffbe5279ad078646d5b16cc7d6da40b4b78e46349d35687167885b89"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": 2,
+     "world_reset_time_s": 0.004000000189989805,
+     "first_step_delta": 0.000626772310020438
+    }
+   },
+   "public_policy": null
+  },
+  "D06": {
+   "case_id": "D06/L0-1000",
+   "live08_signals": {
+    "code": "D06",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "D06/L0-1000",
+    "steps": 4653,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "effective_strokes": true,
+     "loaded_before_start": true,
+     "actual_motion": true,
+     "explicit_drive_latch": null,
+     "powered_stall": null,
+     "jam_before_stop": null,
+     "isolated": true,
+     "withdraw": true,
+     "grip_sequence": true
+    },
+    "provenance": {
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "effective_strokes": "measured",
+     "loaded_before_start": "derived",
+     "actual_motion": "measured",
+     "explicit_drive_latch": "legacy_only",
+     "powered_stall": "missing",
+     "jam_before_stop": "legacy_only",
+     "isolated": "derived",
+     "withdraw": "derived",
+     "grip_sequence": "derived"
+    },
+    "metrics": {
+     "loaded_ticks": 2314,
+     "stable_ticks": 2314,
+     "final_tray_x_m": -0.08683240948928833,
+     "final_belt_m_s": 1.4162330444378313e-05,
+     "final_xyz_m": [
+      -0.08887672424316406,
+      0.00870820414274931,
+      0.6862568259239197
+     ],
+     "final_angle_deg": 2.2552232618510892,
+     "lift_sequence": [],
+     "strokes": [
+      [
+       0,
+       1567,
+       1667,
+       0.009773429483175278
+      ],
+      [
+       1,
+       2603,
+       2703,
+       0.009643173776566982
+      ]
+     ],
+     "key_edges": [
+      [
+       1573,
+       0
+      ],
+      [
+       2609,
+       1
+      ]
+     ],
+     "drive_source": "button_reconstruction",
+     "minimum_clearance_m": 0.4887250156922605,
+     "stall_ticks": 260,
+     "withdraw_m": [
+      [
+       -0.8410013074634031,
+       -0.09999973461707681,
+       1.1860010459688892
+      ],
+      [
+       0.8370018863608936,
+       -0.09999848235670407,
+       1.186001712296928
+      ]
+     ]
+    },
+    "events": [
+     {
+      "kind": "button_0",
+      "start": 1573,
+      "end": 1574,
+      "source": "measured"
+     },
+     {
+      "kind": "button_1",
+      "start": 2609,
+      "end": 2610,
+      "source": "measured"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "explicit_drive_latch",
+     "powered_stall",
+     "jam_before_stop"
+    ],
+    "hashes": {
+     "input.json": "2899f76340bfc52f1d447015c1f5f7b0a0ab3fc2bc8bb2a725f0910d262e420b",
+     "physics.npz": "47b0ffa8c48845c14266e1570f1e5e72fa17b70cb60845011e12238fa1994ffd",
+     "end.json": "c51d60a41182220e7b6d0ee984eb74c6074fa3ddf04f1ef11045e10fba3b84a0",
+     "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f"
+    },
+    "pinned": true,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "seven_receipt": true,
+   "seven_checks": {
+    "正确的上料支撑": true,
+    "无碰撞与联锁违规": true,
+    "末端停机且无残留驱动": true,
+    "自由物稳定释放半秒": true,
+    "禁止夹持取料": true,
+    "实际触键次数与行程": true,
+    "载盘稳定且按序换向": true,
+    "带电堵转后断驱动并隔离货物": true,
+    "双腕撤出输送区": true
+   },
+   "seven_replayed": true,
+   "seven_signals": {
+    "code": "D06",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "D06/L0-1000",
+    "steps": 4653,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "effective_strokes": true,
+     "loaded_before_start": true,
+     "actual_motion": true,
+     "explicit_drive_latch": null,
+     "powered_stall": null,
+     "jam_before_stop": null,
+     "isolated": true,
+     "withdraw": true,
+     "grip_sequence": true,
+     "unpinned_implicit_axis": null
+    },
+    "provenance": {
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "effective_strokes": "measured",
+     "loaded_before_start": "derived",
+     "actual_motion": "measured",
+     "explicit_drive_latch": "legacy_only",
+     "powered_stall": "missing",
+     "jam_before_stop": "legacy_only",
+     "isolated": "derived",
+     "withdraw": "derived",
+     "grip_sequence": "derived",
+     "unpinned_implicit_axis": "missing"
+    },
+    "metrics": {
+     "loaded_ticks": 2314,
+     "stable_ticks": 2314,
+     "final_tray_x_m": -0.08683240948928833,
+     "final_belt_m_s": 1.4162330444378313e-05,
+     "final_xyz_m": [
+      -0.08887672424316406,
+      0.00870820414274931,
+      0.6862568259239197
+     ],
+     "final_angle_deg": 2.2552232618510892,
+     "lift_sequence": [],
+     "strokes": [
+      [
+       0,
+       1567,
+       1667,
+       0.009773429483175278
+      ],
+      [
+       1,
+       2603,
+       2703,
+       0.009643937461078167
+      ]
+     ],
+     "key_edges": [
+      [
+       1573,
+       0
+      ],
+      [
+       2609,
+       1
+      ]
+     ],
+     "drive_source": "button_reconstruction",
+     "minimum_clearance_m": 0.4887250156922605,
+     "stall_ticks": 260,
+     "withdraw_m": [
+      [
+       -0.8410013074634031,
+       -0.09999973461707681,
+       1.1860010459688892
+      ],
+      [
+       0.8370018863608942,
+       -0.09999848235670428,
+       1.186001712296928
+      ]
+     ]
+    },
+    "events": [
+     {
+      "kind": "button_0",
+      "start": 1573,
+      "end": 1574,
+      "source": "measured"
+     },
+     {
+      "kind": "button_1",
+      "start": 2609,
+      "end": 2610,
+      "source": "measured"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "explicit_drive_latch",
+     "powered_stall",
+     "jam_before_stop",
+     "unpinned_implicit_axis"
+    ],
+    "hashes": {
+     "input.json": "2899f76340bfc52f1d447015c1f5f7b0a0ab3fc2bc8bb2a725f0910d262e420b",
+     "physics.npz": "e4fb2d076dcd1b60f680bfc8e5490f5df0cef275e329cbb603338e38f7eebfbb",
+     "end.json": "518736469d15aea1e09d9a5ed22135abd9fe415172ed097fd76ea42111179f4d",
+     "backend.json": "6a78cc095478f5317dba7b0a90f011ef020762419193d33d3459a4c32fb1d90b"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "proof_episode": "D06-b8d1fe17a61163f4d4af",
+   "proof_signals": {
+    "code": "D06",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "D06/L0-1000",
+    "steps": 4653,
+    "status": "pass",
+    "passed": true,
+    "variant": "base",
+    "checks": {
+     "drive_edges": true,
+     "initial_support": true,
+     "no_interference": true,
+     "stationary_end": true,
+     "stable_release": true,
+     "effective_strokes": true,
+     "loaded_before_start": true,
+     "actual_motion": true,
+     "powered_stall": true,
+     "jam_before_stop": true,
+     "isolated": true,
+     "withdraw": true,
+     "grip_sequence": true
+    },
+    "provenance": {
+     "drive_edges": "measured",
+     "initial_support": "measured",
+     "no_interference": "derived",
+     "stationary_end": "derived",
+     "stable_release": "derived",
+     "effective_strokes": "measured",
+     "loaded_before_start": "derived",
+     "actual_motion": "measured",
+     "powered_stall": "derived",
+     "jam_before_stop": "measured",
+     "isolated": "derived",
+     "withdraw": "derived",
+     "grip_sequence": "derived"
+    },
+    "metrics": {
+     "loaded_ticks": 2314,
+     "stable_ticks": 2314,
+     "final_tray_x_m": -0.08683240948928833,
+     "final_belt_m_s": 1.4162330444378313e-05,
+     "final_xyz_m": [
+      -0.08887672424316406,
+      0.00870820414274931,
+      0.6862568259239197
+     ],
+     "final_angle_deg": 2.2552232618510892,
+     "lift_sequence": [],
+     "strokes": [
+      [
+       0,
+       1567,
+       1667,
+       0.009773429483175278
+      ],
+      [
+       1,
+       2603,
+       2703,
+       0.009643937461078167
+      ]
+     ],
+     "key_edges": [
+      [
+       1573,
+       0
+      ],
+      [
+       2609,
+       1
+      ]
+     ],
+     "drive_source": "recorded",
+     "minimum_clearance_m": 0.4887250156922605,
+     "stall_ticks": 260,
+     "withdraw_m": [
+      [
+       -0.8410013074634031,
+       -0.09999973461707681,
+       1.1860010459688892
+      ],
+      [
+       0.8370018863608942,
+       -0.09999848235670428,
+       1.186001712296928
+      ]
+     ]
+    },
+    "events": [
+     {
+      "kind": "button_0",
+      "start": 1573,
+      "end": 1574,
+      "source": "measured"
+     },
+     {
+      "kind": "button_1",
+      "start": 2609,
+      "end": 2610,
+      "source": "measured"
+     }
+    ],
+    "flags": {
+     "implicit_axis": false,
+     "initial_state_unrecorded": false,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "64d1a106a528dbbe72a358d59a6e783890c60a732977fd3a94cd3b8fc9271ade",
+     "physics.npz": "ccca421debfbf0ac1d900d5762e5b31594d7b2daa7f64b405f65cd421076a192",
+     "end.json": "518736469d15aea1e09d9a5ed22135abd9fe415172ed097fd76ea42111179f4d",
+     "backend.json": "4e55dccaffbe5279ad078646d5b16cc7d6da40b4b78e46349d35687167885b89"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.02,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": 2,
+     "world_reset_time_s": 0.004000000189989805,
+     "first_step_delta": 0.0006240010744111528
+    }
+   },
+   "public_policy": null
+  },
+  "H02": {
+   "case_id": "H02/L0-1000",
+   "live08_signals": {
+    "code": "H02",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "H02/L0-1000",
+    "steps": 3266,
+    "status": "pass",
+    "passed": true,
+    "variant": "original",
+    "checks": {
+     "scale_window": true,
+     "weight_difference": true,
+     "weight_order": true,
+     "two_pad_lift": true,
+     "objects_quiet": true,
+     "light_removed": true,
+     "heavy_retained": true
+    },
+    "provenance": {
+     "scale_window": "derived",
+     "weight_difference": "measured",
+     "weight_order": "derived",
+     "two_pad_lift": "derived",
+     "objects_quiet": "measured",
+     "light_removed": "derived",
+     "heavy_retained": "derived"
+    },
+    "metrics": {
+     "force_N": [
+      1.4813100007176399,
+      0.7651800160109997
+     ],
+     "observed_light": "load1",
+     "mass_kg": [
+      0.151,
+      0.078
+     ],
+     "retained_shift_m": 0.0,
+     "peak_lift_m": 0.14912515878677368
+    },
+    "events": [
+     {
+      "kind": "dual_weigh",
+      "start": 1047,
+      "end": 1147,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "ce528d99b480d01b122b6ae10548d95235422e3fb7308e99799ec2d63d5be4ec",
+     "physics.npz": "ee5feb94c29d96aaa479b3fff18197cd0e82a5b0ac279a836d272c12bb9bc41c",
+     "end.json": "1141decddb5e3aaef6977aea6f44018b0d1c17e95b7e5ec7b54658f5dbe7a9f6",
+     "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f"
+    },
+    "pinned": true,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "seven_receipt": true,
+   "seven_checks": {
+    "工件静止": true,
+    "双指持物离台": true,
+    "有效差重": true,
+    "欠料剔除": true,
+    "合格件保留": true
+   },
+   "seven_replayed": true,
+   "seven_signals": {
+    "code": "H02",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "H02/L0-1000",
+    "steps": 3266,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "scale_window": true,
+     "weight_difference": true,
+     "weight_order": true,
+     "two_pad_lift": true,
+     "objects_quiet": true,
+     "light_removed": true,
+     "heavy_retained": true,
+     "unpinned_implicit_axis": null
+    },
+    "provenance": {
+     "scale_window": "derived",
+     "weight_difference": "measured",
+     "weight_order": "derived",
+     "two_pad_lift": "derived",
+     "objects_quiet": "measured",
+     "light_removed": "derived",
+     "heavy_retained": "derived",
+     "unpinned_implicit_axis": "missing"
+    },
+    "metrics": {
+     "force_N": [
+      1.4813099893927575,
+      0.7651800144463777
+     ],
+     "observed_light": "load1",
+     "mass_kg": [
+      0.151,
+      0.078
+     ],
+     "retained_shift_m": 0.0,
+     "peak_lift_m": 0.14912521839141846
+    },
+    "events": [
+     {
+      "kind": "dual_weigh",
+      "start": 1047,
+      "end": 1147,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "unpinned_implicit_axis"
+    ],
+    "hashes": {
+     "input.json": "85102da20fd68e7e819217df7608baa406e2ef66038b10c05adb73fa66be8058",
+     "physics.npz": "799343cbcf1ebe4e2c8c0bb4230998df1b17e25f8be298354d35b8f53d2816c6",
+     "end.json": "fe56d39d96ff4e2d4538015e6e23eeb81feb5be78ae0374eac0ec3dff438860f",
+     "backend.json": "6a78cc095478f5317dba7b0a90f011ef020762419193d33d3459a4c32fb1d90b"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "proof_episode": "H02-f1eda1a395e95a1b654f",
+   "proof_signals": {
+    "code": "H02",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "H02/L0-1000",
+    "steps": 3266,
+    "status": "pass",
+    "passed": true,
+    "variant": "base",
+    "checks": {
+     "scale_window": true,
+     "weight_difference": true,
+     "weight_order": true,
+     "two_pad_lift": true,
+     "objects_quiet": true,
+     "light_removed": true,
+     "heavy_retained": true
+    },
+    "provenance": {
+     "scale_window": "derived",
+     "weight_difference": "measured",
+     "weight_order": "derived",
+     "two_pad_lift": "derived",
+     "objects_quiet": "measured",
+     "light_removed": "derived",
+     "heavy_retained": "derived"
+    },
+    "metrics": {
+     "force_N": [
+      1.4813099893927575,
+      0.7651800144463777
+     ],
+     "observed_light": "load1",
+     "mass_kg": [
+      0.151,
+      0.078
+     ],
+     "retained_shift_m": 0.0,
+     "peak_lift_m": 0.14912521839141846
+    },
+    "events": [
+     {
+      "kind": "dual_weigh",
+      "start": 1047,
+      "end": 1147,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": false,
+     "initial_state_unrecorded": false,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "25ce570f39aac4341dc639f2d1ae300752035b12448dbdcf88f26a4ac56d89ca",
+     "physics.npz": "9c9ff2d274797ea3f81ec329726a7c216add644a71999652cfca27991c8f88ac",
+     "end.json": "fe56d39d96ff4e2d4538015e6e23eeb81feb5be78ae0374eac0ec3dff438860f",
+     "backend.json": "4e55dccaffbe5279ad078646d5b16cc7d6da40b4b78e46349d35687167885b89"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": 2,
+     "world_reset_time_s": 0.004000000189989805,
+     "first_step_delta": 0.00016648005162090914
+    }
+   },
+   "public_policy": null
+  },
+  "A04": {
+   "case_id": "A04/L0-1000",
+   "live08_signals": {
+    "code": "A04",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "A04/L0-1000",
+    "steps": 1459,
+    "status": "pass",
+    "passed": true,
+    "variant": "original",
+    "checks": {
+     "pad_contact": true,
+     "spring_return": true,
+     "continuous_hold": true,
+     "synchronised_attempt": true
+    },
+    "provenance": {
+     "pad_contact": "measured",
+     "spring_return": "measured",
+     "continuous_hold": "derived",
+     "synchronised_attempt": "derived"
+    },
+    "metrics": {
+     "residual_m": [
+      0.0008326702117920082,
+      0.0008326702117920082
+     ],
+     "peak_m": [
+      0.01896797943115236,
+      0.018950157642364518
+     ],
+     "hold": {
+      "total": 349,
+      "longest": 349,
+      "attempts": [
+       [
+        685,
+        1034,
+        0
+       ]
+      ],
+      "accepted": [
+       685,
+       1034,
+       0
+      ]
+     },
+     "cumulative_displacement_ticks": 349
+    },
+    "events": [
+     {
+      "kind": "continuous_hold",
+      "start": 685,
+      "end": 1034,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "8b8a70b21e981edbb56b0c6d45463172a25d1d389d6b96f00fdee1385580ea5a",
+     "physics.npz": "f0022dda7a320f363c98fcaa4aaa9fc2339f5ac77f269323d3bf282ec7cabbf2",
+     "end.json": "79e1e70ecec273b7050555409ba139364cf85d6f1a87f4db2ac6a1aef2227139",
+     "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f"
+    },
+    "pinned": true,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "seven_receipt": true,
+   "seven_checks": {
+    "确实触键": true,
+    "弹簧复位": true,
+    "同压时长": true,
+    "同步偏差": true
+   },
+   "seven_replayed": true,
+   "seven_signals": {
+    "code": "A04",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "A04/L0-1000",
+    "steps": 1459,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "pad_contact": true,
+     "spring_return": true,
+     "continuous_hold": true,
+     "synchronised_attempt": true,
+     "unpinned_implicit_axis": null
+    },
+    "provenance": {
+     "pad_contact": "measured",
+     "spring_return": "measured",
+     "continuous_hold": "derived",
+     "synchronised_attempt": "derived",
+     "unpinned_implicit_axis": "missing"
+    },
+    "metrics": {
+     "residual_m": [
+      0.0008326702117920082,
+      0.0008326702117920082
+     ],
+     "peak_m": [
+      0.01896732378005983,
+      0.01895337629318239
+     ],
+     "hold": {
+      "total": 349,
+      "longest": 349,
+      "attempts": [
+       [
+        685,
+        1034,
+        0
+       ]
+      ],
+      "accepted": [
+       685,
+       1034,
+       0
+      ]
+     },
+     "cumulative_displacement_ticks": 349
+    },
+    "events": [
+     {
+      "kind": "continuous_hold",
+      "start": 685,
+      "end": 1034,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "unpinned_implicit_axis"
+    ],
+    "hashes": {
+     "input.json": "282cfadbf788f18e9b42dd6f2e15337233f847974f7095b51ff6275c32188022",
+     "physics.npz": "5b21b552ade4ef57af2591755add35fbb799ef797a566713650d10e61999e034",
+     "end.json": "5b4d47f56ce87ccee1c5be2cdfcc5bc6d1318ed8ab7a92ef927f139707cc7ff6",
+     "backend.json": "6a78cc095478f5317dba7b0a90f011ef020762419193d33d3459a4c32fb1d90b"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "proof_episode": "A04-1b3bd20e027a86459ad8",
+   "proof_signals": {
+    "code": "A04",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "A04/L0-1000",
+    "steps": 1459,
+    "status": "pass",
+    "passed": true,
+    "variant": "base",
+    "checks": {
+     "pad_contact": true,
+     "spring_return": true,
+     "continuous_hold": true,
+     "synchronised_attempt": true
+    },
+    "provenance": {
+     "pad_contact": "measured",
+     "spring_return": "measured",
+     "continuous_hold": "derived",
+     "synchronised_attempt": "derived"
+    },
+    "metrics": {
+     "residual_m": [
+      0.0008326702117920082,
+      0.0008326702117920082
+     ],
+     "peak_m": [
+      0.01896732378005983,
+      0.01895337629318239
+     ],
+     "hold": {
+      "total": 349,
+      "longest": 349,
+      "attempts": [
+       [
+        685,
+        1034,
+        0
+       ]
+      ],
+      "accepted": [
+       685,
+       1034,
+       0
+      ]
+     },
+     "cumulative_displacement_ticks": 349
+    },
+    "events": [
+     {
+      "kind": "continuous_hold",
+      "start": 685,
+      "end": 1034,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": false,
+     "initial_state_unrecorded": false,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "a1e447d3e51541c0621ad4e7dd8d8b07cda87da304bb114d1cdcd37584e0161c",
+     "physics.npz": "f6a83225193b42f3c81b1e7f27a8e755e5aefd832974908d187a0f5b045b3e03",
+     "end.json": "5b4d47f56ce87ccee1c5be2cdfcc5bc6d1318ed8ab7a92ef927f139707cc7ff6",
+     "backend.json": "4e55dccaffbe5279ad078646d5b16cc7d6da40b4b78e46349d35687167885b89"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": 2,
+     "world_reset_time_s": 0.004000000189989805,
+     "first_step_delta": 0.00011008756831300963
+    }
+   },
+   "public_policy": null
+  },
+  "H06": {
+   "case_id": "H06/L0-1000",
+   "live08_signals": {
+    "code": "H06",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "H06/L0-1000",
+    "steps": 2185,
+    "status": "pass",
+    "passed": true,
+    "variant": "original",
+    "checks": {
+     "pad_contact": true,
+     "spring_return": true,
+     "continuous_hold": true
+    },
+    "provenance": {
+     "pad_contact": "measured",
+     "spring_return": "measured",
+     "continuous_hold": "derived"
+    },
+    "metrics": {
+     "residual_m": [
+      -9.799185185510595e-09,
+      -2.360162343340022e-09
+     ],
+     "peak_m": [
+      0.047582080101785273,
+      0.047587541365805064
+     ],
+     "target_m": 0.047115725874180114,
+     "hold": {
+      "total": 356,
+      "longest": 356,
+      "attempts": [
+       [
+        1051,
+        1407,
+        0
+       ]
+      ],
+      "accepted": [
+       1051,
+       1407,
+       0
+      ]
+     },
+     "cumulative_displacement_ticks": 356
+    },
+    "events": [
+     {
+      "kind": "continuous_hold",
+      "start": 1051,
+      "end": 1407,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "2b32547df04dd9d86a09a5f138c603a3dd731f2497e57cb93e8fd63fef283a43",
+     "physics.npz": "f857a3dab88b2f3bc7d170a82b17451de00f7e773328b988c07feb1cd261b787",
+     "end.json": "8f2425ebab5d9bb1a63bedba4e3f81a88c8202eed88a4d16e867bb14fad39402",
+     "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f"
+    },
+    "pinned": true,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "seven_receipt": true,
+   "seven_checks": {
+    "两端接触": true,
+    "保持跨距": true,
+    "撤载回位": true
+   },
+   "seven_replayed": true,
+   "seven_signals": {
+    "code": "H06",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "H06/L0-1000",
+    "steps": 2185,
+    "status": "insufficient_evidence",
+    "passed": null,
+    "variant": "original",
+    "checks": {
+     "pad_contact": true,
+     "spring_return": true,
+     "continuous_hold": true,
+     "unpinned_implicit_axis": null
+    },
+    "provenance": {
+     "pad_contact": "measured",
+     "spring_return": "measured",
+     "continuous_hold": "derived",
+     "unpinned_implicit_axis": "missing"
+    },
+    "metrics": {
+     "residual_m": [
+      -9.920615234859653e-08,
+      5.72444824320506e-08
+     ],
+     "peak_m": [
+      0.047580619787988276,
+      0.04758411409873048
+     ],
+     "target_m": 0.047115725874180114,
+     "hold": {
+      "total": 356,
+      "longest": 356,
+      "attempts": [
+       [
+        1051,
+        1407,
+        0
+       ]
+      ],
+      "accepted": [
+       1051,
+       1407,
+       0
+      ]
+     },
+     "cumulative_displacement_ticks": 356
+    },
+    "events": [
+     {
+      "kind": "continuous_hold",
+      "start": 1051,
+      "end": 1407,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": true,
+     "initial_state_unrecorded": true,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [
+     "unpinned_implicit_axis"
+    ],
+    "hashes": {
+     "input.json": "ee7ce41ca5a66501496105be9967ae13f5674146e1904cf8bfa58fcf5051754e",
+     "physics.npz": "33ce0252afb4da81b5275bd8a4c5d444ee2c1857d7132b76e3d917ee71c90519",
+     "end.json": "a0cd81d01893fee10a320123331ddd50c4e355ab2a4d1bcdd314ca4df5d9a976",
+     "backend.json": "6a78cc095478f5317dba7b0a90f011ef020762419193d33d3459a4c32fb1d90b"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": null,
+     "world_reset_time_s": null,
+     "first_step_delta": null
+    }
+   },
+   "proof_episode": "H06-47936f0aeb741bfc3169",
+   "proof_signals": {
+    "code": "H06",
+    "layout": 0,
+    "seed": 1000,
+    "case_id": "H06/L0-1000",
+    "steps": 2185,
+    "status": "pass",
+    "passed": true,
+    "variant": "base",
+    "checks": {
+     "pad_contact": true,
+     "spring_return": true,
+     "continuous_hold": true
+    },
+    "provenance": {
+     "pad_contact": "measured",
+     "spring_return": "measured",
+     "continuous_hold": "derived"
+    },
+    "metrics": {
+     "residual_m": [
+      -9.920615234859653e-08,
+      5.72444824320506e-08
+     ],
+     "peak_m": [
+      0.047580619787988276,
+      0.04758411409873048
+     ],
+     "target_m": 0.047115725874180114,
+     "hold": {
+      "total": 356,
+      "longest": 356,
+      "attempts": [
+       [
+        1051,
+        1407,
+        0
+       ]
+      ],
+      "accepted": [
+       1051,
+       1407,
+       0
+      ]
+     },
+     "cumulative_displacement_ticks": 356
+    },
+    "events": [
+     {
+      "kind": "continuous_hold",
+      "start": 1051,
+      "end": 1407,
+      "source": "derived"
+     }
+    ],
+    "flags": {
+     "implicit_axis": false,
+     "initial_state_unrecorded": false,
+     "legacy_step_end": false,
+     "legacy_point": false,
+     "legacy_camera": false
+    },
+    "reasons": [],
+    "hashes": {
+     "input.json": "85e285df2ea0296ca472b91240bf497e1151223145b63b0c8db83fb4e966b8f3",
+     "physics.npz": "9ee41952984c3592b890c8799a4353f595759506680dbccd4bef0472e8df712e",
+     "end.json": "a0cd81d01893fee10a320123331ddd50c4e355ab2a4d1bcdd314ca4df5d9a976",
+     "backend.json": "4e55dccaffbe5279ad078646d5b16cc7d6da40b4b78e46349d35687167885b89"
+    },
+    "pinned": null,
+    "clock": {
+     "dt_s": 0.002,
+     "record_t0_s": 0.0,
+     "controller_t0_s": 0.0,
+     "contacts": "pre",
+     "qv": "post",
+     "warmup_steps": 2,
+     "world_reset_time_s": 0.004000000189989805,
+     "first_step_delta": 8.278884641624591e-10
+    }
+   },
+   "public_policy": null
+  }
+ }
+}

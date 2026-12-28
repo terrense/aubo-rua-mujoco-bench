@@ -5,6 +5,13 @@ evidence/** -text
 qualification/** -text
 factorybench/** -text
 calibration/** -text
+# Raw byte digests in the paired run manifests must survive a cross-OS checkout.
+paired_isaac/** -text
+reports/** -text
+tools/paired.py -text
+tests/test_paired_*.py -text
+tests/test_clock_integrity.py -text
+tests/test_rt_transfer.py -text
 *.npz binary
 *.gz binary
 *.zip binary
