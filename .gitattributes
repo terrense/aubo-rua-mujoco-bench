@@ -2,6 +2,7 @@
 vendor/** -text
 examples/** -text
 evidence/** -text
+qualification/** -text
 factorybench/** -text
 calibration/** -text
 *.npz binary
