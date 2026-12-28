@@ -1,5 +1,11 @@
 # 换机后从这里开始
 
+## 2026-12-28　当前评测入口
+
+换机先读[工单范围](docs/benchmark-scope.md)、[配对协议与复判](docs/paired.md)、[恢复实验](docs/recovery.md)、[恢复记忆复现](docs/recovery-method.md)及最新 [日志](EXPERIMENT_LOG.md)。48 项真值参考、5 项公开交互与 D01 单起点的在线实测分开计分。调用模型须显式许可，默认离线。不要把本地运行目录、账本、API 请求或凭据提交到 Git。上游 RUA 和原始基线保持可追溯。严格记忆的正式工单、只靠先前分叉的同帧选择与单步重放不能混算。
+
+
+
 ## 长期主线　RUA-FactoryBench
 
 先读 [用户确认的项目约定](PROJECT_CHARTER.md)，再读 [1.0 第三阶段入口](benchmark_release/stage3/README.md) 与 [日志](EXPERIMENT_LOG.md)。研究工业环境下 RUA 和 VLA 的实时协作操作、故障恢复与决策评测。最多两台六轴机械臂，单臂可用，小车可选，允许传送带、按钮、抽屉、料架、夹具等设备。双龙门仅保留历史档案。当前用 MuJoCo 做 1.0，未来用 Isaac Sim 做 2.0，用户计划联合两版写一篇论文。以下旧版本号、旧范围和旧里程碑为历史说明。

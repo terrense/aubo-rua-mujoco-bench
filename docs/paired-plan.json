@@ -1,0 +1,226 @@
+{
+  "protocol": "rfb-paired-v1",
+  "as_of": "2026-12-28",
+  "source_commit": "15fba868c0e4b7fa2c0e06efd31204012a0e62e4",
+  "exchange": "D:/RUA-FactoryBench-exchange",
+  "contracts": {
+    "intervals": "9882ff36c2cd69cb61411381956b62539ada3106fca14dacd1af01a7033cbd3b",
+    "interactive": "5b0eecad6ca7c41da72376f3ee3a93b1571c767d7e88b6368a87c948e10262f1"
+  },
+  "split": "development_only",
+  "frozen_baseline": "runs/origin-20261228T095546",
+  "regression": {
+    "stage3_archive": 2400,
+    "historical_replay_entries": 240,
+    "negative_mutations": 2400,
+    "included_lift_witnesses": 200,
+    "reference_reintegrations": 50,
+    "reference_path": "runs/oracle-20261228T020540Z-2b79873b",
+    "intervals_published": "intervals-20261228T021017Z-16e447d8"
+  },
+  "seeds": [
+    [
+      1000,
+      1001
+    ],
+    [
+      1012,
+      1013
+    ],
+    [
+      1024,
+      1025
+    ],
+    [
+      1036,
+      1037
+    ],
+    [
+      1048,
+      1049
+    ]
+  ],
+  "pilot_ids": [
+    "base-20261228T020402Z-b7768568",
+    "weights-20261228T020429Z-b4ff0c5c",
+    "belt-20261228T020920Z-798a7bc5"
+  ],
+  "primary_runs": [
+    "base-20261228T020436Z-5d5cfe65",
+    "weights-20261228T020606Z-732af48f",
+    "belt-20261228T021012Z-ddeeaebb",
+    "belt-20261228T021244Z-e76d55c7",
+    "belt-20261228T022401Z-e62906e0",
+    "belt-20261228T022143Z-97c8a221",
+    "belt-20261228T022236Z-b6b31855",
+    "belt-20261228T022317Z-3d174569"
+  ],
+  "primary_plan": [
+    {
+      "id": "original_public",
+      "planned": 50,
+      "tasks": [
+        "B01",
+        "C04",
+        "D01",
+        "D06",
+        "H02"
+      ],
+      "modes": [
+        "rule"
+      ],
+      "clocks": [
+        "0"
+      ],
+      "budget": [
+        48
+      ],
+      "groups": 10
+    },
+    {
+      "id": "counterweights",
+      "planned": 120,
+      "tasks": [
+        "C04",
+        "H02"
+      ],
+      "modes": [
+        "rule",
+        "open",
+        "masked"
+      ],
+      "clocks": [
+        "0"
+      ],
+      "budget": [
+        48
+      ],
+      "groups": 10,
+      "variants": [
+        "low",
+        "high"
+      ]
+    },
+    {
+      "id": "belt",
+      "planned": 240,
+      "tasks": [
+        "D01"
+      ],
+      "modes": [
+        "open",
+        "rule"
+      ],
+      "clocks": [
+        "0",
+        "1/8",
+        "1/4",
+        "1"
+      ],
+      "budget": [
+        48
+      ],
+      "groups": 10,
+      "variants": [
+        "normal",
+        "miss",
+        "jam"
+      ]
+    },
+    {
+      "id": "belt_control",
+      "planned": 12,
+      "tasks": [
+        "D01"
+      ],
+      "modes": [
+        "delegated",
+        "default"
+      ],
+      "clocks": [
+        "0",
+        "1"
+      ],
+      "budget": [
+        48
+      ],
+      "groups": 1,
+      "variants": [
+        "normal",
+        "miss",
+        "jam"
+      ]
+    },
+    {
+      "id": "belt_budget",
+      "planned": 18,
+      "tasks": [
+        "D01"
+      ],
+      "modes": [
+        "rule",
+        "delegated",
+        "default"
+      ],
+      "clocks": [
+        "1"
+      ],
+      "budget": [
+        32,
+        64
+      ],
+      "groups": 1,
+      "variants": [
+        "normal",
+        "miss",
+        "jam"
+      ]
+    }
+  ],
+  "unrun": [
+    {
+      "id": "online_or_local_language_model_per_model",
+      "tasks": [
+        "D01"
+      ],
+      "groups": 10,
+      "clocks": [
+        "0",
+        "1/8",
+        "1/4",
+        "1"
+      ],
+      "budget": [
+        48
+      ],
+      "modes": [
+        "reactive",
+        "delegated",
+        "default"
+      ],
+      "variants": [
+        "normal",
+        "miss",
+        "jam"
+      ],
+      "planned": 360,
+      "ran": 0,
+      "not_run": 360,
+      "valid": 0,
+      "reason": "No authorized and configured local language model used. No paid requests."
+    },
+    {
+      "id": "blind",
+      "planned": 40,
+      "ran": 0,
+      "not_run": 40,
+      "valid": 0,
+      "reason": "Generator draft only. 8 calibration and 32 holdout candidates. No frozen manifests."
+    }
+  ],
+  "exclusions": [
+    "No Isaac result is assumed from another benchmark or an unmatched run.",
+    "Trials, controls, oracle, replay, counterexamples, model runs and pilot must stay stratified.",
+    "Retrospective inventory, not a preregistration. Individual plans reside in run directories."
+  ]
+}

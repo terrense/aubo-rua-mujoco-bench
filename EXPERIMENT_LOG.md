@@ -1,5 +1,24 @@
 # RUA-FactoryBench 实验交接日志
 
+## 2026-12-28　MuJoCo 1.0 配对协议与真实 RUA 恢复消融
+
+以 `15fba868` 为工作树起点。[覆盖范围及选题](docs/benchmark-scope.md) · [配对实验](docs/paired.md) · [真实基线](docs/paired-live.md) · [恢复对照](docs/recovery.md) · [代码与复跑](docs/recovery-method.md)。配对开发工作新增过程判分、称重物理变体、输送带三支、控制来源核验、分组泄漏检查与交换工具。原 2,400 例仍是规则开发集。5 项公开接口与 D01 线上单起点分别报告。未在本轮启动实机、Isaac 或 VLA。上游快照未改动。反事实验证器从同一提交按原始 Git blob 引入，独立实现 MuJoCo 克隆和记忆读写。
+
+### 本次实际执行
+
+目录均相对 D 盘实体仓。协议 `rfb-paired-v1`，本机契约 `5b0eecad6ca7c41da72376f3ee3a93b1571c767d7e88b6368a87c948e10262f1`，上游 RUA `1e33bea9cd762adf357afb35c35c5a4986427d38`。换机从当前提交导出新契约。命令参数见复跑页，以下均为 Python 3.11.15、MuJoCo 3.3.7、单执行线程，每一项带 -B。
+
+| 命令或步骤 | 退出码及证据 |
+|---|---|
+| `benchmark.pairing.live --fixture --recovery` | 0，传输自测 9/9，仅离线，`runs/fixture-recovery-20261228T070341Z-6d66eb70` |
+| `benchmark.pairing.live --live --recovery --shadow` | 0，36 格有效，14 合规，逐回合墙钟合计约 1,070 秒，`runs/recovery-flash-20261228T070440Z-c946cf80` 和 `runs/probes-recovery-flash-20261228T070440Z-c946cf80` |
+| `tools/paired.py regrade` 与 `benchmark.pairing.live_audit` | 均 0，36 条重判一致，权限差异 0，942 条决策记录无审计错误。见 `runs/regrade-20261228T072343Z-cade7193`、`runs/recovery-audit-c946cf80`。旧批次 9 项辅助时钟告警仍保留 |
+| `live_report`、`live_findings`、`verify_memory` | 均 0，12 次从零复演到分叉并核对，选中有效候选 0 次，严格入库 0 条。见 `runs/recovery-report-c946cf80`、`runs/recovery-facts-c946cf80`、`runs/recovery-check-c946cf80.json` |
+| `prior_probes` 计划与 --live、`probe_effects`、`memory_report` | 均 0，先前分叉经验和当前分叉合用时 2/10 启动，其他三组各 0/10。仅单步。见 `runs/recovery-prior-c946cf80`、`runs/recovery-replay-c946cf80.json`、`runs/recovery-compare-c946cf80` |
+| `unittest discover -s tests -p` | `test_recovery*.py` 10/10，`test_paired*.py` 47/47，`test_stage3*.py` 10/10，`test_shopfloor*.py` 11/11。均退出 0，合计 78 项。两页 Node 模拟 DOM 检查覆盖 36 个单元和 942 步 |
+
+上一批基线在 `runs/live-flash-20261228T032800Z-48114f0c`，两批对照排除提议、辅助查询及夹具作为额外工单。所有原始材料、账本和模型输入输出只存数据盘。仓内仅放小型数表和复现实现。后续先补非重复起点和明确的经验学习 / 冻结测试边界，再讨论跨物体和跨布局泛化。
+
 ## 2026-12-27　MuJoCo 1.0 第三阶段
 
 从 `f99eed6` 继续，保存于 `codex/aubo-stage3-2400`。代码、资产、临时输出和依赖均放数据盘。当前目标为基准可解性，没有运行线上模型、实机、ROS 或 Isaac Sim。冻结的旧标签和第二阶段数据保持原样。详见 [第三阶段协议](benchmark_release/stage3/README.md)、[后续研究约定](PROJECT_CHARTER.md) 和 [换机说明](AGENTS.md)。
