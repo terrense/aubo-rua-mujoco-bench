@@ -41,6 +41,28 @@ def verify_station(name,spec,backend,telemetry):
             "different backend or probe")
 
 
+def verify_identity(env,backend,telemetry):
+    """Compare the selected physical card against CUDA ordinal zero inside Kit."""
+    import re
+    host=telemetry["host"]
+    require(host==env["host"] and not host["wsl"] and not host["container"] and (
+        (host["kind"]=="windows" and host["system"]=="Windows" and not host["native_linux"]) or
+        (host["kind"]=="linux" and host["system"]=="Linux" and host["native_linux"] is True
+         and host["virtualization"]=="none")), "unverified native platform")
+    card=env["hardware"]
+    token=card["gpu_uuid_sha256"]
+    require(re.fullmatch("[0-9a-f]{64}",token) and token==backend["gpu_uuid_sha256"],
+            "device identity mismatch")
+    require(telemetry["samples"] and all(
+        all(sample.get(key)==card[key] for key in ("gpu_uuid_sha256","driver","gpu","total_MiB"))
+        for sample in telemetry["samples"]),"telemetry changed or incomplete")
+    versions=backend["versions"]
+    require(versions["isaaclab"]=="2.3.0" and versions["isaacsim"]=="5.1.0.0"
+            and versions["torch"]=="2.7.0+cu128"
+            and re.fullmatch(r"3\.11\.\d+",versions["python"]),"wrong simulation stack")
+    return dict(host=host,device=token,versions=versions,driver=card["driver"])
+
+
 def stats(values):
     if len(values) == 0:
         return {"n": 0}
@@ -86,6 +108,7 @@ def review(name,root):
     telemetry=read(root/(proof.stem+".telemetry.json"))
     backend=read(batch/"backend.json")
     verify_station(name,spec,backend,telemetry)
+    runtime=verify_identity(env,backend,telemetry)
     require(backend["transport"]["cached"] is True and backend["transport"]["buffers"] is True
             and backend["transport"]["compact"] is True,
             "unverified transport")
@@ -113,6 +136,7 @@ def review(name,root):
     ok=row["status"]=="valid" and row["passed"] is True and row["control_replay"] is True
     ok=ok and not violations and advancing
     return dict(accepted=ok, run=root.name, episode_id=spec["episode_id"],rho=rho,delay_ms=delay,
+                runtime=runtime,replicate=spec["replicate"],
                 status=row["status"],passed=row["passed"],control_replay=row["control_replay"],
                 seal_sha256=hashfile(proof),plan_sha256=env["plan_sha256"],hardware=telemetry["samples"][0],
                 transport=backend["transport"],transfer=transfer,
@@ -137,16 +161,15 @@ def main(argv=None):
     if args.prepare_only:
         args.out.mkdir(parents=True,exist_ok=False)
         for label in PROBES:
-            rep=args.replicate if args.replicate is not None else (4 if label=="handoff" else 3)
+            rep=args.replicate if args.replicate is not None else 7
             spec=probe_spec(label,rep)
             manifest(spec)
             write(args.out/(label+".json"),[spec])
         return 0
     if not all(getattr(args,k) for k in PROBES):parser.error("all four single-station acquisitions are required")
     cases={k:review(k,getattr(args,k)) for k in PROBES}
-    if all("hardware" in v for v in cases.values()):
-        require(len({canonical([v["hardware"]["gpu"],v["hardware"]["driver"],v["transport"]])
-                     for v in cases.values()})==1,"mixed qualification runtime")
+    require(len({canonical([v["runtime"],v["replicate"],v["transport"]])
+                 for v in cases.values()})==1,"mixed qualification runtime")
     failed=[k for k,v in cases.items() if not v["accepted"]]
     write(args.out,dict(eligible_for_expansion=not failed,blocked_by=failed,limits=LIMITS,
           scope="controlled single-station probes only; excluded from timing grid",cases=cases,

@@ -98,8 +98,14 @@ class Readiness(unittest.TestCase):
         with TemporaryDirectory() as d:
             args=[s for label in PROBES for s in ("--"+label,d)]
             out=Path(d)/"gate.json"
-            with patch("paired_isaac.readiness.review",side_effect=lambda label,path:{"accepted":label!="full"}):
+            def fake(label,path):
+                return dict(accepted=label!="full",runtime="test",replicate=9,transport="test")
+            with patch("paired_isaac.readiness.review",side_effect=fake):
                 self.assertEqual(main(args+["--out",str(out)]),3)
+            def mixed(label,path):
+                return dict(fake(label,path),accepted=True,replicate=8 if label=="full" else 9)
+            with patch("paired_isaac.readiness.review",side_effect=mixed), self.assertRaises(ValueError):
+                main(args+["--out",str(Path(d)/"mixed.json")])
             value=json.loads(out.read_bytes())
             self.assertFalse(value["eligible_for_expansion"])
             self.assertEqual(value["blocked_by"],["full"])

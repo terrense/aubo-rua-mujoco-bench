@@ -1,6 +1,6 @@
 # Isaac 2.0 开发实验记录
 
-[实时步进诊断与同条件物理复核](step-performance.md) · [后续单站跟时与触垫滚阻复核](clock-contact.md) · [双端静置分歧](reset-onset.md)
+[同卡实时性复测](native-linux.md) · [双引擎信号对照](peer-evidence.md) · [实时步进诊断与同条件物理复核](step-performance.md) · [后续单站跟时与触垫滚阻复核](clock-contact.md) · [双端静置分歧](reset-onset.md)
 
 以下实验在 `main` 的 v0.2.1 基线上执行。采集时使用本地工作树，具体代码和配置摘要见[采集核验记录](../reports/paired/verification.json)。旧档、代码锁、MuJoCo 环境和厂商依赖均保留。以下是开发集逐例诊断。对端未交付可核验的共享包或实测结果时，不计算跨引擎胜负或比较模型能力。
 

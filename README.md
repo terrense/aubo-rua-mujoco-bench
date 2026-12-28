@@ -68,6 +68,6 @@ D01 要求小车送来工件，机械臂装盘、按键启动，载盘过窗后�
 | [策略对照](reports/paired/cases.jsonl) | B01、C04、D01、D06、H02 提供公开技能实验。配重测试比较完整反馈、首帧开环、遮挡称重与类别查表，分别核查分流选择和实际交付。 |
 | [麦克风物理](docs/mic-transfer.md) | 62 g 麦克风的碰撞几何、滚阻和搬运速度分别对照。[单站接触复核](docs/clock-contact.md)检查夹持期间是否仍有外加滚阻。[实机标定表](calibration/README.md)列出待测参数。 |
 
-本仓与 [MuJoCo 版](https://github.com/terrense/aubo-rua-mujoco-bench) 共享[工单、布局和初态定义](catalog/data/)。跨引擎比较还需对齐权限、时钟和判据。当前全速决策等待尚未达到 4 ms 跟时要求。全部仿真结果限于相应配置与开发初态，不能外推到实机。
+本仓与 [MuJoCo 版](https://github.com/terrense/aubo-rua-mujoco-bench) 共享[工单、布局和初态定义](catalog/data/)。跨引擎比较还需对齐权限、时钟和判据。[逐步对照](docs/peer-evidence.md)展示了双臂交接和传送带最早出现差异的位置。[单站实测](docs/native-linux.md)中全速决策等待仍未达到 4 ms 跟时要求。全部仿真结果限于相应配置与开发初态，不能外推到实机。
 
 [原始判据](docs/protocol.md) · [独立信号检查](docs/signals.md) · [传送车间](workshop/README.md) · [两端静置对照](docs/reset-onset.md) · [来源与许可](NOTICE.md)

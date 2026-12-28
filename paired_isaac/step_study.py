@@ -22,7 +22,9 @@ def driver_table(files):
                 "invalid driver samples")
         rows.append(dict(file=path.name,sha256=hashfile(path),
                          **{k:x for k,x in v.items() if k!="gpu_uuid_sha256"}))
-    require([x["wsl"] for x in rows]==[False,True,True,False],"expected Windows/WSL/WSL/Windows")
+    require([(x["platform"],x["wsl"]) for x in rows]==[
+        ("Windows",False),("Linux",True),("Linux",True),("Windows",False)],
+        "expected Windows/WSL/WSL/Windows")
     return rows
 
 

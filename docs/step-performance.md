@@ -1,6 +1,6 @@
 # 单站实时性诊断 · D01
 
-[干扰记录逐项复核](../reports/paired/step5-trajectory.json) · [Nsight 采样](../reports/paired/step5-trace.json) · [传输与驱动对照](../reports/paired/step5-study.json) · [前一轮与计时定义](clock-contact.md)
+[后续全速重测与原生 Linux 对照方法](native-linux.md) · [干扰记录逐项复核](../reports/paired/step5-trajectory.json) · [Nsight 采样](../reports/paired/step5-trace.json) · [传输与驱动对照](../reports/paired/step5-study.json) · [前一轮与计时定义](clock-contact.md)
 
 **本次四分之一速、八分之一速和 B01 交接通过。全速 23 个请求均超限，扩样保持关闭。** [逐项资格检查](../reports/paired/step6-readiness.json) · [完整工单的轨迹比较](../reports/paired/step6-trajectory.json) · [逐步分解与复核摘要](../reports/paired/step6-verification.json)
 

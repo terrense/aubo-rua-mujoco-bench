@@ -35,8 +35,12 @@ class Characterization(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             files=[Path(tmp)/str(i) for i in range(5)]
             for i,path in enumerate(files):
-                write(path,dict(r,wsl=i in (1,2),gpu_uuid_sha256="A" if i<4 else "B"))
+                write(path,dict(r,platform="Linux" if i in (1,2,4) else "Windows",
+                                wsl=i in (1,2),gpu_uuid_sha256="A" if i<4 else "B"))
             self.assertEqual(len(driver_table(files[:4])),4)
             self.assertNotIn("gpu_uuid_sha256",driver_table(files[:4])[0])
             with self.assertRaises(ValueError):driver_table(files[:3]+files[-1:])
             with self.assertRaises(ValueError):driver_table(files[:3])
+            native=Path(tmp)/"linux"
+            write(native,dict(r,platform="Linux",wsl=False))
+            with self.assertRaises(ValueError):driver_table(files[:3]+[native])

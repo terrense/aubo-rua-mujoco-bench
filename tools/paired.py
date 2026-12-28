@@ -21,13 +21,18 @@ def main(args):
         from paired_isaac.schedule import sample,versions,discover,digest,BASE
         from paired_isaac.launch import exchange_root
         import subprocess,platform,importlib.metadata
-        git=lambda *x:subprocess.check_output(["git",*x],text=True).strip()
+        from paired_isaac.host import platform_info
+        def git(*x):
+            try:
+                return subprocess.check_output(["git",*x],text=True,stderr=subprocess.DEVNULL).strip()
+            except (OSError,subprocess.CalledProcessError):
+                return None
         info=dict(base=BASE,head=git("rev-parse","HEAD"),branch=git("branch","--show-current"),
                   dirty=git("status","--short"),cpu=platform.python_version(),
                   packages={k:importlib.metadata.version(k) for k in ("numpy","mujoco")},
-                  code=digest(versions()),exchange=str(exchange_root()),contract=discover())
+                  code=digest(versions()),host=platform_info(),exchange=str(exchange_root()),contract=discover())
         try:info.update(gpu=sample())
-        except (OSError,subprocess.SubprocessError) as exc:info.update(gpu=None,issue=str(exc))
+        except (OSError,ValueError,subprocess.SubprocessError) as exc:info.update(gpu=None,issue=str(exc))
         print(json.dumps(info,ensure_ascii=False,indent=2))
         return 0
     if cmd=="regrade":

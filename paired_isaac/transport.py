@@ -56,9 +56,39 @@ def verify_targets(groups,command):
             raise RuntimeError("PhysX drive target persistence mismatch")
 
 
+def linux_performance_mask(root):
+    """Use hybrid PMU topology if Linux advertises both core classes."""
+    def parse(p):
+        result=set()
+        for group in p.read_text().strip().split(","):
+            first,_,last=group.partition("-")
+            result.update(range(int(first),int(last or first)+1))
+        return result
+    try:
+        fast=parse(root/"cpu_core"/"cpus")
+        slow=parse(root/"cpu_atom"/"cpus")
+    except FileNotFoundError:
+        return None
+    if not fast or not slow or fast & slow:
+        raise RuntimeError("ambiguous CPU classes")
+    return fast
+
+
 def performance_cores():
-    """Select a faster core class only if Windows advertises heterogeneous cores."""
+    """Select faster cores only when the OS exposes distinct CPU classes."""
     import sys
+    if sys.platform=="linux":
+        import os
+        from pathlib import Path
+        fast=linux_performance_mask(Path("/sys/bus/event_source/devices"))
+        if not fast:return None
+        old=os.sched_getaffinity(0)
+        chosen=old & fast
+        if not chosen:raise RuntimeError("no performance core available")
+        os.sched_setaffinity(0,chosen)
+        if os.sched_getaffinity(0)!=chosen:
+            raise RuntimeError("CPU affinity did not take effect")
+        return {"inherited":sum(1<<i for i in old),"selected":sum(1<<i for i in chosen)}
     if sys.platform!="win32":
         return None
     import ctypes as c

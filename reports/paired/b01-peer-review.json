@@ -1,0 +1,592 @@
+{
+  "scope": "B01 archived signal diagnostic",
+  "formal_pair": false,
+  "peer_reference": "fb62884ec3b365946e3bff3488eea254a16d69b0:benchmark/pairing/shared/intervals.py",
+  "inputs": "Stage 3 rule and Isaac pilot expert, evidence.samples RLE",
+  "limits": [
+    "No paired READY or shared action trace. Controllers and contact extraction can differ.",
+    "No reintegration or raw contact reconstruction. No physics attribution or score.",
+    "A04/H06/D03 peer archives lack complete per-tick signals."
+  ],
+  "clock": "500 Hz, zero-based [tick,tick+1), events exclusive. No time shifts.",
+  "changes": "[MuJoCo, Isaac], support 0=air, 1=cart, 2=A, 3=B, 4=other",
+  "event_delta_ticks": "Isaac minus MuJoCo",
+  "dwell_ticks": {
+    "giver": 50,
+    "cohold": 40,
+    "receiver": 50,
+    "placed": 250
+  },
+  "cases": [
+    {
+      "source_case_id": "B01/L0-1000",
+      "episode_id": "B01-977e421c03c01aa467ae",
+      "mujoco_record_sha256": "dba239b1411a96a0fe3bc8cae3f8ff34b30bed2e3fcda2267141d5794a9d5464",
+      "isaac_expert_sha256": "fdfcfdcf09a44a7163e32477cd8f329fbde48cda2534ccb5bb7006c16c69391c",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 8823,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1369,
+          "cohold": 4353,
+          "receiver": 4623,
+          "placed": 7896
+        },
+        "longest_ticks": {
+          "giver": 2991,
+          "cohold": 257,
+          "receiver": 2773,
+          "placed": 1177
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 8830,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4350,
+          "receiver": 4621,
+          "placed": 7855
+        },
+        "longest_ticks": {
+          "giver": 2990,
+          "cohold": 259,
+          "receiver": 2763,
+          "placed": 1225
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 1,
+        "cohold": -3,
+        "receiver": -2,
+        "placed": -41
+      }
+    },
+    {
+      "source_case_id": "B01/L0-1001",
+      "episode_id": "B01-f894f6c9dff6d9d72f91",
+      "mujoco_record_sha256": "d203530ce96ab01d3db81a6e52fa0c0a065fd9f3b35e99e190d11a59039e2d49",
+      "isaac_expert_sha256": "cae29a3b87e168f64a7760e34ba2b426f53c7c5975c12d668d0c73cf532ca7b9",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 8878,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1516,
+          "cohold": 4408,
+          "receiver": 4679,
+          "placed": 7948
+        },
+        "longest_ticks": {
+          "giver": 2901,
+          "cohold": 258,
+          "receiver": 2770,
+          "placed": 1180
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 8883,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1516,
+          "cohold": 4407,
+          "receiver": 4677,
+          "placed": 7913
+        },
+        "longest_ticks": {
+          "giver": 2901,
+          "cohold": 259,
+          "receiver": 2766,
+          "placed": 1220
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 0,
+        "cohold": -1,
+        "receiver": -2,
+        "placed": -35
+      }
+    },
+    {
+      "source_case_id": "B01/L1-1012",
+      "episode_id": "B01-628d107a570fb2f04b80",
+      "mujoco_record_sha256": "c1bee8cbf55920fe30fc46569b593ee3f2a7c389e241c108ad3dbc01d3f35469",
+      "isaac_expert_sha256": "b720b7b8877e6ef6bdbeda3bce3ea06b36b0a4a1e8379d1442551a75e212519b",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 9069,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1369,
+          "cohold": 4462,
+          "receiver": 4732,
+          "placed": 8145
+        },
+        "longest_ticks": {
+          "giver": 3099,
+          "cohold": 256,
+          "receiver": 2911,
+          "placed": 1174
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 9070,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4461,
+          "receiver": 4732,
+          "placed": 8114
+        },
+        "longest_ticks": {
+          "giver": 3101,
+          "cohold": 259,
+          "receiver": 2909,
+          "placed": 1206
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 1,
+        "cohold": -1,
+        "receiver": 0,
+        "placed": -31
+      }
+    },
+    {
+      "source_case_id": "B01/L1-1013",
+      "episode_id": "B01-5ab14312739f0b417d53",
+      "mujoco_record_sha256": "31f4dab6e0d5c17ce7ea5123041c41b91f67243c4a072a8aefbe2d548a551a1c",
+      "isaac_expert_sha256": "bd7d59e0b849af12dd722ac98a68338d021338a9492a35866682f58089784efd",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 9106,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1369,
+          "cohold": 4500,
+          "receiver": 4770,
+          "placed": 8182
+        },
+        "longest_ticks": {
+          "giver": 3138,
+          "cohold": 256,
+          "receiver": 2910,
+          "placed": 1174
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 9118,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4498,
+          "receiver": 4769,
+          "placed": 8138
+        },
+        "longest_ticks": {
+          "giver": 3138,
+          "cohold": 259,
+          "receiver": 2900,
+          "placed": 1230
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 1,
+        "cohold": -2,
+        "receiver": -1,
+        "placed": -44
+      }
+    },
+    {
+      "source_case_id": "B01/L2-1024",
+      "episode_id": "B01-b7633dee15b3f4a3c700",
+      "mujoco_record_sha256": "3275524fbf3efdd9e7edc304121110f68596e1b22b19034226512c86473d4f8a",
+      "isaac_expert_sha256": "648a6006683f5eba26e755c7b10c671fc2dc4829a4e35adab7a6d97c7257ed90",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 8844,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4362,
+          "receiver": 4632,
+          "placed": 7917
+        },
+        "longest_ticks": {
+          "giver": 2999,
+          "cohold": 257,
+          "receiver": 2785,
+          "placed": 1177
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 8856,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4361,
+          "receiver": 4632,
+          "placed": 7875
+        },
+        "longest_ticks": {
+          "giver": 3001,
+          "cohold": 259,
+          "receiver": 2775,
+          "placed": 1231
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 0,
+        "cohold": -1,
+        "receiver": 0,
+        "placed": -42
+      }
+    },
+    {
+      "source_case_id": "B01/L2-1025",
+      "episode_id": "B01-ee309df35ba0817188bc",
+      "mujoco_record_sha256": "393b0829e92fbcf11a12aba83867ee15453e472290fe25e10ba25e900a49d1ae",
+      "isaac_expert_sha256": "7d7e746c8e2732053e8ab267f3f022df433b59cf99db80186f1f0e53dfca4e8d",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 8772,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1369,
+          "cohold": 4292,
+          "receiver": 4562,
+          "placed": 7845
+        },
+        "longest_ticks": {
+          "giver": 2929,
+          "cohold": 257,
+          "receiver": 2784,
+          "placed": 1177
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 8785,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4291,
+          "receiver": 4562,
+          "placed": 7807
+        },
+        "longest_ticks": {
+          "giver": 2931,
+          "cohold": 259,
+          "receiver": 2774,
+          "placed": 1228
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 1,
+        "cohold": -1,
+        "receiver": 0,
+        "placed": -38
+      }
+    },
+    {
+      "source_case_id": "B01/L3-1036",
+      "episode_id": "B01-e2a5d2124b5b81052318",
+      "mujoco_record_sha256": "0f1dd2db66f331a16432a4b8ac2969c78f974cc9b238e8c47be7d0ce5d583ce8",
+      "isaac_expert_sha256": "a9e862a907a99d40a85562a823fd542dcae9a5bdd5c4cb6205b5b5f4f955baf0",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 9041,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4428,
+          "receiver": 4698,
+          "placed": 8117
+        },
+        "longest_ticks": {
+          "giver": 3064,
+          "cohold": 256,
+          "receiver": 2918,
+          "placed": 1174
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 9052,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4426,
+          "receiver": 4697,
+          "placed": 8072
+        },
+        "longest_ticks": {
+          "giver": 3066,
+          "cohold": 259,
+          "receiver": 2907,
+          "placed": 1230
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 0,
+        "cohold": -2,
+        "receiver": -1,
+        "placed": -45
+      }
+    },
+    {
+      "source_case_id": "B01/L3-1037",
+      "episode_id": "B01-1419d7ab05fee05fc5b9",
+      "mujoco_record_sha256": "6bd07e8bd98ff00cad603014684ed95eb4308af79cab1e48c3937a31940d62ad",
+      "isaac_expert_sha256": "e4a5516db98f95560f112d5db8b46ab013b1e8038eaab911283560d3c0b48e88",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 9107,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4491,
+          "receiver": 4760,
+          "placed": 8180
+        },
+        "longest_ticks": {
+          "giver": 3128,
+          "cohold": 257,
+          "receiver": 2920,
+          "placed": 1177
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 9108,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1370,
+          "cohold": 4488,
+          "receiver": 4759,
+          "placed": 8142
+        },
+        "longest_ticks": {
+          "giver": 3128,
+          "cohold": 259,
+          "receiver": 2909,
+          "placed": 1216
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 0,
+        "cohold": -3,
+        "receiver": -1,
+        "placed": -38
+      }
+    },
+    {
+      "source_case_id": "B01/L4-1048",
+      "episode_id": "B01-67463facd798de0d7d35",
+      "mujoco_record_sha256": "7104f1ba5de4b8e0fabd8221b82956d51c9cf76eddf556674ff76ad7faefe7d5",
+      "isaac_expert_sha256": "d966a18d5938689901f38a192e81853410bf64b5d1799f27f6912e7278dc9833",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 9193,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1441,
+          "cohold": 4579,
+          "receiver": 4849,
+          "placed": 8269
+        },
+        "longest_ticks": {
+          "giver": 3145,
+          "cohold": 256,
+          "receiver": 2918,
+          "placed": 1174
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 9202,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1442,
+          "cohold": 4576,
+          "receiver": 4847,
+          "placed": 8221
+        },
+        "longest_ticks": {
+          "giver": 3144,
+          "cohold": 259,
+          "receiver": 2906,
+          "placed": 1231
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 1,
+        "cohold": -3,
+        "receiver": -2,
+        "placed": -48
+      }
+    },
+    {
+      "source_case_id": "B01/L4-1049",
+      "episode_id": "B01-e7fcac233be0f596d805",
+      "mujoco_record_sha256": "5d8df41a82ac850691c14fee09fdbaab625e219c7aa484c0fa881df815c1f07b",
+      "isaac_expert_sha256": "509ead6ae9cc86e608b73b74d62cc12499ffe6021aef032c89842d451fda8ec0",
+      "first_difference": {
+        "tick": 4,
+        "changes": {
+          "support": [
+            0,
+            1
+          ]
+        }
+      },
+      "mujoco": {
+        "ticks": 9214,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1488,
+          "cohold": 4600,
+          "receiver": 4870,
+          "placed": 8290
+        },
+        "longest_ticks": {
+          "giver": 3118,
+          "cohold": 256,
+          "receiver": 2918,
+          "placed": 1174
+        },
+        "cart_first_tick": 7
+      },
+      "isaac": {
+        "ticks": 9225,
+        "passed": true,
+        "failed": [],
+        "events": {
+          "giver": 1489,
+          "cohold": 4598,
+          "receiver": 4869,
+          "placed": 8244
+        },
+        "longest_ticks": {
+          "giver": 3119,
+          "cohold": 260,
+          "receiver": 2907,
+          "placed": 1231
+        },
+        "cart_first_tick": 4
+      },
+      "event_delta_ticks": {
+        "giver": 1,
+        "cohold": -2,
+        "receiver": -1,
+        "placed": -46
+      }
+    }
+  ]
+}

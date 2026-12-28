@@ -5,6 +5,7 @@ from contextlib import ExitStack
 from pathlib import Path
 import json,sys,os,time,struct,subprocess,traceback
 from . import DT, ROOT
+from .host import executable_path,cuda_uuid_sha256,sim_versions,gpu_sample
 from factorybench.reset import read,sha
 
 
@@ -106,6 +107,10 @@ def execute(args,scenes,cpu_env,stack):
               episode_ids=[t.work.name for t in units],per_station="spec.json",
               clock="pre-contact, post-q/v, 0-based tick",sim="5.1.0.0")
     meta["timing_probe_ticks"]=args.probe
+    meta["gpu_uuid_sha256"]=cuda_uuid_sha256()
+    meta["versions"]=sim_versions()
+    if meta["gpu_uuid_sha256"]!=gpu_sample()["gpu_uuid_sha256"]:
+        raise RuntimeError("CUDA 0 and telemetry identify different GPUs")
     cache=TargetCache() if args.cached else None
     readback=Readback() if args.buffers else host
     meta["transport"]=dict(affinity=args.affinity,cached=bool(cache),buffers=args.buffers,
@@ -292,6 +297,13 @@ def clean(p):
         except subprocess.TimeoutExpired:p.terminate()
 
 
+def compact_station(rows):
+    """One torque receiver is valid only for the verified 018 shell."""
+    return (len(rows)==1 and rows[0]["code"] in ("B01","D01")
+            and rows[0]["assets"]==["018_microphone"]
+            and rows[0]["shape"] in ("round","source"))
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--pack",type=Path,required=True)
@@ -319,14 +331,16 @@ def main():
     # Optimize only the single-station cells verified with persistent drives.
     # Diagnostic flags cannot be passed through the scored runner.
     if not a.probe and len(a.ids)==1 and a.ids[0].split("-")[0] in ("B01","D01"):
-        a.p_cores=a.cached=a.buffers=a.compact=True
+        a.p_cores=a.cached=a.buffers=True
     from .transport import performance_cores
     a.affinity=performance_cores() if a.p_cores else None
     if os.getenv("OMNI_KIT_ACCEPT_EULA")!="YES":p.error("Kit license not confirmed")
-    a.pack=a.pack.resolve();a.out=a.out.resolve();a.cpu_python=a.cpu_python.resolve(strict=True)
+    a.pack=a.pack.resolve();a.out=a.out.resolve();a.cpu_python=executable_path(a.cpu_python)
     cases={s["case_id"]:s for s in read(a.pack)}
     plan={x["episode_id"]:x for x in load_spec(a.plan)["episodes"]}
     rows=[plan[k] for k in a.ids]
+    if not a.probe:
+        a.compact=compact_station(rows)
     if len(set(a.ids))!=len(rows) or len(rows)>48 or (len(rows)>1 and any(r["rho"] for r in rows)):
         raise ValueError("invalid batch")
     for field in ("shape","gentle","compliant","soft_tip"):

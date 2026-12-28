@@ -5,17 +5,20 @@ import argparse,sys,json,hashlib,uuid,shutil,os,time,subprocess
 from .plans import read,write,digest,canonical,plan_run,matrix,BASE,ROOT
 from .launch import run, sample, no_kit
 from .exchange import discover,hashfile
+from .host import executable_path,platform_info
 
-LIVE=("plans","gpu","transport","roll_gate","instrument","cadence","channel","worker","public","device","skills")
+LIVE=("plans","gpu","transport","roll_gate","instrument","cadence","channel","worker","public","device","skills","host","launch","schedule")
 def versions():
     files=[ROOT/"paired_isaac"/(n+".py") for n in LIVE]
     files+=list((ROOT/"factorybench").glob("*.py"))
     return {p.relative_to(ROOT).as_posix():hashfile(p) for p in sorted(files)}
 
 def snapshot(root):
+    from importlib.metadata import version
     root=Path(root)
     config=dict(files=versions(),base=BASE,plan_sha256=hashfile(root/"plan.json"),
-                python=sys.version.split()[0],step_s=.002,
+                python=sys.version.split()[0],step_s=.002,host=platform_info(),
+                dependencies={k:version(k) for k in ("numpy","mujoco")},
                 clock_version="wall-v2",clock_limits=dict(max_observation_age_ticks=50,max_tracking_error_ms=4.,
                 max_gpu_busy_pct=25),hardware=sample(),
                 experiment="local_rule",policy_inputs="quantised state, FK rays and PhysX contacts",
@@ -29,7 +32,8 @@ def snapshot(root):
                 shutil.copyfile(ROOT/path,out)
     else:
         saved=read(root/"environment.json")
-        if any(saved[k]!=config[k] for k in ("files","plan_sha256","base","python","clock_limits","clock_version")):
+        if (any(saved.get(k)!=config[k] for k in ("files","plan_sha256","base","python","clock_limits","clock_version","host","dependencies"))
+                or any(saved["hardware"].get(k)!=config["hardware"][k] for k in ("gpu_uuid_sha256","driver"))):
             raise ValueError("implementation or configuration changed: use a new run")
     return config
 
@@ -124,5 +128,5 @@ def main(argv):
     print(a.out.name,len(rows),digest(rows),flush=True)
     if not a.prepare_only:
         if not a.gpu:parser.error("--gpu required")
-        acquire(a.out,a.gpu.resolve(strict=True),rows,{"blocked":35,"blocked-plus":44,"poll":46}.get(a.suite,a.batch_size))
+        acquire(a.out,executable_path(a.gpu),rows,{"blocked":35,"blocked-plus":44,"poll":46}.get(a.suite,a.batch_size))
     return 0
