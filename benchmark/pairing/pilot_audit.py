@@ -7,9 +7,66 @@ from pathlib import Path
 from . import sensor_run as run, pilot_api as api, sensor_broker as broker
 from .sensor_reference import choose
 from .sensor_wire import interpret, transition
-from .sensor_audit import match, private_replay
+from .sensor_audit import match
+from .pilot_plant import Plant
 from .pilot_grade import evaluate
-from .shared.wire import read, records, write, verify, require
+from .shared.wire import read, records, write, verify, require, encode
+
+
+def private_replay(folder):
+    case = read(folder / "case.json")
+    out = read(folder / "outcome.json")
+    env = Plant(case)
+    match(read(folder / "initial.json"), run.physical(env), "initial")
+    env.deadline = case["limit_ticks"]
+    gate = run.Gate(env, case["budget"])
+    frames = records(folder / "frames.jsonl")
+    h = out["history"]
+    last = out["terminal_attempt"]
+    steps = h + ([last] if last else [])
+    require(len(frames) == len(steps), "missing frame")
+    scaled = 0
+    elapsed = 0
+    rate = {"0": 0, "1/8": 1, "1/4": 2, "1": 8}[case["clock"]]
+    for i, step in enumerate(steps):
+        o = run.observation(case, env, i)
+        match(step["obs"], o, "observed value")
+        match(frames[i], o, "private envelope")
+        elapsed += step["elapsed_ns"]
+        require(step["elapsed_ns"] >= 0, "clock reversal")
+        delay = step["tick"] - env.tick
+        scaled += delay
+        if step is not last or step.get("request"):
+            require(scaled == elapsed * rate // 16000000, "clock mismatch")
+        env.advance(delay)
+        if step["request"] is not None:
+            try:
+                receipt = gate.submit(step["request"], o)
+            except TimeoutError:
+                require(step is last and env.tick == env.deadline, "unexpected cutoff")
+            else:
+                require(step is not last, "unexpected terminal")
+                match(step["reply"], receipt, "receipt mismatch")
+        require(env.tick == step["end_tick"], "elapsed mismatch")
+    raw = run.clean(env.evidence())
+    # Independent first-edge check against the complete delayed sensor trace.
+    for step in h:
+        req = step["request"]
+        if req.get("skill") != "wait":
+            continue
+        begin = step["tick"]
+        limit = begin + req["args"]["ticks"]
+        view = step["obs"]["sensors"]
+        for t in range(begin, step["end_tick"] + 1):
+            now = raw["sensors"][t // 5][1]
+            changed = any(type(v) is bool and now[k] != v for k, v in view.items())
+            require((t == limit or changed) == (t == step["end_tick"]), "unexpected wait interval")
+    require(encode(raw) == gzip.decompress((folder / "signals.json.gz").read_bytes()), "physical witness")
+    score = run.judge.grade(case, raw, out)
+    match(read(folder / "score.json"), score, "grade")
+    match(read(folder / "authority.json"), run.judge.authority(case, raw, out), "authority")
+    require(score["authority_valid"], "invalid authority")
+    return dict(id=folder.name, ticks=env.tick, frames=len(frames), samples=len(raw["sensors"]))
 
 
 def audit_calls(folder, kind, seen):

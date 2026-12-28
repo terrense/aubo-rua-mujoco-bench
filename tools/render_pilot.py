@@ -20,6 +20,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from benchmark.pairing import sensor_run as run, pilot_api as api
 from benchmark.pairing.sensor_audit import match
+from benchmark.pairing.pilot_plant import Plant
 from benchmark.pairing.shared.wire import read, records, require, encode, sha
 from benchmark.workshop.film import font, free, put
 
@@ -73,10 +74,10 @@ def motion(folder, fps):
         c["task"] == "D01"
         and c["episode_id"] == folder.name
         and c["policy_family"] in WHO
-        and c["protocol"] in (run.REV, api.REV),
+        and c["protocol"] in (run.REV, "rfb-sensor-D01-v2",api.REV),
         "not a D01 pilot",
     )
-    env = run.Plant(c)
+    env = Plant(c)
     match(read(folder / "initial.json"), run.physical(env), "initial state")
     env.deadline = c["limit_ticks"]
     gate = run.Gate(env, c["budget"])

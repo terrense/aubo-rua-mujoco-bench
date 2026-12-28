@@ -9,7 +9,7 @@ import traceback
 import unittest
 import uuid
 from . import sensor_run as old, pilot_api as api, sensor_grade as judge, sensor_broker as broker
-from .sensor_plant import Plant
+from .pilot_plant import Plant
 from .sensor_jail import BASE, probe
 from .pilot_audit import audit, match
 from .pilot_grade import evaluate
@@ -40,7 +40,7 @@ PROTOCOL = api.REV
 PILOT_RATE = "1/4"
 VARIANTS = ("normal", "miss", "jam")
 SCOPES = ("qualify", "pilot", "stage", "matrix")
-MIN_TESTS = 49
+MIN_TESTS = 54
 
 
 def specs(scope):
@@ -90,6 +90,9 @@ def plan(contract, scope, kind, src, offset=0):
             scope=scope,
             start=k,
             prompt_hash=spec,
+            controller_hash=identity(
+                [template["controller_hash"], src["benchmark/pairing/pilot_plant.py"]]
+            ),
             permissions=identity([mode, c["control"], spec]),
             policy_family=kind,
             policy_hash=identity([PROTOCOL, mode, kind, identity(src)]),
