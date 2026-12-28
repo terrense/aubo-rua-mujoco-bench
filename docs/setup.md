@@ -64,12 +64,12 @@ git -C .cache/IsaacLab checkout --detach 3c6e67bb5c7ada942a6d1884ab69338f57596f7
 foreach ($k in 0..4) {
   & $cpu -B -m factorybench.compile --layout $k --jobs 2 --out "runs/L$k"
   if ($LASTEXITCODE) { throw "compile L$k" }
-  & $gpu -B -u -m factorybench.reset --pack "runs/L$k" --out "runs/gpu$k"
+  & $gpu -B -u -m factorybench.reset --pack "runs/L$k" --out "runs/gpu$k" --shape source
   if ($LASTEXITCODE) { throw "reset L$k" }
   & $cpu -B -m factorybench.review "runs/gpu$k"
   if ($LASTEXITCODE) { throw "review L$k" }
 }
-& $gpu -B -u -m factorybench.reset --pack runs/L0 --out runs/raw --contact raw
+& $gpu -B -u -m factorybench.reset --pack runs/L0 --out runs/raw --contact raw --shape source
 ```
 
 默认 `--sample one` 在每个选定工单中取一个初态。`--sample layouts` 在每个布局取一个，`--sample all` 编译所有匹配项。一次 Kit 最多接收 48 个初态。`--audit-only` 仅生成清单。每个布局的种子范围为 1000 + 10 × 布局号至该值加 9。
@@ -90,3 +90,7 @@ foreach ($k in 0..4) {
 ## 验证自动化
 
 本版默认通过 `python -B -X utf8 tools/check.py --full` 在本地运行完整检查。仓库附带 [Windows 工作流示例](cpu.yml.example)，未启用 GitHub Actions。
+
+## 第三阶段在线执行
+
+[当前工单与录像命令](qualification.md)需要同时保留两个解释器。静置脚本中，新版默认采用圆弧麦克风碰撞面。重建 0.2.0 的历史静置数据时显式传入 `--shape source`。

@@ -46,7 +46,11 @@ def simulate(args,scenes):
     expected={}
     passive=args.contact=="passive"
     bounds={}
-    for i,s in enumerate(scenes):
+    from copy import deepcopy
+    from .microphone import refine
+    for i,original in enumerate(scenes):
+        s=deepcopy(original)
+        refine(s,args.shape)
         root="/World/Station_%03d"%i
         offset=np.array([14*(i%8),14*(i//8),0.])
         lever=cart_lever(s) if passive else 0.
@@ -99,7 +103,7 @@ def simulate(args,scenes):
     qref=np.array([q for _,_,_,q in expected.values()])
     np.savez_compressed(args.out/"trace.npz",ids=np.array(names),p=pos,r=rot,v=vel,xyz0=ref,quat0=qref,
                         support=force_log,torque=torque_log,lever=lever,inertia_min=inertia)
-    meta=dict(kind="paired_reset",contact=args.contact,backend=backend,steps=args.steps,task_grade=None,
+    meta=dict(kind="paired_reset",shape=args.shape,contact=args.contact,backend=backend,steps=args.steps,task_grade=None,
               inputs=[dict(case_id=s["case_id"],sha256=sha(s)) for s in scenes])
     (args.out/"backend.json").write_text(json.dumps(meta,indent=2),encoding="utf8")
     from .review import summarize
@@ -113,6 +117,7 @@ def main():
     p.add_argument("--pack",type=Path,required=True)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--contact",choices=("raw","passive"),default="passive")
+    p.add_argument("--shape",choices=("round","source","grille","tail"),default="round")
     p.add_argument("--steps",type=int,default=250)
     p.add_argument("--usd",action="store_true",help="export authored USD before the first step")
     args=p.parse_args()

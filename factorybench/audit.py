@@ -61,7 +61,7 @@ def check_starts():
           evidence=={(r["case_id"],r["body"]):(r["physx_mm"],r["physx_deg"]) for r in rows}
           and all(np.isfinite([r["mj_mm"],r["mj_deg"]]).all() for r in rows),"cross-engine mismatch")
     return dict(compiled=len(ref),gpu_starts=240,raw_controls=48,bodies=len(rows),
-                stage3_completed_orders=0)
+                task_grades_from_static_resets=0)
 
 
 def full(jobs):

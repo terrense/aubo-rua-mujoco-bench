@@ -1,8 +1,23 @@
 # RUA-FactoryBench · Isaac Sim
 
-面向工业协作、故障恢复与实时决策研究的仿真基准。**v0.2.0 是 Isaac Sim 路线的开发版**，与 [MuJoCo 第三阶段](https://github.com/terrense/aubo-rua-mujoco-bench/tree/15fba868c0e4b7fa2c0e06efd31204012a0e62e4) 共享工单编号、布局、物体和初态。这一版先验证复位和过程证据，尚未开放策略排名。
+面向工业协作、故障恢复与实时决策研究的仿真基准。**v0.2.1 是 Isaac Sim 路线的开发验收版**，与 [MuJoCo 第三阶段](https://github.com/terrense/aubo-rua-mujoco-bench/tree/15fba868c0e4b7fa2c0e06efd31204012a0e62e4) 共享工单编号、布局、物体和初态。这次在 PhysX GPU 上逐项执行第三阶段 48 张工单，按原裁判验收。所有尝试都是开发数据，尚未开放策略排名。
 
 [查看 48 项工单](catalog/README.md) · [离线浏览器](viewer/index.html) · [复现步骤](docs/setup.md) · [验收协议](docs/protocol.md) · [实机标定表](calibration/README.md) · [实验日志](EXPERIMENT_LOG.md)
+
+## 第三阶段实测
+
+[在线逐项查看录像与判定](qualification/README.md) · [本地验收台](qualification/index.html) · [逐项结果与失败分析](docs/qualification.md) · [全部判项摘要](qualification/summary.json) · [麦克风滚动对照](docs/microphone.md)
+
+**L0 / 1000** · 统一配置复核 **48/48 项通过，294/294 个判项通过**。首轮 31 项通过、14 项未过、3 项异常退出。每张工单总共 50 个配对初态，本轮只选一个。打开本地 HTML 可查看每个工单的第一轮、重试、逐项判定、录像和 500 Hz 原始证据。GitHub 只显示 HTML 源码。
+
+| [B01 · 从料筐到空中交接与 B 台释放](qualification/film08/B01/film.mp4) | [D01 · 小车进站、带料过窗和按键停机](qualification/film08/D01/film.mp4) |
+|---|---|
+| [![B01 双臂共持](qualification/film08/B01/frame.png)](qualification/film08/B01/film.mp4) | [![D01 卸车装盘](qualification/film08/D01/frame.png)](qualification/film08/D01/film.mp4) |
+| 空中共持 0.518 s，释放稳放 2.454 s。查看[首次误判](qualification/film03/B01/film.mp4)。 | D01 在交接区稳定待取结束。对照[落盘姿态超限](qualification/film03/D01/film.mp4)和 [D02 卸盘回送](qualification/film08/D02/film.mp4)。 |
+
+画面由 Isaac Sim RTX 从每次运行的实测状态重新渲染，标注仿真时间，未插值。裁判依据每 2 ms 的接触、指令和状态，视频只用于观察。按键、指垫、物体、材质和光照含估计参数。[实机标定](calibration/README.md)仍需现场测量。
+
+## 历史工程样板
 
 | [双臂空中交接 · 16.6 秒录像](examples/handoff/wide.mp4) | [双向传送车间 · 完整往返录像](examples/workshop/wide.mp4) |
 |---|---|
@@ -20,9 +35,9 @@
 | [原裁判复验](factorybench/reference.py) | 2,400 条原始记录和 2,400 个证据变异 | 原记录判据一致，变异全被拒绝。未新增策略回合 |
 | [GPU 复位](evidence/resets/) | 每项每布局首个种子，共 240 个初态 | 每站保持 0.5 s，记录 710 条工件与机构轨迹。另有 48 个无补偿对照 |
 | [跨引擎对照](evidence/paired.json) | 同一批 240 个初态 | 比较最大位移与姿态变化。静置实验不产生工单成绩 |
-| 第三阶段端到端验收 | **尚无通过资格的工单** | 尚待逐项接入 PhysX 过程取证、参考执行器和反例。未跑模型 |
+| 第三阶段在线工单 | 48 张工单，L0 / 1000 | 在线闭环、逐步重放、负例及录像均见[验收记录](docs/qualification.md)。历史样板单列 |
 
-特别注意 B01 麦克风。L0 静置时，加入原仓台面滚阻近似后，最大位移从 17.17 mm 降至 6.26 mm，最大姿态变化仍有 14.95°，MuJoCo 对照为 2.01°。详见[失配记录](EXPERIMENT_LOG.md)。当前优先解决物理一致性，保留所有失败记录。
+固定 62 g 工件、惯量和台面滚阻，修正网头与尾端碰撞曲面。B01 在 2 s 静置中最大水平偏移由 5.487 mm 降至 0.636 mm，最大姿态变化由 15.216° 降至 1.649°。旧 0.5 s 静置档报告的是三维位移，保留作[历史对照](EXPERIMENT_LOG.md)。
 
 ## 从这里开始
 
@@ -44,13 +59,13 @@ $cpu = (Resolve-Path .venv-cpu/Scripts/python.exe).Path
 & $cpu -B -X utf8 tools/check.py --full
 ```
 
-要启动 Isaac Sim，请按[双环境指南](docs/setup.md)配置 `$gpu`，在确认许可的会话里执行。每次使用新输出目录。第一组命令生成一座对应第三阶段的工位并导出 USD，后两条分别运行两套完整流程。
+要启动 Isaac Sim，请按[双环境指南](docs/setup.md)配置 `$gpu`，在确认许可的会话里执行。每次使用新输出目录。以下先编译四张配对工单，再执行闭环并录制 RTX 画面。全量命令见[复现说明](docs/qualification.md)。
 
 ```powershell
-& $cpu -B -m factorybench.compile --tasks B01 --layout 0 --seed 1000 --out runs/b01
-& $gpu -B -m factorybench.reset --pack runs/b01 --out runs/b01-gpu --usd
-& $gpu -B handoff/run.py --out runs/mic --fault nominal
-& $gpu -B workshop/run.py --cpu-python $cpu --out runs/belt --condition clean --render
+& $cpu -B -m factorybench.compile --tasks B01 D01 D02 D06 --layout 0 --seed 1000 --out runs/cell
+& $gpu -B -u -m factorybench.campaign --cpu-python $cpu --pack runs/cell --out runs/first --tasks B01 D01 D02 D06 --gentle
+& $cpu -B -m factorybench.qualify --only-replay runs/first
+& $gpu -B -u -m factorybench.film --cpu-python $cpu --pack runs/cell --run runs/first --out runs/film --tasks B01 D01 D02 D06 --fps 12
 ```
 
 ## 工单目录

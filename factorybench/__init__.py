@@ -2,5 +2,5 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 DT = 0.002
