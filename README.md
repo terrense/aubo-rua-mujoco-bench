@@ -16,7 +16,8 @@
 
 | 入口 | 已经能回答的问题 | 范围 |
 |---|---|---|
-| [传感器隔离的 D01](docs/sensor-isolation.md) | 只凭本地仪表和本局经验，策略能走到哪一步？ | 3 种工况 × 3 种权限 × 4 档时钟，[逐格结果](docs/paired-results/sensor-cells.csv) |
+| [D01 麦克风完整工单与接管](docs/pilot.md) | 启动没生效和持续堵转能否自主处置？实际计入推理时间后还能及时按停吗？ | 3 个完整样例、独立接管诊断、[新 36 格](docs/paired-results/pilot-matrix-cells.csv) |
+| [第一版传感器隔离的 D01](docs/sensor-isolation.md) | 只凭本地仪表和本局经验，策略能走到哪一步？ | 3 种工况 × 3 种权限 × 4 档时钟，[逐格结果](docs/paired-results/sensor-cells.csv) |
 | [选择业务子集或跑全套](docs/benchmark-scope.md) | 这台仿真设备上，工艺有没有可行路径？ | 48 项规则参考，8 个场景族 |
 | [历史公开接口与过程判分](docs/paired.md) | 隐去答案后，策略能否通过测量、反馈和物理操作完成工单？ | 5 项交互任务，另有配重和传送带配对 |
 | [历史 RUA × DeepSeek 恢复实验](docs/recovery.md) | 同样的工单下，谁发现故障、谁按停、过去的经验何时有用？ | D01 单起点，两个批次各 36 格 |
@@ -80,7 +81,7 @@ flowchart LR
     J --> T["策略退出后判分与重放"]
 ```
 
-规则参考也通过同一仪表决策。模型网关逐条复核请求，只接受可从公开记录重建的内容。策略看不到隐藏工况、执行成败、仿真快照或分数。[边界、反作弊测试和复跑命令](docs/sensor-isolation.md) · [精简审计摘要](docs/paired-results/sensor-summary.json)
+规则参考也通过同一仪表决策。模型网关逐条复核请求，只接受可从公开记录重建的内容。策略看不到隐藏工况、执行成败、仿真快照或分数。[当前工位说明和复跑命令](docs/pilot.md) · [隔离边界与防作弊](docs/sensor-isolation.md) · [最新审计摘要](docs/paired-results/pilot-matrix-summary.json)
 
 ### 原 2,400 例工艺可解性验证
 

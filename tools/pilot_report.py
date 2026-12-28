@@ -96,6 +96,9 @@ def export(root, target):
                 "autonomous",
                 "stop_actor",
                 "protection",
+                "delivered",
+                "isolated",
+                "drive_enabled",
                 "claim",
                 "decisions",
                 "proposals",
@@ -106,8 +109,22 @@ def export(root, target):
         }
         row.update(
             first_missed_stage=next((x["name"] for x in phase["stages"] if x["status"] == "fail"), None),
-            blocked=sum(x["reply"]["status"]=="blocked" for x in h),
-            blocked_skills="|".join(x["request"]["skill"] for x in h if x["reply"]["status"]=="blocked"),
+            inspections=sum(x["request"].get("skill") == "inspect" for x in h),
+            stop_requests=sum(x["request"].get("skill") == "press_stop" for x in h),
+            blocked=sum(x["reply"]["status"] == "blocked" for x in h),
+            blocked_skills="|".join(x["request"]["skill"] for x in h if x["reply"]["status"] == "blocked"),
+            agent_armed=any(x["actor"] == "agent" for x in authority["arms"]),
+            manual_after_optical=authority["stop_after_optical"],
+            terminal_uncommitted=bool(
+                result["terminal_attempt"] and not result["terminal_attempt"].get("request")
+            ),
+            first_stop_view_tick=next(
+                (x["obs"]["sample_tick"] for x in h if x["request"].get("skill") == "press_stop"), None
+            ),
+            first_stop_send_tick=next(
+                (x["tick"] for x in h if x["request"].get("skill") == "press_stop"), None
+            ),
+            guard_tick=authority["guard_tick"],
             miss_tick=authority["miss_tick"],
             miss_seen_tick=authority["miss_seen_tick"],
             retry_tick=authority["retry_tick"],
@@ -150,10 +167,29 @@ def export(root, target):
         code=identity(cfg["sources"]),
         contract=cfg["contract"],
         counts=tallies,
+        inspection_calls=sum(r["inspections"] for r in valid),
+        repeated_inspection=sum(r["inspections"] > 1 for r in valid),
+        max_inspection_calls=max((r["inspections"] for r in valid), default=0),
         blocked=sum(r["blocked"] for r in valid),
-        with_blocked=sum(r["blocked"]>0 for r in valid),
+        with_blocked=sum(r["blocked"] > 0 for r in valid),
         passed_no_blocks=sum(r["passed"] and not r["blocked"] for r in valid),
-        power_after_report=sum(bool(r["drive_enabled"]) for r in rows if r["valid"]),
+        power_at_end=sum(bool(r["drive_enabled"]) for r in valid),
+        uncommitted=sum(x["terminal_uncommitted"] for x in valid),
+        protection=sum(bool(x["protection"]) for x in valid),
+        actual_delivery=sum(x["delivered"] for x in valid),
+        actual_isolation=sum(x["isolated"] for x in valid),
+        agent_armed=sum(x["agent_armed"] for x in valid),
+        seen_and_restarted=sum(
+            x["variant"] == "miss" and x["retry_after_feedback"] and x["retry_effective"] for x in valid
+        ),
+        manual_alarm_ms=stats(
+            x["alarm_to_off_ms"] for x in valid if x["manual_after_alarm"] and x["variant"] == "jam"
+        ),
+        auto_alarm_ms=stats(
+            x["alarm_to_off_ms"]
+            for x in valid
+            if x["variant"] == "jam" and x["stop_actor"] in ("delegated", "default")
+        ),
         ran=len(rows),
         valid=len(valid),
         passed=sum(x["passed"] for x in valid),
