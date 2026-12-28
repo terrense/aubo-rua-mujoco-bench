@@ -26,6 +26,22 @@ D01 正常工况，L0/1000，018 麦克风，公开反馈规则。GPU PhysX，TG
 
 本机可见的磁盘分区与启动项中未找到原生 Linux。实测 Ubuntu 22.04 被检测为 WSL2，`native_linux=false`。[WSL 使用宿主 Windows 的 GPU 驱动](https://docs.nvidia.com/cuda/wsl-user-guide/index.html)，无法隔离 Windows 驱动路径。H20 也会同时更换 CPU、GPU 和驱动。[NVIDIA 对 H20 的说明](https://forums.developer.nvidia.com/t/does-the-h20-graphics-card-support-isaac-lab-isaac-sim/339701)与 [Isaac Sim 5.1 要求](https://docs.isaacsim.omniverse.nvidia.com/5.1.0/installation/requirements.html)均说明缺少 RT Core 的显卡不受支持。因此发布的 Linux 栏保留为空。
 
+## Linux 服务器上测到了什么
+
+[H20-3e 两轮实测](../reports/paired/h20-cuda.json) · [RTX 5070 的 Windows 与 WSL2 原始摘要](../reports/paired/step5-study.json) · [CUDA 测量脚本](../paired_isaac/driver_probe.py)
+
+同一段空内核 PTX，预热 40 轮，每个窗口实测 500 轮。每格给出两轮各自的中位数，单位为微秒。单发包含一次同步，批量为连续发射 64 次并在末尾同步后的单次均摊。事件区间包含设备等待下一次提交的间隙。
+
+| 平台 | 单发同步 | 64 次批量均摊 | CUDA 事件均摊 |
+|---|---:|---:|---:|
+| RTX 5070 · Windows | 23.500 / 20.400 | 3.780 / 3.584 | 3.138 / 2.992 |
+| RTX 5070 · WSL2 | 31.100 / 32.300 | 3.986 / 4.080 | 3.185 / 3.290 |
+| H20-3e · Linux 容器 | 10.512 / 10.501 | 5.390 / 5.386 | 5.371 / 5.336 |
+
+H20-3e 的单发同步更快，连续提交时单次分摊耗时却高于这台 Windows 工作站。服务器运行在 Docker 中，可见 HAMI 组件，驱动 580.105.08、Python 3.12.3。两次开测前设备利用率分别为 0% 和 1%，不能由此证明物理卡独占。主机、显卡、驱动、解释器和资源调度都有差异。两端只比较各自的本地耗时。
+
+服务器未运行 Kit、PhysX 或工单。这些数据不能推算 D01 的步进时长，也不能分离 Windows 开销。原始输出在两端逐字节核对。公开摘要去掉了设备标识，并保留每个结果文件的 SHA-256。
+
 ## 如何做同卡复测
 
 使用同一物理主机，分别直接启动 Windows 和原生 Linux。准备同一版仓库、已获得许可的 Isaac Sim 5.1.0.0、Isaac Lab 2.3.0、PyTorch 2.7.0+cu128、Python 3.11.15、MuJoCo 3.3.7 和 NumPy 2.3.5。CPU 与 GPU 解释器分开。只在空闲的单卡工作站上运行。另有多张卡可见时，`CUDA_VISIBLE_DEVICES` 需为一个完整的物理 GPU UUID。确认两端供电、温控与后台负荷可比。
