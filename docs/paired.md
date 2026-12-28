@@ -1,5 +1,7 @@
 # RUA-FactoryBench 1.0 · MuJoCo 端配对评测
 
+> **历史开发协议**　这里的结果保留用于复核原实验。正式评测要求隔离策略、传感器观测和仅由本局观测建立的反事实模型。D01 新入口与成绩见[传感器隔离协议](sensor-isolation.md)。
+
 2026-12-28　开发集　｜　[运行与合并命令](paired-reproduce.md)　｜　[12 回合逐步查看](paired-trace.html)　｜　[逐例 CSV](paired-results/episodes.csv)　｜　[分母和区间 JSON](paired-results/metrics.json)　｜　[客户端复算与批次命令](paired-results/client.json)
 
 ## 判分和恢复的区别

@@ -1,5 +1,7 @@
 # 传送带的启动没有生效，RUA 能从模拟里学会处理吗？
 
+> **历史开发协议**　这里的结果保留用于复核原实验。正式评测要求隔离策略、传感器观测和仅由本局观测建立的反事实模型。D01 新入口与成绩见[传感器隔离协议](sensor-isolation.md)。
+
 2026-12-28 · MuJoCo 3.3.7 · AUBO i10H、i5H 与小车 · D01 麦克风 018 · L0 / 1000
 
 [36 格明细](paired-results/recovery-cells.csv) · [配对摘要和单步证据](paired-results/recovery.json) · [实现、权限与复现](recovery-method.md) · [上一批记录](paired-live.md) · [选任务](benchmark-scope.md)
