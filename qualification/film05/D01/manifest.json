@@ -4,11 +4,11 @@
   "physics_sha256": "664cc111ba54292f385ba7ebd04b808f3412544207b64bcd5d1ce3562992505f",
   "scene_sha256": "0a93103657ea976b0328fe7683ee0ef69dd2aa95d24b799c2d764cbfad7d73e4",
   "links_sha256": "71822da03ddbfcbbc99c3c55efa605dfe1eeb6ffc128c6393096e198c9ccac3e",
-  "pose_sha256": "92794e88d7ada2e371bb7f6d8cde7ad478b35f97d3e843435b39e34ba3068fcf",
+  "pose_sha256": "0a3b31d637db7acbb2134c78e655995992e569698e0c54edf278ea5643ff963b",
   "dt_s": 0.002,
   "physics_samples": 16378,
-  "frames": 394,
-  "fps": 12,
+  "frames": 492,
+  "fps": 15,
   "frame_time_s": "(indices + 1) * 0.002",
   "video_time_s": "frame_index / fps",
   "body_names": [
@@ -41,7 +41,7 @@
     "push3",
     "payload"
   ],
-  "hero_frame": 245,
+  "hero_frame": 306,
   "camera": "per frame [eye_xyz, target_xyz, focal_mm] in poses.npz",
   "views": [
     "cut"
@@ -57,9 +57,9 @@
     "end.json": "0b952e20c10d4cc827a485e54cfc3abb8d307817361a85b21c0d45bbce4a3250"
   },
   "movies": {
-    "film.mp4": "54a2ae07bca6c89f362a875025130704c5e85b6a7858f6e9f8f7b2e1fb8565c5"
+    "film.mp4": "105fcc367d751956c167ee931ab399de072154f32629d59ebafda1593d847316"
   },
-  "poster_sha256": "f5531639a7c6c0b7489bc628393234f7b107d5a901b8733cb616708e684e337c",
+  "poster_sha256": "09e7cbe6e70a7ebb02bcb595c95dcb8466eb7ac7be1ef0df25dcd88e451896db",
   "renderer": "Isaac Sim RTX",
   "repetitions_per_pose": 2,
   "pipeline": "Recorded poses only, no simulation stepping or external control"
