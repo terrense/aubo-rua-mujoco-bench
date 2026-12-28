@@ -94,3 +94,16 @@ foreach ($k in 0..4) {
 ## 第三阶段在线执行
 
 [当前工单与录像命令](qualification.md)需要同时保留两个解释器。静置脚本中，新版默认采用圆弧麦克风碰撞面。重建 0.2.0 的历史静置数据时显式传入 `--shape source`。
+
+### 本地验收页
+
+在浏览器中打开 [工单验收台](../qualification/index.html)。例如地址末尾加 `#B01` 可查看交接复核，加 `#F02/2` 可查看撑盖时的第二次尝试。GitHub 页面请用[逐项链接表](../qualification/README.md)。
+
+如果全新检出的 HTML 被本机文档工具转换，校验会报告 `Stale release file index.html`。先保留任何本地编辑，在独立副本中从已有轨迹、回执与录像摘要重新生成索引，并核对原始哈希。此命令只重建 `qualification/` 下的 README、HTML 和 JSON 汇总，不更改物理数据或固定清单。
+
+```powershell
+& $cpu -B -X utf8 -m factorybench.qualify --write
+& $cpu -B -X utf8 tools/check.py
+```
+
+若仍存在摘要差异，请保留失败信息并检查检出内容。不要重新生成固定清单来消除差异。
