@@ -1,0 +1,61 @@
+{
+  "case_id": "F02/L0-1000",
+  "source": "Saved PhysX GPU trajectory | Isaac RTX re-render | not a task grade",
+  "physics_sha256": "7408e9c1543667807b79dc5d74d2bc154374128c96138aaf96b0dfc5a92ea55c",
+  "scene_sha256": "5a4580a241de2ea06749e9bff40e07060fc18652d898f1143e8b8e4cae9b62a2",
+  "links_sha256": "71822da03ddbfcbbc99c3c55efa605dfe1eeb6ffc128c6393096e198c9ccac3e",
+  "pose_sha256": "9d4c6bbf7d94cd664ba460d771ac2efba6aa597276ecffa7209ee8dc9f4744aa",
+  "dt_s": 0.002,
+  "physics_samples": 7222,
+  "frames": 217,
+  "fps": 15,
+  "frame_time_s": "(indices + 1) * 0.002",
+  "video_time_s": "frame_index / fps",
+  "body_names": [
+    "world",
+    "i10H_base_link",
+    "i10H_shoulder_Link",
+    "i10H_upperArm_Link",
+    "i10H_foreArm_Link",
+    "i10H_wrist1_Link",
+    "i10H_wrist2_Link",
+    "i10H_wrist3_Link",
+    "i10H_tool",
+    "i10H_jaw0",
+    "i10H_jaw1",
+    "i5H_base_link",
+    "i5H_shoulder_Link",
+    "i5H_upperArm_Link",
+    "i5H_foreArm_Link",
+    "i5H_wrist1_Link",
+    "i5H_wrist2_Link",
+    "i5H_wrist3_Link",
+    "i5H_tool",
+    "i5H_jaw0",
+    "i5H_jaw1",
+    "spring_lid",
+    "payload"
+  ],
+  "hero_frame": 110,
+  "camera": "per frame [eye_xyz, target_xyz, focal_mm] in poses.npz",
+  "views": [
+    "cut"
+  ],
+  "width": 1280,
+  "height": 720,
+  "method": "MuJoCo FK from measured q only, no dynamics or interpolation",
+  "appearance": "arm link DAE cache, compiled visual geometry, illustrative PBR and lighting",
+  "task_grade": null,
+  "run_metadata_sha256": {
+    "input.json": "190919a59e4c60b64ed6b18814b4cf7efb1e67d3c7804a5bb6dd2c65422044cc",
+    "backend.json": "cdd827961ef831682b4375dd931763b994025c0e825795b9b60261a1f408710a",
+    "end.json": "aa5aed822c9f0ec3bddafc3449a9abb7fe603e2e1394d97cf92fbcabc3b6d239"
+  },
+  "movies": {
+    "film.mp4": "c1456768e98c5a6299bbd11c9b7b438577f2e168610e4493f45bf7bbe91b28af"
+  },
+  "poster_sha256": "70568263092195c3724c80e14f378ff0d003d1698140478cf108aed516d38798",
+  "renderer": "Isaac Sim RTX",
+  "repetitions_per_pose": 2,
+  "pipeline": "Recorded poses only, no simulation stepping or external control"
+}
