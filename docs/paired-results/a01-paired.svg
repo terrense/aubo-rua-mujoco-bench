@@ -1,0 +1,338 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1230 418" width="1230" height="418" role="img" aria-labelledby="title desc">
+<title id="title">A01 paired outcomes by starting state</title>
+<desc id="desc">Plus denotes two passes, M or I one pass, and a cross two failures. Each column follows the same start across three controller revisions.</desc>
+<rect width="1230" height="418" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#162d44">
+<text x="20" y="36" font-size="26" font-weight="700" text-anchor="start" fill="#162d44">A01    /    Paired grasp and placement</text>
+<text x="1210" y="35" font-size="16" font-weight="700" text-anchor="end" fill="#476376">ORACLE CALIBRATION     /     30 REUSED STARTS</text>
+<path stroke="#b8c9d1" d="M20 57H1210 M20 298H1210"/>
+<text x="20" y="102" font-size="17" font-weight="700" text-anchor="start" fill="#162d44">Controller</text>
+<text x="1155" y="102" font-size="17" font-weight="700" text-anchor="middle" fill="#162d44">Both pass</text>
+<text x="322" y="91" font-size="18" font-weight="700" text-anchor="middle" fill="#162d44">Layout 1</text>
+<text x="192" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">10</text>
+<text x="221" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">11</text>
+<text x="250" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">12</text>
+<text x="279" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">13</text>
+<text x="308" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">14</text>
+<text x="337" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">15</text>
+<text x="366" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">16</text>
+<text x="395" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">17</text>
+<text x="424" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">18</text>
+<text x="453" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">19</text>
+<text x="627" y="91" font-size="18" font-weight="700" text-anchor="middle" fill="#162d44">Layout 2</text>
+<text x="497" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">20</text>
+<text x="526" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">21</text>
+<text x="555" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">22</text>
+<text x="584" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">23</text>
+<text x="613" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">24</text>
+<text x="642" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">25</text>
+<text x="671" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">26</text>
+<text x="700" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">27</text>
+<text x="729" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">28</text>
+<text x="758" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">29</text>
+<text x="932" y="91" font-size="18" font-weight="700" text-anchor="middle" fill="#162d44">Layout 3</text>
+<text x="802" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">30</text>
+<text x="831" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">31</text>
+<text x="860" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">32</text>
+<text x="889" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">33</text>
+<text x="918" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">34</text>
+<text x="947" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">35</text>
+<text x="976" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">36</text>
+<text x="1005" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">37</text>
+<text x="1034" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">38</text>
+<text x="1063" y="128" font-size="16" font-weight="400" text-anchor="middle" fill="#476376">39</text>
+<text x="20" y="168" font-size="18" font-weight="700" text-anchor="start" fill="#162d44">Initial</text>
+<g><title>1010 / Initial / Both pass</title><rect x="179" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="192" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1011 / Initial / Both pass</title><rect x="208" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="221" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1012 / Initial / Both pass</title><rect x="237" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="250" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1013 / Initial / Both fail</title><rect x="266" y="149" width="26" height="26" rx="3" fill="#783754"/>
+<text x="279" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">×</text>
+</g>
+<g><title>1014 / Initial / Both pass</title><rect x="295" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="308" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1015 / Initial / Both pass</title><rect x="324" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="337" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1016 / Initial / Both fail</title><rect x="353" y="149" width="26" height="26" rx="3" fill="#783754"/>
+<text x="366" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">×</text>
+</g>
+<g><title>1017 / Initial / Both pass</title><rect x="382" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="395" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1018 / Initial / Both pass</title><rect x="411" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="424" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1019 / Initial / Both pass</title><rect x="440" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="453" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1020 / Initial / Both pass</title><rect x="484" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="497" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1021 / Initial / Both pass</title><rect x="513" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="526" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1022 / Initial / Both fail</title><rect x="542" y="149" width="26" height="26" rx="3" fill="#783754"/>
+<text x="555" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">×</text>
+</g>
+<g><title>1023 / Initial / Both pass</title><rect x="571" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="584" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1024 / Initial / Both pass</title><rect x="600" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="613" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1025 / Initial / Both pass</title><rect x="629" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="642" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1026 / Initial / Both pass</title><rect x="658" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="671" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1027 / Initial / MuJoCo only</title><rect x="687" y="149" width="26" height="26" rx="3" fill="#1b5585"/>
+<text x="700" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">M</text>
+</g>
+<g><title>1028 / Initial / Both pass</title><rect x="716" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="729" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1029 / Initial / MuJoCo only</title><rect x="745" y="149" width="26" height="26" rx="3" fill="#1b5585"/>
+<text x="758" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">M</text>
+</g>
+<g><title>1030 / Initial / Isaac Sim only</title><rect x="789" y="149" width="26" height="26" rx="3" fill="#fed58e"/>
+<text x="802" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#694014">I</text>
+</g>
+<g><title>1031 / Initial / Both pass</title><rect x="818" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="831" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1032 / Initial / Both pass</title><rect x="847" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="860" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1033 / Initial / Both pass</title><rect x="876" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="889" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1034 / Initial / Both fail</title><rect x="905" y="149" width="26" height="26" rx="3" fill="#783754"/>
+<text x="918" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">×</text>
+</g>
+<g><title>1035 / Initial / Both pass</title><rect x="934" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="947" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1036 / Initial / Both pass</title><rect x="963" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="976" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1037 / Initial / Both pass</title><rect x="992" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1005" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1038 / Initial / Both pass</title><rect x="1021" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1034" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1039 / Initial / Both pass</title><rect x="1050" y="149" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1063" y="168" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<text x="1155" y="169" font-size="21" font-weight="700" text-anchor="middle" fill="#162d44">23 / 30</text>
+<text x="20" y="220" font-size="18" font-weight="700" text-anchor="start" fill="#162d44">Grip revision</text>
+<g><title>1010 / Grip revision / Both pass</title><rect x="179" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="192" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1011 / Grip revision / Both pass</title><rect x="208" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="221" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1012 / Grip revision / Both pass</title><rect x="237" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="250" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1013 / Grip revision / Both pass</title><rect x="266" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="279" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1014 / Grip revision / Both pass</title><rect x="295" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="308" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1015 / Grip revision / Both pass</title><rect x="324" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="337" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1016 / Grip revision / Both pass</title><rect x="353" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="366" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1017 / Grip revision / Both pass</title><rect x="382" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="395" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1018 / Grip revision / Both pass</title><rect x="411" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="424" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1019 / Grip revision / Both pass</title><rect x="440" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="453" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1020 / Grip revision / Both pass</title><rect x="484" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="497" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1021 / Grip revision / Both pass</title><rect x="513" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="526" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1022 / Grip revision / Both pass</title><rect x="542" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="555" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1023 / Grip revision / Both pass</title><rect x="571" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="584" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1024 / Grip revision / Both pass</title><rect x="600" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="613" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1025 / Grip revision / Both pass</title><rect x="629" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="642" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1026 / Grip revision / Both pass</title><rect x="658" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="671" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1027 / Grip revision / MuJoCo only</title><rect x="687" y="201" width="26" height="26" rx="3" fill="#1b5585"/>
+<text x="700" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">M</text>
+</g>
+<g><title>1028 / Grip revision / Both pass</title><rect x="716" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="729" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1029 / Grip revision / MuJoCo only</title><rect x="745" y="201" width="26" height="26" rx="3" fill="#1b5585"/>
+<text x="758" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">M</text>
+</g>
+<g><title>1030 / Grip revision / Both pass</title><rect x="789" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="802" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1031 / Grip revision / Both pass</title><rect x="818" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="831" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1032 / Grip revision / Both pass</title><rect x="847" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="860" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1033 / Grip revision / Both pass</title><rect x="876" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="889" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1034 / Grip revision / Both pass</title><rect x="905" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="918" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1035 / Grip revision / Both pass</title><rect x="934" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="947" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1036 / Grip revision / Both pass</title><rect x="963" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="976" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1037 / Grip revision / Both pass</title><rect x="992" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1005" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1038 / Grip revision / Both pass</title><rect x="1021" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1034" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1039 / Grip revision / Both pass</title><rect x="1050" y="201" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1063" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<text x="1155" y="221" font-size="21" font-weight="700" text-anchor="middle" fill="#162d44">28 / 30</text>
+<text x="20" y="272" font-size="18" font-weight="700" text-anchor="start" fill="#162d44">Lift revision</text>
+<g><title>1010 / Lift revision / Both pass</title><rect x="179" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="192" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1011 / Lift revision / Both pass</title><rect x="208" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="221" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1012 / Lift revision / Both pass</title><rect x="237" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="250" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1013 / Lift revision / Both pass</title><rect x="266" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="279" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1014 / Lift revision / Both pass</title><rect x="295" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="308" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1015 / Lift revision / Both pass</title><rect x="324" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="337" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1016 / Lift revision / Both pass</title><rect x="353" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="366" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1017 / Lift revision / Both pass</title><rect x="382" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="395" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1018 / Lift revision / Both pass</title><rect x="411" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="424" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1019 / Lift revision / Both pass</title><rect x="440" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="453" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1020 / Lift revision / Both pass</title><rect x="484" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="497" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1021 / Lift revision / Both pass</title><rect x="513" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="526" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1022 / Lift revision / Both pass</title><rect x="542" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="555" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1023 / Lift revision / Both pass</title><rect x="571" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="584" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1024 / Lift revision / Both pass</title><rect x="600" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="613" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1025 / Lift revision / Both pass</title><rect x="629" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="642" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1026 / Lift revision / Both pass</title><rect x="658" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="671" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1027 / Lift revision / Both pass</title><rect x="687" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="700" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1028 / Lift revision / Both pass</title><rect x="716" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="729" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1029 / Lift revision / Both pass</title><rect x="745" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="758" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1030 / Lift revision / Both pass</title><rect x="789" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="802" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1031 / Lift revision / Both pass</title><rect x="818" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="831" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1032 / Lift revision / Both pass</title><rect x="847" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="860" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1033 / Lift revision / Both pass</title><rect x="876" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="889" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1034 / Lift revision / Both pass</title><rect x="905" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="918" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1035 / Lift revision / Both pass</title><rect x="934" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="947" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1036 / Lift revision / Both pass</title><rect x="963" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="976" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1037 / Lift revision / Both pass</title><rect x="992" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1005" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1038 / Lift revision / Both pass</title><rect x="1021" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1034" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<g><title>1039 / Lift revision / Both pass</title><rect x="1050" y="253" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="1063" y="272" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<text x="1155" y="273" font-size="21" font-weight="700" text-anchor="middle" fill="#162d44">30 / 30</text>
+<g><title>Both pass</title><rect x="22" y="322" width="26" height="26" rx="3" fill="#c7e9e1"/>
+<text x="35" y="341" font-size="19" font-weight="700" text-anchor="middle" fill="#155e56">+</text>
+</g>
+<text x="59" y="341" font-size="18" font-weight="400" text-anchor="start" fill="#162d44">Both pass</text>
+<g><title>MuJoCo only</title><rect x="229" y="322" width="26" height="26" rx="3" fill="#1b5585"/>
+<text x="242" y="341" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">M</text>
+</g>
+<text x="266" y="341" font-size="18" font-weight="400" text-anchor="start" fill="#162d44">MuJoCo only</text>
+<g><title>Isaac Sim only</title><rect x="450" y="322" width="26" height="26" rx="3" fill="#fed58e"/>
+<text x="463" y="341" font-size="19" font-weight="700" text-anchor="middle" fill="#694014">I</text>
+</g>
+<text x="487" y="341" font-size="18" font-weight="400" text-anchor="start" fill="#162d44">Isaac Sim only</text>
+<g><title>Both fail</title><rect x="676" y="322" width="26" height="26" rx="3" fill="#783754"/>
+<text x="689" y="341" font-size="19" font-weight="700" text-anchor="middle" fill="#ffffff">×</text>
+</g>
+<text x="713" y="341" font-size="18" font-weight="400" text-anchor="start" fill="#162d44">Both fail</text>
+<text x="1210" y="341" font-size="17" font-weight="400" text-anchor="end" fill="#476376">Column 27 = start 1027</text>
+<text x="20" y="390" font-size="18" font-weight="400" text-anchor="start" fill="#476376">One column per initial state. Every row reuses the same 30 states. The controllers were revised after observing failures.</text>
+</g></svg>
