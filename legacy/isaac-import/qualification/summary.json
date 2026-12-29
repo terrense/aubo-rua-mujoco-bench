@@ -1,0 +1,1714 @@
+{
+  "case": "L0-1000",
+  "orders": 48,
+  "attempts": 136,
+  "videos": 136,
+  "first": {
+    "pass": 31,
+    "fail": 14,
+    "error": 3
+  },
+  "review": {
+    "pass": 48
+  },
+  "latest": {
+    "pass": 48
+  },
+  "overall": {
+    "pass": 115,
+    "fail": 18,
+    "error": 3
+  },
+  "history": {
+    "A01": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 3066,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "邻件未动"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 3066,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "邻件未动"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 3066,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "邻件未动"
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 3763,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "依次靠齐双基准"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 3763,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "依次靠齐双基准"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 3763,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "依次靠齐双基准"
+        ]
+      }
+    ],
+    "A03": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 5742,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "先移走顶件"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 5742,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "先移走顶件"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 5742,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "先移走顶件"
+        ]
+      }
+    ],
+    "A04": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 1459,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "同步偏差"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 1459,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "同步偏差"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 1459,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "同步偏差"
+        ]
+      }
+    ],
+    "A05": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 3066,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "角度合格"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 3066,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "角度合格"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 3066,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "角度合格"
+        ]
+      }
+    ],
+    "A06": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 4261,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "先开盖"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 4261,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "先开盖"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 4261,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "先开盖"
+        ]
+      }
+    ],
+    "B01": [
+      {
+        "batch": "live03",
+        "state": "fail",
+        "steps": 8832,
+        "failed_checks": [
+          "无碰撞掉落或违规借力"
+        ],
+        "diagnostics": [
+          "违规 · unexpected_support",
+          "违规 · released_before_overlap",
+          "违规 · broken_transfer"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 8832,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左臂独立举升",
+          "空中共持至少80ms",
+          "右臂接管",
+          "B台释放稳放500ms",
+          "无碰撞掉落或违规借力"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 8832,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左臂独立举升",
+          "空中共持至少80ms",
+          "右臂接管",
+          "B台释放稳放500ms",
+          "无碰撞掉落或违规借力"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 8831,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左臂独立举升",
+          "空中共持至少80ms",
+          "右臂接管",
+          "B台释放稳放500ms",
+          "无碰撞掉落或违规借力"
+        ]
+      }
+    ],
+    "B02": [
+      {
+        "batch": "live03",
+        "state": "pass",
+        "steps": 9693,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左臂独立举升",
+          "A台脱手静置至少300ms",
+          "右臂接管",
+          "B台释放稳放500ms",
+          "无碰撞掉落或违规借力"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 9693,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左臂独立举升",
+          "A台脱手静置至少300ms",
+          "右臂接管",
+          "B台释放稳放500ms",
+          "无碰撞掉落或违规借力"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 9693,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左臂独立举升",
+          "A台脱手静置至少300ms",
+          "右臂接管",
+          "B台释放稳放500ms",
+          "无碰撞掉落或违规借力"
+        ]
+      }
+    ],
+    "B03": [
+      {
+        "batch": "live03",
+        "state": "fail",
+        "steps": 215,
+        "failed_checks": [
+          "递出臂独持",
+          "空中共持",
+          "接收臂独持",
+          "落点释放稳放"
+        ],
+        "diagnostics": [
+          "控制器 · 工位互锁未满足",
+          "缺少阶段 · giver",
+          "缺少阶段 · cohold",
+          "缺少阶段 · receiver",
+          "缺少阶段 · placed"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 8396,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "夹指未触禁区"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 8396,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "夹指未触禁区"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 8396,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "夹指未触禁区"
+        ]
+      }
+    ],
+    "B04": [
+      {
+        "batch": "live03",
+        "state": "fail",
+        "steps": 215,
+        "failed_checks": [
+          "递出臂独持",
+          "空中共持",
+          "接收臂独持",
+          "落点释放稳放",
+          "先独持后读取",
+          "定向误差小于3度"
+        ],
+        "diagnostics": [
+          "控制器 · 工位互锁未满足",
+          "缺少阶段 · giver",
+          "缺少阶段 · cohold",
+          "缺少阶段 · receiver",
+          "缺少阶段 · placed"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 8557,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "定向误差小于3度"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 8557,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "定向误差小于3度"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 8557,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "定向误差小于3度"
+        ]
+      }
+    ],
+    "B05": [
+      {
+        "batch": "live03",
+        "state": "fail",
+        "steps": 215,
+        "failed_checks": [
+          "递出臂独持",
+          "空中共持",
+          "接收臂独持",
+          "换抓前脱手",
+          "中心段再抓举升",
+          "落点释放稳放"
+        ],
+        "diagnostics": [
+          "控制器 · 工位互锁未满足",
+          "缺少阶段 · giver",
+          "缺少阶段 · cohold",
+          "缺少阶段 · receiver",
+          "缺少阶段 · stage",
+          "缺少阶段 · regrip",
+          "缺少阶段 · placed"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 11481,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "中心段再抓举升",
+          "落点释放稳放"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 11481,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "中心段再抓举升",
+          "落点释放稳放"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 11481,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "中心段再抓举升",
+          "落点释放稳放"
+        ]
+      }
+    ],
+    "B06": [
+      {
+        "batch": "live03",
+        "state": "fail",
+        "steps": 215,
+        "failed_checks": [
+          "两端共抬",
+          "双持越界到位",
+          "落点释放稳放"
+        ],
+        "diagnostics": [
+          "控制器 · 工位互锁未满足",
+          "缺少阶段 · lift_together",
+          "缺少阶段 · cross_together",
+          "缺少阶段 · placed"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 7082,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "双持越界到位",
+          "落点释放稳放"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 7082,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "双持越界到位",
+          "落点释放稳放"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 7082,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "双持越界到位",
+          "落点释放稳放"
+        ]
+      }
+    ],
+    "C01": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 12781,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "缓存台居中定向卸车"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 12781,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "缓存台居中定向卸车"
+        ]
+      }
+    ],
+    "C02": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 15941,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "出站时载荷在车框内"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 15941,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "出站时载荷在车框内"
+        ]
+      }
+    ],
+    "C03": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 10889,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "纵向回装误差三度以内"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 10890,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "纵向回装误差三度以内"
+        ]
+      }
+    ],
+    "C04": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 11081,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "依次从指定表面抓取",
+          "实测称重误差两克以内",
+          "重件留检、轻件回装"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 11081,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "依次从指定表面抓取",
+          "实测称重误差两克以内",
+          "重件留检、轻件回装"
+        ]
+      }
+    ],
+    "C05": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 19987,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "缓存停稳后空车离场"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 19987,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "缓存停稳后空车离场"
+        ]
+      }
+    ],
+    "C06": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 17103,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "移泊中持续悬持"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 17106,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "移泊中持续悬持"
+        ]
+      }
+    ],
+    "D01": [
+      {
+        "batch": "live03",
+        "state": "error",
+        "steps": 10342,
+        "failed_checks": [],
+        "diagnostics": [
+          "异常 · ValueError: carrier load not stable or aligned"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 16378,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "带料过窗、光学到站、停带"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 16378,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "带料过窗、光学到站、停带"
+        ]
+      }
+    ],
+    "D02": [
+      {
+        "batch": "live03",
+        "state": "error",
+        "steps": 15950,
+        "failed_checks": [],
+        "diagnostics": [
+          "异常 · ValueError: interlock"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 23663,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "回程接近开关与左端按停"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 23663,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "回程接近开关与左端按停"
+        ]
+      }
+    ],
+    "D03": [
+      {
+        "batch": "live03",
+        "state": "fail",
+        "steps": 7860,
+        "failed_checks": [
+          "无碰撞与联锁违规",
+          "带料过窗、光学到站、停带"
+        ],
+        "diagnostics": [
+          "异常 · station not safely stopped"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 5250,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "扫码区停车且光束命中半秒"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 5250,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "扫码区停车且光束命中半秒"
+        ]
+      }
+    ],
+    "D04": [
+      {
+        "batch": "live03",
+        "state": "error",
+        "steps": 300,
+        "failed_checks": [],
+        "diagnostics": [
+          "异常 · ValueError: carrier load not stable or aligned"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 8492,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "按分流灯选择正确落区"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 8492,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "按分流灯选择正确落区"
+        ]
+      }
+    ],
+    "D05": [
+      {
+        "batch": "live03",
+        "state": "pass",
+        "steps": 20971,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "返修品从右台经逆送装车"
+        ]
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 20969,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "返修品从右台经逆送装车"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 20969,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "返修品从右台经逆送装车"
+        ]
+      }
+    ],
+    "D06": [
+      {
+        "batch": "live03",
+        "state": "pass",
+        "steps": 4653,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "双腕撤出输送区"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 4653,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "双腕撤出输送区"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 4653,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "双腕撤出输送区"
+        ]
+      }
+    ],
+    "E01": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 5039,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 5039,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      }
+    ],
+    "E02": [
+      {
+        "batch": "live05",
+        "state": "fail",
+        "steps": 9409,
+        "failed_checks": [
+          "手臂无设备干涉"
+        ],
+        "diagnostics": [],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 9409,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 9409,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      }
+    ],
+    "E03": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 9950,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 9950,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      }
+    ],
+    "E04": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 13870,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 13870,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      }
+    ],
+    "E05": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 6487,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 6487,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      }
+    ],
+    "E06": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 5010,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 5010,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "落入指定区域并由对应层板承托"
+        ]
+      }
+    ],
+    "F01": [
+      {
+        "batch": "live04",
+        "state": "fail",
+        "steps": 7111,
+        "failed_checks": [
+          "持续撑开且持物越过箱沿",
+          "无意外碰撞或夹盖"
+        ],
+        "diagnostics": [],
+        "mutated_failures": [],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 0,
+            "median_N": 0.24734
+          },
+          {
+            "zero_ticks": 0,
+            "median_N": 2.96847
+          }
+        ]
+      },
+      {
+        "batch": "live05",
+        "state": "fail",
+        "steps": 7111,
+        "failed_checks": [
+          "持续撑开且持物越过箱沿"
+        ],
+        "diagnostics": [],
+        "mutated_failures": [],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 1666,
+            "median_N": 0.0
+          },
+          {
+            "zero_ticks": 0,
+            "median_N": 3.22065
+          }
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "fail",
+        "steps": 7111,
+        "failed_checks": [
+          "撑盖后再夹持",
+          "持续撑开且持物越过箱沿"
+        ],
+        "diagnostics": [],
+        "mutated_failures": [],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 783,
+            "median_N": 0.39213
+          },
+          {
+            "zero_ticks": 0,
+            "median_N": 2.82208
+          }
+        ]
+      },
+      {
+        "batch": "live07",
+        "state": "pass",
+        "steps": 7111,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "撑盖后再夹持",
+          "持续撑开且持物越过箱沿"
+        ],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 0,
+            "median_N": 1.6495
+          },
+          {
+            "zero_ticks": 0,
+            "median_N": 1.57182
+          }
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 7111,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "撑盖后再夹持",
+          "持续撑开且持物越过箱沿"
+        ],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 0,
+            "median_N": 1.62698
+          },
+          {
+            "zero_ticks": 0,
+            "median_N": 1.56478
+          }
+        ]
+      }
+    ],
+    "F02": [
+      {
+        "batch": "live04",
+        "state": "fail",
+        "steps": 7222,
+        "failed_checks": [
+          "撑盖后再夹持",
+          "持续撑开且持物越过箱沿",
+          "无意外碰撞或夹盖"
+        ],
+        "diagnostics": [],
+        "mutated_failures": [],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 0,
+            "median_N": 3.22461
+          },
+          {
+            "zero_ticks": 2500,
+            "median_N": 0.0
+          }
+        ]
+      },
+      {
+        "batch": "live05",
+        "state": "fail",
+        "steps": 7222,
+        "failed_checks": [
+          "撑盖后再夹持",
+          "持续撑开且持物越过箱沿"
+        ],
+        "diagnostics": [],
+        "mutated_failures": [],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 0,
+            "median_N": 3.22186
+          },
+          {
+            "zero_ticks": 2500,
+            "median_N": 0.0
+          }
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "fail",
+        "steps": 7222,
+        "failed_checks": [
+          "撑盖后再夹持",
+          "持续撑开且持物越过箱沿"
+        ],
+        "diagnostics": [],
+        "mutated_failures": [],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 1787,
+            "median_N": 0.0
+          },
+          {
+            "zero_ticks": 378,
+            "median_N": 3.1848
+          }
+        ]
+      },
+      {
+        "batch": "live07",
+        "state": "pass",
+        "steps": 7222,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "初态闭盖且物品在源区",
+          "货物稳放后合盖"
+        ],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 0,
+            "median_N": 1.64257
+          },
+          {
+            "zero_ticks": 0,
+            "median_N": 1.57896
+          }
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 7222,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "初态闭盖且物品在源区",
+          "货物稳放后合盖"
+        ],
+        "pad_forces_ticks_2000_to_4499": [
+          {
+            "zero_ticks": 0,
+            "median_N": 1.6629
+          },
+          {
+            "zero_ticks": 0,
+            "median_N": 1.56445
+          }
+        ]
+      }
+    ],
+    "F03": [
+      {
+        "batch": "live04",
+        "state": "fail",
+        "steps": 8669,
+        "failed_checks": [
+          "无夹具碰撞或掉落"
+        ],
+        "diagnostics": [
+          "异常 · unexpected load contact i10H_jaw0",
+          "异常 · unexpected load contact i10H_jaw1",
+          "异常 · unexpected load contact i5H_jaw0",
+          "异常 · unexpected load contact i5H_jaw1"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 8669,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "分格装箱无相叠"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 8669,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "分格装箱无相叠"
+        ]
+      }
+    ],
+    "F04": [
+      {
+        "batch": "live04",
+        "state": "fail",
+        "steps": 9263,
+        "failed_checks": [
+          "对应双指夹持后实际举升",
+          "无夹具碰撞或掉落"
+        ],
+        "diagnostics": [
+          "异常 · unexpected load contact i10H_jaw0",
+          "异常 · unexpected load contact i10H_jaw1",
+          "异常 · unexpected load contact i5H_jaw0",
+          "异常 · unexpected load contact i5H_jaw1"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 9264,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "先装底件再叠放上件"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 9263,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "先装底件再叠放上件"
+        ]
+      }
+    ],
+    "F05": [
+      {
+        "batch": "live04",
+        "state": "fail",
+        "steps": 9365,
+        "failed_checks": [
+          "对应双指夹持后实际举升",
+          "无夹具碰撞或掉落",
+          "清空错件后再补件"
+        ],
+        "diagnostics": [
+          "异常 · unexpected load contact i10H_jaw0",
+          "异常 · unexpected load contact i10H_jaw1",
+          "异常 · unexpected load contact i5H_jaw0",
+          "异常 · unexpected load contact i5H_jaw1"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 9365,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "清空错件后再补件"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 9365,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "清空错件后再补件"
+        ]
+      }
+    ],
+    "F06": [
+      {
+        "batch": "live04",
+        "state": "fail",
+        "steps": 9202,
+        "failed_checks": [
+          "无夹具碰撞或掉落"
+        ],
+        "diagnostics": [
+          "异常 · unexpected load contact i10H_jaw0",
+          "异常 · unexpected load contact i10H_jaw1",
+          "异常 · unexpected load contact i5H_jaw0",
+          "异常 · unexpected load contact i5H_jaw1"
+        ],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 9202,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "装完再封盒且盖板两侧支撑"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 9202,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对应双指夹持后实际举升",
+          "两件均松开并稳放500ms",
+          "装完再封盒且盖板两侧支撑"
+        ]
+      }
+    ],
+    "G01": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 4741,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "圆销同轴并触底"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 4741,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "圆销同轴并触底"
+        ]
+      }
+    ],
+    "G02": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 4728,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对齐键槽并触底"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 4728,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "对齐键槽并触底"
+        ]
+      }
+    ],
+    "G03": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 4921,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "套环中心对准立轴且由底板承托"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 4921,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "套环中心对准立轴且由底板承托"
+        ]
+      }
+    ],
+    "G04": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 4914,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左孔中心与导柱重合",
+          "右孔中心与导柱重合",
+          "桥板压至底板并符合朝向"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 4914,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "左孔中心与导柱重合",
+          "右孔中心与导柱重合",
+          "桥板压至底板并符合朝向"
+        ]
+      }
+    ],
+    "G05": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 4851,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "进入轨道并抵达止挡"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 4851,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "进入轨道并抵达止挡"
+        ]
+      }
+    ],
+    "G06": [
+      {
+        "batch": "live05",
+        "state": "pass",
+        "steps": 9828,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "座体已落在基准台"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 9828,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "座体已落在基准台"
+        ]
+      }
+    ],
+    "H01": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 3123,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "宽度准确"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 3123,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "宽度准确"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 3123,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "宽度准确"
+        ]
+      }
+    ],
+    "H02": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 3266,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "合格件保留"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 3266,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "合格件保留"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 3266,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "合格件保留"
+        ]
+      }
+    ],
+    "H03": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 3836,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "标签朝向"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 3836,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "标签朝向"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 3836,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "标签朝向"
+        ]
+      }
+    ],
+    "H04": [
+      {
+        "batch": "live04",
+        "state": "fail",
+        "steps": 2460,
+        "failed_checks": [
+          "行程区分"
+        ],
+        "diagnostics": [],
+        "mutated_failures": []
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 2460,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "识别硬键"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 2460,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "识别硬键"
+        ]
+      }
+    ],
+    "H05": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 2070,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "全部齐平"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 2070,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "全部齐平"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 2070,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "全部齐平"
+        ]
+      }
+    ],
+    "H06": [
+      {
+        "batch": "live04",
+        "state": "pass",
+        "steps": 2185,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "保持跨距"
+        ]
+      },
+      {
+        "batch": "live06",
+        "state": "pass",
+        "steps": 2185,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "保持跨距"
+        ]
+      },
+      {
+        "batch": "live08",
+        "state": "pass",
+        "steps": 2185,
+        "failed_checks": [],
+        "diagnostics": [],
+        "mutated_failures": [
+          "保持跨距"
+        ]
+      }
+    ]
+  }
+}

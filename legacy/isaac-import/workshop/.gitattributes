@@ -1,0 +1,7 @@
+# Preserve byte-level fingerprints even on Windows.
+vendor/** -text
+rig_data/** -text
+examples/** -text
+*.py -text
+*.html text eol=lf
+VENDOR.json -text

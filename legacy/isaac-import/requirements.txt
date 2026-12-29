@@ -1,0 +1,5 @@
+# CPython 3.11. For geometry compilation and offline checks only.
+numpy==2.3.5
+mujoco==3.3.7
+Pillow==12.0.0
+imageio-ffmpeg==0.6.0

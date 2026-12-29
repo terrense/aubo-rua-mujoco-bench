@@ -1,0 +1,50 @@
+{
+  "case_id": "E05/L0-1000",
+  "source": "Saved PhysX GPU trajectory | Isaac RTX re-render | not a task grade",
+  "physics_sha256": "363e47d3241cdb306984d0a8c482aed5378bf974bd95f89f20a954534c3318cd",
+  "scene_sha256": "4bfd4594b9d2842131f5aff26788c6ea19a739526efb1653c230e2e3f16adbe4",
+  "links_sha256": "71822da03ddbfcbbc99c3c55efa605dfe1eeb6ffc128c6393096e198c9ccac3e",
+  "pose_sha256": "69585b248cefebe3b4c00287bd7d4564e3490885086def202cd571071559ddc5",
+  "dt_s": 0.002,
+  "physics_samples": 6487,
+  "frames": 156,
+  "fps": 12,
+  "frame_time_s": "(indices + 1) * 0.002",
+  "video_time_s": "frame_index / fps",
+  "body_names": [
+    "world",
+    "i10H_base_link",
+    "i10H_shoulder_Link",
+    "i10H_upperArm_Link",
+    "i10H_foreArm_Link",
+    "i10H_wrist1_Link",
+    "i10H_wrist2_Link",
+    "i10H_wrist3_Link",
+    "i10H_tool",
+    "i10H_jaw0",
+    "i10H_jaw1",
+    "part_stock"
+  ],
+  "hero_frame": 74,
+  "camera": "per frame [eye_xyz, target_xyz, focal_mm] in poses.npz",
+  "views": [
+    "cut"
+  ],
+  "width": 1280,
+  "height": 720,
+  "method": "MuJoCo FK from measured q only, no dynamics or interpolation",
+  "appearance": "arm link DAE cache, compiled visual geometry, illustrative PBR and lighting",
+  "task_grade": null,
+  "run_metadata_sha256": {
+    "input.json": "16256ebe6310458db5b620f406e6d22e29b9d788159200599ac3a845a8e387ff",
+    "backend.json": "14ade351632c6b63e7fb446de37ffa2ec9a0dd0605a841409307d8b50c3caa9f",
+    "end.json": "63b242b1f84e1b1b80f2af3be8b200522dc40f7289966ee7b215bb8ee4ba84b8"
+  },
+  "movies": {
+    "film.mp4": "a2c770a387537b6cf9031866aa85f0908299da5fb382c3f8a158417d5fd02a9d"
+  },
+  "poster_sha256": "3584c9fe26c46ccf046b0d88fd45a7a784973dd75643fba2160ef30d0be1c2e3",
+  "renderer": "Isaac Sim RTX",
+  "repetitions_per_pose": 1,
+  "pipeline": "Recorded poses only, no simulation stepping or external control"
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "001_bottle",
+    "variant": 0,
+    "label": "水瓶",
+    "mass_kg": 0.058
+  },
+  {
+    "id": "002_bowl",
+    "variant": 1,
+    "label": "碗",
+    "mass_kg": 0.046
+  },
+  {
+    "id": "003_plate",
+    "variant": 0,
+    "label": "餐盘",
+    "mass_kg": 0.051
+  },
+  {
+    "id": "004_fluted-block",
+    "variant": 0,
+    "label": "凹槽块",
+    "mass_kg": 0.06
+  },
+  {
+    "id": "005_french-fries",
+    "variant": 0,
+    "label": "薯条盒",
+    "mass_kg": 0.032
+  },
+  {
+    "id": "006_hamburg",
+    "variant": 0,
+    "label": "汉堡",
+    "mass_kg": 0.042
+  },
+  {
+    "id": "007_shoe-box",
+    "variant": 0,
+    "label": "鞋盒",
+    "mass_kg": 0.043
+  },
+  {
+    "id": "008_tray",
+    "variant": 0,
+    "label": "托盘",
+    "mass_kg": 0.056
+  },
+  {
+    "id": "011_dustbin",
+    "variant": 0,
+    "label": "垃圾桶",
+    "mass_kg": 0.05
+  },
+  {
+    "id": "012_plant-pot",
+    "variant": 0,
+    "label": "花盆",
+    "mass_kg": 0.076
+  },
+  {
+    "id": "013_dumbbell-rack",
+    "variant": 0,
+    "label": "哑铃架",
+    "mass_kg": 0.082
+  },
+  {
+    "id": "014_bookcase",
+    "variant": 0,
+    "label": "书架",
+    "mass_kg": 0.09
+  },
+  {
+    "id": "017_calculator",
+    "variant": 0,
+    "label": "计算器",
+    "mass_kg": 0.055
+  },
+  {
+    "id": "018_microphone",
+    "variant": 0,
+    "label": "麦克风",
+    "mass_kg": 0.062
+  },
+  {
+    "id": "019_coaster",
+    "variant": 0,
+    "label": "杯垫",
+    "mass_kg": 0.033
+  },
+  {
+    "id": "020_hammer",
+    "variant": 0,
+    "label": "锤子",
+    "mass_kg": 0.084
+  },
+  {
+    "id": "021_cup",
+    "variant": 0,
+    "label": "水杯",
+    "mass_kg": 0.042
+  },
+  {
+    "id": "023_tissue-box",
+    "variant": 0,
+    "label": "纸巾盒",
+    "mass_kg": 0.028
+  },
+  {
+    "id": "024_scanner",
+    "variant": 0,
+    "label": "扫码器",
+    "mass_kg": 0.06
+  },
+  {
+    "id": "025_chips-tub",
+    "variant": 0,
+    "label": "薯片筒",
+    "mass_kg": 0.041
+  },
+  {
+    "id": "026_pet-collar",
+    "variant": 0,
+    "label": "宠物项圈",
+    "mass_kg": 0.037
+  },
+  {
+    "id": "027_table-tennis",
+    "variant": 0,
+    "label": "乒乓球",
+    "mass_kg": 0.029
+  },
+  {
+    "id": "028_roll-paper",
+    "variant": 0,
+    "label": "卷纸",
+    "mass_kg": 0.035
+  },
+  {
+    "id": "029_olive-oil",
+    "variant": 0,
+    "label": "橄榄油瓶",
+    "mass_kg": 0.077
+  },
+  {
+    "id": "030_drill",
+    "variant": 0,
+    "label": "电钻",
+    "mass_kg": 0.092
+  },
+  {
+    "id": "031_jam-jar",
+    "variant": 0,
+    "label": "果酱罐",
+    "mass_kg": 0.074
+  },
+  {
+    "id": "032_screwdriver",
+    "variant": 0,
+    "label": "螺丝刀",
+    "mass_kg": 0.055
+  },
+  {
+    "id": "033_fork",
+    "variant": 0,
+    "label": "餐叉",
+    "mass_kg": 0.031
+  },
+  {
+    "id": "034_knife",
+    "variant": 0,
+    "label": "餐刀",
+    "mass_kg": 0.038
+  },
+  {
+    "id": "035_apple",
+    "variant": 0,
+    "label": "苹果",
+    "mass_kg": 0.063
+  },
+  {
+    "id": "038_milk-box",
+    "variant": 0,
+    "label": "牛奶盒",
+    "mass_kg": 0.065
+  },
+  {
+    "id": "039_mug",
+    "variant": 0,
+    "label": "马克杯",
+    "mass_kg": 0.059
+  },
+  {
+    "id": "040_rack",
+    "variant": 0,
+    "label": "置物架",
+    "mass_kg": 0.068
+  },
+  {
+    "id": "041_shoe",
+    "variant": 0,
+    "label": "鞋子",
+    "mass_kg": 0.045
+  },
+  {
+    "id": "042_wooden_box",
+    "variant": 0,
+    "label": "木箱",
+    "mass_kg": 0.071
+  },
+  {
+    "id": "043_book",
+    "variant": 0,
+    "label": "书",
+    "mass_kg": 0.049
+  },
+  {
+    "id": "045_sand-clock",
+    "variant": 0,
+    "label": "沙漏",
+    "mass_kg": 0.051
+  },
+  {
+    "id": "046_alarm-clock",
+    "variant": 0,
+    "label": "闹钟",
+    "mass_kg": 0.068
+  },
+  {
+    "id": "047_mouse",
+    "variant": 0,
+    "label": "鼠标",
+    "mass_kg": 0.036
+  },
+  {
+    "id": "048_stapler",
+    "variant": 0,
+    "label": "订书机",
+    "mass_kg": 0.069
+  },
+  {
+    "id": "049_shampoo",
+    "variant": 1,
+    "label": "洗发水瓶",
+    "mass_kg": 0.061
+  },
+  {
+    "id": "050_bell",
+    "variant": 0,
+    "label": "铃铛",
+    "mass_kg": 0.04
+  },
+  {
+    "id": "051_candlestick",
+    "variant": 0,
+    "label": "烛台",
+    "mass_kg": 0.054
+  },
+  {
+    "id": "052_dumbbell",
+    "variant": 0,
+    "label": "哑铃",
+    "mass_kg": 0.095
+  },
+  {
+    "id": "053_teanet",
+    "variant": 1,
+    "label": "茶滤",
+    "mass_kg": 0.03
+  },
+  {
+    "id": "054_baguette",
+    "variant": 2,
+    "label": "法棍面包",
+    "mass_kg": 0.037
+  },
+  {
+    "id": "057_toycar",
+    "variant": 0,
+    "label": "玩具车",
+    "mass_kg": 0.05
+  },
+  {
+    "id": "058_markpen",
+    "variant": 0,
+    "label": "记号笔",
+    "mass_kg": 0.025
+  },
+  {
+    "id": "059_pencup",
+    "variant": 0,
+    "label": "笔筒",
+    "mass_kg": 0.035
+  },
+  {
+    "id": "061_battery",
+    "variant": 0,
+    "label": "电池",
+    "mass_kg": 0.076
+  },
+  {
+    "id": "062_plasticbox",
+    "variant": 0,
+    "label": "塑料盒",
+    "mass_kg": 0.029
+  },
+  {
+    "id": "065_soy-sauce",
+    "variant": 0,
+    "label": "酱油瓶",
+    "mass_kg": 0.066
+  },
+  {
+    "id": "067_steamer",
+    "variant": 0,
+    "label": "蒸锅",
+    "mass_kg": 0.072
+  },
+  {
+    "id": "069_vagetable",
+    "variant": 0,
+    "label": "蔬菜",
+    "mass_kg": 0.048
+  },
+  {
+    "id": "070_paymentsign",
+    "variant": 0,
+    "label": "收款牌",
+    "mass_kg": 0.034
+  },
+  {
+    "id": "071_can",
+    "variant": 0,
+    "label": "易拉罐",
+    "mass_kg": 0.058
+  },
+  {
+    "id": "072_electronicscale",
+    "variant": 0,
+    "label": "电子秤",
+    "mass_kg": 0.088
+  },
+  {
+    "id": "073_rubikscube",
+    "variant": 0,
+    "label": "魔方",
+    "mass_kg": 0.044
+  },
+  {
+    "id": "074_displaystand",
+    "variant": 0,
+    "label": "展示架",
+    "mass_kg": 0.049
+  },
+  {
+    "id": "076_breadbasket",
+    "variant": 0,
+    "label": "面包篮",
+    "mass_kg": 0.042
+  },
+  {
+    "id": "077_phone",
+    "variant": 0,
+    "label": "手机",
+    "mass_kg": 0.073
+  },
+  {
+    "id": "078_phonestand",
+    "variant": 0,
+    "label": "手机支架",
+    "mass_kg": 0.044
+  },
+  {
+    "id": "079_remotecontrol",
+    "variant": 0,
+    "label": "遥控器",
+    "mass_kg": 0.045
+  },
+  {
+    "id": "080_pillbottle",
+    "variant": 1,
+    "label": "药瓶",
+    "mass_kg": 0.041
+  },
+  {
+    "id": "081_playingcards",
+    "variant": 0,
+    "label": "扑克牌",
+    "mass_kg": 0.036
+  },
+  {
+    "id": "082_smallshovel",
+    "variant": 0,
+    "label": "小铲子",
+    "mass_kg": 0.055
+  },
+  {
+    "id": "083_brush",
+    "variant": 0,
+    "label": "刷子",
+    "mass_kg": 0.039
+  },
+  {
+    "id": "084_woodenmallet",
+    "variant": 0,
+    "label": "木槌",
+    "mass_kg": 0.057
+  },
+  {
+    "id": "085_gong",
+    "variant": 0,
+    "label": "锣",
+    "mass_kg": 0.08
+  },
+  {
+    "id": "087_waterer",
+    "variant": 0,
+    "label": "洒水壶",
+    "mass_kg": 0.053
+  },
+  {
+    "id": "088_wineglass",
+    "variant": 0,
+    "label": "高脚杯",
+    "mass_kg": 0.039
+  },
+  {
+    "id": "089_globe",
+    "variant": 2,
+    "label": "地球仪",
+    "mass_kg": 0.067
+  },
+  {
+    "id": "090_trophy",
+    "variant": 0,
+    "label": "奖杯",
+    "mass_kg": 0.073
+  },
+  {
+    "id": "091_kettle",
+    "variant": 0,
+    "label": "水壶",
+    "mass_kg": 0.071
+  },
+  {
+    "id": "092_notebook",
+    "variant": 0,
+    "label": "笔记本",
+    "mass_kg": 0.046
+  },
+  {
+    "id": "093_brush-pen",
+    "variant": 0,
+    "label": "毛笔",
+    "mass_kg": 0.026
+  },
+  {
+    "id": "094_rest",
+    "variant": 0,
+    "label": "笔架",
+    "mass_kg": 0.035
+  },
+  {
+    "id": "095_glue",
+    "variant": 0,
+    "label": "胶水瓶",
+    "mass_kg": 0.042
+  },
+  {
+    "id": "096_cleaner",
+    "variant": 0,
+    "label": "扫地机器人",
+    "mass_kg": 0.055
+  },
+  {
+    "id": "097_screen",
+    "variant": 0,
+    "label": "显示屏",
+    "mass_kg": 0.062
+  },
+  {
+    "id": "098_speaker",
+    "variant": 0,
+    "label": "音箱",
+    "mass_kg": 0.082
+  },
+  {
+    "id": "099_fan",
+    "variant": 0,
+    "label": "风扇",
+    "mass_kg": 0.068
+  },
+  {
+    "id": "100_seal",
+    "variant": 0,
+    "label": "印章",
+    "mass_kg": 0.061
+  },
+  {
+    "id": "101_milk-tea",
+    "variant": 0,
+    "label": "奶茶杯",
+    "mass_kg": 0.055
+  },
+  {
+    "id": "102_roller",
+    "variant": 0,
+    "label": "滚轮",
+    "mass_kg": 0.058
+  },
+  {
+    "id": "103_fruit",
+    "variant": 0,
+    "label": "水果",
+    "mass_kg": 0.051
+  },
+  {
+    "id": "104_board",
+    "variant": 0,
+    "label": "板",
+    "mass_kg": 0.037
+  },
+  {
+    "id": "106_skillet",
+    "variant": 0,
+    "label": "平底锅",
+    "mass_kg": 0.084
+  },
+  {
+    "id": "107_soap",
+    "variant": 0,
+    "label": "肥皂",
+    "mass_kg": 0.063
+  },
+  {
+    "id": "109_hydrating-oil",
+    "variant": 0,
+    "label": "润肤油瓶",
+    "mass_kg": 0.057
+  },
+  {
+    "id": "110_basket",
+    "variant": 0,
+    "label": "篮筐",
+    "mass_kg": 0.043
+  },
+  {
+    "id": "111_callbell",
+    "variant": 0,
+    "label": "按铃",
+    "mass_kg": 0.078
+  },
+  {
+    "id": "112_tea-box",
+    "variant": 0,
+    "label": "茶叶盒",
+    "mass_kg": 0.053
+  },
+  {
+    "id": "113_coffee-box",
+    "variant": 0,
+    "label": "咖啡盒",
+    "mass_kg": 0.057
+  },
+  {
+    "id": "115_perfume",
+    "variant": 0,
+    "label": "香水瓶",
+    "mass_kg": 0.062
+  },
+  {
+    "id": "116_keyboard",
+    "variant": 0,
+    "label": "键盘",
+    "mass_kg": 0.065
+  },
+  {
+    "id": "117_whiteboard-eraser",
+    "variant": 0,
+    "label": "白板擦",
+    "mass_kg": 0.031
+  },
+  {
+    "id": "118_tooth-paste",
+    "variant": 0,
+    "label": "牙膏",
+    "mass_kg": 0.047
+  },
+  {
+    "id": "119_mini-chalkboard",
+    "variant": 0,
+    "label": "小黑板",
+    "mass_kg": 0.052
+  },
+  {
+    "id": "120_plant",
+    "variant": 0,
+    "label": "盆栽",
+    "mass_kg": 0.074
+  }
+]

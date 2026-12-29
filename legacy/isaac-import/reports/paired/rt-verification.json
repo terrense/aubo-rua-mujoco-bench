@@ -1,0 +1,347 @@
+{
+  "acquisitions": [
+    {
+      "acquisition_sha256": "6f320084200c7eca8f5a3ed0db890f78396516eca79e475ada2f9c45a7296021",
+      "control_replay": true,
+      "directory": "runs/rt-handoff-01",
+      "episode_id": "B01-16df8450f16e8c0c360e",
+      "gate_member": false,
+      "passed": true,
+      "peak_MiB": 4305,
+      "process_code": 0,
+      "roll_audit": {
+        "inhibited_nonzero_ticks": 14,
+        "measured_pad_ticks": 6565,
+        "overlapping_torque_ticks": 0,
+        "version": "018-pad-bounds-v1"
+      },
+      "seal_sha256": "6f320084200c7eca8f5a3ed0db890f78396516eca79e475ada2f9c45a7296021",
+      "status": "valid",
+      "steps": 8832,
+      "terminal_errors": false,
+      "wall_s": 111.40600000007544
+    },
+    {
+      "acquisition_sha256": "ad35002698afdbdd22376a6c3ef3b130a8b6642423d6390612f0e9c56a389cc2",
+      "control_replay": true,
+      "directory": "runs/rt-handoff-02",
+      "episode_id": "B01-d25cca10adf209e8bd33",
+      "gate_member": true,
+      "passed": true,
+      "peak_MiB": 4328,
+      "process_code": 0,
+      "roll_audit": {
+        "inhibited_nonzero_ticks": 14,
+        "measured_pad_ticks": 6565,
+        "overlapping_torque_ticks": 0,
+        "version": "018-pad-bounds-v1"
+      },
+      "seal_sha256": "ad35002698afdbdd22376a6c3ef3b130a8b6642423d6390612f0e9c56a389cc2",
+      "status": "valid",
+      "steps": 8832,
+      "terminal_errors": false,
+      "wall_s": 121.54699999990407
+    },
+    {
+      "acquisition_sha256": "4f0f8113030ea41c94391f21adcc5815ed2f4f7eedcd67ceed54f54dfc6bafd5",
+      "control_replay": true,
+      "directory": "runs/rt-wall-01",
+      "episode_id": "D01-15c425d32dd10e269ba8",
+      "gate_member": true,
+      "passed": null,
+      "peak_MiB": 4354,
+      "process_code": 0,
+      "roll_audit": {
+        "inhibited_nonzero_ticks": 15,
+        "measured_pad_ticks": 2490,
+        "overlapping_torque_ticks": 0,
+        "version": "018-pad-bounds-v1"
+      },
+      "seal_sha256": "4f0f8113030ea41c94391f21adcc5815ed2f4f7eedcd67ceed54f54dfc6bafd5",
+      "status": "infra_invalid",
+      "steps": 16514,
+      "terminal_errors": false,
+      "wall_s": 192.40599999995902
+    },
+    {
+      "acquisition_sha256": "356a07c684acce8bd2abab2ae973a1cfede9025409e19192ae425b84fe841403",
+      "control_replay": true,
+      "directory": "runs/rt-eighth-01",
+      "episode_id": "D01-b10477b7706ad80e8cc0",
+      "gate_member": true,
+      "passed": true,
+      "peak_MiB": 4505,
+      "process_code": 0,
+      "roll_audit": {
+        "inhibited_nonzero_ticks": 15,
+        "measured_pad_ticks": 2486,
+        "overlapping_torque_ticks": 0,
+        "version": "018-pad-bounds-v1"
+      },
+      "seal_sha256": "356a07c684acce8bd2abab2ae973a1cfede9025409e19192ae425b84fe841403",
+      "status": "valid",
+      "steps": 16424,
+      "terminal_errors": false,
+      "wall_s": 189.39000000001397
+    },
+    {
+      "acquisition_sha256": "c811ba32d23f4bbdbf9c9446e7298bd2dbd7c59210ccb5da48c3e720589dcc1a",
+      "control_replay": true,
+      "directory": "runs/rt-quarter-01",
+      "episode_id": "D01-d4ffab2b5c083d34fcac",
+      "gate_member": true,
+      "passed": null,
+      "peak_MiB": 4445,
+      "process_code": 0,
+      "roll_audit": {
+        "inhibited_nonzero_ticks": 13,
+        "measured_pad_ticks": 2486,
+        "overlapping_torque_ticks": 0,
+        "version": "018-pad-bounds-v1"
+      },
+      "seal_sha256": "c811ba32d23f4bbdbf9c9446e7298bd2dbd7c59210ccb5da48c3e720589dcc1a",
+      "status": "infra_invalid",
+      "steps": 16445,
+      "terminal_errors": false,
+      "wall_s": 212.60900000005495
+    }
+  ],
+  "base": "d86f5886f9c66f6ce7fab74f0701491116a20c76",
+  "exchange": {
+    "contract": {
+      "candidates": [],
+      "contract_sha256": null,
+      "incomplete": [],
+      "mujoco_ready": [],
+      "pin": null,
+      "protocol": "rfb-paired-v1",
+      "status": "not_ready"
+    },
+    "counts": {
+      "both_fail": 0,
+      "both_pass": 0,
+      "isaac_only_pass": 0,
+      "mujoco_only_pass": 0,
+      "paired": 0,
+      "reasons": {
+        "provisional": 485
+      },
+      "unpaired": 485
+    },
+    "sources": [
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 6,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-clock-01",
+        "sha256": "6207fc6cc0ca6a378cfead11a7fd23456c3c649c4f713f04809ae457c5fa63af"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 1,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-delay-01",
+        "sha256": "931d93ab0a904fc1251b76b2e22f97dcd5a92fbe91889c9e88cd266710a7c65d"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 352,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-expanded-v4-01",
+        "sha256": "05bd49e669314c17d8e06326e475cf2bd16959b4a439d8b275beb236f9bd3b37"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 98,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-poll-01",
+        "sha256": "89e39250c35c9897b7084803901134eb42b7bef9998a2a35c51ae4c90cb35f0d"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 23,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-proof-01",
+        "sha256": "acbebbfb825bb1146aa0bbc6439db2dc313c0333aad91dd889eed3326c91424a"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 1,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-rt-eighth-01",
+        "sha256": "de42199db6eebf3ea23abf5ab85a64cfb060f556992d6c41689c9b4383bbc634"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 1,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-rt-handoff-01",
+        "sha256": "2b73e4e75120ee979c268b0ce34f0967b9dcc04a0f9597673d26341e03bff3ed"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 1,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-rt-handoff-02",
+        "sha256": "5543770ac14102fe6049e70f85fb67ba37c26953ea323123760d96d05c411d44"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 1,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-rt-quarter-01",
+        "sha256": "9abeae7f3b3409aa017736d48315fd215279361043dcf2ea5117fa5303cbf306"
+      },
+      {
+        "contract_sha256": null,
+        "engine": "isaac",
+        "episodes": 1,
+        "provisional": true,
+        "run_id": "isaac-dev-20261228-rt-wall-01",
+        "sha256": "89b14981844fce9f8f636c59dd31bfc5fca5b3cef5b9fb6a525d9702b60bc54e"
+      }
+    ]
+  },
+  "exit_codes": {
+    "-m paired_isaac.usd_check": 0,
+    "consistency current five views": 0,
+    "consistency historical and first five views": 1,
+    "consistency initial historical": 1,
+    "probe 600": 0,
+    "tools/check.py": 0,
+    "tools/check.py --full --jobs 2": 0,
+    "tools/paired.py check-contract": 3,
+    "tools/paired.py check-result": 0,
+    "tools/paired.py compare": 0,
+    "tools/paired.py export": 0,
+    "tools/paired.py qualify-clock": 3,
+    "tools/paired.py regrade --replay": 0
+  },
+  "file_sha256": {
+    "reports/paired/readiness.json": "133362da47d85f6bf38177144f0236e6dce7ba4fa3370b3f81830b609a98abb6",
+    "reports/paired/reset-onset.json": "d46dcf3d91e6b3de0df5b066b98a6115bee4edaa533e5a828384e812f08c070f",
+    "runs/rt-cross-01/differences.csv": "e85abf946a5af5a0a77ca730879ece825fea77210df7adb81781f9145752e2ab",
+    "runs/rt-cross-01/summary.json": "79e5db2a93b32f211f4ba1b6512e3bb4202fc888112ceffdfee7b372a7e5cecc",
+    "runs/rt-diagnostics.html": "9a7e78e125a9f0d4479c98e01f1a8f1f07c73ede3214d2f3f0e424923c2f38d7",
+    "runs/rt-final-check.log": "d821a4f6c421c1282f7e738042c1111acae5cecf8af6f74ccf5a244c38499ca0",
+    "runs/rt-full-01.log": "f5fc412c58919d49648ea6faf44251cbe17623523bbbadd9a8a0e5d10e62e74c",
+    "runs/rt-old-recheck-01.json": "d9ef0c10effcbdf438392885a3be55eb5450ac811928847718c1c686fb317c6c",
+    "runs/rt-profile-01/step-cost.npz": "4f0368625e737423c02b856e3c147b3e056e97ca89c57d6c3b9f375ddfcfd81e",
+    "runs/rt-recheck-all.json": "7b4532afe8fcc1058d9f6c667d579a5b8ea4e2e97dc3de0fb9ff342df7833935",
+    "runs/rt-recheck-current.json": "aba4004badc19e522a8f836d4778d8a94e5ca4cf42ca4bac5c9dc4574b6eab78",
+    "runs/rt-usd-01.log": "d588b2dfca8c6c579bebc58c26d053591333cc9065e9c9e790cc038a7880b009",
+    "runs/signals-roll-history01.json": "864a348ce1ec73406ac6714a7064b492c6e6d029b6e6ca94a34881d15310bee2"
+  },
+  "gate": {
+    "blocked_by": [
+      "full",
+      "quarter"
+    ],
+    "contact_totals": {
+      "inhibited_nonzero_ticks": 57,
+      "measured_pad_ticks": 14027,
+      "overlapping_torque_ticks": 0
+    },
+    "eligible_for_expansion": false,
+    "limits": {
+      "max_gpu_busy_pct": 25,
+      "max_observation_age_ticks": 50,
+      "max_tracking_error_ms": 4.0
+    }
+  },
+  "historical_projection": {
+    "active_touch_ticks": 363948,
+    "conflicts": 78,
+    "counterfactual_only": true,
+    "grade": null,
+    "maximum_contact_gap_mm": -1.0400735078142913,
+    "new_policy_episodes": 0,
+    "source_sha256": "169a4be35ff80f5f09231b784067c622e50e5faf1aaac0c7d45494aa7ea2d626",
+    "verified_historical": 94,
+    "would_exclude": 78
+  },
+  "local_judge_sha256": "df160cb9db7ab213394f426b67e5b51c870e33f35a23405261080af9c0752f74",
+  "performance_only": {
+    "grade": null,
+    "serial_windows": 2,
+    "tensor_step_median_ms": 7.0762,
+    "ticks_per_window": 300,
+    "world_step_median_ms": 7.34645
+  },
+  "regression": {
+    "changed_decisions": 0,
+    "current_replay_differences": 0,
+    "current_replays": 5,
+    "fields": [
+      "status",
+      "passed",
+      "checks",
+      "reasons",
+      "signal_status",
+      "signal_passed",
+      "signal_reasons",
+      "metrics",
+      "physics",
+      "events",
+      "steps",
+      "legacy_passed",
+      "legacy_checks"
+    ],
+    "first_attempt_changed": 407,
+    "first_attempt_incorrect_interlock_reclassification": 21,
+    "historical_changed": 0,
+    "historical_episodes": 480,
+    "metric_schema_changes": [
+      {
+        "added_to_metrics": {},
+        "episode_id": "B01-16df8450f16e8c0c360e",
+        "removed_from_metrics": [
+          "clock_rows",
+          "clock_version",
+          "interrupted_waits"
+        ]
+      },
+      {
+        "added_to_metrics": {
+          "expected_claim": null,
+          "predicted_correct": null
+        },
+        "episode_id": "D01-15c425d32dd10e269ba8",
+        "removed_from_metrics": []
+      },
+      {
+        "added_to_metrics": {
+          "expected_claim": null,
+          "predicted_correct": null
+        },
+        "episode_id": "D01-d4ffab2b5c083d34fcac",
+        "removed_from_metrics": []
+      }
+    ],
+    "total": 485
+  },
+  "remaining_disjoint": {
+    "clock-extra": {
+      "n": 480,
+      "sha256": "6fde9aae084f4c78c2fece603b77ac3ce704c627b27484a8ca62c79422599c27"
+    },
+    "paused-extra": {
+      "n": 108,
+      "sha256": "0abf9dfb84857178336c309882414a18d0388f831a149be85758a0891a0433bd"
+    },
+    "recovery": {
+      "n": 54,
+      "sha256": "5987338954896f3c6c7d4a7852d712a6c04a8fbd60c1bdd916b88950d06a40cd"
+    }
+  },
+  "scope": "single-station development probes and offline checks, no expansion"
+}

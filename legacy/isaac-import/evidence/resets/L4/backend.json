@@ -1,0 +1,208 @@
+{
+  "kind": "paired_reset",
+  "contact": "passive",
+  "backend": {
+    "dt_s": 0.002,
+    "device": "cuda:0",
+    "dynamics": true,
+    "pipeline": true,
+    "broadphase": "GPU",
+    "gpu": "NVIDIA GeForce RTX 5070"
+  },
+  "steps": 250,
+  "task_grade": null,
+  "inputs": [
+    {
+      "case_id": "A01/L4-1040",
+      "sha256": "37852de6eb103aea72ad17c7281ea29d69261d056699456777cdeb2e24131c19"
+    },
+    {
+      "case_id": "A02/L4-1040",
+      "sha256": "8b32e7b0c148df773e900b0be67695e9960b13e144e0b20c46df19f2f7cd78db"
+    },
+    {
+      "case_id": "A03/L4-1040",
+      "sha256": "2a76c2733111606602e8ab9a08d76790904356bae5aa1d236ae0f070392e8a25"
+    },
+    {
+      "case_id": "A04/L4-1040",
+      "sha256": "c465857c9de0cc6712860fa75d90d71b8c83b362d4252f05d9436deeab571956"
+    },
+    {
+      "case_id": "A05/L4-1040",
+      "sha256": "51bba7cf9fef220feda57dfba6dda7dc70f8856e80409cd1e5abb51e552c188b"
+    },
+    {
+      "case_id": "A06/L4-1040",
+      "sha256": "34ce0096eb2edf1d28d8cbaa2abe880f6a18f0222ebba3f5484cb61ccdf12484"
+    },
+    {
+      "case_id": "B01/L4-1040",
+      "sha256": "ed06015a6a1fffe4c41ed2da9feae7714d80ab82a4a72ec6ea8aa181e4a9743f"
+    },
+    {
+      "case_id": "B02/L4-1040",
+      "sha256": "a1ebe675a9904a2f11ab7fa4400113edbb13620edacc17e0b26a3e2e2a983d19"
+    },
+    {
+      "case_id": "B03/L4-1040",
+      "sha256": "22c22d6de75c77125e18127cd53fcbaad8355563b6fcbbec12dc835422cbb6a2"
+    },
+    {
+      "case_id": "B04/L4-1040",
+      "sha256": "480281252c0cb1c296efb6269b245ac8fb67892e1dde23660c204676348b5793"
+    },
+    {
+      "case_id": "B05/L4-1040",
+      "sha256": "ca45fabbc2db93139d3c43ef82d4f9aebab754ea2d98d29a2249f0f82796c871"
+    },
+    {
+      "case_id": "B06/L4-1040",
+      "sha256": "af1cc281ba2efe7ee3d881d4d2e7ebee6e7adccd95413cd089941bff3b5f6d39"
+    },
+    {
+      "case_id": "C01/L4-1040",
+      "sha256": "5aab5427586ba9dcd03602196b7db4b1985276ebb147afc11c8f573728d125a8"
+    },
+    {
+      "case_id": "C02/L4-1040",
+      "sha256": "79683ac448ca830979917806a717f06d38c6c8be4d6d00f1f70470317d1d389f"
+    },
+    {
+      "case_id": "C03/L4-1040",
+      "sha256": "2ada1e2c48571e690af51304dbfff7633f0a5ec1508158f58808bc293a92a35d"
+    },
+    {
+      "case_id": "C04/L4-1040",
+      "sha256": "cc665d8f541b0709bf43d0acc46ff0c6056249930197e03effbb80b0e34e80e8"
+    },
+    {
+      "case_id": "C05/L4-1040",
+      "sha256": "ebfa4bf68916ad7e5c423bcbfbb639c5808f1b63a2e5cd335d95b84bb6de8184"
+    },
+    {
+      "case_id": "C06/L4-1040",
+      "sha256": "f648b2a72e11701ac43701d1a91429cf52efdbb78bf4caafa8e9c4ed51f24d52"
+    },
+    {
+      "case_id": "D01/L4-1040",
+      "sha256": "802854edea4602bab27b8cdaa2165a2c4d7b3138566ca8ec9b8f5cf4ed619422"
+    },
+    {
+      "case_id": "D02/L4-1040",
+      "sha256": "8b20fc2f9269249ae3d88479defa215c5efe130880b6e0a562f5575c8047d493"
+    },
+    {
+      "case_id": "D03/L4-1040",
+      "sha256": "76b8c11323376ea42dfd9408b3a2bfa940703d5103a9ff1a01d0fcf74400d787"
+    },
+    {
+      "case_id": "D04/L4-1040",
+      "sha256": "12f6c3812694e4c36e7d4989a96c23c5fb281bdd8600b6dcb7cdb3119ec7adfe"
+    },
+    {
+      "case_id": "D05/L4-1040",
+      "sha256": "1fbe539d7a21ae497b609cba29ff6b1b42174112baf0592a05bf45ccdf6ba659"
+    },
+    {
+      "case_id": "D06/L4-1040",
+      "sha256": "d80c4d2c9a017283006b1f83a3ece5195c611842911dffea5f3c6f1ad792024c"
+    },
+    {
+      "case_id": "E01/L4-1040",
+      "sha256": "e0061b02f68033e1621e4781cbd468c20071198c3d74875ecbbbc451bf8041fd"
+    },
+    {
+      "case_id": "E02/L4-1040",
+      "sha256": "e9f73c023aaf01954ff1ca7a92a3a5a6fd5760ade4062fe7167d8ebcf1c35ed3"
+    },
+    {
+      "case_id": "E03/L4-1040",
+      "sha256": "b46fb03ec65b5e2d2cd9415645d87fbacfcf3227aa61456d52bec883c34e85a3"
+    },
+    {
+      "case_id": "E04/L4-1040",
+      "sha256": "402b0bc4d49954d6fc3cfa5391d17069e5e832da77ff96e1afab8862a5ad62dc"
+    },
+    {
+      "case_id": "E05/L4-1040",
+      "sha256": "5887a50634f2bbdfef336fbd031753a95dc2b0bcf4b43df77803e687a1e17595"
+    },
+    {
+      "case_id": "E06/L4-1040",
+      "sha256": "d8c3701729b5391814646d57a51920de8716c8d609909af1ed074609fec60ba7"
+    },
+    {
+      "case_id": "F01/L4-1040",
+      "sha256": "262fdb0a7b1b2ae65ca7cac82a95b0934da7dabfcf5dbb34ecdd4ae7aac9097d"
+    },
+    {
+      "case_id": "F02/L4-1040",
+      "sha256": "7f6865370b79b5d1aa14ae884439851403b2d2db46ce902c1d4d719c7636a20b"
+    },
+    {
+      "case_id": "F03/L4-1040",
+      "sha256": "a8700031966508bbdac4650d2310b541063f2bb85b47800e78273de798d7accc"
+    },
+    {
+      "case_id": "F04/L4-1040",
+      "sha256": "f5d161a0ec12e748a0ca8603d59b8b8e543558763d3192ff976be6996f470be9"
+    },
+    {
+      "case_id": "F05/L4-1040",
+      "sha256": "8c1f5309267bad88cc7c0eeda69196ce6044489bce27be99627993cc3cb35a32"
+    },
+    {
+      "case_id": "F06/L4-1040",
+      "sha256": "7685db0ad8da33132a62a179be34b133bf16e731534815ad052c7b4030fe04d5"
+    },
+    {
+      "case_id": "G01/L4-1040",
+      "sha256": "2b3cbca55d87322540f0a34f80a90d7915438c914a344a3a480aa0cbf3c56d4b"
+    },
+    {
+      "case_id": "G02/L4-1040",
+      "sha256": "ca7a06fce4c81cd253606810970c50da01f7db59d6621684c4d8f4894aae139e"
+    },
+    {
+      "case_id": "G03/L4-1040",
+      "sha256": "6f6fcf55ac91879af974f4af80718f65f5a66eb69e0f655c70371c468f2fed3e"
+    },
+    {
+      "case_id": "G04/L4-1040",
+      "sha256": "653e2416b8d382f56cfbf5b4f5e1614ed465d9d8fa1bf6d7987e289f80d4fcd0"
+    },
+    {
+      "case_id": "G05/L4-1040",
+      "sha256": "ee4de6e10a6b64764914e2976863d5e59df30a022858a494e39810bd0df78ee2"
+    },
+    {
+      "case_id": "G06/L4-1040",
+      "sha256": "be6ff981398fd82bb86a61873284f3883fd9dadc2234ede2842663eb99fd401e"
+    },
+    {
+      "case_id": "H01/L4-1040",
+      "sha256": "f4b016c765a18a35b2cf323ed1c9def4b33144d2bb87a70e686c6334d2a33387"
+    },
+    {
+      "case_id": "H02/L4-1040",
+      "sha256": "da27603bf330806809b4561884993b8ed9d1a47effe9841c0e05084029541b84"
+    },
+    {
+      "case_id": "H03/L4-1040",
+      "sha256": "31239229099d9f49b1af2cf7bf11b838bdd40e36dbe43aaebb1438ae784334ba"
+    },
+    {
+      "case_id": "H04/L4-1040",
+      "sha256": "1e205bd679503f06fa756c39575c199cc609ff41becc9e04b62dc407385d5517"
+    },
+    {
+      "case_id": "H05/L4-1040",
+      "sha256": "70a8803dbf0f7698c0d77c3cca5daef5f414bef315891e7c7fe2bfb7963f29b7"
+    },
+    {
+      "case_id": "H06/L4-1040",
+      "sha256": "f01049b701f837197ca79835f4578b72a1aa9c09ececed5c17e2db9ff3779b09"
+    }
+  ]
+}
