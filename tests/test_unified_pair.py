@@ -93,3 +93,29 @@ class PackageTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             pair.run_pair(self.args, self.pin, self.launch)
         self.assertEqual(self.calls, [])
+
+    def test_board_keeps_only_verified_attempts_scored(self):
+        from benchmark.verifiers.scorecard import scorecard
+        self.args.register_only = True
+        pair.run_pair(self.args, self.pin, self.launch)
+        folder = self.args.out/"holdout"
+        _, expected = pair.registered(folder)
+        board = scorecard(self.args.out, expected)
+        self.assertEqual(board["holdout"]["status"], "registered")
+        self.assertIsNone(board["holdout"]["passed"])
+        with self.assertRaises(ValueError):
+            scorecard(self.args.out, "wrong")
+        self.args.register_only = False
+        pair.run_pair(self.args, self.pin, self.launch)
+        self.args.series = "regression"
+        pair.run_pair(self.args, self.pin, self.launch)
+        board = scorecard(self.args.out, expected)
+        self.assertEqual(board["holdout"]["passed"], 0)
+        self.assertEqual(board["regressions"][0]["change_vs_first"], 0)
+        self.assertFalse(board["official_score"])
+        (folder/"SHA256SUMS").unlink()
+        board = scorecard(self.args.out, expected)
+        self.assertEqual(board["holdout"]["status"], "incomplete")
+        self.assertIsNone(board["holdout"]["passed"])
+        self.assertNotIn("change_vs_first", board["regressions"][0])
+        self.assertEqual(board["regressions"][0]["passed"], 0)
