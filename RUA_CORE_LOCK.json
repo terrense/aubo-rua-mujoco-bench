@@ -1,0 +1,35 @@
+{
+  "repo": "https://github.com/terrense/ros2-multimodal-robot-collab",
+  "commit": "2bdfbccb05cbcedf91c0013d73ef342a074c37f8",
+  "schema": "contract-v1",
+  "source_sha256": "058aa3ecf17093c823fd0fde76b8232de1105d0b421884c20e1be9d0c1abe797",
+  "source_format": "SHA256 over git ls-tree -rz --name-only HEAD agent_harness names + NUL + raw SHA256(file)",
+  "provider": {
+    "module": "agent_harness.manipulation.tracking",
+    "version": "2bdfbccb05cbcedf91c0013d73ef342a074c37f8",
+    "uni": "96c72ba9dc6f840deac8ff5cba001c91f4100bd2",
+    "feedback": "joint_feedback",
+    "planner": null,
+    "vision": "agent_harness.manipulation.plane_rgb.measure_color",
+    "vision_requirements": "requirements-core.txt"
+  },
+  "observations": {
+    "smoke": "joint-readback",
+    "oracle": "oracle-control-only",
+    "sensor": "A01-overhead-rgb-v1"
+  },
+  "frame": "link_arm_base",
+  "units": [
+    "m",
+    "rad",
+    "s"
+  ],
+  "quaternion": "xyzw",
+  "wire": "rfb-paired-v1",
+  "physics": {
+    "dt_s": 0.002,
+    "mujoco": "3.3.7",
+    "isaacsim": "5.1.0.0",
+    "isaaclab": "3c6e67bb5c7ada942a6d1884ab69338f57596f77"
+  }
+}

@@ -9,7 +9,8 @@ from .shared import public
 
 class Client:
     def __init__(self,command=None):
-        safe={k:v for k,v in os.environ.items() if k.upper() in ("SYSTEMROOT","TEMP","TMP","PATH","WINDIR","SYSTEMDRIVE")}
+        RUNS.mkdir(exist_ok=True, parents=True)
+        safe={k:v for k,v in os.environ.items() if k.upper() in ("SYSTEMROOT","TEMP","TMP","PATH","WINDIR","SYSTEMDRIVE","RUA_CORE_ROOT")}
         script="import sys;sys.path.insert(0,"+repr(str(BASE))+");from shared.public import serve;serve()"
         self.p=subprocess.Popen(command or [sys.executable,"-I","-B","-u","-c",script],
             stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,env=safe,cwd=RUNS)

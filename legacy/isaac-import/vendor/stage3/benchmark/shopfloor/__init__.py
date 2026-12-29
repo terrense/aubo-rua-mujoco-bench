@@ -1,0 +1,1 @@
+"""Single AUBO bidirectional conveyor reference cell."""

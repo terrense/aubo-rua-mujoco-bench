@@ -1,0 +1,298 @@
+{
+  "repository": "https://github.com/terrense/aubo-rua-mujoco-bench",
+  "commit": "3a0ea6003c8d2487e0b31c519880aedf611036a4",
+  "files": {
+    "benchmark/__init__.py": {
+      "git_blob": "e84cc235dc00daf4f20f7ff10762056535e43f9c",
+      "sha256": "6f744ad14347be2ee331554d499a3e0b382ead0557746d370ab844de1c07763c"
+    },
+    "benchmark/episodes.py": {
+      "git_blob": "f60e9a791f31a768afa3d95cf1937649c44b63e9",
+      "sha256": "ad9075c5b01e06578c56099965fd6f87fc74570b13be1a820f5333901e689a8b"
+    },
+    "benchmark/interfaces/__init__.py": {
+      "git_blob": "a2777601007ba88fcacc11d5ff2f305802861a8c",
+      "sha256": "dff576c41444c61db4651f53803d3060fa08cb8ab63043f0c18bf9d0df6cabd2"
+    },
+    "benchmark/interfaces/roles.py": {
+      "git_blob": "e42ca5b12321c09200384c51330a8aee3e0f6e9e",
+      "sha256": "522489e7e9bdd53e1fa1589919fd85c801539057efdd8f70409c2916d0cdddff"
+    },
+    "benchmark/mobile/__init__.py": {
+      "git_blob": "7f5c9a53837a19e29cbf32c7ce5176810a68be47",
+      "sha256": "2cbfecf6d5ca4f78749ba96063efba854ec5d2703b8cd4a1284fda8218f41017"
+    },
+    "benchmark/mobile/camera.py": {
+      "git_blob": "872e0a5bf3fd6de964f17285a2f969ad595ac426",
+      "sha256": "b2b902e47de5d6d2f17ad2a0cc0f168ac3b7692031036225124622093c80c2c7"
+    },
+    "benchmark/mobile/navigation.py": {
+      "git_blob": "74185996f04b10d815f7693784d96671f6236db6",
+      "sha256": "567d895b823afe779250296335fc453086e29c211b03086c41905f849f70ea2a"
+    },
+    "benchmark/scenes.py": {
+      "git_blob": "6175214519db00635701f4c4856618fdafeec597",
+      "sha256": "cf4c8c947948150157b292c70da5e04e0d0e7a39a7072480226d4a31c466933f"
+    },
+    "benchmark/schema.py": {
+      "git_blob": "3eec02dcc5c159c66c13f4780460da9917eb974f",
+      "sha256": "ba61e6ca78cd301b141b3fa4b5930e0702180fe4b032d77ce97fc49bebc70d28"
+    },
+    "benchmark/workshop/__init__.py": {
+      "git_blob": "820c89a9e87b6d994101b7d6587b5d19c8374774",
+      "sha256": "fd0d51a17fa89fec46b5980e67db8f2fc6ffceca2070e6b41c304c5511eccf6b"
+    },
+    "benchmark/workshop/__main__.py": {
+      "git_blob": "909ef54fb19f26c52f095c006ac569ae91d7081d",
+      "sha256": "36f8d63eea23c6a43926f918adb83438d5fa00384d451ed7a4f9fbdf22b1b224"
+    },
+    "benchmark/workshop/cell.py": {
+      "git_blob": "8e4ae611f846d141038de8691616dc93fb56c8b1",
+      "sha256": "905be9f2b0e1af8c4cbf845ee0f07b66b976c73dfa907e1e4669450fd1b4f94a"
+    },
+    "benchmark/workshop/geometry.py": {
+      "git_blob": "69d80960fc06fcbae3400577e53dc3d3feed84a1",
+      "sha256": "57283b7272a8a751e3cda7f29032e03e686b0970a72f403410484ba65b252d0a"
+    },
+    "benchmark/workshop/judge.py": {
+      "git_blob": "3f0c1cae182a1c44e6e88836ab6b314163a04f98",
+      "sha256": "6e52a5da34c8452e43b76207c241d3f9fe47e423c74c3ed9e1b6784dc0861f0e"
+    },
+    "benchmark/workshop/runtime.py": {
+      "git_blob": "852c879616b1de7cd70d8d73f6b718fcb03bc0de",
+      "sha256": "4110599021ac37167c4ba8c137f5d8754594a351d85ecddddd3b8a67183c529a"
+    },
+    "llm/base_adapter.py": {
+      "git_blob": "cc164948925703f30db1d5d6c363ecd94ab944ac",
+      "sha256": "5bb41dd983be912f6a9df13038262d8a90812711a76c405f33d7fecbc6417575"
+    },
+    "llm/bridge.py": {
+      "git_blob": "1aeca958d72d5386ab41b0872823bfea2b930057",
+      "sha256": "81851c9e5062862348ea72449dbe3de13a330208e40322fb20a32269acac3258"
+    },
+    "llm/compare.py": {
+      "git_blob": "328d0bec7e9d96531f96db46ea7a4a58d73d1d24",
+      "sha256": "25b979372632a80dbf0f8fe9e4c201a846264de1479db1fece72110c0e0b646d"
+    },
+    "llm/line_adapter.py": {
+      "git_blob": "c7e30f1f0d64829391f6b6759685ee97513143ba",
+      "sha256": "e02d29d90190b9997af1469292d2b93345805f6d3f7dd1f9c513f6f84edd743e"
+    },
+    "llm/sim/assets/018_microphone.obj": {
+      "git_blob": "b22c74e873e8c0f9b3f21ef4789eab7e77fc3a3b",
+      "sha256": "2b282b1b3f5d7f6a4ce766f2c12a4ff016a4fe1234ac0f2665b97288b1a1f04b"
+    },
+    "llm/sim/assets/items.json": {
+      "git_blob": "f54f82e4baeabc06a76db9d8c29d1a93a2a645c7",
+      "sha256": "9fb2275c18b7db584b30ade75c4e88d75200f2c8a2f1463dbf69894492a14e64"
+    },
+    "llm/sim/assets/provenance.json": {
+      "git_blob": "fdec7e689f0e280d066253b9a8da5b671e6f9d70",
+      "sha256": "209896e25c149734639a82c870bed7e3193d964ec3bbf26d89a974fb0d914da4"
+    },
+    "llm/sim/aubo/SOURCES.md": {
+      "git_blob": "80a5128f1d80e47e43a7f4f8bec575d768b2c335",
+      "sha256": "a9919a10ad513632f6a4d087ded2aff53bc7d3e61204ee0086f551fc31d52ab6"
+    },
+    "llm/sim/aubo/build_arm.py": {
+      "git_blob": "b325bb5dbb2ddd320b13a80d204830dfb6aceaf5",
+      "sha256": "009db938108e4274511f556e6571cb3ac50e54fbb4984b061138e2bfaab53267"
+    },
+    "llm/sim/aubo/meshes/aubo_i10H/collision/link0.STL": {
+      "git_blob": "3a313f8dcdca6631c350e5b169f65d3d2d6e3dcb",
+      "sha256": "296dfac69ceae4c2010bb6a74228c4a64ed94c71fb192f6df82c40e7d7112ade"
+    },
+    "llm/sim/aubo/meshes/aubo_i10H/collision/link1.STL": {
+      "git_blob": "de299a249c81d592a931f1c677ee75640035b015",
+      "sha256": "8cc505666e8b1e3e8c246084a4c06f6b6689b3bd66d802e16644e03ac9feaaac"
+    },
+    "llm/sim/aubo/meshes/aubo_i10H/collision/link2.STL": {
+      "git_blob": "96734f84216c3ba498654cbd754ba57c1906046a",
+      "sha256": "c78dae93f7f467dd7bd69e1333b9ef1517e71e1143895847ae5dae3cabba0901"
+    },
+    "llm/sim/aubo/meshes/aubo_i10H/collision/link3.STL": {
+      "git_blob": "fc728268cc89e2c86ae09eea9f404b98f33358b0",
+      "sha256": "3726167293081bd6285ae782020457566d7f1b48db6810c46b6bcbe796a6984a"
+    },
+    "llm/sim/aubo/meshes/aubo_i10H/collision/link4.STL": {
+      "git_blob": "c9ca7646f5c765344e5cd0292b9bb977973bb33c",
+      "sha256": "7919a692e69b3f008245cee9a5991d9a8aac74449ab6eb61d82918b7eb374c1e"
+    },
+    "llm/sim/aubo/meshes/aubo_i10H/collision/link5.STL": {
+      "git_blob": "065253cce817ec0f5cb3b873aa2e15c21704b8ff",
+      "sha256": "c0f0149a002ba9ec09f923b14d1bfcb398659c82cf189ef8903698392b60cb82"
+    },
+    "llm/sim/aubo/meshes/aubo_i10H/collision/link6.STL": {
+      "git_blob": "7a6a9ebf6f697a816ef879022d1e81844143000b",
+      "sha256": "3bf3e6602b2bd415f474e438f59324f82c9e2348662f35e57630038c2a5fbc2f"
+    },
+    "llm/sim/aubo/meshes/aubo_i5H/collision/link0.STL": {
+      "git_blob": "8ee490cced5acc62c85b23bbe88624ce399309fd",
+      "sha256": "fc70e195eeb2e9281e17fc2f32bb418fbca28f7460919902ea2b86a3eef62d6c"
+    },
+    "llm/sim/aubo/meshes/aubo_i5H/collision/link1.STL": {
+      "git_blob": "00bf11a8b41728f098f46339baf0ae5208bbe346",
+      "sha256": "b068360a0c5241568ea8f78a2523c059e96cc954b5a4f4e06c184189bcb6095b"
+    },
+    "llm/sim/aubo/meshes/aubo_i5H/collision/link2.STL": {
+      "git_blob": "44fedeb0098a1ad422c221778a4db51200974ba7",
+      "sha256": "a887276a3c3241c06cca8b41e86c6dd77496991a9fe29aaec7e83ec5aee0c361"
+    },
+    "llm/sim/aubo/meshes/aubo_i5H/collision/link3.STL": {
+      "git_blob": "35e7f691864f0a3b1e145ce3477e858e6ffc777a",
+      "sha256": "92b2a48d0e3df35c344725066ccc00e8eb302d83a8037776915482c37ce91ce6"
+    },
+    "llm/sim/aubo/meshes/aubo_i5H/collision/link4.STL": {
+      "git_blob": "36a9e4a54f321518714369aacdf0fe49e6ed9e37",
+      "sha256": "8922499305bc14a58823b3726b540c5e809a7771ef418823db915bc0b224db1b"
+    },
+    "llm/sim/aubo/meshes/aubo_i5H/collision/link5.STL": {
+      "git_blob": "e527bb6be9593812604c0c25891e9d25298393ef",
+      "sha256": "859f746bf0ab64a84db7ffe52f04a346be03bd075b6f1b18b2a267fc57bc0ae2"
+    },
+    "llm/sim/aubo/meshes/aubo_i5H/collision/link6.STL": {
+      "git_blob": "2e9c032e5ef9830d13190285898f0b11f74971cc",
+      "sha256": "e319fd5d4e51c1a5289cc79abafcb5b2a7952897059df428855dad5d60ebd2ab"
+    },
+    "llm/sim/aubo/package.xml": {
+      "git_blob": "67d3dd5222e85fe87ea046acd5c8833d9c6e693f",
+      "sha256": "2f0fa992a99df5c5c5852395c86189cdc6368639d3390fe02275ff381d8568b4"
+    },
+    "llm/sim/aubo/sources.json": {
+      "git_blob": "3635c9485f399e2ff208f8f0448486018ea48f9e",
+      "sha256": "13e05dc5e7bd4fd45a27e1f1d8b8413d5e4c6954e7780d7cecf12166dfe1efc6"
+    },
+    "llm/sim/aubo/urdf/aubo_i10H.urdf": {
+      "git_blob": "75575feb646f48f43bdd444afd29187354d5fd72",
+      "sha256": "fc08d135833de765710719a4cb7c77f95fa9d9ba0b29a6ac094026f7fa299fca"
+    },
+    "llm/sim/aubo/urdf/aubo_i5H.urdf": {
+      "git_blob": "14895d96e8d7181e3234fd56ed680e8dffd5171e",
+      "sha256": "83d1c61c765e66c9247245b9b016be37ac8c63850c72d7a9681dc497d22a4d80"
+    },
+    "llm/sim/base_expert.py": {
+      "git_blob": "52fb4fa6ac326cf4ce72b8f9adc3b27386f2c722",
+      "sha256": "08e4fbfb5b0d0149153965b5e28b2494ded6c39e5e63cefc60eba928777ddfde"
+    },
+    "llm/sim/baseline.py": {
+      "git_blob": "6a958908fee7838bab31c46528083e7027b69cc4",
+      "sha256": "a6b767961d57d10e450634677c2fa760a539dd547105806005484480a7ea552d"
+    },
+    "llm/sim/line_cell.py": {
+      "git_blob": "bb6b8f42266482363c71ff0ae97e5ee1e9c9525c",
+      "sha256": "bf81e7e451dfa64efb2841e2c75a3afbcc9335d55be92260a43fc913f3c34351"
+    },
+    "llm/sim/line_expert.py": {
+      "git_blob": "a2336cce814ac2bfa95fced7ba678f89417aac31",
+      "sha256": "8b4cd0ccb3e783879ed83218b0a2bb5ae4bae0aa05c6a63134358cd184040132"
+    },
+    "llm/sim/line_run.py": {
+      "git_blob": "fa39a6c19e29d4afb8f23a8ca86089ff31049712",
+      "sha256": "03bbae745d31ff3a4bb242c7129ad815f46c2b4cced7c03a1438ccc6ad403853"
+    },
+    "llm/sim/oldcell.py": {
+      "git_blob": "3747e5d6a6218138d1d9c9a30259019a7173bba3",
+      "sha256": "3e3f8fd43f8aa51bb5fe2b31e8384d27b7efe7a24295959829589cf7277d0053"
+    },
+    "llm/upstream/LICENSE": {
+      "git_blob": "c2a2f32b0e1019b442d02082acf6ceedb48514e8",
+      "sha256": "f8845b9a242bbe363b84fdbfd3e7c00966f4d4d5650c6fd1420f87decdbbabab"
+    },
+    "llm/upstream/agent_harness/agent/__init__.py": {
+      "git_blob": "d16fa4361599f56ffd2374f344fc10f90c7e8e92",
+      "sha256": "f4be37b24462007e84d9ecd26f439a7ca880d5ebead3f61fe41e758efc2d0e04"
+    },
+    "llm/upstream/agent_harness/agent/budgets.py": {
+      "git_blob": "878728259e1b62c00bf5c442cd3d6471d4bc8dce",
+      "sha256": "4b25d80252d06967da69c45387dd4c7212d6e9e9edfe4a2137a903408e22fa5f"
+    },
+    "llm/upstream/agent_harness/agent/conditions.py": {
+      "git_blob": "00c6b87c7ec5cfd0c6ffd2c009ba6b45c3d4a55b",
+      "sha256": "c5a00ea529a31abb763fe4e399592fb5a5fb20e5f989b3750e31babcc984ddeb"
+    },
+    "llm/upstream/agent_harness/agent/hosted_model.py": {
+      "git_blob": "0eaec0ded7c059b88ed290349da380451b52e091",
+      "sha256": "28c5bc7f26931b4d1c9f0cb3d1457c84b923e28f8f7dec77bb7053ba37401601"
+    },
+    "llm/upstream/agent_harness/agent/loop.py": {
+      "git_blob": "6bc54e1cccc2565811b32e9c144c7bc41db6ae32",
+      "sha256": "1edb6522feea26c6d2c5f56a14fd8bf3f09cd8c37243e9819b3bbc0c877abb41"
+    },
+    "llm/upstream/agent_harness/agent/policies.py": {
+      "git_blob": "139020c8c045bb366c67d042731cb573c465e396",
+      "sha256": "a7744cb50d06def52e2a16e7a0e82db9f9f7e97332f461a090e2976019cf16a5"
+    },
+    "llm/upstream/agent_harness/agent/policy.py": {
+      "git_blob": "a471d659d4ad5388ced160803fdf6eb322e02933",
+      "sha256": "a3eb6b08cd4cf0b7d7219f4df5028420dce2d2448c685c1bb03f424f356c3647"
+    },
+    "llm/upstream/agent_harness/contracts/__init__.py": {
+      "git_blob": "13a66c2531185e49ada536fb6016258302ed0222",
+      "sha256": "2a8d31f936d80ee62ed51b069dff5e1b5966435a1c76038f8445c24f8ea75f11"
+    },
+    "llm/upstream/agent_harness/contracts/adapters.py": {
+      "git_blob": "88f5291ba0c2f2ea4b9434c670f770083b5b7df1",
+      "sha256": "5a4eb765e26d86feff3d90aee7dc86e2f949620d9d8d2376ddf5470a2b823dbb"
+    },
+    "llm/upstream/agent_harness/contracts/capabilities.py": {
+      "git_blob": "ace7890affc74dfc5c51b6076c164aeed04c7e77",
+      "sha256": "c3faaad440f31bcb2499f5c08962a0287f8b1f6415731400574f7281803496fb"
+    },
+    "llm/upstream/agent_harness/contracts/ids.py": {
+      "git_blob": "6e86cd3c02870f4f9e251b72641f75fec484604f",
+      "sha256": "927b91110f7bd41061b37597e5badce12ed57626799bd757dac47a77309176c1"
+    },
+    "llm/upstream/agent_harness/contracts/schema.py": {
+      "git_blob": "88982d0a03988e4e34534d12ee52a7e1b595aa65",
+      "sha256": "dcbd4253df0d6814b47fbe827066b8353f3529af8931b483a34242fcfaa1eb8c"
+    },
+    "llm/upstream/agent_harness/contracts/status.py": {
+      "git_blob": "05e07c7d87cebd1e59c8dc9d3d6981b84b640f3e",
+      "sha256": "1fc006671be64a7160b094d711bc8a80e024781c3e364fa191fa325723976478"
+    },
+    "llm/upstream/agent_harness/contracts/types.py": {
+      "git_blob": "411747d09ba9386c455707fc3b56447b916dd30a",
+      "sha256": "2f11c7792e3a8b57e80b7260dda13695909cc1b635b8a6593e0649d698c1a080"
+    },
+    "llm/upstream/agent_harness/contracts/vocab.py": {
+      "git_blob": "c150e3d960b004d3be955d4aab70dc997b3d0898",
+      "sha256": "6124aa22b42d934c9af80975b2403a91056d1a5e42963573349e557704bb235a"
+    },
+    "llm/upstream/agent_harness/runtime/__init__.py": {
+      "git_blob": "98479dd8958ec8f9356d6832257b3147bc03b630",
+      "sha256": "49d58054ac3535bd82580e46bfcffd6a8bd123d5b83e8d9efdbde2c3ffb114bf"
+    },
+    "llm/upstream/agent_harness/runtime/client.py": {
+      "git_blob": "3c6eb61083a7b81686fd9c7b9becd79e7eb51b8f",
+      "sha256": "362a77b5118a5e457d20dc2afc0ef206565186cdff0e4f966cab46f015bb2879"
+    },
+    "llm/upstream/agent_harness/runtime/control.py": {
+      "git_blob": "dc4a8df854b3da760d12f402656abdf95a5de6df",
+      "sha256": "651cd3c8bb41f5f907157d4ee197efdc9690f34e33ce286b8126f497af2d4618"
+    },
+    "llm/upstream/agent_harness/runtime/fake_backend.py": {
+      "git_blob": "3e8f2c807f33662fc840ee3742c66ca838343d8f",
+      "sha256": "4d6a72cac750b40e23c41de266085ef193a4194a9fee535d7773d4d0b8a98397"
+    },
+    "llm/upstream/agent_harness/runtime/ledger.py": {
+      "git_blob": "9b773de9cc6a979fa37ecd9f1e77d830392f19cd",
+      "sha256": "7318ced17b7482b90b466b58c477341c445a41b7a1ae34984d103ad534def314"
+    },
+    "llm/upstream/agent_harness/runtime/policy.py": {
+      "git_blob": "85a237d2f1ba20f5648cd16e811320c4305f90eb",
+      "sha256": "264a870abf08e6c10bcc4ba60a0b4278e5e80bc49b0a75159d37637b63126fb2"
+    },
+    "llm/upstream/agent_harness/runtime/scheduler.py": {
+      "git_blob": "20273a67d1acc1fec36ff77bd28284b704530ab2",
+      "sha256": "90762c1cc62a515057ffa446cd359a6c00a54cd4af5e160df9acab08f9b29757"
+    },
+    "llm/upstream/agent_harness/runtime/snapshots.py": {
+      "git_blob": "e755b2f783a0e0a58e5a2401fee573b3405af749",
+      "sha256": "4a74c1a89d3649e3b5f17cdbcd8b9c550b704b0daa93630511da041c2cb9b2ba"
+    },
+    "llm/upstream/sources.json": {
+      "git_blob": "c80fb5b8c407700630e92608e00c70650c6a4014",
+      "sha256": "7a74c28dfd5660b993fd41cbe73f44df0650daefa75bd910be79b8bd4650f7d9"
+    }
+  }
+}

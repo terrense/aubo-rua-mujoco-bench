@@ -1,0 +1,280 @@
+{
+  "scope": "Isaac archive cross-check only",
+  "formal_pair": false,
+  "inputs": "Sealed physics.npz plus scene metadata vs expert.json RLE and b01-peer-review.json",
+  "limits": "No MuJoCo contact tape, matched actions, new rollout, causal attribution or score.",
+  "clock": "500 Hz, zero-based. Events are the exclusive dwell qualification boundaries.",
+  "force": "Sum of absolute vertical components of payload-cart normal forces at first contact.",
+  "columns": [
+    "i10H_grip",
+    "i5H_grip",
+    "i10H_touch",
+    "i5H_touch",
+    "support",
+    "high",
+    "stable",
+    "in_goal",
+    "collision",
+    "dropped"
+  ],
+  "dwell_ticks": {
+    "giver": 50,
+    "cohold": 40,
+    "receiver": 50,
+    "placed": 250
+  },
+  "ticks": 90129,
+  "agreement": true,
+  "cases": [
+    {
+      "source_case_id": "B01/L0-1000",
+      "episode_id": "B01-977e421c03c01aa467ae",
+      "physics_sha256": "8c3ceec54aca72312d7e5827de4f4e02a2ee6ec7b5b0597708be4e8c3df2ab32",
+      "ticks": 8830,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.881961,
+      "events": {
+        "giver": 1370,
+        "cohold": 4350,
+        "receiver": 4621,
+        "placed": 7855
+      },
+      "longest_ticks": {
+        "giver": 2990,
+        "cohold": 259,
+        "receiver": 2763,
+        "placed": 1225
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L0-1001",
+      "episode_id": "B01-f894f6c9dff6d9d72f91",
+      "physics_sha256": "70d5dc12a61b4779ac84098dd75900398be14529a15dab9c694c2a0e8f43603d",
+      "ticks": 8883,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.890974,
+      "events": {
+        "giver": 1516,
+        "cohold": 4407,
+        "receiver": 4677,
+        "placed": 7913
+      },
+      "longest_ticks": {
+        "giver": 2901,
+        "cohold": 259,
+        "receiver": 2766,
+        "placed": 1220
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L1-1012",
+      "episode_id": "B01-628d107a570fb2f04b80",
+      "physics_sha256": "44fe0114c2cad709751ef9e9661828dc1d0bc60c7ba6419d5c16725096a79a0b",
+      "ticks": 9070,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.88245,
+      "events": {
+        "giver": 1370,
+        "cohold": 4461,
+        "receiver": 4732,
+        "placed": 8114
+      },
+      "longest_ticks": {
+        "giver": 3101,
+        "cohold": 259,
+        "receiver": 2909,
+        "placed": 1206
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L1-1013",
+      "episode_id": "B01-5ab14312739f0b417d53",
+      "physics_sha256": "2eb50613c41fb49ac3fcfe065224e3e2fa191201c6439216ee754bd09ed2c5bf",
+      "ticks": 9118,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.88042,
+      "events": {
+        "giver": 1370,
+        "cohold": 4498,
+        "receiver": 4769,
+        "placed": 8138
+      },
+      "longest_ticks": {
+        "giver": 3138,
+        "cohold": 259,
+        "receiver": 2900,
+        "placed": 1230
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L2-1024",
+      "episode_id": "B01-b7633dee15b3f4a3c700",
+      "physics_sha256": "d92842f33d56d14c4d6ccad76627701f30a254512ad80b6bc14f885a29d45b9e",
+      "ticks": 8856,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.880985,
+      "events": {
+        "giver": 1370,
+        "cohold": 4361,
+        "receiver": 4632,
+        "placed": 7875
+      },
+      "longest_ticks": {
+        "giver": 3001,
+        "cohold": 259,
+        "receiver": 2775,
+        "placed": 1231
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L2-1025",
+      "episode_id": "B01-ee309df35ba0817188bc",
+      "physics_sha256": "740a2ed78a8b162ee7bad396f3ddd2ddc86f47b4706a0e87e33b7a78a1efd376",
+      "ticks": 8785,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.877993,
+      "events": {
+        "giver": 1370,
+        "cohold": 4291,
+        "receiver": 4562,
+        "placed": 7807
+      },
+      "longest_ticks": {
+        "giver": 2931,
+        "cohold": 259,
+        "receiver": 2774,
+        "placed": 1228
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L3-1036",
+      "episode_id": "B01-e2a5d2124b5b81052318",
+      "physics_sha256": "7fd64e420a9710c910b6031c3768cf221082a3aa07388fa1a073127f2130c08a",
+      "ticks": 9052,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.88014,
+      "events": {
+        "giver": 1370,
+        "cohold": 4426,
+        "receiver": 4697,
+        "placed": 8072
+      },
+      "longest_ticks": {
+        "giver": 3066,
+        "cohold": 259,
+        "receiver": 2907,
+        "placed": 1230
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L3-1037",
+      "episode_id": "B01-1419d7ab05fee05fc5b9",
+      "physics_sha256": "10f4ba8ebb4183046103c938d23f55aaf376fda810254d68108fa8b4375a8b5e",
+      "ticks": 9108,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.880798,
+      "events": {
+        "giver": 1370,
+        "cohold": 4488,
+        "receiver": 4759,
+        "placed": 8142
+      },
+      "longest_ticks": {
+        "giver": 3128,
+        "cohold": 259,
+        "receiver": 2909,
+        "placed": 1216
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L4-1048",
+      "episode_id": "B01-67463facd798de0d7d35",
+      "physics_sha256": "21a910aad9ede23286f81f1f6364e015db93ef7652fec0c07b0c910600ae753c",
+      "ticks": 9202,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.879298,
+      "events": {
+        "giver": 1442,
+        "cohold": 4576,
+        "receiver": 4847,
+        "placed": 8221
+      },
+      "longest_ticks": {
+        "giver": 3144,
+        "cohold": 259,
+        "receiver": 2906,
+        "placed": 1231
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    },
+    {
+      "source_case_id": "B01/L4-1049",
+      "episode_id": "B01-e7fcac233be0f596d805",
+      "physics_sha256": "788478f167dd18478addf771f40d34affabc28df9d0e3abfce813547aa24c509",
+      "ticks": 9225,
+      "cart_first_tick": 4,
+      "first_nonzero_vertical_tick": 4,
+      "cart_first_abs_vertical_N": 2.886565,
+      "events": {
+        "giver": 1489,
+        "cohold": 4598,
+        "receiver": 4869,
+        "placed": 8244
+      },
+      "longest_ticks": {
+        "giver": 3119,
+        "cohold": 260,
+        "receiver": 2907,
+        "placed": 1231
+      },
+      "jaw_relabels": 0,
+      "violations": [],
+      "differing_columns": {},
+      "differing_review_fields": []
+    }
+  ]
+}

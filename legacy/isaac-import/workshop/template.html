@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RUA 车间 · 双向传送带实录</title>
+<style>
+:root{color-scheme:dark;--bg:#101618;--card:#182123;--fg:#edf4f2;--lo:#a3b6b6;--teal:#90dac8;--gold:#f6b575;--grid:#314044;--hot:#ff9189;--mono:"Cascadia Mono","Consolas",monospace}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.62 "Microsoft YaHei","PingFang SC",sans-serif;margin:auto;max-width:1450px;padding:0 clamp(15px,4vw,68px) 42px}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+small,p,footer{color:var(--lo)}small{font-size:13px}p{margin:6px 0 14px}
+header,.between,nav,.links{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.between{justify-content:space-between}
+header{font:700 13px var(--mono);letter-spacing:2px;color:var(--teal);padding:24px 0;border-bottom:1px solid var(--grid)}
+header b{color:var(--lo);font-weight:400;letter-spacing:1px}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.38}
+h1{margin-top:24px;font-size:clamp(26px,3vw,39px)}
+h2{font-size:21px}h3{font-size:16px}.mt{margin-top:30px}
+nav{margin:20px 0}
+button,select{font:inherit;color:var(--fg);border:1px solid var(--grid);background:var(--card);border-radius:7px;cursor:pointer;padding:8px 14px}
+button:hover,select:hover{border-color:var(--teal)}
+nav button[aria-current=true]{color:var(--bg);background:var(--teal);font-weight:bold}
+nav span{font:12px var(--mono);margin-left:10px}
+#status,.eyebrow{font:600 13px var(--mono);letter-spacing:1px;color:var(--teal)}
+#status{font-family:inherit;font-size:14px;letter-spacing:0}
+.gold,#status.gold{color:var(--gold)}.bad,#status.bad{color:var(--hot)}
+.grid{display:grid;grid-template-columns:minmax(0,1.95fr) minmax(305px,1fr);gap:16px;align-items:start}
+.frame,aside,.panel{border:1px solid var(--grid);border-radius:12px;background:var(--card);overflow:hidden}
+.frame{position:relative}
+video{aspect-ratio:16/9;width:100%;display:block;background:#0c1112}
+.transport{padding:12px 15px}.transport select{background:#101618;padding:4px}
+#now{font:14px var(--mono);color:var(--teal)}
+.links{margin-top:12px;gap:8px 19px;font-size:14px}
+aside{display:flex;flex-direction:column;padding:17px;gap:9px}
+aside p{margin:0 0 6px;font-size:14px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.nums section{border-top:1px solid var(--grid);padding-top:10px}
+.num{display:block;font:23px var(--mono);color:var(--fg);margin-top:3px}
+#jumps{display:flex;gap:7px;flex-wrap:wrap}
+#jumps button{font-size:13px;padding:5px 8px;border-color:#486162}
+.panel{overflow:auto;margin-top:12px}
+table{width:100%;font-size:14px;border-collapse:collapse;text-align:left}
+th,td{padding:9px 13px;border-bottom:1px solid var(--grid);vertical-align:top}
+th{color:var(--lo);font-size:13px;font-weight:500;background:#151c1e}
+tr:last-child td{border:0}
+tr.focus td{background:#1c3534;color:var(--teal)}
+.tab td:not(:first-child),.tab th:not(:first-child){text-align:right;white-space:nowrap}
+.tab td:not(:first-child){font-family:var(--mono)}
+.tab td:first-child{white-space:nowrap}
+.tab button{font:14px var(--mono);border:0;color:var(--teal);padding:0;background:none}
+.tab button:hover{text-decoration:underline}
+.dot{font:13px var(--mono);color:var(--teal)}
+.ghost{color:#8a9e9f}.muted{color:var(--lo)}
+.twocol{display:grid;grid-template-columns:1fr minmax(350px,.9fr);gap:18px;align-items:start}
+.twocol>div{min-width:0}
+details{margin:14px 0}
+summary{cursor:pointer;color:var(--teal)}
+#calls{max-height:440px}
+#calls td:last-child{font:12px/1.5 var(--mono);overflow-wrap:anywhere}
+#calls td:first-child{white-space:nowrap}
+#calls button{font:13px var(--mono);padding:1px 4px;color:var(--teal)}
+#spec td:first-child{white-space:nowrap;color:var(--teal)}
+#spec td{width:45%}#spec td:first-child{width:10%}
+footer{padding-top:20px;margin-top:22px;border-top:1px solid var(--grid);font-size:13px}
+@media(max-width:950px){.twocol,.grid{grid-template-columns:1fr}.nums{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:590px){.nums{grid-template-columns:1fr 1fr}header{letter-spacing:1px}nav{gap:6px}nav button{font-size:14px;padding:7px}nav span{display:none}th,td{padding:9px 7px}.tab,.tab button{font-size:13px}#spec td{min-width:208px}#spec td:first-child{min-width:82px}#calls td:nth-child(2){min-width:190px}.transport{padding:10px}}
+</style>
+<header><span>RUA / WORKSHOP 1.1</span><b>018_MICROPHONE &nbsp; · &nbsp; SEED 00</b></header>
+<h1>从 AGV 到 B 台，空托盘返回起点</h1>
+<p>i10H 装载，i5H 卸载。两臂按下实体按键，让托盘穿过隔窗并返回。对照原仓 MuJoCo 与 Isaac Sim 5.1 的同一任务。</p>
+<nav aria-label="实验工况">
+<button data-case="clean">正常往返<span>01 / CLEAN</span></button>
+<button data-case="compound">复合故障<span>02 / COMPOUND</span></button>
+<button data-case="jam">卡滞停机<span>03 / JAM</span></button>
+</nav>
+<div class="grid">
+<div>
+<div class="frame">
+<video controls muted playsinline preload="metadata" id="movie"></video>
+<div class="between transport">
+<div id="now">0.000 s</div>
+<select aria-label="播放速度" id="speed"><option value=".25">0.25 ×</option><option value=".5">0.5 ×</option><option selected value="1">1 ×</option><option value="2">2 ×</option></select></div>
+</div>
+<div id="files" class="links"></div>
+</div>
+<aside>
+<div class="between"><span class="eyebrow">PHYSX / CUDA</span><span id="status"></span></div>
+<h2 id="title"></h2>
+<p id="story"></p>
+<div id="nums" class="nums"></div>
+<p id="warning"></p>
+<h3>跳转到事件前 1 秒</h3>
+<div id="jumps"></div>
+<small>RTX 1280 × 720，每秒 10 帧。按 500 Hz 物理记录验收，比视频更精细。</small>
+</aside>
+</div>
+<div class="twocol mt">
+<div>
+<h2>19 阶段逐项验收</h2>
+<p>点击 GPU 时间回看。✓ 为原裁判认可的连续阶段，○ 仅有事件记录，— 为未发生。</p>
+<div class="panel"><table class="tab"><thead><tr><th>阶段</th><th>GPU / s</th><th>MuJoCo / s</th><th>差 / ms</th></tr></thead><tbody id="milestones"></tbody></table></div>
+</div>
+<div>
+<h2>两套引擎的实际差距</h2>
+<p>差值为 GPU 减 MuJoCo。位置、间隙及按键最大行程均为毫米。</p>
+<div class="panel"><table class="tab"><thead><tr><th>指标</th><th>GPU</th><th>MuJoCo</th><th>差值</th></tr></thead><tbody id="metrics"></tbody></table></div>
+<h3 class="mt">复位与制动</h3>
+<p id="reset"></p>
+<div class="panel"><table class="tab"><thead><tr><th>指标</th><th>GPU</th><th>MuJoCo</th><th>差值</th></tr></thead><tbody id="brakes"></tbody></table></div>
+<p id="margin"></p>
+<h3 class="mt">夹持接触实测</h3>
+<div class="panel"><table class="tab"><thead><tr><th>臂</th><th>悬空 / s</th><th>两指 / N</th><th>相对位移 / mm</th></tr></thead><tbody id="grip"></tbody></table></div>
+<p>取双指接触且无支撑的最长连续段。两指力为各指法向冲量折算的中位数。位移是工件中心相对夹爪中点的最大变化。刚性接触模型可能低估真实打滑。</p>
+<h3 class="mt">故障与信号</h3>
+<div class="panel"><table class="tab"><thead><tr><th>事件</th><th>GPU / s</th><th>MuJoCo / s</th><th>差 / ms</th></tr></thead><tbody id="aux"></tbody></table></div>
+<details><summary id="summary">实际技能调用</summary><div class="panel" id="calls"><table><tbody id="actions"></tbody></table></div></details>
+</div>
+</div>
+<h2 class="mt">哪些条件对齐了，哪些仍有差距</h2>
+<p>历史 1.1 双向车间。独立回归，不计入 Stage 3 的 D01–D06。三次均为种子 0 的公开回归，单件麦克风。未在此场景上做策略盲测。</p>
+<div class="panel">
+<table id="spec">
+<thead><tr><th>项目</th><th>原仓规范与本次沿用部分</th><th>Isaac Sim 实现与边界</th></tr></thead>
+<tbody>
+<tr><td>任务</td><td>AGV 绕障、双臂装卸、实体按键、双向托盘、空盘归位。原裁判按顺序检查 19 项。</td><td>本页只测三种工况。原有 11 件、4 种工况和 3 个种子的 132 个组合尚未覆盖。这里的两臂通过托盘转运，空中交接另测。早期单向版为 9 阶段，小车沿单轴前进。本页采用 1.1 版车间 19 阶段和三轴 AGV。</td></tr>
+<tr><td>控制</td><td>沿用 CyclePolicy 与 CycleAdapter，策略读取公开状态与技能回执。每轮上限 32 个技能。</td><td>策略是原仓确定性程序。直接调用技能，未接入模型、远程工具网关或网络延迟。技能内部仍使用仿真状态。</td></tr>
+<tr><td>运动</td><td>原控制周期 2 ms，底盘按 50 Hz 更新。AGV、托盘及按键关节保持原刚度和阻尼。</td><td>PhysX GPU 推进关节与自由工件。底盘为平面三自由度机构，托盘沿单轴驱动，未模拟轮胎打滑、皮带弹性及滚筒磨损。</td></tr>
+<tr><td>装载</td><td>两指接触。放盘后须脱手，位置误差小于 20 / 21 mm，连续静稳至少 240 ms，才可送出。</td><td>按接触点、法线和局部坐标区分指垫与指杆、承载面与护边。误差来自两套求解器的接触建模。数据中保留原接触点与冲量。</td></tr>
+<tr><td>麦克风</td><td>018_microphone，质量 88 g，长 153.83 mm。按原仓五段盒形碰撞体和惯量建模。</td><td>保留平底代理，外观用细化网罩和手柄。静 / 动摩擦系数 0.85 / 0.75 为估计。这里的稳定性不能证明真实圆麦克风不会滚动。</td></tr>
+<tr><td>按钮</td><td>四键均须对应指垫触碰且行程达到 4 mm。弹簧 480 N/m，阻尼 9 N·s/m。正常往返各键恰好按下一次。</td><td>四个独立滑动关节，物理行程触发控制器。正送与反送设定速度 104、80 mm/s。卡滞由控制器冻结行程设定来注入，未放置实体障碍物。</td></tr>
+<tr><td>光学</td><td>工件须完全过窗。盘沿光学检测 100 Hz，确认停车要求 253 &lt; x &lt; 405 mm 且速度绝对值低于 4 mm/s。</td><td>以 GPU 位姿在原仓几何上查询针孔射线，MuJoCo 仅提供几何与运动学。RTX 录像供人审查，未用视频推理。半透明隔窗在画面中较淡。</td></tr>
+<tr><td>终点</td><td>B 台中心 x = 825 mm。误差小于 26 / 22 / 6 mm，姿态小于 3°，线速低于 15 mm/s，角速低于 0.13 rad/s。脱手静稳至少 500 ms。</td><td>原程序按每个物理步累计静稳时间。空盘还须返回 x = −242 mm 的 10 mm 范围内，驱动关闭且速度绝对值低于 4 mm/s。</td></tr>
+</tbody></table>
+</div>
+<footer>本地证据与复核入口
+<div class="links"><a href="results/comparison.json">三组对照</a><a href="results/files.json">文件摘要</a><a href="https://github.com/terrense/aubo-rua-mujoco-bench/tree/3a0ea6003c8d2487e0b31c519880aedf611036a4/benchmark/workshop">原仓版本</a></div>
+</footer>
+<script>
+'use strict'
+const {cases,stages}=__AUDITED__
+const $=id=>document.getElementById(id)
+const movie=$('movie')
+const fixed=(v,n=3)=>v==null?'—':v.toFixed(n)
+const delta=(v,w,n=0,scale=1)=>{
+  if(v==null||w==null)return '—'
+  const d=Number(((v-w)*scale).toFixed(n))
+  return (d>0?'+':'')+d.toFixed(n)
+}
+const html=(id,t)=>$(id).innerHTML=t
+const el=(id,t)=>$(id).textContent=t
+const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const opt=(v,scale=1000)=>v==null?null:v*scale
+let current
+function jump(t){
+  const seek=()=>{
+    movie.currentTime=Math.max(0,t-1)
+    movie.play().catch(()=>{})
+  }
+  if(movie.readyState)seek()
+  else movie.addEventListener('loadedmetadata',seek,{once:true})
+}
+function status(p){
+  if(p.score.cycle)return '完整往返'
+  if(p.score.safe_stop)return '安全停机'
+  if(p.score.delivery)return '仅完成交付'
+  return '未完成'
+}
+function render(key){
+  if(!Object.hasOwn(cases,key))key='clean'
+  document.querySelectorAll('nav button').forEach(e=>e.setAttribute('aria-current',String(key===e.dataset.case)))
+  const {physx:p,mujoco:m,comparison:c,grip}=cases[key]
+  current=p
+  const e=p.events,r=m.events,pass=p.score.milestones
+  const loc='results/'+key+'/'
+  const links=[['wide.mp4','原视频'],['case.json','技能与判据'],['mujoco.json','原仓对照'],['mujoco.npz','原仓轨迹'],['comparison.json','复位与制动'],['backend.json','硬件与代码'],['physics.npz','物理量'],['contacts.npy','接触点'],['frame_ticks.txt','帧时间']]
+  html('files',links.map(([file,label])=>'<a href="'+loc+file+'">'+label+' ↗</a>').join(''))
+  movie.pause()
+  movie.poster=loc+'wide-1.png'
+  movie.src=loc+'wide.mp4'
+  movie.playbackRate=Number($('speed').value)
+  el('status',status(p)+' · '+pass.length+' / 19')
+  $('status').className=p.score.cycle?'':p.score.safe_stop?'gold':'bad'
+  el('title',{clean:'正常工况',compound:'停车偏差、按键落空与通知丢失',jam:'正送途中卡滞'}[key])
+  el('story',{clean:'从走廊俯视切换到工位正面。观察蓝色左臂装载，橙色右臂在托盘静止后取件，最后由左臂按键停止空盘。',compound:'第一次停车提前 105 mm，正送和停带的首次按压不足，光学通知被抑制。技能程序须复查、纠偏、重按并主动查询相机。',jam:'托盘正送约 155 mm 后注入卡滞。驱动仍开启，右臂须按停带键并确认驱动关闭，禁止卸载和空盘反送。'}[key])
+  const nums=[['仿真时间',fixed(p.duration)+' s'],['相对 MuJoCo',delta(p.duration,m.duration,0,1000)+' ms'],['正送停车 x',p.stop==null?'—':fixed(opt(p.stop),2)+' mm'],['最小车身间隙',fixed(opt(p.clearance),2)+' mm']]
+  html('nums',nums.map(([label,value])=>'<section><small>'+label+'</small><span class="num">'+value+'</span></section>').join(''))
+  const note=p.score.violations.length?'违规记录 '+p.score.violations.join('，'):key==='jam'?
+    '卡滞停机单独判定。工件仍在托盘且驱动关闭才符合保护要求，不能计作交付或完整往返。':
+    p.stop!=null?'停车点离允许区间最近边界 '+fixed(Math.min(p.stop-.253,.405-p.stop)*1000,2)+' mm。超过边界即不满足停车验收。':'未确认停车。'
+  el('warning',note)
+  $('warning').className=key==='clean'?'':'gold'
+  const jumps=[['parked','入框'],['lift_cart','抓取'],['forward_start','启动'],['jam','告警'],['camera_query','主动查询'],['forward_stop','停带'],['placed','放稳'],['return_start','返程'],['return_stop','归位']]
+  html('jumps',jumps.filter(([k])=>k in e).map(([k,n])=>'<button data-time="'+e[k]+'">'+n+'</button>').join(''))
+  function timing(k,n,i){
+    const passed=pass.includes(k)
+    const mark=i===null?'': '<span class="'+(passed?'dot':'ghost')+'">'+(passed?'✓ ':k in e?'○ ':'– ')+String(i+1).padStart(2,'0')+'</span> '
+    const cell=k in e?'<button data-time="'+e[k]+'">'+fixed(e[k])+'</button>':'—'
+    return '<tr data-stage="'+k+'"><td>'+mark+n+'</td><td>'+cell+'</td><td>'+fixed(r[k])+'</td><td>'+delta(e[k],r[k],0,1000)+'</td></tr>'
+  }
+  html('milestones',stages.map(([k,n],i)=>timing(k,n,i)).join(''))
+  el('reset','沉降 160 ms 后，工件中心相差 '+fixed(c.position_mm,5)+' mm，姿态相差 '+fixed(c.orientation_deg,6)+'°，12 个臂轴最大差 '+fixed(c.arm_deg,7)+'°。'+(c.support_equal?'支撑与设备状态一致。':'初态存在差异。')+(c.same_calls&&c.same_faults?'技能顺序、故障清单一致。':'技能或故障存在差异。'))
+  const gauges=[['相机检测至按停 / ms',x=>opt(x.decision_to_stop_s),0],['停带确认速度 / mm/s',x=>x.stationary_speed_mm_s,4],['停车余量 / mm',x=>x.stop_margin_mm,3],['放稳后最大漂移 / mm',x=>x.placement_drift_mm,6]]
+  html('brakes',gauges.map(([label,f,n])=>'<tr><td>'+label+'</td><td>'+fixed(f(c.physx),n)+'</td><td>'+fixed(f(c.mujoco),n)+'</td><td>'+delta(f(c.physx),f(c.mujoco),n)+'</td></tr>').join(''))
+  el('margin',key==='jam'?'卡滞停车位于接收区外，负余量意味着不允许右臂取件。':'按停计时从光学首次检测开始，直到右臂触发实体键。仿真在策略计算期间暂停。漂移从判定放稳起按各自存档频率测量，GPU 500 Hz、原仓 50 Hz。')
+  html('grip',Object.entries(grip).map(([arm,d])=>'<tr><td>'+arm+'</td>'+(d?'<td>'+fixed(d.samples*.002)+'</td><td>'+d.jaw_median_N.map(v=>fixed(v,2)).join(' / ')+'</td><td>'+fixed(d.max_relative_mm,5)+'</td>':'<td colspan="3">无悬空双指夹持</td>')+'</tr>').join(''))
+  html('aux',[['signal','收到通知'],['camera_query','主动查相机'],['jam','卡滞告警'],['drive_off','确认驱动关闭']].map(([k,n])=>timing(k,n,null)).join(''))
+  const rows=[['阶段数',x=>x.score.milestones.length,0],['技能调用',x=>x.steps,0],['仿真秒数',x=>x.duration,3],['最小车身间隙',x=>opt(x.clearance)],['正送停车 x',x=>opt(x.stop)],['终态托盘 x',x=>opt(x.tray)],...['x','y','z'].map((a,i)=>['终态工件 '+a,x=>opt(x.final[i])]),...[0,1,3,2].map(i=>[['正送启动键','正送停止键','回程停止键','回程启动键'][i],x=>x.strokes[i]])]
+  html('metrics','<tr><td>裁判结果</td><td>'+status(p)+'</td><td>'+status(m)+'</td><td>'+(status(p)===status(m)?'一致':'有差异')+'</td></tr>'+rows.map(([label,f,n=2])=>'<tr><td>'+label+'</td><td>'+fixed(f(p),n)+'</td><td>'+fixed(f(m),n)+'</td><td>'+delta(f(p),f(m),n)+'</td></tr>').join(''))
+  el('summary','查看 GPU 实际技能调用与回执（'+p.steps+' 条）')
+  html('actions',p.actions.map(s=>'<tr><td><button data-time="'+s.t+'">'+fixed(s.t)+'</button></td><td>'+escapeText(s.a)+'<br><span class="muted">'+escapeText(JSON.stringify(s.result))+'</span></td></tr>').join(''))
+  update()
+}
+function update(){
+  if(!current)return
+  const t=movie.currentTime+.002
+  const call=current.actions.find(s=>s.t<=t&&s.to>t)
+  el('now',fixed(t)+' s  /  '+(call?call.a:t>=current.duration?'END':'INIT'))
+  const k=stages.filter(([name])=>current.events[name]<=t).pop()?.[0]
+  document.querySelectorAll('tr[data-stage]').forEach(tr=>tr.classList.toggle('focus',tr.dataset.stage===k))
+}
+movie.addEventListener('timeupdate',update)
+$('speed').onchange=()=>movie.playbackRate=Number($('speed').value)
+document.addEventListener('click',ev=>{
+  const btn=ev.target.closest('button')
+  if(!btn)return
+  if(btn.dataset.case)location.hash=btn.dataset.case
+  if(btn.dataset.time){jump(Number(btn.dataset.time));if(movie.getBoundingClientRect().bottom<150)movie.scrollIntoView({block:'center'})}
+})
+window.onhashchange=()=>render(location.hash.slice(1))
+window.onhashchange()
+</script>
+</html>

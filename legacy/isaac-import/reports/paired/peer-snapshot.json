@@ -1,0 +1,571 @@
+{
+  "B01_L0_1000_paused": {
+    "isaac_feedback": {
+      "actions": [
+        [
+          "pick",
+          225
+        ],
+        [
+          "present",
+          1177
+        ],
+        [
+          "receive",
+          2970
+        ],
+        [
+          "release",
+          4454
+        ],
+        [
+          "deliver",
+          5805
+        ],
+        [
+          "verify",
+          8507
+        ]
+      ],
+      "end_tick": 8832,
+      "episode_id": "B01-0cd3fdb2c889067d8ee7",
+      "events": [],
+      "events_sha256": "a7fa948e1dbc00ad6ff861a562add96b8d1f3ac5816d80db0791caa065a3c09b",
+      "fault_schedule_id": "normal",
+      "first_sample": 225,
+      "limit_ticks": 30000,
+      "public_sha256": "bb257770b5d5e2999103b650bfe5b936169e7b68386b4f1e64e7bb79b84d718f",
+      "replicate": 0,
+      "requests": 7
+    },
+    "mujoco_csv": {
+      "actions": null,
+      "end_tick": 8823,
+      "episode_id": "38be031458584f8c94bf",
+      "events": null,
+      "requests": 8
+    }
+  },
+  "D01_L0_1000_paused": {
+    "convention": "Each engine's own clock. [name, tick] for action submissions (wait and polls omitted) and native events.",
+    "isaac_feedback": {
+      "jam": {
+        "actions": [
+          [
+            "inbound",
+            80
+          ],
+          [
+            "pick",
+            7775
+          ],
+          [
+            "place",
+            9956
+          ],
+          [
+            "start",
+            12501
+          ],
+          [
+            "stop",
+            14426
+          ],
+          [
+            "withdraw",
+            14972
+          ],
+          [
+            "verify",
+            16432
+          ]
+        ],
+        "end_tick": 16712,
+        "episode_id": "D01-16bc29848622dfd96f4f",
+        "events": [
+          [
+            "conveyor_initial",
+            80
+          ],
+          [
+            "press_attempt",
+            12501
+          ],
+          [
+            "drive_edge",
+            13373
+          ],
+          [
+            "press_end",
+            13626
+          ],
+          [
+            "feed_limited",
+            14130
+          ],
+          [
+            "powered_stall",
+            14299
+          ],
+          [
+            "press_attempt",
+            14426
+          ],
+          [
+            "drive_edge",
+            14544
+          ],
+          [
+            "press_end",
+            14797
+          ]
+        ],
+        "events_sha256": "147af3c56ec2041af90c89632f783d4aa08ea95f6a153196fbaa15d60c444630",
+        "fault_schedule_id": "jam-155",
+        "first_sample": 80,
+        "limit_ticks": 30000,
+        "public_sha256": "64c2e2af15291548baf73c4d03f88bc0013fb9b1dfe068cece92cfb42e11a626",
+        "replicate": 1,
+        "requests": 15
+      },
+      "normal": {
+        "actions": [
+          [
+            "inbound",
+            80
+          ],
+          [
+            "pick",
+            7775
+          ],
+          [
+            "place",
+            9956
+          ],
+          [
+            "start",
+            12501
+          ],
+          [
+            "stop",
+            15676
+          ],
+          [
+            "verify",
+            16097
+          ]
+        ],
+        "end_tick": 16377,
+        "episode_id": "D01-e9052b6237041f66ce19",
+        "events": [
+          [
+            "conveyor_initial",
+            80
+          ],
+          [
+            "press_attempt",
+            12501
+          ],
+          [
+            "drive_edge",
+            13373
+          ],
+          [
+            "press_end",
+            13626
+          ],
+          [
+            "optical_edge",
+            15670
+          ],
+          [
+            "press_attempt",
+            15676
+          ],
+          [
+            "drive_edge",
+            15794
+          ],
+          [
+            "press_end",
+            16047
+          ]
+        ],
+        "events_sha256": "3ce1d142a56f6ab7c2700427f2f1ab17e9f692816dcf71a6249ae961141b7c55",
+        "fault_schedule_id": "normal",
+        "first_sample": 80,
+        "limit_ticks": 30000,
+        "public_sha256": "ced4f2dc2c51148e522bfc26a740790ea0a04db75db9e2ba2a2069cf9e2dd0ab",
+        "replicate": 1,
+        "requests": 23
+      },
+      "short": {
+        "actions": [
+          [
+            "inbound",
+            80
+          ],
+          [
+            "pick",
+            7775
+          ],
+          [
+            "place",
+            9956
+          ],
+          [
+            "start",
+            12501
+          ],
+          [
+            "start",
+            13676
+          ],
+          [
+            "stop",
+            16097
+          ],
+          [
+            "verify",
+            16518
+          ]
+        ],
+        "end_tick": 16798,
+        "episode_id": "D01-cd16a4cac1eae093a92b",
+        "events": [
+          [
+            "conveyor_initial",
+            80
+          ],
+          [
+            "press_attempt",
+            12501
+          ],
+          [
+            "stroke_limited",
+            13255
+          ],
+          [
+            "press_end",
+            13626
+          ],
+          [
+            "press_attempt",
+            13676
+          ],
+          [
+            "drive_edge",
+            13794
+          ],
+          [
+            "press_end",
+            14047
+          ],
+          [
+            "optical_edge",
+            16090
+          ],
+          [
+            "press_attempt",
+            16097
+          ],
+          [
+            "drive_edge",
+            16215
+          ],
+          [
+            "press_end",
+            16468
+          ]
+        ],
+        "events_sha256": "597c4e40115dc721b4478c6d375aceb36d15690d762b64dad0e3c7fd6b05fdca",
+        "fault_schedule_id": "short",
+        "first_sample": 80,
+        "limit_ticks": 30000,
+        "public_sha256": "e168ddbf8ce8aaf29903328a543763a561fb979c414ad3a32a24a7f7cb0526e2",
+        "replicate": 1,
+        "requests": 24
+      }
+    },
+    "limitations": "Nonidentical first observation, skill interface and reset timing. Branch labels and trigger mechanics are not matched.",
+    "mujoco_rule_pilot": {
+      "jam": {
+        "actions": [
+          [
+            "dispatch",
+            0
+          ],
+          [
+            "pick",
+            5475
+          ],
+          [
+            "load",
+            7657
+          ],
+          [
+            "press_start",
+            10205
+          ],
+          [
+            "press_stop",
+            11881
+          ],
+          [
+            "inspect",
+            12302
+          ],
+          [
+            "isolate",
+            12582
+          ],
+          [
+            "withdraw",
+            12592
+          ]
+        ],
+        "end_tick": 14052,
+        "episode_id": "13b4857231f24ae08952",
+        "events": [
+          [
+            "press_attempt",
+            10205
+          ],
+          [
+            "drive_edge",
+            11077
+          ],
+          [
+            "block",
+            11617
+          ],
+          [
+            "alarm",
+            11794
+          ],
+          [
+            "press_attempt",
+            11881
+          ],
+          [
+            "drive_edge",
+            11998
+          ],
+          [
+            "stop_recheck",
+            12582
+          ],
+          [
+            "lockout",
+            12582
+          ]
+        ],
+        "first_sample": 0,
+        "requests": 13
+      },
+      "miss": {
+        "actions": [
+          [
+            "dispatch",
+            0
+          ],
+          [
+            "pick",
+            5475
+          ],
+          [
+            "load",
+            7657
+          ],
+          [
+            "press_start",
+            10205
+          ],
+          [
+            "press_start",
+            11381
+          ],
+          [
+            "press_stop",
+            13927
+          ],
+          [
+            "inspect",
+            14348
+          ]
+        ],
+        "end_tick": 14628,
+        "episode_id": "f947ac131d7a4b4784de",
+        "events": [
+          [
+            "press_attempt",
+            10205
+          ],
+          [
+            "limited_stroke",
+            11381
+          ],
+          [
+            "press_attempt",
+            11381
+          ],
+          [
+            "drive_edge",
+            11498
+          ],
+          [
+            "beam",
+            13795
+          ],
+          [
+            "press_attempt",
+            13927
+          ],
+          [
+            "drive_edge",
+            14044
+          ],
+          [
+            "stop_recheck",
+            14628
+          ]
+        ],
+        "first_sample": 0,
+        "requests": 25
+      },
+      "normal": {
+        "actions": [
+          [
+            "dispatch",
+            0
+          ],
+          [
+            "pick",
+            5475
+          ],
+          [
+            "load",
+            7657
+          ],
+          [
+            "press_start",
+            10205
+          ],
+          [
+            "press_stop",
+            13506
+          ],
+          [
+            "inspect",
+            13927
+          ]
+        ],
+        "end_tick": 14207,
+        "episode_id": "e69ade0c6c474925ade4",
+        "events": [
+          [
+            "press_attempt",
+            10205
+          ],
+          [
+            "drive_edge",
+            11077
+          ],
+          [
+            "beam",
+            13375
+          ],
+          [
+            "press_attempt",
+            13506
+          ],
+          [
+            "drive_edge",
+            13623
+          ],
+          [
+            "stop_recheck",
+            14207
+          ]
+        ],
+        "first_sample": 0,
+        "requests": 24
+      }
+    },
+    "tick_ms": 2
+  },
+  "blockers": [
+    "provisional_isaac",
+    "no_peer_READY_bundle_in_snapshot",
+    "no_peer_raw_signals_or_initial_state",
+    "different_action_interfaces"
+  ],
+  "eligible_pairs": 0,
+  "first_physical_divergence_tick": null,
+  "isaac": {
+    "join_manifest_sha256": "e1c424e2e52418b373cd62359cd350a0bd4a77c941a721ee9b4ede29bc4dc971"
+  },
+  "isaac_rows": 493,
+  "mujoco_csv_rows": 440,
+  "peer": {
+    "commit": "fb62884ec3b365946e3bff3488eea254a16d69b0",
+    "git_blob_sha256": {
+      "benchmark/pairing/runner.py": "48db047138181b2446729d3b88ea917e97adcea537fbd85e9b329cf70037ca21",
+      "benchmark/pairing/shared/wire.py": "02594b34f78c17db0b89e99b04128f762f53de372e7586ff5300268164d89ed9",
+      "docs/paired-results/episodes.csv": "ff29af37ef95376b3da5fd056fa71f4b43ca6782a03d55dabcb09718fde9df7d",
+      "docs/paired-results/verification.json": "e1571f35f62e34b91cd884b29e405717d41d39bf30f1c79c1df8acf8946cbfbd",
+      "docs/paired-trace.html": "3518702213543258b3cedfa82968b5e339229f5fe5a5401f63c8b8b775c071e9",
+      "docs/paired.md": "01a6bc6ed6f11929e1e02fc246df5e1b522db15b0c6b3588a7f8c59dd9337872"
+    },
+    "historical_contract": "5b0eecad6ca7c41da72376f3ee3a93b1571c767d7e88b6368a87c948e10262f1",
+    "historical_source": "15fba868c0e4b7fa2c0e06efd31204012a0e62e4",
+    "limit_ticks": {
+      "B01": 18000,
+      "C04": 30000,
+      "D01": 30000,
+      "D06": 30000,
+      "H02": 12000
+    },
+    "pilot_claimed_digest": "94c2c6aa4aa33bdbf7a461814e9e23d8eed994eaeab460b4b7e8d79afba7c213",
+    "pilot_rows_outside_csv": 12,
+    "pilot_source": "belt-20261228T020920Z-798a7bc5",
+    "repository": "terrense/aubo-rua-mujoco-bench"
+  },
+  "private_key_columns_missing_from_csv": [
+    "case_id",
+    "contract_sha256",
+    "fault_schedule_id",
+    "group_id",
+    "limit_ticks",
+    "permissions",
+    "policy_hash",
+    "prompt_hash",
+    "protocol",
+    "replicate",
+    "spec_hash"
+  ],
+  "scope": "Public labels and independent timelines only. No common grade or inferred alignment.",
+  "shared_labels_only": [
+    {
+      "columns": [
+        "task",
+        "layout",
+        "seed"
+      ],
+      "distinct_shared": 50,
+      "isaac_rows": 470,
+      "mujoco_rows": 440
+    },
+    {
+      "columns": [
+        "task",
+        "layout",
+        "seed",
+        "variant"
+      ],
+      "distinct_shared": 50,
+      "isaac_rows": 230,
+      "mujoco_rows": 50
+    }
+  ]
+}

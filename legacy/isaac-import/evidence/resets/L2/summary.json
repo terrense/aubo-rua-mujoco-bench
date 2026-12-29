@@ -1,0 +1,1287 @@
+{
+  "kind": "paired_reset",
+  "duration_s": 0.5,
+  "starts": 48,
+  "worst_mm": 6.2486,
+  "task_grade": null,
+  "measurements": [
+    {
+      "case_id": "A01/L2-1020",
+      "body": "part",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.31341,
+      "peak_deg": 0.18877,
+      "end_mm": 0.31335,
+      "end_mm_s": 0.03697
+    },
+    {
+      "case_id": "A01/L2-1020",
+      "body": "neighbor-1",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.25,
+      "peak_deg": 0.0001,
+      "end_mm": 0.25,
+      "end_mm_s": 0.04014
+    },
+    {
+      "case_id": "A01/L2-1020",
+      "body": "neighbor1",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.25,
+      "peak_deg": 0.0001,
+      "end_mm": 0.25,
+      "end_mm_s": 0.04044
+    },
+    {
+      "case_id": "A02/L2-1020",
+      "body": "part",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.25,
+      "peak_deg": 0.00011,
+      "end_mm": 0.25,
+      "end_mm_s": 0.05657
+    },
+    {
+      "case_id": "A03/L2-1020",
+      "body": "bottom",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.25,
+      "peak_deg": 0.00023,
+      "end_mm": 0.25,
+      "end_mm_s": 0.61412
+    },
+    {
+      "case_id": "A03/L2-1020",
+      "body": "top",
+      "initial_mm": 0.11775,
+      "peak_mm": 0.55137,
+      "peak_deg": 0.00221,
+      "end_mm": 0.55137,
+      "end_mm_s": 1.41024
+    },
+    {
+      "case_id": "A04/L2-1020",
+      "body": "switch0",
+      "initial_mm": 0.09459,
+      "peak_mm": 0.93501,
+      "peak_deg": 0.0,
+      "end_mm": 0.83267,
+      "end_mm_s": 9.09831
+    },
+    {
+      "case_id": "A04/L2-1020",
+      "body": "switch1",
+      "initial_mm": 0.0946,
+      "peak_mm": 0.93501,
+      "peak_deg": 0.0,
+      "end_mm": 0.83267,
+      "end_mm_s": 9.09831
+    },
+    {
+      "case_id": "A05/L2-1020",
+      "body": "part",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.57153,
+      "peak_deg": 0.80058,
+      "end_mm": 0.57153,
+      "end_mm_s": 0.00577
+    },
+    {
+      "case_id": "A06/L2-1020",
+      "body": "part",
+      "initial_mm": 0.1177,
+      "peak_mm": 0.25002,
+      "peak_deg": 0.00013,
+      "end_mm": 0.25002,
+      "end_mm_s": 0.05265
+    },
+    {
+      "case_id": "A06/L2-1020",
+      "body": "cover",
+      "initial_mm": 0.00018,
+      "peak_mm": 0.00018,
+      "peak_deg": 0.0,
+      "end_mm": 0.00018,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "B01/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11771,
+      "peak_mm": 6.2486,
+      "peak_deg": 14.86633,
+      "end_mm": 6.2486,
+      "end_mm_s": 3.90486
+    },
+    {
+      "case_id": "B02/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11775,
+      "peak_mm": 2.26219,
+      "peak_deg": 1.15508,
+      "end_mm": 2.26213,
+      "end_mm_s": 0.00183
+    },
+    {
+      "case_id": "B03/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11771,
+      "peak_mm": 0.36078,
+      "peak_deg": 0.00092,
+      "end_mm": 0.36078,
+      "end_mm_s": 0.01152
+    },
+    {
+      "case_id": "B04/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.36075,
+      "peak_deg": 0.00095,
+      "end_mm": 0.36075,
+      "end_mm_s": 0.01153
+    },
+    {
+      "case_id": "B05/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11772,
+      "peak_mm": 0.36079,
+      "peak_deg": 0.00015,
+      "end_mm": 0.36073,
+      "end_mm_s": 0.01558
+    },
+    {
+      "case_id": "B06/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.36079,
+      "peak_deg": 0.00019,
+      "end_mm": 0.36079,
+      "end_mm_s": 0.01941
+    },
+    {
+      "case_id": "C01/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00067,
+      "peak_mm": 0.00067,
+      "peak_deg": 2e-05,
+      "end_mm": 0.00067,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C01/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00085,
+      "peak_mm": 0.00085,
+      "peak_deg": 0.0,
+      "end_mm": 0.00085,
+      "end_mm_s": 5e-05
+    },
+    {
+      "case_id": "C01/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00013,
+      "peak_mm": 0.00013,
+      "peak_deg": 0.0,
+      "end_mm": 0.00013,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C01/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00036,
+      "peak_mm": 0.00036,
+      "peak_deg": 0.0,
+      "end_mm": 0.00036,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C01/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00132,
+      "peak_mm": 0.00132,
+      "peak_deg": 0.0,
+      "end_mm": 0.00132,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C01/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00066,
+      "peak_mm": 0.00066,
+      "peak_deg": 0.0,
+      "end_mm": 0.00066,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C01/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.06913,
+      "peak_mm": 5.40559,
+      "peak_deg": 14.66839,
+      "end_mm": 5.40559,
+      "end_mm_s": 3.89766
+    },
+    {
+      "case_id": "C02/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00277,
+      "peak_mm": 0.00277,
+      "peak_deg": 0.0,
+      "end_mm": 0.00277,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C02/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00321,
+      "peak_mm": 0.00321,
+      "peak_deg": 9e-05,
+      "end_mm": 0.00321,
+      "end_mm_s": 0.31381
+    },
+    {
+      "case_id": "C02/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00372,
+      "peak_mm": 0.00372,
+      "peak_deg": 0.0,
+      "end_mm": 0.00372,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C02/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00036,
+      "peak_mm": 0.00036,
+      "peak_deg": 0.0,
+      "end_mm": 0.00036,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C02/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.0025,
+      "peak_mm": 0.0025,
+      "peak_deg": 0.0,
+      "end_mm": 0.0025,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C02/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00066,
+      "peak_mm": 0.00066,
+      "peak_deg": 0.0,
+      "end_mm": 0.00066,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C02/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.09421,
+      "peak_mm": 0.09421,
+      "peak_deg": 0.26636,
+      "end_mm": 0.09078,
+      "end_mm_s": 0.33862
+    },
+    {
+      "case_id": "C03/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00277,
+      "peak_mm": 0.00277,
+      "peak_deg": 0.0,
+      "end_mm": 0.00277,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C03/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00085,
+      "peak_mm": 0.00085,
+      "peak_deg": 0.0,
+      "end_mm": 0.00085,
+      "end_mm_s": 5e-05
+    },
+    {
+      "case_id": "C03/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00372,
+      "peak_mm": 0.00372,
+      "peak_deg": 0.0,
+      "end_mm": 0.00372,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C03/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00036,
+      "peak_mm": 0.00036,
+      "peak_deg": 0.0,
+      "end_mm": 0.00036,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C03/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.0025,
+      "peak_mm": 0.0025,
+      "peak_deg": 0.0,
+      "end_mm": 0.0025,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C03/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00066,
+      "peak_mm": 0.00066,
+      "peak_deg": 0.0,
+      "end_mm": 0.00066,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C03/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.33507,
+      "peak_mm": 0.33507,
+      "peak_deg": 0.0045,
+      "end_mm": 0.33507,
+      "end_mm_s": 0.00736
+    },
+    {
+      "case_id": "C04/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.0031,
+      "peak_mm": 0.0031,
+      "peak_deg": 0.0,
+      "end_mm": 0.0031,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C04/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00085,
+      "peak_mm": 0.00085,
+      "peak_deg": 0.0,
+      "end_mm": 0.00085,
+      "end_mm_s": 5e-05
+    },
+    {
+      "case_id": "C04/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00372,
+      "peak_mm": 0.00372,
+      "peak_deg": 0.0,
+      "end_mm": 0.00372,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C04/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00036,
+      "peak_mm": 0.00036,
+      "peak_deg": 0.0,
+      "end_mm": 0.00036,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C04/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.0025,
+      "peak_mm": 0.0025,
+      "peak_deg": 0.0,
+      "end_mm": 0.0025,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C04/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00066,
+      "peak_mm": 0.00066,
+      "peak_deg": 0.0,
+      "end_mm": 0.00066,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C04/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.2578,
+      "peak_mm": 1.09531,
+      "peak_deg": 1.9473,
+      "end_mm": 0.38317,
+      "end_mm_s": 1.84732
+    },
+    {
+      "case_id": "C05/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.0004,
+      "peak_mm": 0.0004,
+      "peak_deg": 0.0,
+      "end_mm": 0.0004,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C05/L2-1020",
+      "body": "carrier",
+      "initial_mm": 1e-05,
+      "peak_mm": 1e-05,
+      "peak_deg": 0.0,
+      "end_mm": 1e-05,
+      "end_mm_s": 5e-05
+    },
+    {
+      "case_id": "C05/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00087,
+      "peak_mm": 0.00087,
+      "peak_deg": 0.0,
+      "end_mm": 0.00087,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C05/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00026,
+      "peak_mm": 0.00026,
+      "peak_deg": 0.0,
+      "end_mm": 0.00026,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C05/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00087,
+      "peak_mm": 0.00087,
+      "peak_deg": 0.0,
+      "end_mm": 0.00087,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C05/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00026,
+      "peak_mm": 0.00026,
+      "peak_deg": 0.0,
+      "end_mm": 0.00026,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C05/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.22851,
+      "peak_mm": 1.77922,
+      "peak_deg": 2.74133,
+      "end_mm": 0.58934,
+      "end_mm_s": 2.32174
+    },
+    {
+      "case_id": "C06/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00054,
+      "peak_mm": 0.00054,
+      "peak_deg": 2e-05,
+      "end_mm": 0.00054,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C06/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.0001,
+      "peak_mm": 0.0001,
+      "peak_deg": 0.0,
+      "end_mm": 0.0001,
+      "end_mm_s": 5e-05
+    },
+    {
+      "case_id": "C06/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00087,
+      "peak_mm": 0.00087,
+      "peak_deg": 0.0,
+      "end_mm": 0.00087,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C06/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00036,
+      "peak_mm": 0.00036,
+      "peak_deg": 0.0,
+      "end_mm": 0.00036,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C06/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00094,
+      "peak_mm": 0.00094,
+      "peak_deg": 0.0,
+      "end_mm": 0.00094,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C06/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00043,
+      "peak_mm": 0.00043,
+      "peak_deg": 0.0,
+      "end_mm": 0.00043,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "C06/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.0692,
+      "peak_mm": 5.53008,
+      "peak_deg": 14.98297,
+      "end_mm": 5.53008,
+      "end_mm_s": 4.30799
+    },
+    {
+      "case_id": "D01/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00067,
+      "peak_mm": 0.00067,
+      "peak_deg": 2e-05,
+      "end_mm": 0.00067,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D01/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00058,
+      "peak_mm": 0.00058,
+      "peak_deg": 0.0,
+      "end_mm": 0.00058,
+      "end_mm_s": 5e-05
+    },
+    {
+      "case_id": "D01/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.001,
+      "peak_mm": 0.001,
+      "peak_deg": 0.0,
+      "end_mm": 0.001,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D01/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00068,
+      "peak_mm": 0.00068,
+      "peak_deg": 0.0,
+      "end_mm": 0.00068,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D01/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00128,
+      "peak_mm": 0.00128,
+      "peak_deg": 0.0,
+      "end_mm": 0.00128,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D01/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00036,
+      "peak_mm": 0.00036,
+      "peak_deg": 0.0,
+      "end_mm": 0.00036,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D01/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.06732,
+      "peak_mm": 5.36703,
+      "peak_deg": 14.55838,
+      "end_mm": 5.36703,
+      "end_mm_s": 3.80545
+    },
+    {
+      "case_id": "D02/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00154,
+      "peak_mm": 0.00154,
+      "peak_deg": 0.0,
+      "end_mm": 0.00154,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D02/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00058,
+      "peak_mm": 0.00058,
+      "peak_deg": 0.0,
+      "end_mm": 0.00058,
+      "end_mm_s": 5e-05
+    },
+    {
+      "case_id": "D02/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00169,
+      "peak_mm": 0.00169,
+      "peak_deg": 0.0,
+      "end_mm": 0.00169,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D02/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00131,
+      "peak_mm": 0.00131,
+      "peak_deg": 0.0,
+      "end_mm": 0.00131,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D02/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00132,
+      "peak_mm": 0.00132,
+      "peak_deg": 0.0,
+      "end_mm": 0.00132,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D02/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.0017,
+      "peak_mm": 0.0017,
+      "peak_deg": 0.0,
+      "end_mm": 0.0017,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D02/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.09873,
+      "peak_mm": 0.09873,
+      "peak_deg": 0.26684,
+      "end_mm": 0.09455,
+      "end_mm_s": 0.00023
+    },
+    {
+      "case_id": "D03/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00113,
+      "peak_mm": 0.00113,
+      "peak_deg": 0.0,
+      "end_mm": 0.00113,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D03/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00058,
+      "peak_mm": 0.00058,
+      "peak_deg": 0.00012,
+      "end_mm": 0.00058,
+      "end_mm_s": 0.00111
+    },
+    {
+      "case_id": "D03/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00169,
+      "peak_mm": 0.00169,
+      "peak_deg": 0.0,
+      "end_mm": 0.00169,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D03/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00131,
+      "peak_mm": 0.00131,
+      "peak_deg": 0.0,
+      "end_mm": 0.00131,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D03/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00132,
+      "peak_mm": 0.00132,
+      "peak_deg": 0.0,
+      "end_mm": 0.00132,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D03/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.0017,
+      "peak_mm": 0.0017,
+      "peak_deg": 0.0,
+      "end_mm": 0.0017,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D03/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.33511,
+      "peak_mm": 0.33511,
+      "peak_deg": 0.00454,
+      "end_mm": 0.33499,
+      "end_mm_s": 0.01244
+    },
+    {
+      "case_id": "D04/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00277,
+      "peak_mm": 0.00277,
+      "peak_deg": 0.0,
+      "end_mm": 0.00277,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D04/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.0008,
+      "peak_mm": 0.0008,
+      "peak_deg": 8e-05,
+      "end_mm": 0.0008,
+      "end_mm_s": 0.32589
+    },
+    {
+      "case_id": "D04/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00254,
+      "peak_mm": 0.00254,
+      "peak_deg": 0.0,
+      "end_mm": 0.00254,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D04/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00131,
+      "peak_mm": 0.00131,
+      "peak_deg": 0.0,
+      "end_mm": 0.00131,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D04/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00132,
+      "peak_mm": 0.00132,
+      "peak_deg": 0.0,
+      "end_mm": 0.00132,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D04/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00215,
+      "peak_mm": 0.00215,
+      "peak_deg": 0.0,
+      "end_mm": 0.00215,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D04/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.25945,
+      "peak_mm": 1.12384,
+      "peak_deg": 1.9426,
+      "end_mm": 0.42995,
+      "end_mm_s": 1.03121
+    },
+    {
+      "case_id": "D05/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00277,
+      "peak_mm": 0.00277,
+      "peak_deg": 0.0,
+      "end_mm": 0.00277,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D05/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00147,
+      "peak_mm": 0.00147,
+      "peak_deg": 0.0,
+      "end_mm": 0.00147,
+      "end_mm_s": 0.31599
+    },
+    {
+      "case_id": "D05/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00254,
+      "peak_mm": 0.00254,
+      "peak_deg": 0.0,
+      "end_mm": 0.00254,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D05/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00131,
+      "peak_mm": 0.00131,
+      "peak_deg": 0.0,
+      "end_mm": 0.00131,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D05/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00132,
+      "peak_mm": 0.00132,
+      "peak_deg": 0.0,
+      "end_mm": 0.00132,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D05/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00215,
+      "peak_mm": 0.00215,
+      "peak_deg": 0.0,
+      "end_mm": 0.00215,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D05/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.22883,
+      "peak_mm": 1.7458,
+      "peak_deg": 2.6931,
+      "end_mm": 0.67672,
+      "end_mm_s": 2.40351
+    },
+    {
+      "case_id": "D06/L2-1020",
+      "body": "agv",
+      "initial_mm": 0.00277,
+      "peak_mm": 0.00277,
+      "peak_deg": 0.0,
+      "end_mm": 0.00277,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D06/L2-1020",
+      "body": "carrier",
+      "initial_mm": 0.00151,
+      "peak_mm": 0.00151,
+      "peak_deg": 4e-05,
+      "end_mm": 0.00151,
+      "end_mm_s": 0.00166
+    },
+    {
+      "case_id": "D06/L2-1020",
+      "body": "push0",
+      "initial_mm": 0.00254,
+      "peak_mm": 0.00254,
+      "peak_deg": 0.0,
+      "end_mm": 0.00254,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D06/L2-1020",
+      "body": "push1",
+      "initial_mm": 0.00131,
+      "peak_mm": 0.00131,
+      "peak_deg": 0.0,
+      "end_mm": 0.00131,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D06/L2-1020",
+      "body": "push2",
+      "initial_mm": 0.00132,
+      "peak_mm": 0.00132,
+      "peak_deg": 0.0,
+      "end_mm": 0.00132,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D06/L2-1020",
+      "body": "push3",
+      "initial_mm": 0.00215,
+      "peak_mm": 0.00215,
+      "peak_deg": 0.0,
+      "end_mm": 0.00215,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "D06/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.06689,
+      "peak_mm": 5.49934,
+      "peak_deg": 14.91331,
+      "end_mm": 5.49934,
+      "end_mm_s": 4.40403
+    },
+    {
+      "case_id": "E01/L2-1020",
+      "body": "part_red",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.452,
+      "peak_deg": 0.1028,
+      "end_mm": 0.45194,
+      "end_mm_s": 0.02814
+    },
+    {
+      "case_id": "E01/L2-1020",
+      "body": "part_reserve",
+      "initial_mm": 0.11774,
+      "peak_mm": 1.03342,
+      "peak_deg": 0.37437,
+      "end_mm": 1.03342,
+      "end_mm_s": 0.23204
+    },
+    {
+      "case_id": "E02/L2-1020",
+      "body": "part_yellow",
+      "initial_mm": 0.11773,
+      "peak_mm": 1.04356,
+      "peak_deg": 0.22994,
+      "end_mm": 1.04356,
+      "end_mm_s": 0.05852
+    },
+    {
+      "case_id": "E02/L2-1020",
+      "body": "part_blue",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.45688,
+      "peak_deg": 0.2617,
+      "end_mm": 0.44819,
+      "end_mm_s": 0.06197
+    },
+    {
+      "case_id": "E03/L2-1020",
+      "body": "part_old",
+      "initial_mm": 0.11775,
+      "peak_mm": 1.03335,
+      "peak_deg": 0.37439,
+      "end_mm": 1.03335,
+      "end_mm_s": 0.12413
+    },
+    {
+      "case_id": "E03/L2-1020",
+      "body": "part_new",
+      "initial_mm": 0.11772,
+      "peak_mm": 1.08279,
+      "peak_deg": 0.00526,
+      "end_mm": 1.08148,
+      "end_mm_s": 0.13235
+    },
+    {
+      "case_id": "E04/L2-1020",
+      "body": "part_upper",
+      "initial_mm": 0.11775,
+      "peak_mm": 0.45871,
+      "peak_deg": 0.48686,
+      "end_mm": 0.4481,
+      "end_mm_s": 0.09659
+    },
+    {
+      "case_id": "E04/L2-1020",
+      "body": "part_lower",
+      "initial_mm": 0.11772,
+      "peak_mm": 0.91804,
+      "peak_deg": 0.71011,
+      "end_mm": 0.89582,
+      "end_mm_s": 0.16314
+    },
+    {
+      "case_id": "E05/L2-1020",
+      "body": "part_stock",
+      "initial_mm": 0.11773,
+      "peak_mm": 1.08279,
+      "peak_deg": 0.00528,
+      "end_mm": 1.08148,
+      "end_mm_s": 0.06706
+    },
+    {
+      "case_id": "E06/L2-1020",
+      "body": "part_tray",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.40001,
+      "peak_deg": 0.00015,
+      "end_mm": 0.40001,
+      "end_mm_s": 0.07276
+    },
+    {
+      "case_id": "E06/L2-1020",
+      "body": "part_insert",
+      "initial_mm": 0.11775,
+      "peak_mm": 0.53736,
+      "peak_deg": 0.27302,
+      "end_mm": 0.53736,
+      "end_mm_s": 0.30391
+    },
+    {
+      "case_id": "F01/L2-1020",
+      "body": "spring_lid",
+      "initial_mm": 4e-05,
+      "peak_mm": 0.0002,
+      "peak_deg": 0.05561,
+      "end_mm": 0.0002,
+      "end_mm_s": 7.28924
+    },
+    {
+      "case_id": "F01/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11769,
+      "peak_mm": 0.36076,
+      "peak_deg": 0.00077,
+      "end_mm": 0.36076,
+      "end_mm_s": 0.00551
+    },
+    {
+      "case_id": "F02/L2-1020",
+      "body": "spring_lid",
+      "initial_mm": 4e-05,
+      "peak_mm": 0.0002,
+      "peak_deg": 0.05561,
+      "end_mm": 0.0002,
+      "end_mm_s": 7.28924
+    },
+    {
+      "case_id": "F02/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11776,
+      "peak_mm": 0.36078,
+      "peak_deg": 0.00077,
+      "end_mm": 0.36078,
+      "end_mm_s": 0.00149
+    },
+    {
+      "case_id": "F03/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.46075,
+      "peak_deg": 6e-05,
+      "end_mm": 0.46075,
+      "end_mm_s": 0.03751
+    },
+    {
+      "case_id": "F03/L2-1020",
+      "body": "second",
+      "initial_mm": 0.11772,
+      "peak_mm": 0.46079,
+      "peak_deg": 0.00012,
+      "end_mm": 0.46073,
+      "end_mm_s": 0.03512
+    },
+    {
+      "case_id": "F04/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11772,
+      "peak_mm": 0.46075,
+      "peak_deg": 0.00051,
+      "end_mm": 0.46075,
+      "end_mm_s": 0.04089
+    },
+    {
+      "case_id": "F04/L2-1020",
+      "body": "second",
+      "initial_mm": 0.11772,
+      "peak_mm": 0.46079,
+      "peak_deg": 0.0006,
+      "end_mm": 0.46079,
+      "end_mm_s": 0.03118
+    },
+    {
+      "case_id": "F05/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.46075,
+      "peak_deg": 0.00011,
+      "end_mm": 0.46075,
+      "end_mm_s": 0.17342
+    },
+    {
+      "case_id": "F05/L2-1020",
+      "body": "second",
+      "initial_mm": 0.11772,
+      "peak_mm": 0.4608,
+      "peak_deg": 0.00013,
+      "end_mm": 0.4608,
+      "end_mm_s": 0.0021
+    },
+    {
+      "case_id": "F06/L2-1020",
+      "body": "payload",
+      "initial_mm": 0.11772,
+      "peak_mm": 0.46074,
+      "peak_deg": 0.00041,
+      "end_mm": 0.46074,
+      "end_mm_s": 0.03238
+    },
+    {
+      "case_id": "F06/L2-1020",
+      "body": "second",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.46075,
+      "peak_deg": 0.0002,
+      "end_mm": 0.46075,
+      "end_mm_s": 0.01333
+    },
+    {
+      "case_id": "G01/L2-1020",
+      "body": "part_pin",
+      "initial_mm": 0.11775,
+      "peak_mm": 0.40008,
+      "peak_deg": 0.00196,
+      "end_mm": 0.40002,
+      "end_mm_s": 0.44408
+    },
+    {
+      "case_id": "G02/L2-1020",
+      "body": "part_key",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.40013,
+      "peak_deg": 0.00175,
+      "end_mm": 0.40013,
+      "end_mm_s": 0.51552
+    },
+    {
+      "case_id": "G03/L2-1020",
+      "body": "part_ring",
+      "initial_mm": 0.11777,
+      "peak_mm": 0.40002,
+      "peak_deg": 0.00071,
+      "end_mm": 0.40002,
+      "end_mm_s": 0.03437
+    },
+    {
+      "case_id": "G04/L2-1020",
+      "body": "part_bridge",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.40002,
+      "peak_deg": 0.00079,
+      "end_mm": 0.40002,
+      "end_mm_s": 0.00913
+    },
+    {
+      "case_id": "G05/L2-1020",
+      "body": "part_slide",
+      "initial_mm": 0.11773,
+      "peak_mm": 0.40001,
+      "peak_deg": 0.00014,
+      "end_mm": 0.40001,
+      "end_mm_s": 0.03249
+    },
+    {
+      "case_id": "G06/L2-1020",
+      "body": "part_socket",
+      "initial_mm": 0.11777,
+      "peak_mm": 0.40009,
+      "peak_deg": 0.00092,
+      "end_mm": 0.40009,
+      "end_mm_s": 0.02041
+    },
+    {
+      "case_id": "G06/L2-1020",
+      "body": "part_core",
+      "initial_mm": 0.11775,
+      "peak_mm": 0.40008,
+      "peak_deg": 0.00175,
+      "end_mm": 0.40002,
+      "end_mm_s": 0.31965
+    },
+    {
+      "case_id": "H01/L2-1020",
+      "body": "part",
+      "initial_mm": 0.11777,
+      "peak_mm": 0.25001,
+      "peak_deg": 0.00063,
+      "end_mm": 0.25001,
+      "end_mm_s": 0.02518
+    },
+    {
+      "case_id": "H02/L2-1020",
+      "body": "load0",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.29995,
+      "peak_deg": 0.00062,
+      "end_mm": 0.29995,
+      "end_mm_s": 0.07375
+    },
+    {
+      "case_id": "H02/L2-1020",
+      "body": "load1",
+      "initial_mm": 0.11774,
+      "peak_mm": 0.30126,
+      "peak_deg": 0.0051,
+      "end_mm": 0.30126,
+      "end_mm_s": 0.0011
+    },
+    {
+      "case_id": "H03/L2-1020",
+      "body": "part",
+      "initial_mm": 0.11775,
+      "peak_mm": 0.25315,
+      "peak_deg": 0.00425,
+      "end_mm": 0.25315,
+      "end_mm_s": 0.00128
+    },
+    {
+      "case_id": "H04/L2-1020",
+      "body": "switch0",
+      "initial_mm": 0.0956,
+      "peak_mm": 1.46514,
+      "peak_deg": 0.0,
+      "end_mm": 1.41167,
+      "end_mm_s": 9.11358
+    },
+    {
+      "case_id": "H04/L2-1020",
+      "body": "switch1",
+      "initial_mm": 0.08464,
+      "peak_mm": 0.21188,
+      "peak_deg": 0.0,
+      "end_mm": 0.14395,
+      "end_mm_s": 9.10336
+    },
+    {
+      "case_id": "H05/L2-1020",
+      "body": "pin0",
+      "initial_mm": 0.03499,
+      "peak_mm": 1.99997,
+      "peak_deg": 0.0,
+      "end_mm": 1.99997,
+      "end_mm_s": 0.00837
+    },
+    {
+      "case_id": "H05/L2-1020",
+      "body": "pin1",
+      "initial_mm": 0.03496,
+      "peak_mm": 4.72862,
+      "peak_deg": 0.0,
+      "end_mm": 4.72862,
+      "end_mm_s": 2.98855
+    },
+    {
+      "case_id": "H05/L2-1020",
+      "body": "pin2",
+      "initial_mm": 0.03494,
+      "peak_mm": 4.72862,
+      "peak_deg": 0.0,
+      "end_mm": 4.72862,
+      "end_mm_s": 2.98855
+    },
+    {
+      "case_id": "H06/L2-1020",
+      "body": "shoe0",
+      "initial_mm": 0.00199,
+      "peak_mm": 0.00199,
+      "peak_deg": 0.0,
+      "end_mm": 0.00199,
+      "end_mm_s": 0.0
+    },
+    {
+      "case_id": "H06/L2-1020",
+      "body": "shoe1",
+      "initial_mm": 0.00139,
+      "peak_mm": 0.00139,
+      "peak_deg": 0.0,
+      "end_mm": 0.00139,
+      "end_mm_s": 0.0
+    }
+  ]
+}
