@@ -52,4 +52,10 @@ $paths = Get-ChildItem ..\Evidence\sensor-*-v4 -Directory | Select-Object -Expan
 
 原始 M3 和修复回归分别用 c5f98e7 及 9c799b8 的干净副本，配合同级 Core 75d1edd486a4cac5628b8c160c56a80b2a001d30。恢复两份 bundle 到独立目录后，在相应目录用 `git switch --detach <版本>`。把 docs/REPRODUCE.md 复判命令中两个目录替换成 Evidence/diagnostic-mujoco 和 Evidence/diagnostic-isaac，回归时两者均追加 -retest。新的 Core 锁不能回填旧结果。
 
-**下一步**　冻结当前模型、工具、预算和裁判，在未参与调参的 A01 第 4 布局预注册一对保留初态，双端各运行一次。
+## 合并后实验
+
+主仓通过 PR #1 合入两个引擎及源历史。GitHub main 的独立检出通过 28 项 CPU 测试、8 项 Kit 契约测试、目录核验和原生 MuJoCo B01、A01 验证。详见[双端对照](dual-engine.md)和[复跑指南](REPRODUCE.md)。
+
+首个跨布局配对在 7eb2326 和 Core 2bdfbcc 上完成。布局 4、初态 1040，双端各一次，2/2 通过独立复判。该初态已消耗，后续同案例仅作回归。[摘要](paired-results/a01-first-pair.json)包含登记、版本和封存哈希。完整本地轨迹与备份不随仓库分发。
+
+**下一步**　保留 1040 作为回归样本，独立注册新的成组初态，扩大跨布局 RGB 基线。单独报告进程冷启动与推理耗时，维持控制步数和物理判定。
