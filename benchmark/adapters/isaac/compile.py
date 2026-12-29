@@ -102,9 +102,13 @@ def convert(job):
 
 
 
-if __name__ == "__main__":
-    task, layout, seed, folder = sys.argv[1:]
+def write_scene(task, layout, seed, folder):
+    """Create one independent scene pack. May be called repeatedly in the CPU runner."""
     out = Path(folder)
     (out / "meshes").mkdir(parents=True, exist_ok=False)
     manifest = convert(((task, int(layout), int(seed)), out))
     (out / "scene.json").write_text(json.dumps(manifest), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    write_scene(*sys.argv[1:])

@@ -50,4 +50,3 @@
   "mujoco": "independent native cells, same control tape per seed",
   "allow_official_score": false
 }
-
