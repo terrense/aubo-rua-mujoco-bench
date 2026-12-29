@@ -88,7 +88,8 @@ def _rgb(world, offset, K):
                     raise RuntimeError("empty or malformed RTX RGB frame")
                 return image[..., :3].copy()
             finally:
-                sensor.detach([product])
+                # Replicator 1.12 converts a single texture but not list members.
+                sensor.detach([product.path])
         finally:
             product.destroy()
     finally:

@@ -136,14 +136,20 @@ def execute(native, backend, key, out, pin):
             stopped = native.stop()
         np.savez_compressed(out/"raw.npz", **raw)
         after = native.observe()
+        # Task-specific contacts are classified by the post-run verifier.
+        after["collision"] = None
+        tail = np.abs(raw["qvel"][-5:, :16])
+        stopped = bool(stopped and tail.shape == (5, 16) and np.all(tail <= .01))
         full = after["steps"]-before["steps"] == len(tape["ctrl"])
         ok = full and stopped
         receipt=ExecutionReceipt(**ident, execution_status=ExecutionStatus.COMPLETED if ok
             else ExecutionStatus.UNKNOWN, call_ok=True, failure_code=None if ok else FailureCode.EXECUTION_UNCERTAIN,
             physical_effect_verified=bool(np.ptp(raw["qpos"][:,0]) > .01), state_version=1,
             snapshot_id=new_snapshot_id(), result=dict(admitted=True, dispatched=True,
-            stop_confirmed=stopped, full=full, measured=after))
-        ledger.record_finished(receipt)
+            stop_confirmed=stopped, full=full, measured=after,
+            last5_peak_abs=tail.max(axis=0).tolist(), units=(["rad/s"]*6+["m/s"]*2)*2))
+        if not ledger.record_finished(receipt):
+            raise RuntimeError("missing terminal receipt")
         result.update(dispatched=True, after=after, stop_confirmed=ok, request=request.to_dict(),
                       receipt=ledger.get(command).receipt)
         return result

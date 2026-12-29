@@ -22,7 +22,9 @@ def prepare(key, args, folder, pin):
     ticks = 120
     action = {"probe_rad": .02, "reject_rad": .5}
     if args.mode == "sensor":
-        action = {"profile": "A01-overhead-rgb-v1", "source": pin["provider"]["vision"]}
+        action = {"profile": "A01-overhead-rgb-v1", "source": pin["provider"]["vision"],
+                  "sources": {p: wire.sha((ROOT / "benchmark" / p).read_bytes()) for p in
+                              ("runner/rgb.py", "adapters/arm.py", "adapters/aubo_ik.py", "adapters/aubo.py")}}
         ticks = 2926
     if oracle:
         import numpy as np
@@ -66,6 +68,7 @@ def finish(folder, spec, backend, elapsed):
                     first_tick_xy_error_m=float(np.linalg.norm(raw["qpos"][0,16:18]-pred)),
                     goal_xy_error_m=float(np.linalg.norm(np.subtract(goal, verdict["metrics"]["goal_xy_m"]))),
                     carry_bilateral_fraction=verdict["phases"]["carry"]["bilateral_fraction"],
+                    false_hold_rate=None,
                     false_hold_claims=0,
                     hold_claims=0)
                 # A drop requires physical evidence of a lost load before intentional release.
@@ -76,6 +79,8 @@ def finish(folder, spec, backend, elapsed):
                 pads, _, _ = _events(bench.model(*key), raw["contacts"], n)
                 lift_end = sum(list(PHASES.values())[:3])
                 carry = slice(lift_end, lift_end+PHASES["carry"])
+                verdict["metrics"]["lost_bilateral_during_carry"] = (
+                    bool((pads[carry].min(axis=1) <= .10).any()) if verdict["checks"]["lift"] else None)
                 verdict["metrics"]["drop_during_carry"] = bool(
                     verdict["checks"]["lift"] and
                     ((pads[carry].max(axis=1) < .1) &
@@ -148,6 +153,8 @@ def run():
         subprocess.run(cmd, cwd=ROOT, check=True, stdin=subprocess.DEVNULL, env=env)
         elapsed = time.monotonic()-start
         for folder, spec in items.items():
+            if (folder / "worker-error.txt").is_file():
+                raise RuntimeError((folder / "worker-error.txt").read_text(encoding="utf8"))
             passed.append(finish(folder, spec, args.backend, elapsed))
     if args.series:
         wire.write(root / "summary.json", dict(planned=len(cases), passed=sum(passed),

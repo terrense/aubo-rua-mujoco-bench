@@ -61,6 +61,13 @@ def main(folders):
                 finally:
                     stopped = native.stop()
                 emit(i, raw, before, native.observe(), stopped)
+        except BaseException:
+            # Kit may terminate Python in close(). Keep the actual error.
+            import traceback
+            detail = traceback.format_exc()
+            print(detail, file=sys.stderr, flush=True)
+            (out / "worker-error.txt").write_text(detail, encoding="utf8")
+            raise
         finally:
             native.close()
 
