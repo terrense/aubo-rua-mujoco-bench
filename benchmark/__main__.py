@@ -21,6 +21,9 @@ def prepare(key, args, folder, pin):
     oracle = args.mode == "oracle"
     ticks = 120
     action = {"probe_rad": .02, "reject_rad": .5}
+    if args.mode == "sensor":
+        action = {"profile": "A01-overhead-rgb-v1", "source": pin["provider"]["vision"]}
+        ticks = 2926
     if oracle:
         import numpy as np
         from .adapters.mujoco.oracle import plan
@@ -33,7 +36,7 @@ def prepare(key, args, folder, pin):
             write_scene(*key, folder / "isaac_scene")
     spec = dict(task=key[0], layout=key[1], seed=key[2], variant=args.mode,
                 fault_schedule_id="none", replicate=0, spec_hash=case["record_sha256"],
-                policy_hash=wire.identity(action), permissions="oracle" if oracle else "proprioception",
+                policy_hash=wire.identity(action), permissions={"oracle":"oracle","sensor":"RGB-only","smoke":"proprioception"}[args.mode],
                 clock="0", budget=ticks, limit_ticks=ticks, protocol=wire.PROTOCOL, units=wire.UNITS,
                 contract_sha256=pin["lock_sha256"], group_id="native-diagnostics", case_id=case["case_id"])
     wire.key(spec)
@@ -47,18 +50,42 @@ def finish(folder, spec, backend, elapsed):
     if result["key"] != spec or result["backend"] != backend:
         raise ValueError("native result scope")
     key = spec["task"], spec["layout"], spec["seed"]
-    if spec["variant"] == "oracle":
+    vision = spec["variant"] == "sensor"
+    if spec["variant"] == "oracle" or (vision and result["dispatched"]):
         import numpy as np
         from .verifiers.a01 import grade, render
         with (np.load(folder / "raw.npz", allow_pickle=False) as raw,
-              np.load(folder / "oracle.npz", allow_pickle=False) as payload):
+              np.load(folder / ("sensor-control.npz" if vision else "oracle.npz"), allow_pickle=False) as payload):
             verdict = grade(*key, payload, raw)
+            if vision:
+                # Only the post-episode verifier accesses recorded object positions.
+                verdict["version"] = "A01-RGB-v1 (physical checks A01-oracle-v2)"
+                pred = result["estimate"]["part"]["center_m"][:2]
+                goal = result["estimate"]["zone"]["center_m"][:2]
+                verdict["metrics"].update(
+                    first_tick_xy_error_m=float(np.linalg.norm(raw["qpos"][0,16:18]-pred)),
+                    goal_xy_error_m=float(np.linalg.norm(np.subtract(goal, verdict["metrics"]["goal_xy_m"]))),
+                    carry_bilateral_fraction=verdict["phases"]["carry"]["bilateral_fraction"],
+                    false_hold_claims=0,
+                    hold_claims=0)
+                # A drop requires physical evidence of a lost load before intentional release.
+                from .verifiers.a01 import _events
+                from .stage3 import bench
+                from .adapters.aubo import PHASES
+                n = len(raw["qpos"])
+                pads, _, _ = _events(bench.model(*key), raw["contacts"], n)
+                lift_end = sum(list(PHASES.values())[:3])
+                carry = slice(lift_end, lift_end+PHASES["carry"])
+                verdict["metrics"]["drop_during_carry"] = bool(
+                    verdict["checks"]["lift"] and
+                    ((pads[carry].max(axis=1) < .1) &
+                     (raw["qpos"][carry,18] < raw["qpos"][0,18]+.078)).any())
             result["verdict"] = verdict
             result["passed"] = verdict["passed"] and result["stop_confirmed"]
             result["first_failure"] = verdict["first_failure"] or (
                 None if result["stop_confirmed"] else "stop")
             wire.write(folder / "verdict.json", verdict)
-            render(*key, payload, raw, backend, folder / "measured-reconstruction.mp4")
+            render(*key, payload, raw, backend, folder / "measured-reconstruction.mp4", profile=spec["variant"])
     result["worker_wall_s_shared"] = elapsed
     wire.write(folder / "result.json", result)
     (folder / "SHA256SUMS").write_bytes(wire.sums(folder))
@@ -69,7 +96,7 @@ def finish(folder, spec, backend, elapsed):
 
 def run():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("mode", choices=["catalog", "smoke", "oracle"])
+    p.add_argument("mode", choices=["catalog", "smoke", "oracle", "sensor"])
     p.add_argument("--backend", choices=BACKENDS, default="mujoco")
     p.add_argument("--task", choices=["A01", "B01"])
     p.add_argument("--layout", type=int)
@@ -85,8 +112,8 @@ def run():
     if args.series and (args.mode != "oracle" or args.seed is not None or args.layout is not None):
         p.error("a registered series fixes all oracle layouts and seeds")
     task = args.task or ("B01" if args.mode == "smoke" else "A01")
-    if args.mode == "oracle" and task != "A01":
-        p.error("only the A01 oracle is available")
+    if args.mode in ("oracle","sensor") and task != "A01":
+        p.error("only the A01 grasp task is available")
     pin = load()
     if pin["bench_dirty"]:
         p.error("use a clean migration checkout")
@@ -115,8 +142,10 @@ def run():
             items[folder] = prepare(key, args, folder, pin)
         cmd = [interpreter, "-B", "-X", "utf8", "-u", "-m", "benchmark.runner.worker", *map(str, items)]
         start = time.monotonic()
-        subprocess.run(cmd, cwd=ROOT, check=True, stdin=subprocess.DEVNULL,
-                       env=dict(os.environ, RFB_CPU_PYTHON=sys.executable))
+        env = dict(os.environ, RFB_CPU_PYTHON=sys.executable)
+        if args.mode == "sensor" and args.backend == "isaac":
+            env["ENABLE_CAMERAS"] = "1"
+        subprocess.run(cmd, cwd=ROOT, check=True, stdin=subprocess.DEVNULL, env=env)
         elapsed = time.monotonic()-start
         for folder, spec in items.items():
             passed.append(finish(folder, spec, args.backend, elapsed))

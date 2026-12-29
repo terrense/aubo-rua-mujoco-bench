@@ -1,19 +1,22 @@
 {
   "repo": "https://github.com/terrense/ros2-multimodal-robot-collab",
-  "commit": "75d1edd486a4cac5628b8c160c56a80b2a001d30",
+  "commit": "b3e7cfc8c34192cfdbf776d8642d0be5891d35e4",
   "schema": "contract-v1",
-  "source_sha256": "0a8da2e89a26e2b87b55fb44f6174612b28d38641ab73b6eeb3a1c5704fc37bc",
+  "source_sha256": "d2466be8174de9d741e9f237e3898053b9326c3c5ce409c600407efe34d520e2",
   "source_format": "SHA256 over git ls-tree -rz --name-only HEAD agent_harness names + NUL + raw SHA256(file)",
   "provider": {
     "module": "agent_harness.manipulation.tracking",
-    "version": "75d1edd486a4cac5628b8c160c56a80b2a001d30",
+    "version": "b3e7cfc8c34192cfdbf776d8642d0be5891d35e4",
     "uni": "96c72ba9dc6f840deac8ff5cba001c91f4100bd2",
     "feedback": "joint_feedback",
-    "planner": null
+    "planner": null,
+    "vision": "agent_harness.manipulation.plane_rgb.measure_color",
+    "vision_requirements": "requirements-core.txt"
   },
   "observations": {
     "smoke": "joint-readback",
-    "oracle": "oracle-control-only"
+    "oracle": "oracle-control-only",
+    "sensor": "A01-overhead-rgb-v1"
   },
   "frame": "link_arm_base",
   "units": [

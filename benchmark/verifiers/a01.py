@@ -176,7 +176,7 @@ def grade(task, layout, seed, payload, raw, *, version="A01-oracle-v2"):
                     terminal_angular_rad_s=float(np.linalg.norm(terminal_v[:, 3:], axis=1).max())))
 
 
-def render(task, layout, seed, payload, raw, backend, path):
+def render(task, layout, seed, payload, raw, backend, path, *, profile="oracle"):
     """Encode a reconstruction from measured transforms. No simulation steps."""
     import imageio_ffmpeg
     from PIL import Image, ImageDraw, ImageFont
@@ -203,7 +203,7 @@ def render(task, layout, seed, payload, raw, backend, path):
                 frame = Image.fromarray(renderer.render())
                 draw = ImageDraw.Draw(frame)
                 draw.rectangle((0, 0, width, 32), fill="#12202C")
-                title = f"{backend.upper()}   /   {task} L{layout}-{seed}   /   ORACLE   /   measured qpos rendered in MuJoCo"
+                title = f"{backend.upper()}   /   {task} L{layout}-{seed}   /   {profile.upper()}   /   measured qpos rendered in MuJoCo"
                 draw.text((12, 6), title, fill="#F7F8FA", font=font)
                 draw.rectangle((0, height-32, width, height), fill="#12202C")
                 phase = str(payload["phase"][i])
