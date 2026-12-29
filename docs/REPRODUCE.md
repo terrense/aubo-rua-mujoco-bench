@@ -69,3 +69,26 @@ $py = '.\.venv\Scripts\python.exe'
 ## 历史复现
 
 `python -B tools/replay_isaac.py` 复核历史发布和原始视频。MuJoCo 原始复跑用 `python -B -m benchmark.stage3.run --verify --codes B01 D01 --seeds 1000 --jobs 2`。严格哈希差异见[审计](MIGRATION_AUDIT.md)。旧双机入口仅供追溯。开发状态中的 Evidence 和 Recovery 是本地留档目录，公开仓不包含这些原始运行目录。
+
+## A01 配对首测和回归
+
+双端各一次，固定布局 4、初态 1040、140 步复位与 2,926 步动作上限。只给策略开发阶段相同的 RGB 观测和预检。首测使用同一控制器、Core、模型、提示词和裁判。先完成上面的环境配置和两端的开发集核验。将登记摘要记录在实验目录之外，再运行两端。
+
+```powershell
+$py = '.\.venv\Scripts\python.exe'
+$root = 'runs/a01-paired'
+& $py -B -m benchmark baseline --series holdout --out $root --register-only
+$first = (Get-Content "$root/holdout/registration.sha256" -Raw).Trim()
+& $py -B -m benchmark baseline --series holdout --out $root
+& $py -B -m benchmark.verifiers.rgb_audit --pair "$root/holdout" $first
+& $py -B -m benchmark.verifiers.scorecard $root $first
+```
+
+已启动即消耗本检出的首测机会。本地标记无法约束其他克隆。不得把已看过结果的同一初态作为新留出样本。模型需要在 360 秒内完成本地加载、核验和推理。运行返回 1 时请区分有完整物理判定的失败和执行中断。出现异常时保留原目录，不能删掉原始记录再报首次成功。
+
+```powershell
+& $py -B -m benchmark baseline --series regression --out $root
+& $py -B -m benchmark.verifiers.scorecard $root $first
+```
+
+回归使用独立目录并引用首次摘要。复判会逐端检查来源、动作预算、模型证据、轨迹和接触，重算通过数。计分表按批次分别输出。只有首测与回归都完成验封时才计算通过数差值。没有封存的记录标为 `registered` 或 `incomplete`，通过数留空，进程返回 2。封存不符则报错。所有结果只用于本地研发。
