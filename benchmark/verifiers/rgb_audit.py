@@ -43,6 +43,32 @@ def source_check(revision, pin, action, variant):
         check(action["sources"] == expected, "policy source drift")
 
 
+def _model_evidence(folder, result, native, perception):
+    """Only localization or motion preflight may end a baseline before inference."""
+    decision_files = ("loop.json", "prompt.json", "inference.json")
+    failure = result["first_failure"]
+    if not result["dispatched"] and failure in ("localize", "reach"):
+        check(result["before"] == native["before"] == native["after"] == result["after"]
+              and native["first_failure"] == failure
+              and all("loop" not in record and "receipt" not in record and "request" not in record
+                      for record in (result, native))
+              and not any((folder / f).exists() for f in decision_files + (
+                  "post-action.json", "sensor-control.npz", "commands.sqlite")),
+              "unexpected activity before inference")
+        if failure == "localize":
+            check(bool(perception.get("reason")), "missing localization failure")
+        else:
+            check("part" in perception and "zone" in perception and "reason" not in perception
+                  and bool(result.get("detail")) and result["detail"] == native.get("detail"),
+                  "missing motion preflight failure")
+        return False
+    check(all(isinstance(record.get("loop"), dict) for record in (native, result))
+          and all((folder / f).is_file() for f in decision_files)
+          and (not result["dispatched"] or (folder / "post-action.json").is_file()),
+          "missing baseline model evidence")
+    return True
+
+
 def audit(folder):
     seal = wire.verify(folder, ready=False)
     manifest, native, result, snapshot, perception = (
@@ -74,7 +100,8 @@ def audit(folder):
     variant = key["variant"]
     check(variant in ("sensor", "baseline"), "RGB track required")
     source_check(revision, pin, manifest["action"], variant)
-    if variant == "baseline" and "loop" in result:
+    has_model = variant == "baseline" and _model_evidence(folder, result, native, perception)
+    if has_model:
         loop = wire.read(folder/"loop.json")
         infer = wire.read(folder/"inference.json")
         prompt = wire.read(folder/"prompt.json")
@@ -128,7 +155,7 @@ def audit(folder):
                hold_claims=0, false_hold_rate=None, carry_bilateral_fraction=None,
                lost_bilateral_during_carry=None, drop_during_carry=None,
                last5_peak_abs=None, passed=False, first_failure=result["first_failure"])
-    if variant == "baseline" and "loop" in result:
+    if has_model:
         row.update(model_decision=loop["decision"], inference_s=infer["seconds"],
                    steps=result["after"]["steps"]-result["before"]["steps"])
     if not result["dispatched"]:

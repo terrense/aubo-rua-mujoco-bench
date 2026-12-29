@@ -28,14 +28,38 @@ class DriveTests(unittest.TestCase):
             smoke_path(limits[1], limits[1] + .01, 120, limits)
 
     def test_stop_and_collision(self):
-        self.assertTrue(stopped([.009] * 5))
+        self.assertTrue(stopped(np.full((5, 16), -.01)))
         self.assertFalse(stopped([]))
-        self.assertFalse(stopped([-.02, 0., 0., 0., 0.]))
-        self.assertFalse(stopped([0., 0., np.nan, 0., 0.]))
+        self.assertFalse(stopped([.009] * 5))
+        self.assertFalse(stopped(np.zeros((4, 16))))
+        self.assertFalse(stopped(np.zeros((5, 15))))
+        for axis in range(16):
+            for value in (.01001, -.01001, np.nan, np.inf):
+                samples = np.zeros((5, 16))
+                samples[0, axis] = value
+                self.assertFalse(stopped(samples))
         arms = {0: "i10H", 1: "i10H", 2: "i5H"}
         self.assertTrue(collision(arms, [(0, 2, .1)]))
         self.assertTrue(collision(arms, [(3, 1, .1)]))
         self.assertFalse(collision(arms, [(1, 0, 1.), (3, 4, .1), (0, 2, 0.)]))
+
+    def test_both_native_stop_receipts_require_all_axes_at_rest(self):
+        from collections import deque
+        from types import SimpleNamespace
+        from benchmark.adapters.isaac import _World
+        from benchmark.adapters.mujoco import Native
+        # Validate the two actual stop paths without constructing either engine.
+        for axis in (1, 6, 10, 15):
+            samples = deque(np.zeros((5, 16)), maxlen=5)
+            samples[0][axis] = -.011
+            mj = SimpleNamespace(last=samples)
+            ix = SimpleNamespace(_stopped=False, cells=[SimpleNamespace(tail=samples)],
+                                 world=SimpleNamespace(pause=lambda: None, is_playing=lambda: False))
+            self.assertFalse(Native.stop(mj))
+            self.assertEqual(_World.stop(ix), [False])
+            samples.append(np.zeros(16))
+            self.assertTrue(Native.stop(mj))
+            self.assertEqual(_World.stop(ix), [True])
 
 
 class NativeTests(unittest.TestCase):

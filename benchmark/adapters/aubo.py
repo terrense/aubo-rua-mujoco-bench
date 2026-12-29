@@ -63,7 +63,17 @@ def smoke_path(start_rad, target_rad, steps, limits):
 
 
 def stopped(last_velocities):
-    return len(last_velocities) == 5 and all(abs(v) <= .01 for v in last_velocities)
+    """Five consecutive measured samples of both six-axis arms and four rails.
+
+    The existing per-axis limit is 0.01 rad/s for arm joints and 0.01 m/s
+    for the rails. Missing or nonfinite feedback cannot establish a stop.
+    """
+    try:
+        samples = np.asarray(last_velocities)
+    except (TypeError, ValueError):
+        return False
+    return bool(samples.shape == (5, 16) and samples.dtype.kind in "fiu"
+                and np.isfinite(samples).all() and (np.abs(samples.astype(float)) <= .01).all())
 
 
 def collision(arms, points):

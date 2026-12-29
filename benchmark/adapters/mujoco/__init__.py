@@ -50,7 +50,7 @@ class Native:
         if (not np.isfinite(self.d.qpos).all() or not np.isfinite(self.d.qvel).all()
                 or abs(self.d.time - self.steps * DT) > 1e-8):
             raise RuntimeError("invalid integration step or automatic reset")
-        self.last.append(float(self.d.qvel[0]))
+        self.last.append(self.d.qvel[:16].copy())
         points = []
         force = np.empty(6)
         for i, (a, b) in enumerate(self.d.contact.geom):

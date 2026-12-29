@@ -15,7 +15,10 @@ def check_guards(original):
         raise ValueError("expected a verified successful local baseline")
     cases = {"broken_seal": "integrity mismatch", "private_input": "unauthorized model inputs",
              "fake_grade": "regrade mismatch", "wrong_revision": "policy source drift",
-             "stale_readback": "receipt chain", "over_budget": "inference budget"}
+             "stale_readback": "receipt chain", "over_budget": "inference budget",
+             "missing_loop": "missing baseline model evidence",
+             "missing_prompt": "missing baseline model evidence",
+             "missing_inference": "missing baseline model evidence"}
     observed = []
     for name, expected in cases.items():
         with tempfile.TemporaryDirectory() as tmp:
@@ -42,6 +45,13 @@ def check_guards(original):
                 d = wire.read(folder/"post-action.json")
                 d["state_version"] = 0
                 wire.write(folder/"post-action.json", d)
+            elif name.startswith("missing_"):
+                if name == "missing_loop":
+                    for filename in ("result.json", "native.json"):
+                        d = wire.read(folder / filename)
+                        del d["loop"]
+                        wire.write(folder / filename, d)
+                (folder / (name.removeprefix("missing_") + ".json")).unlink()
             else:
                 d = wire.read(folder/"inference.json")
                 d["output_tokens"] = 65

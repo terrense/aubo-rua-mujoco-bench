@@ -181,7 +181,7 @@ class _World:
                 self.torques[i] = resist(vel[i:i+1, 3:], [load], .0025, t.roll[1], DT)[0]
             if not (np.isfinite(t.q).all() and np.isfinite(t.v).all() and np.isfinite(points).all()):
                 raise RuntimeError(f"nonfinite PhysX readback for {t.key}")
-            t.tail.append(abs(float(t.v[0])))
+            t.tail.append(t.v[:16].copy())
             if not oracle:
                 t.collision |= collision(t.arm, points)
             contacts.append(points)
