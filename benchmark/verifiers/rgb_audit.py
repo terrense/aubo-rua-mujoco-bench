@@ -202,6 +202,12 @@ def audit(folder):
 
 
 def main(paths):
+    if paths[:1] == ["--pair"]:
+        from benchmark.runner.pair import verify_pair
+        check(len(paths) in (2, 3), "use --pair FOLDER [REGISTRATION_SHA256]")
+        report = verify_pair(Path(paths[1]), paths[2] if len(paths) == 3 else None)
+        print(json.dumps(report, allow_nan=False))
+        return
     smoke = paths[:1] == ["--smoke"]
     if smoke:
         paths = paths[1:]

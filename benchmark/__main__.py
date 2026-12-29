@@ -48,7 +48,8 @@ def prepare(key, args, folder, pin):
                 contract_sha256=pin["lock_sha256"], group_id="native-diagnostics", case_id=case["case_id"])
     wire.key(spec)
     wire.write(folder / "manifest.json", dict(key=spec, backend=args.backend, pin=pin,
-               series=args.series, official_score=False, action=action))
+               series=args.series, official_score=False, action=action,
+               **({"registration": args.registration} if hasattr(args, "registration") else {})))
     return spec
 
 
@@ -113,19 +114,27 @@ def finish(folder, spec, backend, elapsed):
 def run():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("mode", choices=["catalog", "smoke", "oracle", "sensor", "baseline"])
-    p.add_argument("--backend", choices=BACKENDS, default="mujoco")
+    p.add_argument("--backend", choices=BACKENDS)
     p.add_argument("--task", choices=["A01", "B01"])
     p.add_argument("--layout", type=int)
     p.add_argument("--seed", type=int)
-    p.add_argument("--series", choices=["dev", "diagnostic"])
+    p.add_argument("--series", choices=["dev", "diagnostic", "holdout", "regression"])
     p.add_argument("--out", type=Path)
+    p.add_argument("--register-only", action="store_true")
     args = p.parse_args()
+    paired = args.series in ("holdout", "regression")
+    if args.register_only and args.series != "holdout":
+        p.error("--register-only requires --series holdout")
+    if paired and (args.mode != "baseline" or args.backend or args.task or args.layout is not None
+                   or args.seed is not None or not args.out):
+        p.error("paired baseline requires --out and fixes both backends and the entire case")
+    args.backend = args.backend or "mujoco"
     if not BACKENDS[args.backend]:
         p.error("real_robot is unsupported")
     if args.mode == "catalog":
         print(json.dumps(audit(), indent=2))
         return 0
-    if args.series and (args.mode != "oracle" or args.seed is not None or args.layout is not None):
+    if args.series and not paired and (args.mode != "oracle" or args.seed is not None or args.layout is not None):
         p.error("a registered series fixes all oracle layouts and seeds")
     task = args.task or ("B01" if args.mode == "smoke" else "A01")
     if args.mode in ("oracle","sensor","baseline") and task != "A01":
@@ -135,13 +144,21 @@ def run():
     pin = load()
     if pin["bench_dirty"]:
         p.error("use a clean migration checkout")
+    if paired:
+        from .runner.pair import run_pair
+        return run_pair(args, pin, launch)
+    return launch(args, pin, task)
+
+
+def launch(args, pin, task):
+    batch = args.series in ("dev", "diagnostic")
     interpreter = sys.executable
     if args.backend == "isaac":
         interpreter = os.environ.get("RFB_ISAAC_PYTHON")
         if not interpreter or not Path(interpreter).is_file():
-            p.error("set RFB_ISAAC_PYTHON to the Kit Python")
+            raise ValueError("set RFB_ISAAC_PYTHON to the Kit Python")
     root = (args.out or ROOT / "runs" / (args.mode+"-"+uuid4().hex)).resolve()
-    if args.series:
+    if batch:
         root.mkdir(parents=True, exist_ok=False)
         config = wire.read(ROOT / "configs/a01-oracle.json")
         seeds = config[args.series]
@@ -156,7 +173,7 @@ def run():
     for first in range(0, len(cases), width):
         items = {}
         for key in cases[first:first+width]:
-            folder = root / str(key[2]) if args.series else root
+            folder = root / str(key[2]) if batch else root
             items[folder] = prepare(key, args, folder, pin)
         cmd = [interpreter, "-B", "-X", "utf8", "-u", "-m", "benchmark.runner.worker", *map(str, items)]
         start = time.monotonic()
@@ -169,7 +186,7 @@ def run():
             if (folder / "worker-error.txt").is_file():
                 raise RuntimeError((folder / "worker-error.txt").read_text(encoding="utf8"))
             passed.append(finish(folder, spec, args.backend, elapsed))
-    if args.series:
+    if batch:
         wire.write(root / "summary.json", dict(planned=len(cases), passed=sum(passed),
                    actual=len(passed), official_score=False))
     return 0 if all(passed) else 1
