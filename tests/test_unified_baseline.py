@@ -13,11 +13,12 @@ class MacroTest(unittest.TestCase):
         first = ObservationSnapshot("snap01", .2, "link_arm_base", 1, payload={"private": "SECRET"})
         second = ObservationSnapshot("snap02", .4, "link_arm_base", 2)
         rect = dict(center_m=[1., 2., 3.], size_m=[.1, .04], yaw_rad=0., seed=42)
-        estimate = dict(part=rect, zone=rect, task_id="SECRET")
+        estimate = dict(part=rect, zone=rect, task_id="SECRET",
+                        motion_checks=dict(joint_range=True, drive_rate=True, steps=2926))
         def transport(prompt, **kwargs):
             data = json.loads(prompt)
             self.assertEqual(data["capabilities"], ["pick_place"])
-            self.assertEqual(set(data["view"]), {"part", "zone"})
+            self.assertEqual(set(data["view"]), {"part", "zone", "motion_checks"})
             for hidden in ("seed", "SECRET", "task_id", "snap01"):
                 self.assertNotIn(hidden, prompt)
             return answer
@@ -31,6 +32,11 @@ class MacroTest(unittest.TestCase):
         self.assertEqual(stats["model_calls"], 1)
         self.assertIsNone(stats["error"])
         return stats
+
+    def test_missing_preflight(self):
+        first = ObservationSnapshot("snap01", .2, "link_arm_base", 1)
+        with self.assertRaisesRegex(ValueError, "preflight"):
+            run_macro(first, {}, self.fail, self.fail, self.fail)
 
     def test_refusal(self):
         for a in ({"finish":True}, {}, {"capability":"pick_place","arguments":{"x":0}},

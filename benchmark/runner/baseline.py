@@ -11,11 +11,13 @@ from agent_harness.contracts import (
     ExecutionStatus as Status, FailureCode, ObservationSnapshot, new_episode_id,
 )
 
-SYSTEM = """In this simulation, move the orange part to the green outlined zone without
-touching neighbouring parts. Public geometry is estimated from RGB in metres
-and radians. If feasible authorize exactly one preconfigured move by returning
-{"capability":"pick_place","arguments":{}}. Otherwise return
-{"finish":true,"claimed_success":false}. Output only one JSON object."""
+SYSTEM = """Choose one action in a simulated pick and place task. Move the orange part
+to the green outlined zone, avoiding neighbouring parts. A motion planner
+uses the RGB estimates in metres and radians. Its reported joint and speed
+checks describe the proposed motion only. Contact and success are unknown.
+Return one JSON object. To attempt the planned transfer use
+{"capability":"pick_place","arguments":{}}. To decline use
+{"finish":true,"claimed_success":false}."""
 ACTION = "arm.pick_place"
 
 
@@ -25,7 +27,11 @@ def _public(estimate):
             raise ValueError("invalid public geometry")
         return value
 
-    result = {}
+    checks = estimate.get("motion_checks", {})
+    if (set(checks) != {"joint_range", "drive_rate", "steps"} or not all(
+            checks[k] is True for k in ("joint_range", "drive_rate")) or checks["steps"] != 2926):
+        raise ValueError("missing kinematic preflight")
+    result = {"motion_checks": dict(checks)}
     for label in ("part", "zone"):
         row = estimate[label]
         center = [number(x) for x in row["center_m"]]

@@ -62,6 +62,8 @@ def audit(folder):
         check(wire.sha(prompt["system"].encode()) == infer["profile"]["system"], "prompt drift")
         public = {which: {k: perception[which][k] for k in ("center_m","size_m","yaw_rad","confidence")}
                   for which in ("part", "zone")}
+        if pin["bench_sha"] != "48625e32dafec1c347bc393affd03d6203d7486c":
+            public["motion_checks"] = dict(joint_range=True, drive_rate=True, steps=n)
         check(json.loads(prompt["prompt"]) == {"capabilities":["pick_place"], "view":public},
               "unauthorized model inputs")
         post = wire.read(folder/"post-action.json")

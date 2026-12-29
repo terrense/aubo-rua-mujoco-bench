@@ -133,7 +133,10 @@ def execute(native, backend, key, out, pin, *, baseline=False):
             wire.write(out/"post-action.json", readback.to_dict())
             return readback
 
-        loop = run_macro(snap, estimate, transport(out), authorize, refresh)
+        # Reaching this point requires motion() to have checked the full
+        # schedule and drive rates, followed by replay_controls validation.
+        checks = dict(joint_range=True, drive_rate=True, steps=len(tape["ctrl"]))
+        loop = run_macro(snap, dict(estimate, motion_checks=checks), transport(out), authorize, refresh)
         result["loop"] = loop
         wire.write(out/"loop.json", loop)
         if not result["dispatched"]:
