@@ -48,5 +48,8 @@
   "retain_failures": true,
   "isaac": "one isolated GPU world per layout, 10 spaced stations, no cross-station contact permitted",
   "mujoco": "independent native cells, same control tape per seed",
-  "allow_official_score": false
+  "allow_official_score": false,
+  "controller_revision": "offset-and-clearance-v2",
+  "prior_registration": "b492b55",
+  "purpose": "matched engineering regression on the full original denominator after exposure to failures; not a blind result"
 }

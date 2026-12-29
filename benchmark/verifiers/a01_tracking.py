@@ -14,7 +14,7 @@ import numpy as np
 from benchmark.adapters.aubo import PHASES, TCP_OFFSET_M, profile, replay_controls
 from benchmark.pairing.shared import wire
 from benchmark.runner.frames import to_core
-from benchmark.runner.lock import load
+from benchmark.runner.lock import ROOT, git, load
 from benchmark.stage3 import bench
 from benchmark.verifiers.a01 import _fk, _measurements
 
@@ -80,7 +80,12 @@ def inspect(path, pin):
     key = spec["task"], spec["layout"], spec["seed"]
     if key[0] != "A01" or spec["variant"] != "oracle" or spec["permissions"] != "oracle":
         raise ValueError("expected a sealed A01 oracle episode")
-    for field in ("core_sha", "core_sha256", "lock_sha256", "adapter_tree"):
+    source = manifest["pin"]["bench_sha"]
+    if len(source) != 40 or any(ch not in "0123456789abcdef" for ch in source):
+        raise ValueError("expected full Git revision")
+    if git(ROOT, "rev-parse", source + ":benchmark/adapters") != manifest["pin"]["adapter_tree"]:
+        raise ValueError("recorded native revision is inconsistent")
+    for field in ("core_sha", "core_sha256", "lock_sha256"):
         if manifest["pin"][field] != pin[field]:
             raise ValueError(f"tracking input drift: {field}")
     with (np.load(path / "oracle.npz", allow_pickle=False) as ctrl,
