@@ -2,13 +2,13 @@
 
 [![RUA-FactoryBench · MuJoCo 工业协作操作、故障恢复与实时决策评测 · 麦克风交接与六件直接抓取样例](benchmark_release/stage3/rua-factorybench.jpg)](benchmark_release/stage3/README.md)
 
-**[50 秒看百件抓取](benchmark_release/stage3/grasps.mp4)　·　[浏览 2,400 个初态](benchmark_release/stage3/index.html)　·　[验证协议](benchmark_release/stage3/README.md)　·　[快速运行](#快速运行)　·　[实验日志](EXPERIMENT_LOG.md)**
+**[双引擎对照实验](docs/dual-engine.md)　·　[50 秒看百件抓取](benchmark_release/stage3/grasps.mp4)　·　[浏览 2,400 个初态](benchmark_release/stage3/index.html)　·　[验证协议](benchmark_release/stage3/README.md)　·　[快速运行](#快速运行)　·　[实验日志](EXPERIMENT_LOG.md)**
 
 </div>
 
-# RUA-FactoryBench
+# RUA-FactoryBench · MuJoCo × Isaac Sim
 
-面向 RUA 和 VLA 的工业协作、故障恢复与实时决策评测。**MuJoCo 1.0 开发集**。可按工艺抽题运行，也可全量验证规则参考。最多使用两台六轴机械臂，参考机体为遨博 i10H 和 i5H。可选小车、传送带、料架、开关与装配机构。无需实物设备。研究范围见[项目约定](PROJECT_CHARTER.md)。
+面向 RUA 和 VLA 的工业协作、故障恢复与实时决策评测。**MuJoCo 3.3.7 与 Isaac Sim 5.1 已合入同一基准仓库**，共用[任务目录](benchmark/catalog)、[运行入口](docs/REPRODUCE.md)、[RUA Core 版本](RUA_CORE_LOCK.json)和[物理判定](benchmark/verifiers)。可按工艺抽题运行，也可全量验证规则参考。最多使用两台六轴机械臂，参考机体为遨博 i10H 和 i5H。可选小车、传送带、料架、开关与装配机构。无需实物设备。研究范围见[项目约定](PROJECT_CHARTER.md)。
 
 > **评测准入**　正式成绩必须遵守[传感器隔离约定](PROJECT_CHARTER.md)。目前只有 D01 传送带完成了这条路线的开发验证。其余入口用于研究和工艺验收，旧成绩不能并入新赛道。
 
@@ -16,6 +16,7 @@
 
 | 入口 | 已经能回答的问题 | 范围 |
 |---|---|---|
+| [MuJoCo × Isaac Sim 双引擎对照](docs/dual-engine.md) | 相同的夹爪动作在两个引擎中能否稳定抬起工件？只给 RGB 后，哪些环节会失败？ | A01 配对 30 个初态、B01 动作与拒绝、[Isaac 48 项工单录像](legacy/isaac-import/qualification/README.md) |
 | [D01 麦克风完整工单与接管](docs/pilot.md) | 启动没生效和持续堵转能否自主处置？实际计入推理时间后还能及时按停吗？ | 3 个完整样例、独立接管诊断、[新 36 格](docs/paired-results/pilot-matrix-cells.csv) |
 | [第一版传感器隔离的 D01](docs/sensor-isolation.md) | 只凭本地仪表和本局经验，策略能走到哪一步？ | 3 种工况 × 3 种权限 × 4 档时钟，[逐格结果](docs/paired-results/sensor-cells.csv) |
 | [选择业务子集或跑全套](docs/benchmark-scope.md) | 这台仿真设备上，工艺有没有可行路径？ | 48 项规则参考，8 个场景族 |
@@ -47,10 +48,14 @@
 
 ## 快速运行
 
+**[双引擎安装与复跑](docs/REPRODUCE.md)　·　[统一命令行](benchmark/__main__.py)　·　[两端实测结果](docs/dual-engine.md)　·　[实验版本与限制](docs/DEVELOPMENT_STATE.md)**
+
+以下命令复核 MuJoCo 1.0 的历史工艺开发集。
+
 下载后直接打开 [index.html](benchmark_release/stage3/index.html)，在本地按任务、物体或种子查看。GitHub 只展示 HTML 源码。使用 Python 3.11 和 PowerShell，可在数据盘目录执行以下命令。物理验收无需 CUDA、ROS 或模型密钥。
 
 ```powershell
-git clone --branch codex/aubo-stage3-2400 https://github.com/terrense/aubo-rua-mujoco-bench.git
+git clone -c core.autocrlf=false -c core.longpaths=true https://github.com/terrense/aubo-rua-mujoco-bench.git
 Set-Location aubo-rua-mujoco-bench
 py -3.11 -m venv .venv
 $py = ".\.venv\Scripts\python.exe"
@@ -99,7 +104,7 @@ flowchart LR
 
 [工单和执行器](benchmark/stage3)　·　[网格适配](benchmark/stage3/parts.py)　·　[案例生成](benchmark/stage3/run.py)　·　[审计](benchmark/stage3/audit.py)　·　[跨机器交接](AGENTS.md)
 
-这批工艺参考可以读仿真状态。开发集验证中允许调试，历史失败和被替换的成功记录[另行归档](benchmark_release/stage3/history.csv)。这些结果不能用作模型盲测成绩。四档时钟和反事实恢复已有单车间样板，全量策略评测尚待开展。Isaac Sim 2.0 留在后续阶段，两版计划合写一篇论文。
+这批工艺参考可以读仿真状态。开发集验证中允许调试，历史失败和被替换的成功记录[另行归档](benchmark_release/stage3/history.csv)。这些结果不能用作模型盲测成绩。四档时钟和反事实恢复已有单车间样板，全量策略评测尚待开展。[双引擎对照](docs/dual-engine.md)保留两个引擎各自的接触记录和失败原因，历史工艺验证与新配对结果分别报告。
 
 ## 历史演示与对照
 
@@ -292,4 +297,4 @@ flowchart TB
 
 [AUBO 官方模型记录](v1/aubo/SOURCES.md)　·　[RoboTwin-OD 资产来源](v1/assets/provenance.json)　·　[RUA 框架快照](llm/upstream/sources.json)　·　[1.0 论文与基准对照](docs/benchmark_references.md)
 
-当前为研究开发版本。夹爪、物体碰撞体、全向小车和 RGB-D 传感器均含仿真假设。未接实机。再分发前逐项核对上游许可。Isaac Sim 属于未来 2.0 研究，与当前 MuJoCo 工作共同支撑一篇论文。
+当前为研究开发版本。夹爪、物体碰撞体、全向小车和 RGB-D 传感器均含仿真假设。未接实机。再分发前逐项核对上游许可。MuJoCo 和 Isaac Sim 的后续研究统一在本仓开展。[Isaac 原始发布页](legacy/isaac-import/README.md)保留录像、样例与旧版实验协议。

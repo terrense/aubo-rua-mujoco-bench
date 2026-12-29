@@ -1,6 +1,28 @@
 # 复跑双引擎实验
 
-从 [首页](../README.md) 克隆并配置两个环境。以下命令都在 FactoryBench 根目录执行。首次实验应先运行测试，再运行 MuJoCo，最后进入独立 Kit 环境做双端对照。
+## 获取主仓和固定版本的 RUA Core
+以下命令使用 Windows PowerShell、Git 和 uv。CPU 复跑无需安装 Isaac Sim。保留源码原始换行，使用完整的 Core 克隆以取得锁定提交。
+
+```powershell
+git clone -c core.autocrlf=false -c core.longpaths=true https://github.com/terrense/aubo-rua-mujoco-bench.git FactoryBench
+git clone -c core.autocrlf=false -c core.longpaths=true https://github.com/terrense/ros2-multimodal-robot-collab.git RUA-Core
+$pin = (Get-Content -Raw .\FactoryBench\RUA_CORE_LOCK.json | ConvertFrom-Json).commit
+git -C .\RUA-Core switch --detach $pin
+Set-Location .\FactoryBench
+
+uv venv --python 3.11 .venv
+uv pip install --python .\.venv\Scripts\python.exe -r requirements.txt
+uv venv --python 3.11 ..\RUA-Core\.venv
+uv pip install --python ..\RUA-Core\.venv\Scripts\python.exe -r ..\RUA-Core\requirements-core.txt
+.\.venv\Scripts\python.exe -B -m benchmark catalog
+.\.venv\Scripts\python.exe -B -m benchmark smoke --backend mujoco
+```
+
+`catalog` 检查任务和初态。`smoke` 运行一次受限动作和一次拒绝，并在 `runs/` 保存证据。
+
+## CPU 与原生后端
+
+以下命令都在 FactoryBench 根目录执行。首次实验应先运行测试，再运行 MuJoCo，最后进入独立 Kit 环境做双端对照。
 
 ```powershell
 .\.venv\Scripts\python.exe -B -m unittest discover -s tests -p 'test_unified*.py' -v
