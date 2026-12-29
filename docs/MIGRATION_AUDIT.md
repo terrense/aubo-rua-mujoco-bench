@@ -1,6 +1,6 @@
 # 迁移审计 · 2026-12-29
 
-|仓库|原始本机状态|GitHub main 实测|
+|仓库|原始本机状态|迁移前 GitHub main|
 |---|---|---|
 |terrense/aubo-rua-mujoco-bench|原有浅克隆 3a0ea60、15fba86，均干净且为祖先。用户确认旧电脑无未同步成果|bf92ee495e1fc8ef8c648b1c599b1abe1a0e1c67|
 |terrense/rua-factorybench-isaac|main 同远端。另 c620e7d 历史检出干净。主检出 readiness.py 修改与 13 个未跟踪源文件|d9903ac6ac29cf801b576f66e721586263739600|
@@ -14,7 +14,7 @@ Core 的任务书基线 0e377cb 是新 main 的祖先。新增 9 个提交，采
 
 本地交付的 Recovery/ 保存两份全 refs bundle、verify 记录对应的 SHA256、原始文件清单、分支标签、工作树审计和 Isaac 增量。两仓无子模块或 LFS 文件。独立恢复用 git clone <bundle> <空目录>，Isaac 如需恢复本地工作，在 d9903ac 上解开 isaac-delta.zip，再按 isaac-delta.json 核验（勿重复 apply patch）。增量仅云端传输、单独评审、预检及测试，未设为统一运行依赖。旧 RUA 冲突支线保留，禁止自动择边。远端 Issues、PR、Release、Wiki、Stars 未迁移，不归档或删除。
 
-两仓私有使用范围不变。无根统一再分发授权。保留 legacy/isaac-import/NOTICE.md、RoboTwin MIT、AUBO 来源与包声明，AUBO 单独许可文本未齐。Kit、CUDA、权重不分发。
+两个来源仓在迁移时均为公开仓库。仓库可见性不改变各项资产的许可范围。没有覆盖全部资产的统一再分发授权。保留 legacy/isaac-import/NOTICE.md、RoboTwin MIT、AUBO 来源与包声明，AUBO 单独许可文本未齐。Kit、CUDA、权重不分发。
 
 ## 验证口径
 

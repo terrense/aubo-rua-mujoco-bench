@@ -2,11 +2,11 @@
 
 2026-12-29 · 单机双引擎 · 所有结果为离线开发诊断。远程榜单提交 0，付费调用 0，实物动作 0。
 
-## 工作基线
+## 迁移验收快照
 
-- 主仓 terrense/aubo-rua-mujoco-bench，分支 migration/unified-factorybench，最近实测代码 12a384fe901e045efb57413fbcc9cc63d04b68a7。之后的状态提交只更新文档与实测记录。工作树实际 HEAD 用 `git rev-parse HEAD` 读取。
+- 主仓 terrense/aubo-rua-mujoco-bench，持续开发使用 main。迁移分支 migration/unified-factorybench 的实测代码为 12a384fe901e045efb57413fbcc9cc63d04b68a7。之后的状态提交只更新文档与实测记录。工作树实际 HEAD 用 `git rev-parse HEAD` 读取。
 - terrense/ros2-multimodal-robot-collab 的 integration/factorybench-system1 为唯一 Core。当前 pin 为 2bdfbccb05cbcedf91c0013d73ef342a074c37f8，RUA_CORE_LOCK.json 的 SHA-256 为 1bf76fc1e1e9b7b2e864daba50569ec2215d73afe6556d9ee6d5330fce274aac。用 `contract-v1`、SI、xyzw，共用 AUBO 关节顺序和标定。Uni 为有出处的跟踪器移植。ORA 没有验证过的 AUBO 注册与碰撞模型，未启用。详见 Core 的 docs/SYSTEM1_SOURCES.md。
-- 从 bf92ee4 通过 92e017c 导入 d9903ac 完整历史，原树位于 legacy/isaac-import。原 MuJoCo 电脑确认无增量。Isaac 14 个本地增量和另一 Core 分支 30 项冲突中改动已备份在交付包 Recovery，均未混入主线。原本机工作树、远端 main、仓名与归档状态未动。[审计](MIGRATION_AUDIT.md) 和 [逐项映射](CONSOLIDATION_MAP.md) 记录具体去向。
+- 从 bf92ee4 通过 92e017c 导入 d9903ac 完整历史，原树位于 legacy/isaac-import。原 MuJoCo 电脑确认无增量。Isaac 14 个本地增量和另一 Core 分支 30 项冲突中改动已备份在交付包 Recovery，均未混入主线。本地验收阶段未修改原工作树。迁移发布目标仅为 MuJoCo 仓 main，旧 Isaac 仓保留原状，后续开发统一在本仓进行。[审计](MIGRATION_AUDIT.md) 和 [逐项映射](CONSOLIDATION_MAP.md) 记录具体去向。
 - 运行时走 benchmark 的 catalog、runner、adapters、verifiers。独立 CPython 3.11.15 环境分别使用 MuJoCo 3.3.7 和 Isaac Sim 5.1.0.0 / Isaac Lab 2.3.0，Kit 使用 RTX 5070 的 PhysX GPU。视觉子进程使用 Core 的 NumPy 1.26.4、OpenCV 4.10。按 [README](../README.md) 设置 RUA_CORE_ROOT、RFB_ISAAC_PYTHON 和可选的 RFB_VISION_PYTHON。Kit 适配器要求在用户已接受许可的仿真子进程中提供 OMNI_KIT_ACCEPT_EULA 确认，不持久化。
 
 ## 实测
@@ -50,6 +50,6 @@ $paths = Get-ChildItem ..\Evidence\sensor-*-v4 -Directory | Select-Object -Expan
 .\.venv\Scripts\python.exe -B -m benchmark.verifiers.rgb_audit @paths
 ```
 
-原始 M3 和修复回归分别用 c5f98e7 及 9c799b8 的干净副本，配合同级 Core 75d1edd486a4cac5628b8c160c56a80b2a001d30。恢复两份 bundle 到独立目录后，在相应目录用 `git switch --detach <版本>`。把 README 复判命令中两个目录替换成 Evidence/diagnostic-mujoco 和 Evidence/diagnostic-isaac，回归时两者均追加 -retest。新的 Core 锁不能回填旧结果。
+原始 M3 和修复回归分别用 c5f98e7 及 9c799b8 的干净副本，配合同级 Core 75d1edd486a4cac5628b8c160c56a80b2a001d30。恢复两份 bundle 到独立目录后，在相应目录用 `git switch --detach <版本>`。把 docs/REPRODUCE.md 复判命令中两个目录替换成 Evidence/diagnostic-mujoco 和 Evidence/diagnostic-isaac，回归时两者均追加 -retest。新的 Core 锁不能回填旧结果。
 
 **下一步**　冻结当前模型、工具、预算和裁判，在未参与调参的 A01 第 4 布局预注册一对保留初态，双端各运行一次。
