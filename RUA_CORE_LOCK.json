@@ -1,12 +1,12 @@
 {
   "repo": "https://github.com/terrense/ros2-multimodal-robot-collab",
-  "commit": "63ba2710297b4cef943e4ba8119a00a9365f93ca",
+  "commit": "2bdfbccb05cbcedf91c0013d73ef342a074c37f8",
   "schema": "contract-v1",
-  "source_sha256": "c767b87c3d407a395e726659f983c057677b85d13db40edef2e29740b3d4003f",
+  "source_sha256": "058aa3ecf17093c823fd0fde76b8232de1105d0b421884c20e1be9d0c1abe797",
   "source_format": "SHA256 over git ls-tree -rz --name-only HEAD agent_harness names + NUL + raw SHA256(file)",
   "provider": {
     "module": "agent_harness.manipulation.tracking",
-    "version": "63ba2710297b4cef943e4ba8119a00a9365f93ca",
+    "version": "2bdfbccb05cbcedf91c0013d73ef342a074c37f8",
     "uni": "96c72ba9dc6f840deac8ff5cba001c91f4100bd2",
     "feedback": "joint_feedback",
     "planner": null,
