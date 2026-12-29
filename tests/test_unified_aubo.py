@@ -82,7 +82,40 @@ class NativeTests(unittest.TestCase):
             self.addCleanup(env.close)
             raw = env.replay(payload)
             self.assertTrue(env.stop())
-            self.assertTrue(grade(*key, payload, raw)["passed"])
+            current = grade(*key, payload, raw)
+            self.assertTrue(current["passed"])
+            self.assertEqual(current["version"], "A01-oracle-v2")
+            with self.assertRaises(ValueError):
+                grade(*key, payload, raw, version="unknown")
+            lift = current["phases"]["lift"]
+            self.assertIsNone(lift["first_lost_grip_tick"])
+            self.assertIsNone(lift["first_recontact_tick"])
+            self.assertIsNotNone(lift["first_unsupported_tick"])
+            points = raw["contacts"]
+            air_tick = lift["first_unsupported_tick"] + 10
+            left = env.m.geom("i10H_jaw0_pad").id
+            left_contact = np.any(points[:, 1:3] == left, axis=1)
+            lost = points[~((points[:, 0] == air_tick) & left_contact)]
+            no_final = points[points[:, 0] < len(raw["qpos"]) - 1]
+            # Reinsert a support sample into the airborne segment.
+            support = points[(points[:, 0] == 0) & (points[:, 3] > .001)]
+            part = env.m.body("part").id
+            involved = env.m.geom_bodyid[support[:, 1:3].astype(int)]
+            extra = support[np.any(involved == part, axis=1)][0].copy()
+            extra[0] = air_tick
+            back = np.insert(points, np.searchsorted(points[:, 0], air_tick), extra, axis=0)
+            for changed, stage, field in [(no_final, "settle", None),
+                                          (lost, "lift", "first_lost_grip_tick"),
+                                          (back, "lift", "first_recontact_tick")]:
+                probe = dict(raw, contacts=changed)
+                old = grade(*key, payload, probe, version="A01-oracle-v1")
+                self.assertTrue(old["passed"])
+                self.assertNotIn("first_unsupported_tick", old["phases"]["lift"])
+                new = grade(*key, payload, probe)
+                self.assertFalse(new["passed"])
+                self.assertEqual(new["first_failure"], stage)
+                if field:
+                    self.assertEqual(new["phases"]["lift"][field], air_tick)
             zero = np.empty((0, 7))
             empty = grade(*key, payload, dict(raw, contacts=zero))
             self.assertFalse(empty["checks"]["grasp"])

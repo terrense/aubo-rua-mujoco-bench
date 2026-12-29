@@ -82,8 +82,16 @@ def _bottom_gap(m, d, q):
     return float(bottom - bench.Z)
 
 
-def grade(task, layout, seed, payload, raw):
-    """Stage 3 A01 physical checks plus transfer, stop and safety diagnostics."""
+def grade(task, layout, seed, payload, raw, *, version="A01-oracle-v2"):
+    """Grade native evidence. Select A01-oracle-v1 only to reproduce earlier reports.
+
+    V2 requires both pads from the first unsupported lift tick through carry,
+    forbids recontact with the bench during transit and checks support at the
+    final measured tick. Tick indices below exclude the reset period.
+    """
+    if version not in ("A01-oracle-v1", "A01-oracle-v2"):
+        raise ValueError("unsupported A01 verifier version")
+    strict = version == "A01-oracle-v2"
     ctrl = replay_controls(payload, task, layout, seed)
     case = resolve(task, layout, seed)
     m = bench.model(task, layout, seed)
@@ -120,6 +128,12 @@ def grade(task, layout, seed, payload, raw):
             ok = held[tail].all()
         elif label == "lift":
             ok = held[tail].all() and (height[tail] > .078).all() and not supported[tail].any()
+            if strict:
+                free = np.flatnonzero(~supported[begin:end])
+                off = begin + int(free[0]) if free.size else end
+                lost = np.flatnonzero(~held[off:end])
+                back = np.flatnonzero(supported[off:end])
+                ok = ok and off < end and not lost.size and not back.size
         elif label == "carry":
             ok = (held[begin:end].all() and not supported[begin:end].any()
                   and (height[begin:end] > .078).all() and target_dist[i] < .025)
@@ -128,13 +142,18 @@ def grade(task, layout, seed, payload, raw):
         elif label == "release":
             ok = load[tail].max() < .10 and observed["opening_m"] > .09
         else:
-            ok = (supported[tail].any() and abs(gap) < .004 and target_dist[i] < .013
+            on_bench = supported[i] if strict else supported[tail].any()
+            ok = (on_bench and abs(gap) < .004 and target_dist[i] < .013
                   and quiet < .04 and load[tail].max() < .10)
         checks[label] = bool(ok)
         phases[label] = dict(tick=i, target=requested, measured=observed, tcp_error_m=err,
                              part_xyz_m=q[i, 16:19].tolist(), lift_m=float(height[i]),
                              pads_N=load[i].tolist(), bilateral_fraction=float(held[begin:end].mean()),
                              supported=bool(supported[i]))
+        if strict and label == "lift":
+            phases[label].update(first_unsupported_tick=off if off < end else None,
+                                 first_lost_grip_tick=off + int(lost[0]) if lost.size else None,
+                                 first_recontact_tick=off + int(back[0]) if back.size else None)
         begin = end
     limits = np.asarray([p[1:3] for p in profile()])
     motor = [j for j, p in enumerate(profile()) if p[3] is not None]
@@ -145,7 +164,7 @@ def grade(task, layout, seed, payload, raw):
                   arm_speed=bool(speed_ratio.max() <= 1.),
                   stopped=bool(np.max(np.abs(v[-5:, motor])) <= .01))
     first = next((k for k, passed in checks.items() if not passed), None)
-    return dict(version="A01-oracle-v1", case_id=case["case_id"], passed=first is None,
+    return dict(version=version, case_id=case["case_id"], passed=first is None,
                 first_failure=first, checks=checks, phases=phases, metrics=dict(
                     dt_s=DT, reset_steps=RESET_STEPS, drive_steps=len(ctrl),
                     goal_xy_m=goal.tolist(), final_xy_error_m=float(target_dist[-1]),
