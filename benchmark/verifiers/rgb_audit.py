@@ -1,7 +1,9 @@
-"""Regrade six sealed A01 RGB diagnostics offline. Exit zero means audit passed."""
+"""Regrade a whole A01 RGB development set, or one pair with --smoke. Exit zero means audit passed."""
 
 import json
+import subprocess
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -16,6 +18,29 @@ from PIL import Image
 check = wire.require
 RGB = "A01-overhead-rgb-v1"
 VERSION = "A01-RGB-v1 (physical checks A01-oracle-v2)"
+
+
+@lru_cache(maxsize=64)
+def frozen(revision, filename):
+    # Use the recorded Git bytes, independent of checkout newline conversion.
+    return subprocess.check_output(["git", "-C", str(ROOT), "cat-file", "blob", revision+":"+filename])
+
+
+def source_check(revision, pin, action, variant):
+    raw = frozen(revision, "RUA_CORE_LOCK.json")
+    lock = json.loads(raw)
+    check(wire.sha(raw) == pin["lock_sha256"] and pin["core_sha"] == lock["commit"]
+          and pin["core_sha256"] == lock["source_sha256"] and pin["provider"] == lock["provider"],
+          "recorded Core mismatch")
+    sources = ["runner/rgb.py", "adapters/arm.py", "adapters/aubo_ik.py", "adapters/aubo.py"]
+    if variant == "baseline":
+        sources.extend("runner/"+p for p in ("baseline.py", "invoke.py", "local_cpu/cpu_broker.py",
+                                             "local_cpu/model_inventory.py"))
+        frozen_lock = frozen(revision, "benchmark/runner/local_cpu/qwen.lock.json")
+        check(action["model"]["model_lock"] == wire.sha(frozen_lock), "model lock drift")
+    if revision != "111fe996b8dfa810b956a2d891db849a4aad000b":
+        expected = {p: wire.sha(frozen(revision, "benchmark/"+p)) for p in sources}
+        check(action["sources"] == expected, "policy source drift")
 
 
 def audit(folder):
@@ -48,15 +73,12 @@ def audit(folder):
     check(args[0] == "A01" and args[1] == (args[2] - 1000) // 10, "A01 layout")
     variant = key["variant"]
     check(variant in ("sensor", "baseline"), "RGB track required")
-    if variant == "baseline" and result["dispatched"]:
+    source_check(revision, pin, manifest["action"], variant)
+    if variant == "baseline" and "loop" in result:
         loop = wire.read(folder/"loop.json")
         infer = wire.read(folder/"inference.json")
         prompt = wire.read(folder/"prompt.json")
         check(native["loop"] == result["loop"] == loop, "decision record drift")
-        check(loop["dispatch_calls"] == loop["model_calls"] == 1 and loop["fresh_after"]
-              and loop["decision"] == "pick_place" and not loop["error"], "policy protocol")
-        response = json.loads(infer["text"])
-        check(response["capability"] == "pick_place" and response["arguments"] == {}, "model choice")
         check(infer["profile"] == manifest["action"]["model"] and 0 < infer["output_tokens"] <= 64
               and infer["seconds"] <= infer["profile"]["timeout_s"], "inference budget")
         check(wire.sha(prompt["system"].encode()) == infer["profile"]["system"], "prompt drift")
@@ -66,11 +88,26 @@ def audit(folder):
             public["motion_checks"] = dict(joint_range=True, drive_rate=True, steps=n)
         check(json.loads(prompt["prompt"]) == {"capabilities":["pick_place"], "view":public},
               "unauthorized model inputs")
-        post = wire.read(folder/"post-action.json")
-        check(post["snapshot_id"] == result["receipt"]["snapshot_id"]
-              and post["state_version"] == 1 and post["payload"]["steps"] == 3066
-              and loop["request"]["command_id"] == result["request"]["command_id"]
-              and loop["receipts"] == [result["receipt"]], "receipt chain")
+        check(loop["model_calls"] == 1 and 0 < infer["input_tokens"] <= 2048, "model budget")
+        if result["dispatched"]:
+            check(loop["dispatch_calls"] == loop["model_calls"] == 1 and loop["fresh_after"]
+                  and loop["decision"] == "pick_place" and not loop["error"], "policy protocol")
+            response = json.loads(infer["text"])
+            check(response["capability"] == "pick_place" and response["arguments"] == {}, "model choice")
+            post = wire.read(folder/"post-action.json")
+            check(post["snapshot_id"] == result["receipt"]["snapshot_id"]
+                  and post["state_version"] == 1 and post["payload"]["steps"] == 3066
+                  and loop["request"]["command_id"] == result["request"]["command_id"]
+                  and loop["receipts"] == [result["receipt"]], "receipt chain")
+        else:
+            check(result["before"] == result["after"] and not loop["dispatch_calls"]
+                  and not loop["receipts"] and result["stop_confirmed"], "refusal changed state")
+            check(loop["decision"] == result["first_failure"] and loop["decision"] in ("refused", "invalid"),
+                  "refusal evidence")
+            if loop["decision"] == "refused":
+                answer = json.loads(infer["text"])
+                check(answer["finish"] is True and answer.get("claimed_success", False) is False,
+                      "incorrect refusal")
     expected = dict(variant=variant, permissions="RGB-only", group_id="native-diagnostics",
                     spec_hash=case["record_sha256"], case_id=case["case_id"],
                     budget=n, limit_ticks=n, clock="0", replicate=0, fault_schedule_id="none",
@@ -91,6 +128,9 @@ def audit(folder):
                hold_claims=0, false_hold_rate=None, carry_bilateral_fraction=None,
                lost_bilateral_during_carry=None, drop_during_carry=None,
                last5_peak_abs=None, passed=False, first_failure=result["first_failure"])
+    if variant == "baseline" and "loop" in result:
+        row.update(model_decision=loop["decision"], inference_s=infer["seconds"],
+                   steps=result["after"]["steps"]-result["before"]["steps"])
     if not result["dispatched"]:
         check(result["passed"] is False and row["first_failure"] and
               native["first_failure"] == row["first_failure"], "non-dispatch must fail")
@@ -135,7 +175,11 @@ def audit(folder):
 
 
 def main(paths):
-    check(len(paths) == 6, "expected six sealed episode directories")
+    smoke = paths[:1] == ["--smoke"]
+    if smoke:
+        paths = paths[1:]
+    seeds = [1000] if smoke else [1000, 1001, 1002]
+    check(len(paths) == 2*len(seeds), "incorrect split size")
     rows, paired, source = [], {"mujoco": set(), "isaac": set()}, None
     for path in paths:
         current, pair, row = audit(Path(path))
@@ -146,14 +190,14 @@ def main(paths):
         check(pair not in group, "duplicate case")
         group.add(pair)
         rows.append(row)
-    check(len(paired["mujoco"]) == 3 and paired["mujoco"] == paired["isaac"], "unpaired RGB cases")
+    check(len(paired["mujoco"]) == len(seeds) and paired["mujoco"] == paired["isaac"], "unpaired RGB cases")
     summary = {}
     for b in paired:
         group = [r for r in rows if r["backend"] == b]
-        check(sorted(r["seed"] for r in group) == [1000, 1001, 1002], "incorrect development seeds")
+        check(sorted(r["seed"] for r in group) == seeds, "incorrect development seeds")
         summary[b] = dict(actual=len(group), passed=sum(r["passed"] for r in group),
                           dispatched=sum(r["dispatched"] for r in group))
-    print(json.dumps(dict(audit="PASS", official_score=False, source=source, summary=summary,
+    print(json.dumps(dict(audit="PASS", split="smoke" if smoke else "dev", official_score=False, source=source, summary=summary,
                           axis_order=[p[0] for p in profile()],
                           axis_units=(["rad/s"]*6 + ["m/s"]*2)*2,
                           episodes=rows), allow_nan=False))
