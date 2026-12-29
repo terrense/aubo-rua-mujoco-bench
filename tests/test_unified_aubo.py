@@ -1,0 +1,105 @@
+"""CPU conformance. No Kit, GPU, model, hardware or remote credentials."""
+import json
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+import numpy as np
+
+from benchmark.adapters.aubo import (RESET_STEPS, collision, profile,
+                                     replay_controls, smoke_path, stopped)
+
+
+class DriveTests(unittest.TestCase):
+    def test_urdf_and_drive_bounds(self):
+        j = profile()
+        self.assertEqual(len(j), 16)
+        self.assertEqual(j[0][0], "i10H_shoulder_joint")
+        self.assertEqual(j[8][0], "i5H_shoulder_joint")
+        self.assertEqual(j[6], ("i10H_jaw0", .004, .060, None))
+        limits = j[0][1:3]
+        path = smoke_path(0., .02, 120, limits)
+        np.testing.assert_array_equal(path[59:], np.full(61, .02))
+        self.assertTrue((np.diff(path) >= 0.).all())
+        for target, n in ((.1, 120), (np.nan, 120), (.02, 121), (.05, 10), (.01, 0)):
+            with self.assertRaises(ValueError):
+                smoke_path(0., target, n, limits)
+        with self.assertRaises(ValueError):
+            smoke_path(limits[1], limits[1] + .01, 120, limits)
+
+    def test_stop_and_collision(self):
+        self.assertTrue(stopped([.009] * 5))
+        self.assertFalse(stopped([]))
+        self.assertFalse(stopped([-.02, 0., 0., 0., 0.]))
+        self.assertFalse(stopped([0., 0., np.nan, 0., 0.]))
+        arms = {0: "i10H", 1: "i10H", 2: "i5H"}
+        self.assertTrue(collision(arms, [(0, 2, .1)]))
+        self.assertTrue(collision(arms, [(3, 1, .1)]))
+        self.assertFalse(collision(arms, [(1, 0, 1.), (3, 4, .1), (0, 2, 0.)]))
+
+
+class NativeTests(unittest.TestCase):
+    def test_motion_once_and_cancel(self):
+        from benchmark.adapters.mujoco import Native
+        with TemporaryDirectory() as tmp:
+            env = Native("B01", 0, 1000, Path(tmp))
+            self.addCleanup(env.close)
+            before = env.observe()
+            self.assertEqual(before["steps"], RESET_STEPS)
+            with self.assertRaises(ValueError):
+                env.move(20., 120)
+            self.assertEqual(before, env.observe())
+            goal = before["joint_rad"] + .02
+            env.move(goal, 120)
+            self.assertTrue(env.stop())
+            after = env.observe()
+            self.assertFalse(after["collision"])
+            self.assertAlmostEqual(after["joint_rad"], goal, delta=.001)
+            self.assertEqual(after["steps"], RESET_STEPS + 120)
+            rows = json.loads((Path(tmp) / "mujoco_steps.json").read_text())
+            self.assertEqual(len(rows), 120)
+            self.assertEqual(rows[-1]["joint_rad"], after["joint_rad"])
+            with self.assertRaises(RuntimeError):
+                env.move(goal, 120)
+            cancelled = Native("A01", 0, 1000, Path(tmp))
+            self.addCleanup(cancelled.close)
+            self.assertTrue(cancelled.stop())
+            with self.assertRaises(RuntimeError):
+                cancelled.move(cancelled.observe()["joint_rad"] + .02, 120)
+
+    def test_a01_measured_outcome_and_counterexamples(self):
+        from benchmark.adapters.mujoco import Native
+        from benchmark.adapters.mujoco.oracle import plan
+        from benchmark.verifiers.a01 import grade
+        key = ("A01", 0, 1000)
+        payload = plan(*key)
+        with self.assertRaises(ValueError):
+            replay_controls(payload, "A01", 0, 1001)
+        with self.assertRaises(ValueError):
+            replay_controls(dict(payload, ctrl=payload["ctrl"][:-1]), *key)
+        with TemporaryDirectory() as tmp:
+            env = Native(*key, Path(tmp))
+            self.addCleanup(env.close)
+            raw = env.replay(payload)
+            self.assertTrue(env.stop())
+            self.assertTrue(grade(*key, payload, raw)["passed"])
+            zero = np.empty((0, 7))
+            empty = grade(*key, payload, dict(raw, contacts=zero))
+            self.assertFalse(empty["checks"]["grasp"])
+            self.assertFalse(empty["checks"]["settle"])
+            displaced = raw["qpos"].copy()
+            displaced[-1, 16] += .1
+            failed = grade(*key, payload, dict(raw, qpos=displaced))
+            self.assertEqual(failed["first_failure"], "settle")
+            invalid = raw["qvel"].copy()
+            invalid[-1, 0] = np.nan
+            with self.assertRaises(ValueError):
+                grade(*key, payload, dict(raw, qvel=invalid))
+            contact = [0., env.m.geom("i10H_jaw0_pad").id, env.m.geom("neighbor1").id,
+                       1., 0., 0., 0.]
+            unsafe = dict(raw, contacts=np.vstack([contact, raw["contacts"]]))
+            self.assertFalse(grade(*key, payload, unsafe)["checks"]["collision_free"])
+
+
+if __name__ == "__main__":
+    unittest.main()

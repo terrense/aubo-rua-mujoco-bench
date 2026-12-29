@@ -2,7 +2,10 @@
 import sys
 from pathlib import Path
 import json
-sys.path.insert(0,str(Path(__file__).resolve().parents[2]/"llm"/"upstream"))
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from benchmark.runner.lock import load
+load()
 from agent_harness.agent.policy import Decide,Finish
 
 
