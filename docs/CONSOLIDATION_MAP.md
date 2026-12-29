@@ -13,3 +13,6 @@
 |M benchmark/pairing/shared/wire.py|唯一 rfb-paired-v1 字段、单位与配对键，诊断不发布为官方工单成绩|test_paired_protocol.py|
 |M llm/upstream、benchmark/pairing/rua_policy.py|vendor 冻结在历史，客户端改为校验外部 Core。原版用 M 独立检出复跑|test_paired_transport.py|
 |I 本地 cloud_review、tools/autodl、tests、readiness|仅本地保全，未启动远程作业|Recovery/isaac-delta.json|
+|两端的俯视 RGB 与相机标定|benchmark/adapters/{mujoco,isaac}/overhead.py 采集，runner/rgb.py 仅转发像素与标定，唯一视觉测量在 Core 的 manipulation/plane_rgb.py|test_unified_optics.py、test_unified_isaac_optics.py、verifiers.rgb_audit|
+|M llm/sim/oldcell.py 公开机械臂逆解|benchmark/adapters/aubo_ik.py 和 arm.py 按已测轮廓编译统一驱动，原有 expert 只保留在历史或 oracle 诊断中|test_unified_arm.py|
+|Core agent/loop.py、agent/policies.py|runner/baseline.py 复用 ClosedLoop、HostedModelPolicy 和受限传输。本机固定工具不加载外部策略代码|test_unified_baseline.py、verifiers.guard_tests|

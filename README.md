@@ -1,3 +1,70 @@
+# RUA-FactoryBench 双引擎开发版
+
+[开发状态](docs/DEVELOPMENT_STATE.md) · [实测记录](MIGRATION_STATUS.json) · [迁移审计](docs/MIGRATION_AUDIT.md) · [旧文件映射](docs/CONSOLIDATION_MAP.md) · [Core 锁](RUA_CORE_LOCK.json)
+
+统一入口为 `python -B -m benchmark`。本地离线运行，默认输出到全新的 `runs/` 子目录。任务目录可核对 48 个工单和 2400 个初态。当前双引擎实测范围是 B01 动作与拒绝、A01 抓放。所有这些结果只用于工程诊断，正式榜单没有新条目。
+
+## 快速复跑
+
+已有本地交付目录时，进入 FactoryBench 后直接运行第三段命令。重新恢复可在空目录中将 Recovery 放在当前目录下，再执行前两段。不要覆盖原检出。
+
+```powershell
+git clone -c core.autocrlf=false -c core.longpaths=true -b migration/unified-factorybench .\Recovery\FactoryBench-final.bundle FactoryBench
+git clone -c core.autocrlf=false -c core.longpaths=true -b integration/factorybench-system1 .\Recovery\RUA-Core-final.bundle RUA-Core
+Set-Location FactoryBench
+```
+
+```powershell
+uv venv --python 3.11 .venv
+uv pip install --python .\.venv\Scripts\python.exe -r requirements.txt
+uv venv --python 3.11 ..\RUA-Core\.venv
+uv pip install --python ..\RUA-Core\.venv\Scripts\python.exe -r ..\RUA-Core\requirements-core.txt
+```
+
+```powershell
+.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p 'test_unified*.py' -v
+.\.venv\Scripts\python.exe -B -m benchmark catalog
+.\.venv\Scripts\python.exe -B -m benchmark smoke --backend mujoco
+.\.venv\Scripts\python.exe -B -m benchmark oracle --backend mujoco --series dev
+.\.venv\Scripts\python.exe -B -m benchmark sensor --backend mujoco --seed 1000
+```
+
+- Core 用相邻 RUA-Core 检出，路径可通过 `RUA_CORE_ROOT` 指定。入口校验已提交的 lock、Core 源码哈希和导入路径。请保持两个检出干净。视觉进程用 Core 下的独立环境，亦可用 `RFB_VISION_PYTHON` 指定。
+- Isaac 在独立 Python 3.11、PyTorch cu128、Isaac Sim 5.1、Isaac Lab 2.3 的 Kit 环境运行。版本和依赖见锁及 `legacy/isaac-import/requirements-gpu.txt`。完成本机许可确认后，仅在当前会话把 `RFB_ISAAC_PYTHON` 指向 Kit 的 python.exe。主命令仍从 CPU 环境启动，将后端改为 `--backend isaac`。按序执行，禁止多进程争用同一 GPU。不分发 Kit 或模型。
+- `oracle --series diagnostic` 固定 1010–1039 抓放初态。每个后端给一个全新的 `--out` 目录。若有任一局失败，进程会返回 1，保留所有结果，工程门槛按每端独立 27/30 判定。下例用同一代码和锁复判两端实测轨迹。旧批次的版本见开发状态。
+- `sensor` 使用标定俯视 RGB、桌面高度与关节读数。固定的视觉与运动程序只接收各自的白名单输入。没有开放不受信策略、外部模型或实机。表中视频为实测关节和物体状态重建，不充当原生相机录像。
+
+```powershell
+$episodes = Get-ChildItem .\runs\mj30, .\runs\ix30 -Directory | Select-Object -ExpandProperty FullName
+.\.venv\Scripts\python.exe -B -m benchmark.verifiers.diagnostics --split diagnostic @episodes
+.\.venv\Scripts\python.exe -B -m benchmark.verifiers.a01_tracking @episodes
+```
+
+## 受限的本地模型基线
+
+仅当两个后端的 M4 已通过，并且本机有匹配的 WSL Ubuntu-22.04、`~/vllm-env/bin/python` 与 `~/models/Qwen2.5-3B-Instruct` 时才运行。模型文件、解释器、模板和依赖必须与 [本机型号及版本锁](benchmark/runner/local_cpu/qwen.lock.json) 一致。没有下载、托管模型或付费回退。Kit 仍单独确认许可。
+
+```powershell
+.\.venv\Scripts\python.exe -I -B benchmark/runner/local_cpu/test_cpu_broker.py
+.\.venv\Scripts\python.exe -B -m benchmark baseline --backend mujoco --seed 1000
+.\.venv\Scripts\python.exe -B -m benchmark baseline --backend isaac --seed 1000
+```
+
+同一工具表只允许一次 pick_place 或拒绝。Core 的 ClosedLoop 用公开测量生成提示词，校验选择和回执。模型仅返回 JSON，动作由校验过的本机控制器生成。每局限 360 秒模型进程时间，64 个输出 token，固定贪心解码，原生步数不变。独立判定使用控制轨迹和接触记录。只运行固定受信程序，不接受第三方代码。1000 是首局，开发集另含 1001、1002。每端三局的目录可一起传给 `python -B -m benchmark.verifiers.rgb_audit`。不同模式、提交或预算的结果不能混合。
+
+在本地交付目录可以独立检查模型首局及六种异常证据。第二条命令只修改临时副本。
+
+```powershell
+.\.venv\Scripts\python.exe -B -m benchmark.verifiers.rgb_audit --smoke ..\Evidence\baseline-mujoco-1000-m2 ..\Evidence\baseline-isaac-1000-m2
+.\.venv\Scripts\python.exe -B -m benchmark.verifiers.guard_tests ..\Evidence\baseline-mujoco-1000-m2
+```
+
+## 历史复现
+
+`python -B tools/replay_isaac.py` 复核历史发布和原始视频。MuJoCo 原始复跑用 `python -B -m benchmark.stage3.run --verify --codes B01 D01 --seeds 1000 --jobs 2`。严格哈希差异见审计。以下是原 MuJoCo 发布页，旧双机 ACK、vendor 和独立入口仅用于历史复现。新实验请使用上面的入口。
+
+---
+
 <div align="center">
 
 [![RUA-FactoryBench · MuJoCo 工业协作操作、故障恢复与实时决策评测 · 麦克风交接与六件直接抓取样例](benchmark_release/stage3/rua-factorybench.jpg)](benchmark_release/stage3/README.md)
