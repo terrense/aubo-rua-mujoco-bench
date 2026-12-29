@@ -54,8 +54,10 @@ $paths = Get-ChildItem ..\Evidence\sensor-*-v4 -Directory | Select-Object -Expan
 
 ## 合并后实验
 
-主仓通过 PR #1 合入两个引擎及源历史。GitHub main 的独立检出通过 28 项 CPU 测试、8 项 Kit 契约测试、目录核验和原生 MuJoCo B01、A01 验证。详见[双端对照](dual-engine.md)和[复跑指南](REPRODUCE.md)。
+主仓通过 PR #1 合入两个引擎及源历史。GitHub main 的独立检出通过 28 项 CPU 测试、8 项 Kit 契约测试、目录核验和MuJoCo 和 Isaac Sim 各自的原生 B01、A01 验证。详见[双端对照](dual-engine.md)和[复跑指南](REPRODUCE.md)。
 
 首个跨布局配对在 7eb2326 和 Core 2bdfbcc 上完成。布局 4、初态 1040，双端各一次，2/2 通过独立复判。该初态已消耗，后续同案例仅作回归。[摘要](paired-results/a01-first-pair.json)包含登记、版本和封存哈希。完整本地轨迹与备份不随仓库分发。
+
+已在 e6576a2 完成第三版载荷判断的 A01 双端 60 局回归，MuJoCo 30/30，Isaac Sim 30/30。结果仅适用于真值辅助校准。RGB 与模型路径继续使用各自的观测和动作策略，详见[研究记录](dual-engine.md)。
 
 **下一步**　保留 1040 作为回归样本，独立注册新的成组初态，扩大跨布局 RGB 基线。单独报告进程冷启动与推理耗时，维持控制步数和物理判定。

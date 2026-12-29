@@ -1,4 +1,5 @@
 """Trusted A01 calibration. Emit drive setpoints, never replay an object pose."""
+from collections import deque
 import math
 
 import mujoco as mj
@@ -6,11 +7,37 @@ import numpy as np
 
 from benchmark.catalog import resolve
 from benchmark.stage3 import bench
-from ..aubo import TCP_OFFSET_M, DT, PHASES, RESET_STEPS, replay_controls
+from ..aubo import CONTACT_N, TCP_OFFSET_M, DT, PHASES, RESET_STEPS, replay_controls
+
+
+def _lift_fraction(u, response):
+    """Monotone loaded takeoff. u is normalized elapsed time in [0, 1].
+
+    Lead the quintic through the initial contact transition. A ramp based
+    on the longest arm feedforward time keeps acceleration continuous at
+    takeoff. The correction and its first three derivatives vanish at rest.
+    """
+    base = u**3*(10 - 15*u + 6*u*u)
+    return base + 2.5*u**3*(1-u)**4 / (u + response)
 
 
 class LoadedPlacement(bench.Bench):
     """Measure the held transform in calibration only, then issue normal drives."""
+
+    def tick(self, u):
+        super().tick(u)
+        if not hasattr(self, "_rail_load"):
+            horizon = math.ceil(max(self.kv[:6]) / DT)
+            self._rail_load = deque(maxlen=horizon)
+        # Simulated rail spring load in N from encoders and setpoints only.
+        # No object state, table support or collision signal enters this gate.
+        error = self.d.qpos[6:8] - u[6:8]
+        self._rail_load.append(error * self.m.actuator_gainprm[6:8, 0])
+
+    def _steady_rails(self):
+        loads = np.asarray(self._rail_load)
+        return (len(loads) == self._rail_load.maxlen and loads.min() > CONTACT_N
+                and np.ptp(loads, axis=0).max() <= CONTACT_N)
 
     def move(self, t=.60, **changes):
         # Upright fingers extend 11.5 - 8.5 mm below the TCP. Reserve an
@@ -19,6 +46,19 @@ class LoadedPlacement(bench.Bench):
             goal = list(changes["l"])
             goal[2] = max(goal[2], bench.Z + .003 + .002)
             changes["l"] = goal
+            # Only a vertical raise with the rails closed. Keep all prior
+            # grasp commands, the number of ticks and the following dwell.
+            if (len(changes) == 1 and len(goal) == 3 and goal[:2] == [None, None]
+                    and goal[2] > self.p[0, 2] and self.p[0, 4] < bench.L.OPEN
+                    and self._steady_rails()):
+                start = self.p[0, 2]
+                count = round(t / DT)
+                response = max(self.kv[:6]) / (count * DT)
+                for k in range(1, count + 1):
+                    z = start + (goal[2] - start) * _lift_fraction(k / count, response)
+                    # One existing IK, range check and Kd/Kp update per tick.
+                    super().move(DT, l=[None, None, z])
+                return
         super().move(t, **changes)
 
     def _offset(self, name, turn):
