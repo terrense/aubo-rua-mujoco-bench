@@ -1,0 +1,48 @@
+{
+  "audit": "PASS",
+  "split": "holdout",
+  "registration": "e0f08d30fef9d16980f6b441b4843852d177deda98426e22e8751457c4632155",
+  "sealed_sha256": "9e278431db092a368bca24b6ad1b75c0dd7142a54efc3e3fef9d778fecaa6894",
+  "official_score": false,
+  "planned": 2,
+  "actual": 2,
+  "paired": 1,
+  "source": {
+    "core_sha": "2bdfbccb05cbcedf91c0013d73ef342a074c37f8",
+    "core_sha256": "058aa3ecf17093c823fd0fde76b8232de1105d0b421884c20e1be9d0c1abe797",
+    "bench_sha": "7eb2326f41b66e0e220537760cdb28f6326c18c4",
+    "adapter_tree": "321b40505fc3d7395cc2d4396b5ce6a2e3c0e442",
+    "lock_sha256": "1bf76fc1e1e9b7b2e864daba50569ec2215d73afe6556d9ee6d5330fce274aac",
+    "policy_hash": "24529cce3cfa35c35d314e40924ab8451b287ed79fc1909dc5fb589b687d94c1",
+    "variant": "baseline"
+  },
+  "passed": 2,
+  "episodes": [
+    {
+      "backend": "mujoco",
+      "seed": 1040,
+      "layout": 4,
+      "passed": true,
+      "first_failure": null,
+      "steps": 2926,
+      "model_decision": "pick_place",
+      "inference_s": 358.5320000000065,
+      "stop_confirmed": true,
+      "sealed_sha256": "abfb06047512d6e6cf5ee32b2abbcd329365338d22cb2e108961ded90c0675a3",
+      "final_xy_error_m": 0.00129930073649423
+    },
+    {
+      "backend": "isaac",
+      "seed": 1040,
+      "layout": 4,
+      "passed": true,
+      "first_failure": null,
+      "steps": 2926,
+      "model_decision": "pick_place",
+      "inference_s": 321.4530000000959,
+      "stop_confirmed": true,
+      "sealed_sha256": "28f8765bd0eb29600b11eb0c36e1e6e4f3986e7912aed09f5e4044004e4c75f7",
+      "final_xy_error_m": 0.00062546372606778
+    }
+  ]
+}
