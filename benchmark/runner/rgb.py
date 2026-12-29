@@ -35,7 +35,8 @@ yw = -(y-K[1][2])*(T[2][3]-z)/K[1][1]+T[1][3]
 rgb = a.copy()
 rgb[(xw < -.71) | (xw > .05) | (abs(yw) > .27)] = 0
 try:
-    part = measure_color(rgb, K, T, z+.035, (245,112,26), hue_tolerance_deg=26)
+    part = measure_color(rgb, K, T, z+.035, (245,112,26), hue_tolerance_deg=26,
+                         allow_circular_arc=True)
     zone = measure_color(rgb, K, T, z+.001, (24,164,115), outline=True,
                          require_yaw=False, hue_tolerance_deg=29)
     print(json.dumps(dict(part=part, zone=zone), allow_nan=False))

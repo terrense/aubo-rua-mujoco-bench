@@ -41,6 +41,14 @@ class OpenLoopMotion(unittest.TestCase):
         with self.assertRaises(ValueError):
             motion(self.joints, self.part, self.zone, .93)
 
+    def test_compact_silhouette_uses_alternate_axis_and_width(self):
+        item = dict(self.part, size_m=[.070, .057], yaw_rad=-np.pi/2)
+        ctrl = motion(self.joints, item, self.zone, .69)
+        end = PHASES["approach"]+PHASES["grasp"]-1
+        self.assertAlmostEqual(_upright_tcp(ctrl[end])[3], 0.)
+        self.assertAlmostEqual(ctrl[end, 6], .0355)
+        self.assertEqual(ctrl.shape, (2926, 16))
+
     def test_over_budget_fast_turn(self):
         # The fixed approach interval cannot accommodate this wrist rotation.
         with self.assertRaisesRegex(ValueError, "drive rate limit"):

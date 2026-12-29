@@ -89,6 +89,15 @@ def motion(joints, part, zone, table_z_m):
     top = _upright_tcp(q0)
     if top[2] < z + .10:
         raise ValueError("insufficient approach clearance")
+    # A compact contour can be held across either pair of faces. Prefer the
+    # smaller wrist rotation if the wider span fits and the destination still
+    # accommodates both dimensions. The same rate checks apply to either path.
+    cross = yaw - np.copysign(np.pi/2, yaw)
+    if (size[0] < 2*(L.OPEN-PAD_HALF_M) and size[0] <= zone_size[1]
+            and size[0]/size[1] <= 1.4 and abs(cross-top[3]) < abs(yaw-top[3])):
+        yaw = cross
+        zone_yaw = yaw + (zone_yaw - yaw + np.pi/2) % np.pi - np.pi/2
+        closed = max(.006, size[0] / 2 + PAD_HALF_M - .0045)
     pose = np.r_[top, q0[6:8]]
     heights = []
     blocks = []
