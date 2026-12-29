@@ -29,7 +29,7 @@ def main(folders):
                 payload = dict(archive)
             if wire.sha(payload["ctrl"].tobytes()) != meta["action"]["actuator_sha256"]:
                 raise ValueError("oracle payload drift")
-        elif spec["variant"] not in ("smoke","sensor") or len(folders) != 1:
+        elif spec["variant"] not in ("smoke","sensor","baseline") or len(folders) != 1:
             raise ValueError("unknown diagnostic or unsupported batch")
         items.append((spec["task"], spec["layout"], spec["seed"], out, payload))
 
@@ -48,9 +48,10 @@ def main(folders):
     for i, (task, layout, seed, out, payload) in enumerate(items):
         native = Native(task, layout, seed, out)
         try:
-            if records[i]["key"]["variant"] == "sensor":
+            if records[i]["key"]["variant"] in ("sensor", "baseline"):
                 from .rgb import execute
-                seal(i, execute(native, backend, (task, layout, seed), out, pin))
+                seal(i, execute(native, backend, (task, layout, seed), out, pin,
+                                baseline=records[i]["key"]["variant"] == "baseline"))
             elif payload is None:
                 from .control import smoke
                 seal(i, smoke(native, out))

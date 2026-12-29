@@ -46,7 +46,30 @@ def audit(folder):
     case = resolve(*args)
     n = sum(PHASES.values())
     check(args[0] == "A01" and args[1] == (args[2] - 1000) // 10, "A01 layout")
-    expected = dict(variant="sensor", permissions="RGB-only", group_id="native-diagnostics",
+    variant = key["variant"]
+    check(variant in ("sensor", "baseline"), "RGB track required")
+    if variant == "baseline" and result["dispatched"]:
+        loop = wire.read(folder/"loop.json")
+        infer = wire.read(folder/"inference.json")
+        prompt = wire.read(folder/"prompt.json")
+        check(native["loop"] == result["loop"] == loop, "decision record drift")
+        check(loop["dispatch_calls"] == loop["model_calls"] == 1 and loop["fresh_after"]
+              and loop["decision"] == "pick_place" and not loop["error"], "policy protocol")
+        response = json.loads(infer["text"])
+        check(response["capability"] == "pick_place" and response["arguments"] == {}, "model choice")
+        check(infer["profile"] == manifest["action"]["model"] and 0 < infer["output_tokens"] <= 64
+              and infer["seconds"] <= infer["profile"]["timeout_s"], "inference budget")
+        check(wire.sha(prompt["system"].encode()) == infer["profile"]["system"], "prompt drift")
+        public = {which: {k: perception[which][k] for k in ("center_m","size_m","yaw_rad","confidence")}
+                  for which in ("part", "zone")}
+        check(json.loads(prompt["prompt"]) == {"capabilities":["pick_place"], "view":public},
+              "unauthorized model inputs")
+        post = wire.read(folder/"post-action.json")
+        check(post["snapshot_id"] == result["receipt"]["snapshot_id"]
+              and post["state_version"] == 1 and post["payload"]["steps"] == 3066
+              and loop["request"]["command_id"] == result["request"]["command_id"]
+              and loop["receipts"] == [result["receipt"]], "receipt chain")
+    expected = dict(variant=variant, permissions="RGB-only", group_id="native-diagnostics",
                     spec_hash=case["record_sha256"], case_id=case["case_id"],
                     budget=n, limit_ticks=n, clock="0", replicate=0, fault_schedule_id="none",
                     policy_hash=wire.identity(manifest["action"]), contract_sha256=pin["lock_sha256"])
@@ -105,6 +128,7 @@ def audit(folder):
                            raw["qpos"][0, 16:18] - perception["part"]["center_m"][:2])))
     source = {k: pin[k] for k in ("core_sha", "core_sha256", "bench_sha", "adapter_tree", "lock_sha256")}
     source["policy_hash"] = key["policy_hash"]
+    source["variant"] = variant
     return source, pair, row
 
 

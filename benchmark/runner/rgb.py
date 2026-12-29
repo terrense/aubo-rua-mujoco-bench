@@ -86,7 +86,7 @@ def observe(native, backend, key, out):
           joints=joints.tolist(), joint_units=(["rad"]*6+["m"]*2)*2)), rgb)
 
 
-def execute(native, backend, key, out, pin):
+def execute(native, backend, key, out, pin, *, baseline=False):
     core = Path(pin["core_path"]).parents[1]
     py = os.environ.get("RFB_VISION_PYTHON", str(core/".venv/Scripts/python.exe"))
     before = native.observe()
@@ -115,11 +115,45 @@ def execute(native, backend, key, out, pin):
     tape = dict(ctrl=np.array(ctrl["ctrl"]), dt=np.array(DT), case=np.array(key),
                 phase=np.repeat(list(PHASES), list(PHASES.values())))
     replay_controls(tape, *key)
+    if baseline:
+        from .baseline import run_macro
+        from .invoke import transport
+
+        def authorize(req):
+            if req.capability != "arm.pick_place" or req.arguments or result["dispatched"]:
+                raise ValueError("invalid macro request")
+            observed = _dispatch(native, out, tape, snap, estimate, result, req)
+            return ExecutionReceipt.from_dict(observed["receipt"])
+
+        def refresh():
+            stamp = native.observe()
+            readback = ObservationSnapshot(result["receipt"]["snapshot_id"], stamp["sim_time_s"],
+                snap.frame_id, 1, units={"joint_rad":"rad","velocity_rad_s":"rad/s"},
+                payload={k:stamp[k] for k in ("joint_rad","velocity_rad_s","steps")})
+            wire.write(out/"post-action.json", readback.to_dict())
+            return readback
+
+        loop = run_macro(snap, estimate, transport(out), authorize, refresh)
+        result["loop"] = loop
+        wire.write(out/"loop.json", loop)
+        if not result["dispatched"]:
+            stopped = native.stop()
+            result.update(after=native.observe(), passed=False,
+                          stop_confirmed=bool(stopped and not loop["dispatch_calls"]),
+                          first_failure=loop["error"] or loop["decision"] or "model")
+        return result
+    return _dispatch(native, out, tape, snap, estimate, result)
+
+
+def _dispatch(native, out, tape, snap, estimate, result, req=None):
+    before = result["before"]
     if before != native.observe():
         raise ValueError("stale sensor snapshot")
     np.savez_compressed(out/"sensor-control.npz", **tape)
-    episode, command = new_episode_id(), new_command_id()
-    request = ActionRequest(episode, command, "arm.move_sequence",
+    episode, command = ((req.episode_id, req.command_id) if req is not None
+                        else (new_episode_id(), new_command_id()))
+    capability = req.capability if req is not None else "arm.move_sequence"
+    request = ActionRequest(episode, command, capability,
         dict(snapshot_id=snap.snapshot_id, steps=len(tape["ctrl"]),
              ctrl_sha256=wire.sha(tape["ctrl"].tobytes()), target=estimate["zone"]["center_m"]),
         requested_at=snap.taken_at, frame_id="map", units={"target":"m","steps":"unitless"},
